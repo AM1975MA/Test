@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "accounts": 88,
+  "fits": 322,
+  "matched_branches": 1116,
+  "actions_checked": 456,
+  "stated_accounts_U44_parity": 6,
+  "causal_prefix_checks": 6,
+  "max_accounting_error": 1.3322676295501878e-14
+}

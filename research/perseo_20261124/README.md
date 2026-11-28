@@ -27,3 +27,7 @@ I tre ZIP conservano i file originali e i risultati di tutte le varianti, inclus
 ## U47 · Verifica su U44
 
 I tre esperimenti del piano sono stati eseguiti su USA, Europa e Trade Republic dal 2020. I risultati lasciano U44 come riferimento. Il [rapporto U47](u47/RAPPORTO_PERSEO_U47.md) contiene la diagnosi di overfitting, i confronti di allocazione, la decisione economica e la conferma del rientro. L'[archivio completo U47](u47/PERSEO_U47_TEST_SU_U44_20261128.zip) contiene codice, conti e verifiche. Le [tabelle integrali](u47/results/CONTI_INTERI.csv) riportano tutte le varianti e gli stress.
+
+## U48 · Capacità predittiva e ranking dei ticker
+
+U48 confronta la frequenza di addestramento e una stima della probabilità di vittoria fra candidati del Top 10, mantenendo U44 nel conto di controllo dal 2020 su USA, Europa e Trade Republic. Le alternative non mostrano un miglioramento comune nella selezione. Il [rapporto U48](u48/RAPPORTO_PERSEO_U48.md) e l'[archivio completo](u48/PERSEO_U48_RANKING_TICKER_20261128.zip) conservano prove, codice e risultati, incluso il [calendario predittivo comune](u48/results/CALENDARIO_PREDITTIVO_COMUNE.csv).
