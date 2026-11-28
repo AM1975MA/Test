@@ -1,0 +1,18 @@
+{
+  "USA": {
+    "date": "2023-06-01 00:00:00",
+    "raw_price_check": true,
+    "forecast_checks": 3,
+    "omitted_month": "2022-07-01 00:00:00"
+  },
+  "EU": {
+    "date": "2023-06-01 00:00:00",
+    "raw_price_check": true,
+    "forecast_checks": 3
+  },
+  "TR": {
+    "date": "2023-06-01 00:00:00",
+    "raw_price_check": true,
+    "forecast_checks": 3
+  }
+}

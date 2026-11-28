@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "accounts": 109,
+  "forecast_fits": 403,
+  "account_snapshots": 203,
+  "matched_branches": 1637,
+  "u44_archive_parity_checks": 6,
+  "max_account_error": 1.5987211554602254e-14
+}

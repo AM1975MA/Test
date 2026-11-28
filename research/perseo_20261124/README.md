@@ -31,3 +31,7 @@ I tre esperimenti del piano sono stati eseguiti su USA, Europa e Trade Republic 
 ## U48 · Capacità predittiva e ranking dei ticker
 
 U48 confronta la frequenza di addestramento e una stima della probabilità di vittoria fra candidati del Top 10, mantenendo U44 nel conto di controllo dal 2020 su USA, Europa e Trade Republic. Le alternative non mostrano un miglioramento comune nella selezione. Il [rapporto U48](u48/RAPPORTO_PERSEO_U48.md) e l'[archivio completo](u48/PERSEO_U48_RANKING_TICKER_20261128.zip) conservano prove, codice e risultati, incluso il [calendario predittivo comune](u48/results/CALENDARIO_PREDITTIVO_COMUNE.csv).
+
+## U49 · Quando sostituire il secondo ETF
+
+U49 misura il valore del calendario delle sostituzioni tenendo fisso il migliore concorrente nativo ammissibile. Il [rapporto U49](u49/RAPPORTO_PERSEO_U49.md), l'[archivio completo](u49/PERSEO_U49_QUANDO_CAMBIARE_20261128.zip) e le [curve sintetiche](u49/results/CONTI_INTEGRALI.csv) documentano i tre panieri dal 2020, 109 conti e il confronto fra scelta della data e scelta del titolo. U44 resta il riferimento.
