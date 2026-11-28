@@ -35,3 +35,7 @@ U48 confronta la frequenza di addestramento e una stima della probabilità di vi
 ## U49 · Quando sostituire il secondo ETF
 
 U49 misura il valore del calendario delle sostituzioni tenendo fisso il migliore concorrente nativo ammissibile. Il [rapporto U49](u49/RAPPORTO_PERSEO_U49.md), l'[archivio completo](u49/PERSEO_U49_QUANDO_CAMBIARE_20261128.zip) e le [curve sintetiche](u49/results/CONTI_INTEGRALI.csv) documentano i tre panieri dal 2020, 109 conti e il confronto fra scelta della data e scelta del titolo. U44 resta il riferimento.
+
+## U50 · Conferma intermercato e ranking nella rosa di quattro
+
+U50 riesamina i quattro sostituti ammissibili U49 con ETF affini degli altri panieri. Il [rapporto](u50/RAPPORTO_PERSEO_U50.md) riporta il confronto con prezzi locali e conferme permutate, il controllo di stabilità e il modello a due stadi. Tutti i conti conservano U44. L'[archivio completo](u50/PERSEO_U50_CONFERMA_INTERMERCATO_20261128.zip) contiene codice, risultati e controlli sui tre panieri dal 2020.

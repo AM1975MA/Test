@@ -1,0 +1,24 @@
+{
+  "archive_checks": {
+    "USA": 12,
+    "EU": 12,
+    "TR": 12
+  },
+  "future_mutation": {
+    "USA": {
+      "cutoff": "2024-07-01 00:00:00",
+      "peer_tests": 8,
+      "unchanged_model_predictions": 3
+    },
+    "EU": {
+      "cutoff": "2024-07-01 00:00:00",
+      "peer_tests": 9,
+      "unchanged_model_predictions": 3
+    },
+    "TR": {
+      "cutoff": "2024-07-01 00:00:00",
+      "peer_tests": 9,
+      "unchanged_model_predictions": 3
+    }
+  }
+}

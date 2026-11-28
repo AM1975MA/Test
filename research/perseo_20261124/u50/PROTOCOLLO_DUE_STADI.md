@@ -1,0 +1,9 @@
+# U50 · Separare il ranking dal vantaggio economico di cambiare
+
+Questa prova è specificata dopo aver visto che il modello principale prevede utilità negative per tutti i candidati, prima di calcolarla. Le alternative U44, roster U49, segnali locali ed esteri e quattro stress conservano la definizione primaria. Usare il matching principale, mantenendo la stabilità del matching come controllo indipendente.
+
+Primo stadio. Addestrare la stessa Ridge U50 sulle differenze di caratteristiche e utilità rispetto alla media delle alternative della stessa data e paniere. Pesi, 24–48 mesi maturi e penalità sono quelli del protocollo primario. Questo score ordina i candidati a parità di evento e da solo non autorizza ordini.
+
+Secondo stadio. Per ogni data storica raccogliere esclusivamente il vincitore che il primo stadio avrebbe scelto con il fit già disponibile in quella data. Registrare il vantaggio appaiato solo alla sua maturità. Usare almeno 12 e al massimo 36 mesi maturi, un voto per mese ripartito fra i mercati. Le quattro feature del filtro sono margine previsto sul secondo candidato, percentile nativo del candidato rispetto all'incumbent, vantaggio di ritorno a 21 sedute e drawdown a 21 dell'incumbent. Stime e soglie U50. Acquistare il candidato solo con utilità prevista superiore a 20 punti base e probabilità di danno inferiore al 40%. Conservare U44 finché entrambi i fit sono pronti.
+
+Eseguire i rami locale, intermercato e placebo nello stesso modo per tutti i mercati. Stesso portafoglio e date disponibili. Misurare AUC, qualità del primo candidato, costi e conto rispetto a U44, confronto fra i bracci e stress. Gli esiti restano ricerca retrospettiva. La prova serve per distinguere il problema di scegliere un candidato dal problema di trovare una data adatta a sostituire.
