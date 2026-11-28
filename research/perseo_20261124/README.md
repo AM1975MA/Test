@@ -23,3 +23,7 @@ Periodo 2 gennaio 2020–1 luglio 2026, EUR per EU/TR e USD per USA. I limiti de
 | U46 | [Replay integrale dal 2020 e test senza ticker imposti](u46/RAPPORTO_PERSEO_U46.md) e [archivio completo](archivi/PERSEO_U46_CAUSALITA_PREVISIONI_ALLOCAZIONE_20261128.zip) |
 
 I tre ZIP conservano i file originali e i risultati di tutte le varianti, inclusi i risultati negativi. Le impronte per verificare gli archivi sono in [SHA256SUMS](archivi/SHA256SUMS). I documenti U44–U46 conservano le conclusioni valide alla data dei singoli test. Lo stato corrente è in [riferimento_ricerca.json](riferimento_ricerca.json).
+
+## U47 · Verifica su U44
+
+I tre esperimenti del piano sono stati eseguiti su USA, Europa e Trade Republic dal 2020. I risultati lasciano U44 come riferimento. Il [rapporto U47](u47/RAPPORTO_PERSEO_U47.md) contiene la diagnosi di overfitting, i confronti di allocazione, la decisione economica e la conferma del rientro. L'[archivio completo U47](u47/PERSEO_U47_TEST_SU_U44_20261128.zip) contiene codice, conti e verifiche. Le [tabelle integrali](u47/results/CONTI_INTERI.csv) riportano tutte le varianti e gli stress.
