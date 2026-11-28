@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-28",
+  "status": "promosso_come_riferimento_di_ricerca",
+  "version": "U44",
+  "policy": "U44_LOCALE",
+  "comparison_control": "U38_STATIC",
+  "catalogs": ["USA149", "EU165", "TR1846"],
+  "common_period": {
+    "start": "2020-01-02",
+    "end_at_open": "2026-07-01"
+  },
+  "first_local_fit": {
+    "USA": "2022-06-01",
+    "EU": "2022-09-01",
+    "TR": "2022-09-01"
+  },
+  "pre_fit_policy": "U38_STATIC",
+  "policy_source": {
+    "veto": "u44/veto.py",
+    "local_inputs_and_replay": "u45/run45.py",
+    "full_period_replay": "u46/replay44_full.py"
+  },
+  "primary_execution": {
+    "bps_per_side": 15,
+    "fixed_fee_per_order": 1
+  },
+  "decision": "U44_PROMOZIONE.md",
+  "proposals": "PROSSIMI_TEST_U44.md"
+}

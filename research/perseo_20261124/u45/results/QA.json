@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "basket_origins": "U38",
+  "common_start": "2022-09-01",
+  "activation": {
+    "USA": "2022-06-01",
+    "EU": "2022-09-01",
+    "TR": "2022-09-01"
+  },
+  "matched_states": {
+    "USA": 73,
+    "EU": 61,
+    "TR": 64
+  },
+  "branches": 1684,
+  "base_reproduction_checks": 12,
+  "continuous_runs": 42,
+  "delayed_runs": 12,
+  "placebos": 36,
+  "sensitivity_runs": 3,
+  "max_order_error": 2.042810365310288e-14
+}

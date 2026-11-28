@@ -1,0 +1,7 @@
+# Chiusure non osservate sul calendario misto
+
+La prima esecuzione ha saltato gennaio 2020 in Europa perché imponeva un rendimento osservato esattamente sulla seduta precedente. L'archivio Europa contiene sedute in cui il mercato o gran parte delle quotazioni risulta assente. Un'assenza nell'ultima seduta non rende inutilizzabile la chiusura già nota in quella immediatamente precedente.
+
+La ricostruzione definitiva rende disponibile l'ultima chiusura osservata fino a due riempimenti consecutivi. Il filtro degli strumenti e le feature possono usare quel marchio causale. Correlazioni e volatilità continuano a usare solo rendimenti osservati consecutivi, con gli stessi requisiti minimi. I riferimenti riportano il recupero di prezzo quando una quotazione riappare. I titoli senza apertura vera restano ineseguibili. L'emendamento si applica a tutti i panieri e a tutte le varianti. Si conservano riepilogo e diagnostiche della prima esecuzione per valutare l'effetto della convenzione. I portafogli confrontati per la decisione finale sono quelli della ricostruzione definitiva.
+
+Si aggiunge una verifica del rimbalzo limitata ai titoli già in drawdown comparabile alla data della previsione. La misura globale premia anche il riconoscimento della condizione iniziale, che fa parte della definizione di rimbalzo. Sulla sottopopolazione già in drawdown si confrontano AUC, Brier, frequenza storica disponibile al fit e un ordinamento basato solo sulla profondità del drawdown.

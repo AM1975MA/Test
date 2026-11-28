@@ -11,3 +11,15 @@ Archivio della ricerca, non configurazione live. Il ramo parte da main a87e84bc4
 Gli stati U20 e gli input U22/U23 contengono prezzi, selezioni congelate e conti necessari a riprodurre i test. Non sono link a download privati. I riferimenti ai vecchi archivi nei documenti originali restano soltanto come provenienza. Gli artefatti sono immutati salvo l'esclusione delle cache Python e dei log operativi. Dati ridondanti identici sono deduplicati dal database Git.
 
 Periodo 2 gennaio 2020–1 luglio 2026, EUR per EU/TR e USD per USA. I limiti dei dati e la precedente esplorazione dello storico sono documentati nei rapporti. Non esiste un holdout storico intatto. Nessuna nuova strategia è promossa solo perché vince in un paniere.
+
+## Aggiornamento del 28 novembre 2026
+
+**U44 con addestramento locale per paniere è il riferimento di ricerca per i prossimi test.** La [decisione](U44_PROMOZIONE.md) specifica la variante e il compromesso accettato. U38 resta il controllo storico. I [prossimi esperimenti](PROSSIMI_TEST_U44.md) partono dal conto U44 integrale su USA, Europa e Trade Republic.
+
+| Versione | Evidenza |
+|---|---|
+| U44 | [Test USA originale](u44/RAPPORTO_PERSEO_U44.md) e [archivio completo](archivi/PERSEO_U44_VETO_ECONOMICO_USA_20261128.zip) |
+| U45 | [Verifica comune sulle tre geografie](u45/RAPPORTO_PERSEO_U45.md) e [archivio completo](archivi/PERSEO_U45_VALIDAZIONE_TRE_PANIERI_20261128.zip) |
+| U46 | [Replay integrale dal 2020 e test senza ticker imposti](u46/RAPPORTO_PERSEO_U46.md) e [archivio completo](archivi/PERSEO_U46_CAUSALITA_PREVISIONI_ALLOCAZIONE_20261128.zip) |
+
+I tre ZIP conservano i file originali e i risultati di tutte le varianti, inclusi i risultati negativi. Le impronte per verificare gli archivi sono in [SHA256SUMS](archivi/SHA256SUMS). I documenti U44–U46 conservano le conclusioni valide alla data dei singoli test. Lo stato corrente è in [riferimento_ricerca.json](riferimento_ricerca.json).

@@ -1,0 +1,44 @@
+{
+  "USA": {
+    "input": "u19_raw/sources/OLC104_20261114/data/USA149_ORIGINAL_STATE.npz",
+    "start": "2019-02-01",
+    "tradable": 149,
+    "opening_coverage": 1.0,
+    "closing_coverage": 1.0,
+    "activation": "2021-07-01",
+    "audit": {
+      "paniere": "USA",
+      "data": "2022-06-01",
+      "strumenti": 149,
+      "verifica": "PASS"
+    }
+  },
+  "EU": {
+    "input": "u19_raw/sources/OLC104_20261114/data/EU165_ORIGINAL_STATE.npz",
+    "start": "2019-02-01",
+    "tradable": 165,
+    "opening_coverage": 0.9298040501165501,
+    "closing_coverage": 0.9298040501165501,
+    "activation": "2021-08-02",
+    "audit": {
+      "paniere": "EU",
+      "data": "2022-06-01",
+      "strumenti": 165,
+      "verifica": "PASS"
+    }
+  },
+  "TR": {
+    "input": "u19_raw/data/TR1846_OHLCV.npz",
+    "start": "2019-02-01",
+    "tradable": 1846,
+    "opening_coverage": 0.6766651906602857,
+    "closing_coverage": 0.6763651858130458,
+    "activation": "2021-07-01",
+    "audit": {
+      "paniere": "TR",
+      "data": "2022-06-01",
+      "strumenti": 1846,
+      "verifica": "PASS"
+    }
+  }
+}
