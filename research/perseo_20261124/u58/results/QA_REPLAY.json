@@ -1,0 +1,17 @@
+{
+  "protection_runs": 48,
+  "weekly_runs": 48,
+  "baseline_exact_archived": 28,
+  "protection_causal_truncation_checks": 8,
+  "max_accounting_error": 1.9539925233402755e-14,
+  "protection_identical_repeat": {
+    "CONTI.csv": "0fd8c9171128a555762df0c99bf25764b593ec5cf4bf787149d40769e0e1b72c",
+    "NAV.csv": "3e8f89f78c6b499ef0e6c807e6a0cc2e27a7cbb7bcefa7485c7f08a6e3e755fa",
+    "SEGNALE.csv": "bd9a3cd418ef14a50af2399bfcbc0433f54688486d0461a607b545f1680045ac"
+  },
+  "weekly_identical_repeat": {
+    "CONTI_SETTIMANALI.csv": "4b759433a433bac8351e6495827e8212540414b3a605ae89240df0a1b80eff95",
+    "CONTROLLI_SETTIMANALI.csv": "c210cc4daf041c799686bc2cd292e0b6cff329837a41f151c31f6ae3b89d7f14",
+    "NAV_SETTIMANALI.csv": "7ade59636bdfc9367fa71af530e269a3b3517f8479be2d96851bdf2a09199160"
+  }
+}

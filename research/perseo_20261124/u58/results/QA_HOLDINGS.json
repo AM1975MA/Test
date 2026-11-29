@@ -1,0 +1,36 @@
+{
+  "archives": [
+    {
+      "file": "2025q2_nport.zip",
+      "sha256": "08b90e310da506ae46e8a5b276022861808d61d56ce434ce310f52f31f608ca7"
+    },
+    {
+      "file": "2025q3_nport.zip",
+      "sha256": "4cc5c2431bf8997ef0af1cb7b69568255a1d6a1840e41499d9ffd1fc42e030f6"
+    },
+    {
+      "file": "2025q4_nport.zip",
+      "sha256": "4ebb169e6cc0745b4cc65de4e83ea4916c7ad39146c383007e078b6223af8dea"
+    },
+    {
+      "file": "2026q1_nport.zip",
+      "sha256": "7626e33d21ab48169db412f7370190a9ba8d6a2c921718e59a445b333b23694c"
+    },
+    {
+      "file": "2026q2_nport.zip",
+      "sha256": "077cc836a978a593b29012219395fbe9c303d5e930f5be3b5f4353c3b02296fc"
+    },
+    {
+      "file": "funds.json",
+      "sha256": "81b7c7bb87d741f7ea76e8d5cf42f775533d743e58c75c5cf6dcc3a892b5d4b7"
+    }
+  ],
+  "selected_filings": 22,
+  "price_symbols": 273,
+  "cusips_requested": 296,
+  "uniquely_mapped": 273,
+  "price_symbols_usable": 272,
+  "available_decision_pairs": 12,
+  "covered_decision_pairs": 3,
+  "actionable": 1
+}
