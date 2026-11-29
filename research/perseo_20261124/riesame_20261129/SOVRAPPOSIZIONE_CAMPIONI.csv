@@ -1,0 +1,9 @@
+versione,chiavi_distinte,U47,U48,U49,U50,U51,U52,fonte
+U47,198,198,152,195,195,151,160,u47_robustezza/results/RAMI_DECISIONE.csv
+U48,152,152,152,150,150,150,126,u48_ranking/results/APPAIATI.csv
+U49,203,195,150,203,203,150,162,u49_quando_cambiare/results/OPPORTUNITA.csv
+U50,203,195,150,203,203,150,162,u50_conferma_intermercato/results/CANDIDATI.csv
+U51,159,151,150,150,150,159,126,u51_ranking_integrale/results/QUALITA.csv
+U52,163,160,126,162,162,126,163,u52_conferma_coppia/results/ORACLE.csv
+Totale separato,1078
+Unione delle chiavi,213

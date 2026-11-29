@@ -47,3 +47,7 @@ U51 valuta la scelta del primo ETF, del secondo e della coppia a partire dalla g
 ## U52 · Decisione sulla promozione
 
 U52 replica la scelta di A di U51, la estende alla prima data disponibile e misura la scelta della coppia dal conto pre-ordine. L'avvio anticipato perde CAGR in Europa e peggiora il MaxDD su Trade Republic. Il modello congiunto non mostra vantaggio replicabile sui tre panieri. **U44 resta il riferimento di ricerca.** Il [rapporto](u52/RAPPORTO_PERSEO_U52.md) e il [pacchetto completo](u52/PERSEO_U52_CONFERMA_COPPIA_20261129.zip) riportano tutti i risultati.
+
+## Riesame della ricerca e proposta successiva
+
+Il [riesame al 29 novembre 2026](riesame_20261129/RIESAME_PERSEO.md) confronta le evidenze archiviate, ricostruisce la sequenza U20–U52 e mantiene U44 locale come riferimento. Sono disponibili la [matrice delle versioni](riesame_20261129/MATRICE_VERSIONI.md), l'[indice dei rami](riesame_20261129/INDICE_GITHUB.csv) e il [disegno proposto per U53](riesame_20261129/PROPOSTA_U53.md).
