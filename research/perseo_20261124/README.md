@@ -39,3 +39,7 @@ U49 misura il valore del calendario delle sostituzioni tenendo fisso il migliore
 ## U50 · Conferma intermercato e ranking nella rosa di quattro
 
 U50 riesamina i quattro sostituti ammissibili U49 con ETF affini degli altri panieri. Il [rapporto](u50/RAPPORTO_PERSEO_U50.md) riporta il confronto con prezzi locali e conferme permutate, il controllo di stabilità e il modello a due stadi. Tutti i conti conservano U44. L'[archivio completo](u50/PERSEO_U50_CONFERMA_INTERMERCATO_20261128.zip) contiene codice, risultati e controlli sui tre panieri dal 2020.
+
+## U51 · Ranking del primo ETF e della coppia
+
+U51 valuta la scelta del primo ETF, del secondo e della coppia a partire dalla graduatoria nativa, dalla storia di cluster e da quella individuale. La [prova su solo A](u51/RAPPORTO_PERSEO_U51.md) con graduatoria nativa migliora i conti di Europa e Trade Republic nei quattro scenari e replica U44 negli USA. Il [pacchetto completo](u51/PERSEO_U51_RANKING_INTEGRALE_20261129.zip) conserva tutti i conti e le verifiche. I risultati restano ricerca retrospettiva.

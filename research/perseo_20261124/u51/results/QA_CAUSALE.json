@@ -1,0 +1,20 @@
+{
+  "USA": {
+    "date": "2024-07-01 00:00:00",
+    "last_maturity": "2024-06-03 00:00:00",
+    "forecasts": 149,
+    "fit_months": 48
+  },
+  "EU": {
+    "date": "2024-07-01 00:00:00",
+    "last_maturity": "2024-06-03 00:00:00",
+    "forecasts": 152,
+    "fit_months": 48
+  },
+  "TR": {
+    "date": "2024-07-01 00:00:00",
+    "last_maturity": "2024-06-03 00:00:00",
+    "forecasts": 1074,
+    "fit_months": 48
+  }
+}

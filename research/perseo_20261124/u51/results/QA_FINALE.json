@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "accounts": 120,
+  "forecasts": 1590,
+  "ranking_dates": 159,
+  "shared_rank_months": 46,
+  "parity_cases_U44": 6,
+  "max_account_error": 1.9984014443252818e-14
+}

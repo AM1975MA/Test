@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "primary_accounts": 72,
+  "expanded_accounts": 120,
+  "exact_rows": {
+    "NAV.csv": 118800,
+    "CONTI.csv": 720,
+    "SCELTE.csv": 1290,
+    "QUALITA.csv": 477,
+    "PREVISIONI.csv": 1590,
+    "COPERTURA.csv": 234
+  },
+  "exact_causality": true,
+  "exact_warmup": 4816
+}
