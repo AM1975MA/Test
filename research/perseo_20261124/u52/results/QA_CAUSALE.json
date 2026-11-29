@@ -1,0 +1,17 @@
+{
+  "USA": {
+    "date": "2024-07-01 00:00:00",
+    "candidates": 9,
+    "invariant_predictions": 3
+  },
+  "EU": {
+    "date": "2024-07-01 00:00:00",
+    "candidates": 9,
+    "invariant_predictions": 3
+  },
+  "TR": {
+    "date": "2024-07-01 00:00:00",
+    "candidates": 9,
+    "invariant_predictions": 3
+  }
+}

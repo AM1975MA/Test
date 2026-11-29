@@ -43,3 +43,7 @@ U50 riesamina i quattro sostituti ammissibili U49 con ETF affini degli altri pan
 ## U51 · Ranking del primo ETF e della coppia
 
 U51 valuta la scelta del primo ETF, del secondo e della coppia a partire dalla graduatoria nativa, dalla storia di cluster e da quella individuale. La [prova su solo A](u51/RAPPORTO_PERSEO_U51.md) con graduatoria nativa migliora i conti di Europa e Trade Republic nei quattro scenari e replica U44 negli USA. Il [pacchetto completo](u51/PERSEO_U51_RANKING_INTEGRALE_20261129.zip) conserva tutti i conti e le verifiche. I risultati restano ricerca retrospettiva.
+
+## U52 · Decisione sulla promozione
+
+U52 replica la scelta di A di U51, la estende alla prima data disponibile e misura la scelta della coppia dal conto pre-ordine. L'avvio anticipato perde CAGR in Europa e peggiora il MaxDD su Trade Republic. Il modello congiunto non mostra vantaggio replicabile sui tre panieri. **U44 resta il riferimento di ricerca.** Il [rapporto](u52/RAPPORTO_PERSEO_U52.md) e il [pacchetto completo](u52/PERSEO_U52_CONFERMA_COPPIA_20261129.zip) riportano tutti i risultati.
