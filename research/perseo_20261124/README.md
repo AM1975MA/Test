@@ -51,3 +51,7 @@ U52 replica la scelta di A di U51, la estende alla prima data disponibile e misu
 ## Riesame della ricerca e proposta successiva
 
 Il [riesame al 29 novembre 2026](riesame_20261129/RIESAME_PERSEO.md) confronta le evidenze archiviate, ricostruisce la sequenza U20–U52 e mantiene U44 locale come riferimento. Sono disponibili la [matrice delle versioni](riesame_20261129/MATRICE_VERSIONI.md), l'[indice dei rami](riesame_20261129/INDICE_GITHUB.csv) e il [disegno proposto per U53](riesame_20261129/PROPOSTA_U53.md).
+
+## U53 · Rientro dopo uno stop
+
+Il [rapporto U53](u53/RAPPORTO_PERSEO_U53.md) confronta quattro destinazioni allo stesso rientro U44. L'ETF simile migliora il conto europeo nei quattro scenari. I conti USA e Trade Republic e l'analisi di concentrazione mantengono U44 locale come configurazione di ricerca comune. Il [pacchetto completo](u53/PERSEO_U53_RIENTRO_20261129.tar.xz) contiene codice, curve e prove.

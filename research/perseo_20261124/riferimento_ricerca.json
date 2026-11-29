@@ -4,7 +4,11 @@
   "version": "U44",
   "policy": "U44_LOCALE",
   "comparison_control": "U38_STATIC",
-  "catalogs": ["USA149", "EU165", "TR1846"],
+  "catalogs": [
+    "USA149",
+    "EU165",
+    "TR1846"
+  ],
   "common_period": {
     "start": "2020-01-02",
     "end_at_open": "2026-07-01"
@@ -25,5 +29,18 @@
     "fixed_fee_per_order": 1
   },
   "decision": "U44_PROMOZIONE.md",
-  "proposals": "PROSSIMI_TEST_U44.md"
+  "proposals": "PROSSIMI_TEST_U44.md",
+  "last_review": {
+    "date": "2026-11-29",
+    "repo_evidence": "riesame_20261129/RIESAME_PERSEO.md",
+    "u51_followup": "u52/RAPPORTO_PERSEO_U52.md",
+    "latest_experiment": "u53/RAPPORTO_PERSEO_U53.md"
+  },
+  "candidate_for_prospective_research": {
+    "version": "U53",
+    "rule": "CONTROLLO_INVESTITO",
+    "catalog": "EU165",
+    "status": "candidate_for_shadow_comparison",
+    "protocol": "u53/PROTOCOLLO.md"
+  }
 }

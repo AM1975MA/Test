@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "accounts": 60,
+  "markets": [
+    "USA",
+    "EU",
+    "TR"
+  ],
+  "account_parity_u52": 12,
+  "event_states": 73,
+  "stock_branches": 653,
+  "max_account_error": 1.3322676295501878e-14,
+  "account_interventions": 773,
+  "realized_paths": 73
+}

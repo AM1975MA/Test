@@ -1,0 +1,74 @@
+{
+  "USA": {
+    "(15, 0, 0, 0)": {
+      "reentry_orders": 84,
+      "returns": 76,
+      "common": 27,
+      "paired": 23,
+      "future_checks": 5
+    },
+    "(30, 0, 0, 0)": {
+      "reentry_orders": 84,
+      "returns": 76,
+      "common": 27
+    },
+    "(15, 1, 0, 0)": {
+      "reentry_orders": 85,
+      "returns": 77,
+      "common": 28
+    },
+    "(30, 1, 100, 1)": {
+      "reentry_orders": 84,
+      "returns": 76,
+      "common": 25
+    }
+  },
+  "EU": {
+    "(15, 0, 0, 0)": {
+      "reentry_orders": 28,
+      "returns": 27,
+      "common": 15,
+      "paired": 15,
+      "future_checks": 5
+    },
+    "(30, 0, 0, 0)": {
+      "reentry_orders": 28,
+      "returns": 27,
+      "common": 15
+    },
+    "(15, 1, 0, 0)": {
+      "reentry_orders": 28,
+      "returns": 26,
+      "common": 14
+    },
+    "(30, 1, 100, 1)": {
+      "reentry_orders": 28,
+      "returns": 25,
+      "common": 14
+    }
+  },
+  "TR": {
+    "(15, 0, 0, 0)": {
+      "reentry_orders": 47,
+      "returns": 44,
+      "common": 37,
+      "paired": 35,
+      "future_checks": 5
+    },
+    "(30, 0, 0, 0)": {
+      "reentry_orders": 47,
+      "returns": 44,
+      "common": 37
+    },
+    "(15, 1, 0, 0)": {
+      "reentry_orders": 44,
+      "returns": 41,
+      "common": 34
+    },
+    "(30, 1, 100, 1)": {
+      "reentry_orders": 43,
+      "returns": 40,
+      "common": 32
+    }
+  }
+}
