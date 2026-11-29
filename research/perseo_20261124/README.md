@@ -59,3 +59,7 @@ Il [rapporto U53](u53/RAPPORTO_PERSEO_U53.md) confronta quattro destinazioni all
 ## U54 · Momento del rientro
 
 Il [rapporto U54](u54/RAPPORTO_PERSEO_U54.md) confronta un'attesa di una o tre sedute e un'attesa con conferma, sempre sullo stesso ETF. In 48 conti e 139 rientri appaiati emerge un vantaggio di CAGR USA per la conferma con esecuzione ordinaria, che si inverte con una seduta di ritardo. U44 locale resta il riferimento. Codice, protocollo e tabelle sono in [U54](u54/README.md).
+
+## U55 · U53 Europa fuori campione
+
+Il [rapporto U55](u55/RAPPORTO_PERSEO_U55.md) ricostruisce il ranking LOCAL U19 europeo da luglio a ottobre 2026 e confronta U53 con U44 fino al 12 novembre. I due rientri su VVSM.DE non trovano un ETF con volatilità ammissibile secondo U53. I conti coincidono nei quattro scenari. U44 resta il riferimento e U53 resta una candidata alla verifica su nuovi rientri.

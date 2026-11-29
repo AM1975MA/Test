@@ -1,0 +1,32 @@
+{
+  "june_rows": 164,
+  "june_max_score_error": 1.1102230246251565e-16,
+  "june_raw_max_error": 0.0,
+  "june_top2": [
+    "LBRE.DE",
+    "EXV6.DE"
+  ],
+  "june_full_rank_match": true,
+  "prefix_rows": 984,
+  "prefix_last_signal": "2026-09-30",
+  "prefix_next_quotes_perturbed": true,
+  "status": "PASS",
+  "fit_cutoff": "2026-01-01 00:00:00",
+  "fit_max_exit": "2025-12-08 00:00:00",
+  "counts": {
+    "2026-06-30": 164,
+    "2026-07-31": 164,
+    "2026-08-31": 164,
+    "2026-09-30": 164,
+    "2026-10-30": 165
+  },
+  "archives": {
+    "OLC100_20261112_SOURCE_FINAL.zip": "7dd938b0f662998dce7e4d83aec7516d99bd14b72e37a4c1aa8e54675504dfb0",
+    "OLC100_CAPTURE_RECHECK_20261112.zip": "69c9dedb9013e8fb8bf1df94b07c61f8ecdbb0a94a6e663ff75ba1b3738119df",
+    "OLC100_FORWARD_TOP2_20261112_VERIFICATO.zip": "c7dbf293880ffcb1b7fdd1fd332a3ed3292dbd7a7625f34bc03aae7dd07b1be5",
+    "PERSEO_U19_MODELLI_EU.zip": "af7cd9cb1ca654c5428d64bfea7038d744e3439eaf26d9e960cd1204e7b67ef6",
+    "EU_Original39_RH50_Checkpoint_20261031.zip": "826d2b03865e58317e6edb4aa920cc309d3fcfa164d3779499a648b1620b98b8",
+    "OLC07_Calendario_Risultati_20261101.zip": "0e7494b173d769394900876ac1d3e6c45388294d1635dd63f8ccb4128322e2c8",
+    "OLC08_01_Pannelli_Verificati_20261101.zip": "945faa5816aa627c398244d1b2a599fc2ba31f35fa6d789379264b0912d0be02"
+  }
+}
