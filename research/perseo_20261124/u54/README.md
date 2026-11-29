@@ -1,6 +1,6 @@
 # Riproduzione U54
 
-Il [rapporto](RAPPORTO_PERSEO_U54.md) confronta il rientro ordinario U44 con tre attese sullo stesso ETF. Il [protocollo](PROTOCOLLO.md) è congelato al commit `4a3fb08`.
+Il [rapporto](RAPPORTO_PERSEO_U54.md) confronta il rientro ordinario U44 con tre attese sullo stesso ETF. Il [protocollo](PROTOCOLLO.md) è congelato nel [commit di protocollo](https://github.com/AM1975MA/Test/commit/10c4557cad6ded89dae67a23ec561af43a113caa).
 
 Preparare gli archivi e i dati come indicato in [U48](../u48/README.md), [U51](../u51/README.md) e [U52](../u52/README.md). Mantenere `u52_conferma_coppia/results/NAV.csv` per la verifica di parità. Eseguire dalla radice dei dati, con il percorso della checkout adattato alla posizione locale.
 
