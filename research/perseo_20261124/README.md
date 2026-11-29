@@ -55,3 +55,7 @@ Il [riesame al 29 novembre 2026](riesame_20261129/RIESAME_PERSEO.md) confronta l
 ## U53 · Rientro dopo uno stop
 
 Il [rapporto U53](u53/RAPPORTO_PERSEO_U53.md) confronta quattro destinazioni allo stesso rientro U44. L'ETF simile migliora il conto europeo nei quattro scenari. I conti USA e Trade Republic e l'analisi di concentrazione mantengono U44 locale come configurazione di ricerca comune. Il [pacchetto completo](u53/PERSEO_U53_RIENTRO_20261129.tar.xz) contiene codice, curve e prove.
+
+## U54 · Momento del rientro
+
+Il [rapporto U54](u54/RAPPORTO_PERSEO_U54.md) confronta un'attesa di una o tre sedute e un'attesa con conferma, sempre sullo stesso ETF. In 48 conti e 139 rientri appaiati emerge un vantaggio di CAGR USA per la conferma con esecuzione ordinaria, che si inverte con una seduta di ritardo. U44 locale resta il riferimento. Codice, protocollo e tabelle sono in [U54](u54/README.md).

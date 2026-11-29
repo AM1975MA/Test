@@ -1,0 +1,9 @@
+{
+  "parity": 12,
+  "paired": {
+    "USA": 72,
+    "EU": 25,
+    "TR": 42
+  },
+  "signal_checks": 205
+}

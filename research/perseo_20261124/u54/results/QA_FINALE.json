@@ -1,0 +1,15 @@
+{
+  "parity": 12,
+  "paired": {
+    "USA": 72,
+    "EU": 25,
+    "TR": 42
+  },
+  "signal_checks": 205,
+  "status": "PASS",
+  "accounts": 48,
+  "paired_states": 139,
+  "paired_paths": 556,
+  "actions": 1445,
+  "max_accounting_error": 1.3322676295501878e-14
+}
