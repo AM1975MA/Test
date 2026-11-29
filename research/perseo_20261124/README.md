@@ -63,3 +63,7 @@ Il [rapporto U54](u54/RAPPORTO_PERSEO_U54.md) confronta un'attesa di una o tre s
 ## U55 · U53 Europa fuori campione
 
 Il [rapporto U55](u55/RAPPORTO_PERSEO_U55.md) ricostruisce il ranking LOCAL U19 europeo da luglio a ottobre 2026 e confronta U53 con U44 fino al 12 novembre. I due rientri su VVSM.DE non trovano un ETF con volatilità ammissibile secondo U53. I conti coincidono nei quattro scenari. U44 resta il riferimento e U53 resta una candidata alla verifica su nuovi rientri.
+
+## U56 · Estensione europea senza LSEG
+
+Il [rapporto U56](u56/RAPPORTO_PERSEO_U56.md) estende il confronto su EU165 fino al 26 novembre. Nelle dieci sedute aggiunte non si osservano nuovi stop o rientri. U44 e U53 coincidono nei quattro scenari.

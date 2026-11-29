@@ -22,7 +22,7 @@ from core47 import CASES, FrozenCore, Recorder, Study, load_prices
 from run45 import known_gate, prepare_market, score_table
 
 
-def market_tail(study, captures, regenerated, history):
+def market_tail(study, captures, regenerated, history, end=END, finish_state=None):
     import forward
     from combine import build, source_archive
     from replica import correlations
@@ -49,7 +49,7 @@ def market_tail(study, captures, regenerated, history):
         forward.bridge_risk(eu_old, eu, "EU", ddfirst, v6, usa)
 
     days = pd.DatetimeIndex(eu["dates"])
-    assert days[-1] == END
+    assert days[-1] == end
     marks = np.flatnonzero(eu["events"])
     assert days[marks[marks >= len(eu_old["dates"])]].equals(
         pd.DatetimeIndex(x["execution"] for x in local_index))
@@ -99,7 +99,10 @@ def market_tail(study, captures, regenerated, history):
     for key in ("d1", "d2", "alt", "weights", "events", "g", "PC", "O", "C"):
         prefix = eu[key][:, :n] if eu_old[key].ndim == 2 and eu_old[key].shape[0] == 1 else eu[key][:n]
         np.testing.assert_array_equal(prefix, eu_old[key])
-    assert (eu["g"][n:] == 1).all()
+    if finish_state is None:
+        assert (eu["g"][n:] == 1).all()
+    else:
+        finish_state(eu, v6)
 
     benchmark = study.previous.BM["EU"]
     target, _, spans, _ = build(eu, "EU", schedules, "STATIC", benchmark)

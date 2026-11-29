@@ -34,7 +34,7 @@
     "date": "2026-11-29",
     "repo_evidence": "riesame_20261129/RIESAME_PERSEO.md",
     "u51_followup": "u52/RAPPORTO_PERSEO_U52.md",
-    "latest_experiment": "u55/RAPPORTO_PERSEO_U55.md"
+    "latest_experiment": "u56/RAPPORTO_PERSEO_U56.md"
   },
   "candidate_for_prospective_research": {
     "version": "U53",
@@ -42,6 +42,7 @@
     "catalog": "EU165",
     "status": "candidate_for_shadow_comparison",
     "protocol": "u53/PROTOCOLLO.md",
-    "out_of_sample_review": "u55/RAPPORTO_PERSEO_U55.md"
+    "out_of_sample_review": "u55/RAPPORTO_PERSEO_U55.md",
+    "out_of_sample_extension": "u56/RAPPORTO_PERSEO_U56.md"
   }
 }
