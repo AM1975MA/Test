@@ -67,3 +67,7 @@ Il [rapporto U55](u55/RAPPORTO_PERSEO_U55.md) ricostruisce il ranking LOCAL U19 
 ## U56 · Estensione europea senza LSEG
 
 Il [rapporto U56](u56/RAPPORTO_PERSEO_U56.md) estende il confronto su EU165 fino al 26 novembre. Nelle dieci sedute aggiunte non si osservano nuovi stop o rientri. U44 e U53 coincidono nei quattro scenari.
+
+## U57 · Accordo dei modelli da ETF Trader V2
+
+Il [rapporto U57](u57/RAPPORTO_PERSEO_U57.md) confronta il trasferimento Stage19 su 48 conti e il consenso sui sostituti di B in 203 stati U50. La concentrazione su A guadagna CAGR solo negli USA con l'esecuzione immediata a fronte di un drawdown più profondo. Le sostituzioni proposte su B perdono contro il mantenimento nei tre panieri. U44 resta il riferimento.

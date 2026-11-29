@@ -1,0 +1,15 @@
+{
+  "reference_parity": 12,
+  "status": "PASS",
+  "curves": 48,
+  "action_rows": 1125,
+  "max_account_error": 1.3322676295501878e-14,
+  "candidate_states": 203,
+  "quoted_markets": [
+    "EU",
+    "TR",
+    "USA"
+  ],
+  "covered_states": 191,
+  "proposals": 122
+}
