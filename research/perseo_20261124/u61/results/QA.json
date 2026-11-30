@@ -1,0 +1,23 @@
+[
+  {
+    "market": "USA",
+    "monthly_prefix_and_permutation": 82,
+    "independent_monthly_ols": 164,
+    "shock_decisions_reproduced": 27,
+    "independent_event_betas": 270
+  },
+  {
+    "market": "EU",
+    "monthly_prefix_and_permutation": 82,
+    "independent_monthly_ols": 164,
+    "shock_decisions_reproduced": 27,
+    "independent_event_betas": 250
+  },
+  {
+    "market": "TR",
+    "monthly_prefix_and_permutation": 82,
+    "independent_monthly_ols": 164,
+    "shock_decisions_reproduced": 26,
+    "independent_event_betas": 175
+  }
+]
