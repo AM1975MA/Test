@@ -1,0 +1,21 @@
+{
+  "mesi_per_paniere": 34,
+  "coppie_con_cluster_ripetuto": 0,
+  "confronti_U67": 68,
+  "ricalcoli_su_prefissi": {
+    "EU": [
+      "2024-01-02",
+      "2026-07-01"
+    ],
+    "TR": [
+      "2024-01-02",
+      "2026-07-01"
+    ],
+    "USA": [
+      "2024-01-02",
+      "2026-07-01"
+    ]
+  },
+  "righe_mensili_controllate": 1224,
+  "esiti_mancanti_nelle_coppie": 0
+}

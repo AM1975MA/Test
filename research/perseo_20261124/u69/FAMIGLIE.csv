@@ -1,0 +1,315 @@
+market,ticker,isin,family,fonte
+EU,18M2.DE,FR0010717090,msci emu high dividend yield | APERTO,indice e copertura etfdb
+EU,18MN.DE,LU1681044993,msci switzerland | APERTO,catalogo U64
+EU,540J.DE,LU1681044720,msci switzerland | APERTO,catalogo U64
+EU,AME6.DE,LU1681040223,stoxx europe 600 esg | APERTO,catalogo U64
+EU,AMES.DE,FR0010655746,ibex 35 | APERTO,catalogo U64
+EU,BEL.BR,FR0000021842,FR0000021842,ISIN + verifica sui rendimenti
+EU,C001.DE,LU2611732046,dax | APERTO,catalogo U64
+EU,C030.DE,LU2611732632,dow jones switzerland titans 30 | APERTO,catalogo U64
+EU,CAC.PA,FR0007052782,cac 40 | APERTO,catalogo U64
+EU,CB3G.DE,LU1681046261,bloomberg euro treasury green bond tilted | APERTO,catalogo U64
+EU,CEMS.DE,IE00BQN1K901,msci europe enhanced value | APERTO,catalogo U64
+EU,CEUG.DE,LU1681042609,msci europe esg broad ctb select | APERTO,catalogo U64
+EU,CG1G.DE,FR0010655712,dax | APERTO,catalogo U64
+EU,CSX5.AS,IE00B53L3W79,euro stoxx 50 | APERTO,catalogo U64
+EU,D5BK.DE,LU0489337690,ftse epra nareit developed europe | APERTO,catalogo U64
+EU,D5BL.DE,LU0486851024,msci europe enhanced value | APERTO,catalogo U64
+EU,DBXD.DE,LU0274211480,dax | APERTO,catalogo U64
+EU,DBXP.DE,LU0290356871,iboxx eur eurozone 1 3 | APERTO,catalogo U64
+EU,DBXQ.DE,LU0290356954,markit iboxx eur eurozone 3 5 | APERTO,catalogo U64
+EU,DXSA.DE,LU0292095535,euro stoxx quality dividend 50 | APERTO,catalogo U64
+EU,DXSC.DE,LU0292100806,msci europe materials 20 35 capped | APERTO,catalogo U64
+EU,DXSE.DE,LU0292103222,msci europe health care 20 35 capped | APERTO,catalogo U64
+EU,DXSK.DE,LU0292105359,msci europe consumer staples 20 35 capped | APERTO,catalogo U64
+EU,DXSL.DE,LU0292106084,msci europe industrials 20 35 capped | APERTO,catalogo U64
+EU,E40.PA,FR0010150458,cac 40 esg | APERTO,indice e copertura etfdb
+EU,EEAA.DE,LU0950381748,ftse epra nareit eurozone capped | APERTO,catalogo U64
+EU,EEPG.DE,LU2008763935,ftse epra nareit developed europe green eu ctb | APERTO,catalogo U64
+EU,EHF1.DE,LU1681041973,msci europe high dividend yield | APERTO,catalogo U64
+EU,EL4A.DE,DE000ETFL011,dax | APERTO,indice e copertura etfdb
+EU,EL4C.DE,DE000ETFL037,stoxx europe strong growth 20 | APERTO,indice e copertura etfdb
+EU,EL4F.DE,DE000ETFL060,dax | APERTO,indice e copertura etfdb
+EU,EL4G.DE,DE000ETFL078,euro stoxx select dividend 30 | APERTO,indice e copertura etfdb
+EU,EL4X.DE,DE000ETFL235,daxplus maximum dividend | APERTO,indice e copertura etfdb
+EU,EM1015.MI,LU1650489385,bloomberg euro treasury 50bn 10 15 year bond | APERTO,catalogo U64
+EU,EM35.MI,LU1650488494,bloomberg euro treasury 50bn 3 5 year bond | APERTO,catalogo U64
+EU,EUN0.DE,IE00B86MWN23,msci europe minimum volatility | APERTO,catalogo U64
+EU,EUN2.DE,IE0008471009,euro stoxx 50 | APERTO,catalogo U64
+EU,EUN9.DE,IE00B4WXJG34,bloomberg euro government bond 5 7 | APERTO,catalogo U64
+EU,EUNH.DE,IE00B4WXJJ64,bloomberg euro treasury bond | APERTO,catalogo U64
+EU,EUNK.DE,IE00B4K48X80,msci europe | APERTO,catalogo U64
+EU,EUNL.DE,IE00B4L5Y983,msci world | APERTO,catalogo U64
+EU,EXH1.DE,DE000A0H08M3,stoxx europe 600 oil gas | APERTO,catalogo U64
+EU,EXH2.DE,DE000A0H08G5,stoxx europe 600 financial services | APERTO,catalogo U64
+EU,EXH3.DE,DE000A0H08H3,stoxx europe 600 food beverage | APERTO,catalogo U64
+EU,EXH4.DE,DE000A0H08J9,stoxx europe 600 industrial goods services | APERTO,catalogo U64
+EU,EXH5.DE,DE000A0H08K7,stoxx europe 600 insurance | APERTO,catalogo U64
+EU,EXH6.DE,DE000A0H08L5,stoxx europe 600 media | APERTO,catalogo U64
+EU,EXH7.DE,DE000A0H08N1,stoxx europe 600 personal household goods | APERTO,catalogo U64
+EU,EXH8.DE,DE000A0H08P6,stoxx europe 600 retail | APERTO,catalogo U64
+EU,EXH9.DE,DE000A0Q4R02,stoxx europe 600 utilities | APERTO,catalogo U64
+EU,EXI1.DE,DE0005933964,sli | APERTO,catalogo U64
+EU,EXI5.DE,DE000A0Q4R44,stoxx europe 600 real estate | APERTO,catalogo U64
+EU,EXS1.DE,DE0005933931,dax | APERTO,catalogo U64
+EU,EXS2.DE,DE0005933972,tecdax | APERTO,indice e copertura etfdb
+EU,EXS3.DE,DE0005933923,mdax | APERTO,catalogo U64
+EU,EXSA.DE,DE0002635307,stoxx europe 600 | APERTO,catalogo U64
+EU,EXSB.DE,DE0002635273,divdax | APERTO,indice e copertura etfdb
+EU,EXSG.DE,DE0002635281,euro stoxx select dividend 30 | APERTO,indice e copertura etfdb
+EU,EXSH.DE,DE0002635299,stoxx europe select dividend 30 | APERTO,catalogo U64
+EU,EXSI.DE,DE000A0D8Q07,euro stoxx | APERTO,catalogo U64
+EU,EXV1.DE,DE000A0F5UJ7,stoxx europe 600 banks | APERTO,catalogo U64
+EU,EXV2.DE,DE000A0H08R2,stoxx europe 600 telecommunications | APERTO,catalogo U64
+EU,EXV3.DE,DE000A0H08Q4,stoxx europe 600 technology | APERTO,catalogo U64
+EU,EXV4.DE,DE000A0Q4R36,stoxx europe 600 health care | APERTO,catalogo U64
+EU,EXV5.DE,DE000A0Q4R28,stoxx europe 600 automobiles parts | APERTO,catalogo U64
+EU,EXV6.DE,DE000A0F5UK5,stoxx europe 600 basic resources | APERTO,catalogo U64
+EU,EXV7.DE,DE000A0H08E0,stoxx europe 600 chemicals | APERTO,catalogo U64
+EU,EXV8.DE,DE000A0H08F7,stoxx europe 600 construction materials | APERTO,catalogo U64
+EU,EXV9.DE,DE000A0H08S0,stoxx europe 600 travel leisure | APERTO,catalogo U64
+EU,EXW1.DE,DE0005933956,euro stoxx 50 | APERTO,indice e copertura etfdb
+EU,EXX1.DE,DE0006289309,euro stoxx banks 30 15 | APERTO,catalogo U64
+EU,EXXX.DE,DE000A0D8Q23,atx | APERTO,indice e copertura etfdb
+EU,GC40.DE,LU1681046931,cac 40 esg | APERTO,catalogo U64
+EU,H4ZA.DE,IE00B4K6B022,euro stoxx 50 | APERTO,catalogo U64
+EU,IAEX.AS,IE00B0M62Y33,aex | APERTO,indice e copertura etfdb
+EU,IBCA.DE,IE00B14X4Q57,bloomberg euro government bond 1 3 | APERTO,catalogo U64
+EU,IBCI.AS,IE00B0M62X26,bloomberg euro government inflation linked bond | APERTO,indice e copertura etfdb
+EU,IBCJ.DE,IE00B4M7GH52,msci poland | APERTO,catalogo U64
+EU,IBCL.DE,IE00B1FZS913,bloomberg euro government bond 15 30 | APERTO,catalogo U64
+EU,IBCM.DE,IE00B1FZS806,bloomberg euro government bond 10 | APERTO,catalogo U64
+EU,IBCN.DE,IE00B1FZS681,bloomberg euro government bond 5 | APERTO,catalogo U64
+EU,IM2A.DE,LU0192223062,ftse epra nareit eurozone capped | APERTO,indice e copertura etfdb
+EU,IMEU.AS,IE00B1YZSC51,msci europe | APERTO,catalogo U64
+EU,IMIB.MI,IE00B1XNH568,ftse mib | APERTO,catalogo U64
+EU,IPRE.DE,IE00BGDQ0L74,ftse epra nareit developed europe | APERTO,catalogo U64
+EU,IQQA.DE,IE00B0M62S72,euro stoxx select dividend 30 | APERTO,catalogo U64
+EU,IQQD.DE,IE00B0M63060,ftse uk dividend | APERTO,catalogo U64
+EU,IQQG.DE,IE00B0M62V02,euro stoxx total market tmi growth large | APERTO,catalogo U64
+EU,IQQP.DE,IE00B0M63284,ftse epra nareit developed europe ex uk dividend | APERTO,catalogo U64
+EU,IS3N.DE,IE00BKM4GZ66,msci emerging markets investable market imi | APERTO,catalogo U64
+EU,ISFA.AS,IE0005042456,ftse 100 | APERTO,catalogo U64
+EU,IUSK.DE,IE00B52VJ196,msci europe sri select reduced fossil fuels | APERTO,catalogo U64
+EU,IUSN.DE,IE00BF4RFH31,msci world small cap | APERTO,catalogo U64
+EU,IUSQ.DE,IE00B6R52259,msci all country world acwi | APERTO,catalogo U64
+EU,KX1G.DE,LU1681046774,ftse lowest rated eurozone government bond investment grade | APERTO,catalogo U64
+EU,LBNK.DE,LU1834983477,stoxx europe 600 banks | APERTO,catalogo U64
+EU,LBRE.DE,LU1834983550,stoxx europe 600 basic resources | APERTO,catalogo U64
+EU,LEEU.DE,LU1812091194,ftse epra nareit developed europe | APERTO,catalogo U64
+EU,LGWS.DE,LU1598690169,msci emu value | APERTO,catalogo U64
+EU,LGWU.DE,LU1598689153,msci emu small cap esg broad ctb select | APERTO,catalogo U64
+EU,LHTC.DE,LU1834986900,stoxx europe 600 health care | APERTO,catalogo U64
+EU,LIRU.DE,LU1834987973,stoxx europe 600 insurance | APERTO,catalogo U64
+EU,LOGS.DE,LU1834988278,stoxx europe 600 energy screened | APERTO,catalogo U64
+EU,LTUG.DE,LU1834988518,stoxx europe 600 technology | APERTO,catalogo U64
+EU,LYQ2.DE,LU1650487413,bloomberg euro treasury 50bn 1 3 year bond | APERTO,catalogo U64
+EU,LYQ7.DE,LU1650491282,bloomberg euro government inflation linked bond | APERTO,catalogo U64
+EU,LYSX.DE,FR0007054358,euro stoxx 50 | APERTO,catalogo U64
+EU,LYXC.DE,LU1287023003,bloomberg euro treasury 50bn 5 7 year bond | APERTO,catalogo U64
+EU,LYXD.DE,LU1287023185,bloomberg euro treasury 50bn 7 10 year bond | APERTO,catalogo U64
+EU,LYXIB.MC,FR0010251744,ibex 35 | APERTO,indice e copertura etfdb
+EU,OSX6.DE,LU0599613147,stoxx europe 600 esg broad market equal weight | APERTO,catalogo U64
+EU,QDVE.DE,IE00B3WJKG14,s p 500 capped 35 20 information technology | APERTO,catalogo U64
+EU,S7XE.DE,IE00B3Q19T94,euro stoxx optimised banks | APERTO,catalogo U64
+EU,SC00.DE,IE00B5MTY077,stoxx europe 600 optimised chemicals | APERTO,catalogo U64
+EU,SC01.DE,IE00B5MTY309,stoxx europe 600 optimised construction materials | APERTO,catalogo U64
+EU,SC02.DE,IE00B5MTYK77,stoxx europe 600 optimised financial services | APERTO,catalogo U64
+EU,SC03.DE,IE00B5MTYL84,stoxx europe 600 optimised food beverage | APERTO,catalogo U64
+EU,SC06.DE,IE00B5MTZ488,stoxx europe 600 optimised media | APERTO,catalogo U64
+EU,SC0E.DE,IE00B60SWY32,msci europe | APERTO,catalogo U64
+EU,SC0S.DE,IE00B5MJYX09,stoxx europe 600 optimised industrial goods services | APERTO,catalogo U64
+EU,SC0U.DE,IE00B5MTWD60,stoxx europe 600 optimised banks | APERTO,catalogo U64
+EU,SC0Y.DE,IE00B5MTXJ97,stoxx europe 600 optimised insurance | APERTO,catalogo U64
+EU,SC0Z.DE,IE00B5MTXK03,stoxx europe 600 optimised utilities | APERTO,catalogo U64
+EU,SELD.DE,LU1812092168,stoxx europe select dividend 30 | APERTO,catalogo U64
+EU,SPYZ.DE,IE00BKWQ0G16,msci europe financials 20 35 capped | APERTO,catalogo U64
+EU,SXR7.DE,IE00B53QG562,msci emu | APERTO,catalogo U64
+EU,SXR8.DE,IE00B5BMR087,s p 500 | APERTO,catalogo U64
+EU,SXRD.DE,IE00B3VWLG82,msci uk small cap | APERTO,catalogo U64
+EU,SXRJ.DE,IE00B3VWMM18,msci emu small cap | APERTO,catalogo U64
+EU,SXRP.DE,IE00B3VTML14,bloomberg euro government bond 3 7 | APERTO,catalogo U64
+EU,SXRQ.DE,IE00B3VTN290,bloomberg euro government bond 10 | APERTO,catalogo U64
+EU,SXRV.DE,IE00B53SZB19,nasdaq 100 | APERTO,catalogo U64
+EU,SXRY.DE,IE00B53L4X51,ftse mib | APERTO,catalogo U64
+EU,SYB3.DE,IE00B6YX5F63,bloomberg euro 1 3 year treasury bond | APERTO,catalogo U64
+EU,TELE.PA,LU1834988609,stoxx europe 600 telecommunications | APERTO,catalogo U64
+EU,UEFD.DE,LU0671493277,msci emu small cap | APERTO,catalogo U64
+EU,UIM4.DE,LU0147308422,msci emu | APERTO,catalogo U64
+EU,UIMA.DE,LU0446734104,msci europe | APERTO,catalogo U64
+EU,UIME.DE,LU0446734369,msci emu value | APERTO,catalogo U64
+EU,UTI.MI,LU1834988864,stoxx europe 600 utilities | APERTO,catalogo U64
+EU,V50A.DE,LU1681047236,euro stoxx 50 | APERTO,catalogo U64
+EU,VVSM.DE,IE00BMC38736,marketvector us listed semiconductor 10 capped screened | APERTO,catalogo U64
+EU,VWCE.DE,IE00BK5BQT80,ftse all world | APERTO,catalogo U64
+EU,X03G.DE,LU0643975161,iboxx eur germany | APERTO,catalogo U64
+EU,X57E.DE,LU0290357176,markit iboxx eur eurozone 5 7 | APERTO,catalogo U64
+EU,X710.DE,LU0290357259,markit iboxx eur eurozone 7 10 | APERTO,catalogo U64
+EU,XASX.DE,LU0292097747,msci uk imi low carbon sri selection capped | APERTO,catalogo U64
+EU,XB4A.DE,LU0659579063,atx | APERTO,indice e copertura etfdb
+EU,XDN0.DE,IE00B9MRHC27,msci nordic countries | APERTO,catalogo U64
+EU,XDWT.DE,IE00BM67HT60,msci world information technology 20 35 custom | APERTO,catalogo U64
+EU,XEIN.DE,LU0290358224,bloomberg euro government inflation linked bond | APERTO,catalogo U64
+EU,XESC.DE,LU0380865021,euro stoxx 50 | APERTO,catalogo U64
+EU,XESP.DE,LU0592216393,solactive spain 40 | APERTO,catalogo U64
+EU,XESX.DE,LU0274211217,euro stoxx 50 | APERTO,catalogo U64
+EU,XGLE.DE,LU0290355717,iboxx eur sovereigns eurozone | APERTO,catalogo U64
+EU,XMEU.DE,LU0274209237,msci europe | APERTO,catalogo U64
+EU,XREA.DE,IE00BP8FKB21,ftse epra nareit developed europe ex uk capped | APERTO,catalogo U64
+EU,XS6R.DE,LU0292104899,msci europe utilities 20 35 capped | APERTO,catalogo U64
+EU,XS7R.DE,LU0292103651,msci europe financials 20 35 capped | APERTO,catalogo U64
+EU,XS8R.DE,LU0292104469,msci europe information technology 20 35 capped | APERTO,catalogo U64
+EU,XSMI.DE,LU0274221281,solactive swiss large cap | APERTO,catalogo U64
+EU,XSX6.DE,LU0328475792,stoxx europe 600 | APERTO,catalogo U64
+EU,XXSC.DE,LU0322253906,msci europe small cap | APERTO,catalogo U64
+EU,ZPRP.DE,IE00BSJCQV56,ftse epra nareit developed europe ex uk | APERTO,catalogo U64
+EU,ZPRX.DE,IE00BSPLC298,msci europe small cap value weighted | APERTO,catalogo U64
+USA,DIA,,US indice Dow Jones Industrial Average Net Total Return,indice verificato OLC108
+USA,IJR,,US indice S&P 600 Small Cap Index (NET),indice verificato OLC108
+USA,SCHD,,SCHD,identificativo + verifica sui rendimenti
+USA,QQQ,,US indice NASDAQ-100 Notional Index (Net Total Return),indice verificato OLC108
+USA,QUAL,,US indice MSCI USA Sector Neutral Quality Net Index,indice verificato OLC108
+USA,RSP,,US indice S&P 500 Equal Weight Net Total Return Index,indice verificato OLC108
+USA,DGRO,,DGRO,identificativo + verifica sui rendimenti
+USA,IJH,,US indice S&P MidCap 400 Index,indice verificato OLC108
+USA,IWF,,IWF,identificativo + verifica sui rendimenti
+USA,HDV,,HDV,identificativo + verifica sui rendimenti
+USA,MDY,,US indice S&P MidCap 400 Index,indice verificato OLC108
+USA,SCHB,,SCHB,identificativo + verifica sui rendimenti
+USA,IWM,,US indice Russell 2000 Index,indice verificato OLC108
+USA,MTUM,,MTUM,identificativo + verifica sui rendimenti
+USA,SCHX,,SCHX,identificativo + verifica sui rendimenti
+USA,SPY,,US S&P 500,identico indice
+USA,IVV,,US S&P 500,identico indice
+USA,VTI,,VTI,identificativo + verifica sui rendimenti
+USA,VO,,VO,identificativo + verifica sui rendimenti
+USA,VB,,VB,identificativo + verifica sui rendimenti
+USA,VUG,,VUG,identificativo + verifica sui rendimenti
+USA,VTV,,VTV,identificativo + verifica sui rendimenti
+USA,IWD,,IWD,identificativo + verifica sui rendimenti
+USA,IWN,,IWN,identificativo + verifica sui rendimenti
+USA,SPLV,,US indice S&P 500 Low Volatility Index,indice verificato OLC108
+USA,PPA,,PPA,identificativo + verifica sui rendimenti
+USA,SMH,,SMH,identificativo + verifica sui rendimenti
+USA,SOXX,,SOXX,identificativo + verifica sui rendimenti
+USA,IGV,,IGV,identificativo + verifica sui rendimenti
+USA,IHI,,IHI,identificativo + verifica sui rendimenti
+USA,KBE,,KBE,identificativo + verifica sui rendimenti
+USA,HACK,,HACK,identificativo + verifica sui rendimenti
+USA,IYT,,IYT,identificativo + verifica sui rendimenti
+USA,KRE,,KRE,identificativo + verifica sui rendimenti
+USA,IBB,,IBB,identificativo + verifica sui rendimenti
+USA,ICLN,,US indice S&P Global Clean Energy Transition Index in USD (Net),indice verificato OLC108
+USA,ITA,,ITA,identificativo + verifica sui rendimenti
+USA,FDN,,US indice Dow Jones Internet Composite Index,indice verificato OLC108
+USA,TAN,,US indice MAC Global Solar Energy Index,indice verificato OLC108
+USA,XBI,,XBI,identificativo + verifica sui rendimenti
+USA,XLK,,XLK,identificativo + verifica sui rendimenti
+USA,XLF,,XLF,identificativo + verifica sui rendimenti
+USA,XLE,,XLE,identificativo + verifica sui rendimenti
+USA,XLV,,XLV,identificativo + verifica sui rendimenti
+USA,XLI,,XLI,identificativo + verifica sui rendimenti
+USA,XLY,,XLY,identificativo + verifica sui rendimenti
+USA,XLP,,XLP,identificativo + verifica sui rendimenti
+USA,XLU,,XLU,identificativo + verifica sui rendimenti
+USA,XLB,,XLB,identificativo + verifica sui rendimenti
+USA,XRT,,XRT,identificativo + verifica sui rendimenti
+USA,ACWI,,US indice MSCI All Country World Index Net,indice verificato OLC108
+USA,EWL,,EWL,identificativo + verifica sui rendimenti
+USA,EWP,,EWP,identificativo + verifica sui rendimenti
+USA,EWA,,EWA,identificativo + verifica sui rendimenti
+USA,EWN,,EWN,identificativo + verifica sui rendimenti
+USA,IEFA,,IEFA,identificativo + verifica sui rendimenti
+USA,EFA,,EFA,identificativo + verifica sui rendimenti
+USA,EWH,,EWH,identificativo + verifica sui rendimenti
+USA,EWQ,,EWQ,identificativo + verifica sui rendimenti
+USA,EWC,,EWC,identificativo + verifica sui rendimenti
+USA,EWD,,EWD,identificativo + verifica sui rendimenti
+USA,EWJ,,US indice MSCI Japan Index Net,indice verificato OLC108
+USA,EWG,,EWG,identificativo + verifica sui rendimenti
+USA,EWI,,EWI,identificativo + verifica sui rendimenti
+USA,EWU,,EWU,identificativo + verifica sui rendimenti
+USA,VEA,,VEA,identificativo + verifica sui rendimenti
+USA,VEU,,VEU,identificativo + verifica sui rendimenti
+USA,VGK,,VGK,identificativo + verifica sui rendimenti
+USA,EWK,,EWK,identificativo + verifica sui rendimenti
+USA,EWO,,EWO,identificativo + verifica sui rendimenti
+USA,EIRL,,EIRL,identificativo + verifica sui rendimenti
+USA,EIS,,EIS,identificativo + verifica sui rendimenti
+USA,EPOL,,EPOL,identificativo + verifica sui rendimenti
+USA,ENZL,,ENZL,identificativo + verifica sui rendimenti
+USA,EPP,,US indice MSCI Pacific ex Japan,indice verificato OLC108
+USA,EWS,,EWS,identificativo + verifica sui rendimenti
+USA,EWY,,EWY,identificativo + verifica sui rendimenti
+USA,FXI,,US indice FTSE China 50 Index - USD Net Div,indice verificato OLC108
+USA,ASHR,,US indice CSI 300 Total Return Net,indice verificato OLC108
+USA,INDA,,US indice MSCI India Index (Net),indice verificato OLC108
+USA,VWO,,VWO,identificativo + verifica sui rendimenti
+USA,EWT,,EWT,identificativo + verifica sui rendimenti
+USA,IEMG,,US indice MSCI Emerging Markets Investable Market Index (USD) (Net),indice verificato OLC108
+USA,KWEB,,US indice CSI Overseas China Internet Index,indice verificato OLC108
+USA,EEM,,US indice MSCI Emerging Markets Index Net,indice verificato OLC108
+USA,MCHI,,US indice MSCI China Index (USD),indice verificato OLC108
+USA,TUR,,TUR,identificativo + verifica sui rendimenti
+USA,AAXJ,,US indice MSCI AC Asia ex Japan,indice verificato OLC108
+USA,EWZ,,EWZ,identificativo + verifica sui rendimenti
+USA,EZA,,EZA,identificativo + verifica sui rendimenti
+USA,EIDO,,EIDO,identificativo + verifica sui rendimenti
+USA,EWM,,EWM,identificativo + verifica sui rendimenti
+USA,THD,,THD,identificativo + verifica sui rendimenti
+USA,EPHE,,EPHE,identificativo + verifica sui rendimenti
+USA,SCHE,,US indice FTSE Emerging Index,indice verificato OLC108
+USA,DEM,,DEM,identificativo + verifica sui rendimenti
+USA,DGS,,DGS,identificativo + verifica sui rendimenti
+USA,EPI,,EPI,identificativo + verifica sui rendimenti
+USA,ARGT,,ARGT,identificativo + verifica sui rendimenti
+USA,AGG,,US indice Bloomberg US Aggregate Bond Index,indice verificato OLC108
+USA,BIL,,BIL,identificativo + verifica sui rendimenti
+USA,EMB,,US indice J.P. Morgan EMBI Global Core,indice verificato OLC108
+USA,IEF,,US indice ICE U.S. Treasury 7-10 Year Bond Index,indice verificato OLC108
+USA,IEI,,US indice ICE U.S. Treasury 3-7 Year Bond Index,indice verificato OLC108
+USA,LQD,,US indice iBoxx USD Liquid Investment Grade Index,indice verificato OLC108
+USA,BNDX,,BNDX,identificativo + verifica sui rendimenti
+USA,HYG,,HYG,identificativo + verifica sui rendimenti
+USA,MUB,,MUB,identificativo + verifica sui rendimenti
+USA,BND,,BND,identificativo + verifica sui rendimenti
+USA,JNK,,JNK,identificativo + verifica sui rendimenti
+USA,SCHP,,SCHP,identificativo + verifica sui rendimenti
+USA,EDV,,EDV,identificativo + verifica sui rendimenti
+USA,SHY,,US indice ICE U.S. Treasury 1-3 Year Bond Index,indice verificato OLC108
+USA,TLT,,US indice ICE U.S. Treasury 20+ Year Bond Index,indice verificato OLC108
+USA,TIP,,TIP,identificativo + verifica sui rendimenti
+USA,SHV,,SHV,identificativo + verifica sui rendimenti
+USA,VGSH,,VGSH,identificativo + verifica sui rendimenti
+USA,VGIT,,VGIT,identificativo + verifica sui rendimenti
+USA,VGLT,,VGLT,identificativo + verifica sui rendimenti
+USA,VCIT,,VCIT,identificativo + verifica sui rendimenti
+USA,VCSH,,VCSH,identificativo + verifica sui rendimenti
+USA,MBB,,US indice Bloomberg U.S. MBS Index,indice verificato OLC108
+USA,BKLN,,BKLN,identificativo + verifica sui rendimenti
+USA,ANGL,,ANGL,identificativo + verifica sui rendimenti
+USA,COMT,,COMT,identificativo + verifica sui rendimenti
+USA,GLD,,US oro fisico,oro fisico
+USA,SLV,,SLV,identificativo + verifica sui rendimenti
+USA,GSG,,GSG,identificativo + verifica sui rendimenti
+USA,IYR,,IYR,identificativo + verifica sui rendimenti
+USA,PPLT,,PPLT,identificativo + verifica sui rendimenti
+USA,CPER,,CPER,identificativo + verifica sui rendimenti
+USA,DBB,,DBB,identificativo + verifica sui rendimenti
+USA,VNQ,,VNQ,identificativo + verifica sui rendimenti
+USA,DBC,,DBC,identificativo + verifica sui rendimenti
+USA,GDX,,US indice MarketVector Global Gold Miners Index,indice verificato OLC108
+USA,PALL,,PALL,identificativo + verifica sui rendimenti
+USA,BNO,,BNO,identificativo + verifica sui rendimenti
+USA,DBA,,DBA,identificativo + verifica sui rendimenti
+USA,GDXJ,,US indice MVIS Global Junior Gold Miners Index,indice verificato OLC108
+USA,IAU,,US oro fisico,oro fisico
+USA,USO,,USO,identificativo + verifica sui rendimenti
+USA,UNG,,UNG,identificativo + verifica sui rendimenti
+USA,DBO,,DBO,identificativo + verifica sui rendimenti
+USA,USL,,USL,identificativo + verifica sui rendimenti
+USA,RWO,,US indice Dow Jones Global Select Real Estate Securities Index,indice verificato OLC108
+USA,RWX,,RWX,identificativo + verifica sui rendimenti
+USA,WOOD,,US indice S&P Global Timber & Forestry Index Net,indice verificato OLC108
+USA,CORN,,CORN,identificativo + verifica sui rendimenti
+USA,URA,,URA,identificativo + verifica sui rendimenti
