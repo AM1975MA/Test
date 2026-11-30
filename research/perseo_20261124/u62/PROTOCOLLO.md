@@ -1,0 +1,13 @@
+# U62 · Riesame trasversale e prova di permanenza nella graduatoria
+
+30 novembre 2026. Riferimento riproducibile U61, commit 878897b2170d46ce6c43006116216d846f812d67. Registrato prima del calcolo del candidato. Il periodo successivo a giugno è già stato esaminato nella ricerca precedente.
+
+## Ipotesi e decisione
+
+Un piccolo scambio di posizione tra ETF in testa potrebbe generare vendite senza guadagno predittivo. Una sola regola, identica su USA149, EU165 e TR1846, conserva ciascuno dei due ETF del mese precedente finché figura tra i primi quattro del ranking nativo. Completa i posti liberi seguendo il ranking corrente. Assegna A e B in ordine di punteggio corrente. Il riferimento compra i primi due ogni mese. Avvio comune, nessun parametro stimato, nessun reset a luglio. Il ranking e il calendario provengono dal checkpoint U60. Pesi iniziali uguali. Lo stato è la coppia di target del mese precedente. Le eventuali mancate esecuzioni si misurano separatamente.
+
+Misura primaria su date appaiate con due aperture valide per entrambi i portafogli: differenza del log-rendimento mensile della coppia equiponderata, prima di protezioni o costi. Misurare anche A, B, frequenza e vantaggio dei cambi e stabilità per periodo. Ispezionare prima le decisioni da gennaio 2020 a giugno 2026, poi le quattro da luglio a ottobre con ciclo completo entro novembre. Ritardare ingresso e uscita di una seduta come prova di sensibilità. Per le stime storiche ricampionare blocchi temporali di sei mesi; la finestra successiva resta descrittiva. Diagnosi separata del ranking nativo, del conto U44 con i suoi livelli e degli esiti registrati nelle versioni precedenti.
+
+Conto ombra iniziale 10.000 in valuta locale, coppia al 50/50 a ogni decisione, quote frazionarie, 1 per ordine e 15 o 30 pb per lato. Aggiungere il conto senza commissioni. Alla prima apertura comune osservata dei componenti posseduti e richiesti eseguire il target mensile. Se la data slitta segnalarla, se l'intero ciclo manca conservare il portafoglio. Per il mark-to-market usare l'ultima apertura disponibile. Escludere liquidazione finale, remunerazione del cash, fiscalità, stop e difesa macro. Separare il rendimento lordo di selezione dal costo operativo effettivo e dal conto U44.
+
+Per sostenere un miglioramento comune servono un differenziale predittivo storico positivo su ciascun paniere, tenuta al ritardo e alla rimozione dei tre mesi più favorevoli, compatibilità con le direzioni successive e con l'esecuzione netta. Un esito positivo sui soli costi può motivare un intervento operativo specifico. Le quattro osservazioni recenti e i test precedenti sugli stessi mesi limitano una promozione. Non variare la soglia dopo aver visto gli esiti.
