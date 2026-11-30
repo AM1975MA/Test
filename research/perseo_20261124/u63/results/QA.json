@@ -1,0 +1,23 @@
+{
+  "piani": 984,
+  "ranking": 492,
+  "cicli_TR": 4,
+  "modelli_ET_con_accelerazione": 12,
+  "schema_2026": {
+    "RETURN": [
+      "acc_mom_5_21",
+      "acc_mom_21_63",
+      "acc_mom_5_21_pct",
+      "acc_mom_21_63_pct",
+      "acc_mom_5_21_dev",
+      "acc_mom_21_63_dev"
+    ],
+    "HYBRID": [
+      "cluster_acc_5_21_univ_rank",
+      "cluster_acc_5_21_mean_rank",
+      "acc_5_21_rank",
+      "acc_21_63_rank"
+    ]
+  },
+  "verified_ensemble": "TR_2026"
+}
