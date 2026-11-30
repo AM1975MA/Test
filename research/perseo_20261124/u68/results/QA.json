@@ -1,0 +1,18 @@
+{
+  "refit_su_prefisso": [
+    "2024-01-02",
+    "2026-07-01"
+  ],
+  "decisioni_controllate": 366,
+  "duplicati_per_coppia": 0,
+  "cluster_ripetuti": 0,
+  "prima_data_verifica": "2024-01-02",
+  "ultima_data_verifica": "2026-10-01",
+  "scelte_individuali_verifica": 68,
+  "hit": 35,
+  "sha256_pannello": "601d8d8683d2261b48ca32f170c3669761cac1699f96746420a8605c7e9c2ac1",
+  "prezzi_troncati_al_segnale": [
+    "2023-12-29",
+    "2026-06-30"
+  ]
+}
