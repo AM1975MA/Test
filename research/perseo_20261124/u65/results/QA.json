@@ -1,0 +1,17 @@
+{
+  "pannello_sha256": "601d8d8683d2261b48ca32f170c3669761cac1699f96746420a8605c7e9c2ac1",
+  "mesi_pannello": 86,
+  "righe_isin_mese": 125567,
+  "righe_famiglia_mese": 87868,
+  "esiti_maturi": 87503,
+  "modelli": [
+    "FAMIGLIE",
+    "PESO_CLONI",
+    "QUARTILE"
+  ],
+  "decisioni_verificate": 183,
+  "fit_indipendenti": 12,
+  "parita_base_U64": true,
+  "duplicati_famiglia_mese": 0,
+  "duplicati_AB": 0
+}
