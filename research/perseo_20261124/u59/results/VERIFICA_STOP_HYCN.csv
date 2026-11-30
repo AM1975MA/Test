@@ -1,0 +1,4 @@
+date,isin,barrier,open_olc108,low_olc108,close_olc108,open_secondary,low_secondary,close_secondary,opening_breach,source
+2026-09-14,IE0002RPS3K2,8.659979581832886,9.053000450134277,8.579000473022461,8.812999725341797,9.03,8.58,8.81,False,https://www.trading212.com/trading-instruments/invest/HYCN.DE
+2026-10-15,IE0002RPS3K2,7.847279906272888,7.826000213623047,7.599999904632568,7.784999847412109,7.83,7.6,7.79,True,https://stockanalysis.com/quote/etr/HYCN/history/
+2026-10-30,IE0002RPS3K2,7.256654906272888,7.375,7.211999893188477,7.211999893188477,7.38,7.21,7.21,False,https://stockanalysis.com/quote/etr/HYCN/history/

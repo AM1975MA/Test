@@ -1,0 +1,25 @@
+{
+  "prefix": {
+    "(15, 0, 0, 0)": {
+      "exact_archived_marks": 1654,
+      "nav_on_first_open": 5.150216115478951
+    },
+    "(30, 0, 0, 0)": {
+      "exact_archived_marks": 1654,
+      "nav_on_first_open": 3.8970574324294844
+    },
+    "(15, 1, 0, 0)": {
+      "exact_archived_marks": 1654,
+      "nav_on_first_open": 5.905289506954977
+    },
+    "(30, 1, 100, 1)": {
+      "exact_archived_marks": 1654,
+      "nav_on_first_open": 3.8883843233220943
+    }
+  },
+  "historical_weekly_plans_match": 41,
+  "target_plans": 3,
+  "last_eligible_veto_maturity": "2026-05-04 00:00:00",
+  "period_start": "2026-07-01",
+  "period_end": "2026-11-13"
+}

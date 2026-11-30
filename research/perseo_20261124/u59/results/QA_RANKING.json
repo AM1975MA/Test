@@ -1,0 +1,18 @@
+{
+  "june_rows": 1839,
+  "max_score_error": 0.0,
+  "counts": {
+    "2026-06-30": 1839,
+    "2026-07-31": 1839,
+    "2026-08-31": 1826,
+    "2026-09-30": 1838,
+    "2026-10-30": 1834
+  },
+  "fit_cutoff": "2026-01-01 00:00:00",
+  "latest_training_exit": "2025-12-08 00:00:00",
+  "archive_olc108": "ab1909b7e58d949615e2c586971bc46906b9fdec00b09ed0429e7a228f234ee5",
+  "archive_u19_data": "1ec8de3950fe827050f4c22cb3909e6eb75e086beddd831761f2910e449cea91",
+  "prefix_through": "2026-09-30",
+  "future_quote_perturbed": "2026-10-01",
+  "exact_prefix_scores": 7342
+}

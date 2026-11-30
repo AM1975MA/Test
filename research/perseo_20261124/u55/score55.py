@@ -150,8 +150,8 @@ def rebuild(captures, u19, cache, last_signal=None):
     return compact, pd.read_pickle(cache / "EU_HYBRID.pkl"), pd.read_pickle(cache / "EU_CLOSE.pkl"), audit
 
 
-def predict(u19, compact, hybrid):
-    model_dir = u19 / "rebuild/results/fits/EU_2026"
+def predict(u19, compact, hybrid, market="EU"):
+    model_dir = u19 / "rebuild/results/fits" / f"{market}_2026"
     fit = json.loads((model_dir / "DONE.json").read_text())
     audit = json.loads((model_dir / "FINALIZED.json").read_text())
     assert fit["cutoff"] == "2026-01-01"
@@ -190,7 +190,7 @@ def predict(u19, compact, hybrid):
     return rp.merge(hp, on=keys, validate="one_to_one")
 
 
-def fuse(u19, data, close):
+def fuse(u19, data, close, market="EU", benchmark=None):
     from paths19 import CTX
 
     sys.path.insert(0, str(CTX))
@@ -201,8 +201,9 @@ def fuse(u19, data, close):
     models = json.loads((u19 / "results/CONTEXT_FITS.json").read_text())
     frozen = next(x for x in models if x["candidate"] == "LOCAL" and x["year"] == 2026)
     assert pd.Timestamp(frozen["max_exit"]) < pd.Timestamp(frozen["cutoff"]) == pd.Timestamp("2026-01-01")
-    broad = (1 + close.ffill(limit=3).pct_change(fill_method=None).median(axis=1).fillna(0)).cumprod()
-    context = benchmark_context(broad)
+    if benchmark is None:
+        benchmark = (1 + close.ffill(limit=3).pct_change(fill_method=None).median(axis=1).fillna(0)).cumprod()
+    context = benchmark_context(benchmark)
     groups, betas = [], []
     previous = pd.Series(dtype=float)
     for day, frame in data.groupby("signal_date", sort=True):
@@ -218,7 +219,7 @@ def fuse(u19, data, close):
     scores = []
     for group, smooth, weights in zip(groups, revalue(groups, betas), betas):
         ret = group["return_rank"]
-        scores.append(pd.DataFrame(dict(market="EU", signal_date=group["date"], ticker=group["tickers"],
+        scores.append(pd.DataFrame(dict(market=market, signal_date=group["date"], ticker=group["tickers"],
                                         score=.475 * ret + .525 * smooth, return_rank=ret, hybrid_smooth=smooth,
                                         beta21=weights[0], beta42=weights[1], beta63=weights[2])))
     return pd.concat(scores, ignore_index=True), frozen
