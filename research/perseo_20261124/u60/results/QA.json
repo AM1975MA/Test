@@ -1,0 +1,29 @@
+[
+  {
+    "market": "USA",
+    "months": 82,
+    "candidates": 820,
+    "pair_lag_checks": 278,
+    "account_runs": 21,
+    "exact_U44_nav_marks": 6528,
+    "maximum_reconciliation_error": 1.3322676295501878e-14
+  },
+  {
+    "market": "EU",
+    "months": 82,
+    "candidates": 820,
+    "pair_lag_checks": 374,
+    "account_runs": 21,
+    "exact_U44_nav_marks": 6656,
+    "maximum_reconciliation_error": 4.884981308350689e-15
+  },
+  {
+    "market": "TR",
+    "months": 82,
+    "candidates": 820,
+    "pair_lag_checks": 452,
+    "account_runs": 21,
+    "exact_U44_nav_marks": 6616,
+    "maximum_reconciliation_error": 4.218847493575595e-15
+  }
+]
