@@ -1,0 +1,9 @@
+# Seconda prova · Imparare la scelta all'interno dei primi dieci
+
+La diagnosi U68 ha mostrato, nei 34 mesi di verifica già analizzati, un massimo retrospettivo di 43 successi nei primi cinque e 58 nei primi dieci della base. Per questa seconda prova si congela K=10 e si testano realmente i due ETF di quella rosa. È un esperimento esplorativo formulato dopo i primi risultati. Non equivale a una verifica intatta.
+
+Per ciascun mese di addestramento ricostruire la graduatoria base da una regressione U65 che ha visto esclusivamente esiti già maturi prima del relativo segnale. Per le graduatorie di riscaldamento occorrono almeno 12 mesi maturi. Per un ordine di valutazione occorrono almeno 24 mesi storici complessivi, con almeno 9 rose storiche provviste di esiti. Congelare i fit al segnale di luglio per i quattro mesi di estensione.
+
+Nelle dieci posizioni di ogni rosa calcolare i percentili relativi delle prime nove variabili U68: i cinque segnali base, le due forze normalizzate, la quota di sedute in rialzo e la conferma dei vicini. Aggiungere il rango di partenza nella rosa, l'ampiezza del mercato e le interazioni fra ampiezza centrata a 0,50 e i primi dieci regressori. Prevedere l'ingresso nel quarto migliore dell'intero paniere con regressione logistica, perdita media con regolarizzazione L2 0,01 e uguale peso totale per ogni rosa mensile. Ordinare i dieci candidati per la probabilità stimata; conservare la selezione con veto U67 applicata alla rosa, punteggio probabilità meno 0,25. Se mancano due famiglie/cluster ammissibili restare cash. Rendicontare il risultato sul calendario di 34 mesi, la disponibilità e il ritardo. Nessuna astensione basata sul test finale.
+
+Come scomposizione descrittiva aggiuntiva calcolare il massimo perfetto per tutte le ampiezze K da 2 a 10 e identificare il primo K che renderebbe aritmeticamente raggiungibile il 70% su quegli stessi 34 mesi. Questa soglia descrittiva non seleziona K per il modello.
