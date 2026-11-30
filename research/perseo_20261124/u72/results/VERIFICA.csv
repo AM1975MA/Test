@@ -1,0 +1,4 @@
+market,months,model_rows,mature_cutoffs,monthly_models,monthly_fit_rosalista,physical_prefix_checks,oracle_rows,neighbour_records
+USA,82,1804,79,70,70,8,164,2569
+EU,82,1804,79,70,70,8,164,2564
+TR,82,1804,79,70,70,8,164,2568
