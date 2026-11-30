@@ -1,0 +1,11 @@
+{
+  "catalogo_famiglie": 1944,
+  "parita_U65": true,
+  "duplicati_famiglia_mese": 0,
+  "duplicati_AB": 0,
+  "scelte_complete_e_parziali_controllate": 734,
+  "regressioni_indipendenti_curva": 3,
+  "correlazioni_archiviate": 251,
+  "pannello_sha256": "601d8d8683d2261b48ca32f170c3669761cac1699f96746420a8605c7e9c2ac1",
+  "correlazioni_ricalcolate_da_prezzi": 251
+}
