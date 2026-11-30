@@ -2,6 +2,8 @@
 
 [Rapporto in PDF](RAPPORTO_PERSEO_U73.pdf) · [Versione testuale](RAPPORTO_PERSEO_U73.md) · [Confronti predittivi](results/SINTESI.csv) · [Confronti economici](results/ECONOMIA_U44.csv). La [diagnosi U72](../u72/diagnosi_cluster/README.md) motiva il test. Il [protocollo primario](PROTOCOLLO.md) e il [controllo successivo](PERIODI.md) precedono la rispettiva esecuzione nella cronologia del ramo.
 
+Il [confronto U73–U44 sul periodo completo](confronto_completo/README.md) riporta i risultati sui tre cataloghi originari di U44 dal 2 gennaio 2020 al 2 novembre 2026, con 82 rotazioni e curve giornaliere.
+
 ## Riproduzione
 
 Usare la directory di replay, cache_tr, review_src, i prezzi TR U64 e gli input U69 descritti nel [README U72](../u72/README.md), incluse le graduatorie U72 e l’archivio OLC108 contenente mapping/USA149_EUR_CROSSWALK.csv. Non occorre LSEG. Python richiede NumPy, pandas, SciPy e scikit-learn. Dalla directory di replay:
