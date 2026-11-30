@@ -1,0 +1,5 @@
+period,metric,paired,mean_delta,acc_better,acc_worse,block6_low,block6_high
+LUG_OTT,spearman,4,-0.010233760426,3,1,,
+LUG_OTT,top2_percentile,4,0.017788059489,2,1,,
+STORIA,spearman,57,0.013248245072,31,26,-0.002034220531,0.028635491572
+STORIA,top2_percentile,57,0.011245720832,27,19,-0.059777824524,0.080162675217

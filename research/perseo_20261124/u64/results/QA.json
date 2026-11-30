@@ -1,0 +1,131 @@
+{
+  "results": {
+    "months": 86,
+    "first": "2019-09-02",
+    "last": "2026-10-01",
+    "available_family_months": 87868,
+    "observed_family_months": 87503,
+    "families_ever_eligible": 1751,
+    "families_ever_labelled": 1749,
+    "families_in_latest_fit": 1749,
+    "duplicate_family_months": 0,
+    "duplicate_slots": 0,
+    "checked_model_months": 122,
+    "independent_refits": [
+      [
+        "2021-10-01",
+        "LOCALE_BASE"
+      ],
+      [
+        "2026-06-01",
+        "LOCALE_BASE"
+      ],
+      [
+        "2026-07-01",
+        "LOCALE_BASE"
+      ],
+      [
+        "2026-10-01",
+        "LOCALE_BASE"
+      ],
+      [
+        "2021-10-01",
+        "LOCALE_ACC"
+      ],
+      [
+        "2026-06-01",
+        "LOCALE_ACC"
+      ],
+      [
+        "2026-07-01",
+        "LOCALE_ACC"
+      ],
+      [
+        "2026-10-01",
+        "LOCALE_ACC"
+      ]
+    ],
+    "eligible_latest": 1653
+  },
+  "TR1846_LOCALE": {
+    "months": 86,
+    "first": "2019-09-02",
+    "last": "2026-10-01",
+    "available_family_months": 61162,
+    "observed_family_months": 60809,
+    "families_ever_eligible": 1200,
+    "families_ever_labelled": 1198,
+    "families_in_latest_fit": 1198,
+    "duplicate_family_months": 0,
+    "duplicate_slots": 0,
+    "checked_model_months": 122,
+    "independent_refits": [
+      [
+        "2021-10-01",
+        "LOCALE_BASE"
+      ],
+      [
+        "2026-06-01",
+        "LOCALE_BASE"
+      ],
+      [
+        "2026-07-01",
+        "LOCALE_BASE"
+      ],
+      [
+        "2026-10-01",
+        "LOCALE_BASE"
+      ],
+      [
+        "2021-10-01",
+        "LOCALE_ACC"
+      ],
+      [
+        "2026-06-01",
+        "LOCALE_ACC"
+      ],
+      [
+        "2026-07-01",
+        "LOCALE_ACC"
+      ],
+      [
+        "2026-10-01",
+        "LOCALE_ACC"
+      ]
+    ],
+    "eligible_latest": 1098
+  },
+  "registry": {
+    "isin": 3005,
+    "status": {
+      "AMMISSIBILE": 2849,
+      "LEVA_INVERSO": 148,
+      "ESCLUSIONE_OLC108": 8
+    },
+    "families": 1944,
+    "quoted": 2849,
+    "family_quoted": 1944,
+    "price_sources": {
+      "XETRA_OLC108": 1886,
+      "JUSTETF_EUR": 963
+    }
+  },
+  "sources": {
+    "broker_rows": 3005,
+    "broker_unique": 3005,
+    "valid_isin": 3005,
+    "legacy_still_listed": 1844,
+    "legacy_absent": [
+      "LU1377382103",
+      "LU2244387887"
+    ],
+    "source_hashes": {
+      "TR_IT_source.pdf": "8bc4a4a8614fa875f3483fe174fbd4d02abcfaee5bda8e92bfee68eaf8884a1a",
+      "etfdb_basic.csv": "800c64abfa761ee35a8d0ce23766ac30e6ad4c33cac6b1eaf61354fcb5a9772a",
+      "OLC108_ETF_EUR_UNIVERSO_AMPIO_20261115.zip": "ab1909b7e58d949615e2c586971bc46906b9fdec00b09ed0429e7a228f234ee5",
+      "TR1846_CLASSIFICATION.csv": "550cd919a30e8d54900b9654115f36894609f08ff99ebefea655f4d95004ca67"
+    },
+    "curve_attempts": 1125,
+    "curve_nonempty": 1121
+  }
+}
