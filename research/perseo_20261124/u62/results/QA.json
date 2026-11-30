@@ -1,0 +1,23 @@
+[
+  {
+    "market": "USA",
+    "prefixes": 82,
+    "reproduced_native_pairs": 164,
+    "holdings_executable_and_budgets_verified": 12,
+    "benchmark": "SPY"
+  },
+  {
+    "market": "EU",
+    "prefixes": 82,
+    "reproduced_native_pairs": 164,
+    "holdings_executable_and_budgets_verified": 12,
+    "benchmark": "SXR8.DE"
+  },
+  {
+    "market": "TR",
+    "prefixes": 82,
+    "reproduced_native_pairs": 164,
+    "holdings_executable_and_budgets_verified": 12,
+    "benchmark": "IE00B5BMR087"
+  }
+]
