@@ -1,0 +1,21 @@
+{
+  "rows": 3444,
+  "decisions_without_lag": 1722,
+  "hits_verified": 612,
+  "checked_analogue_endpoints": 24631,
+  "coverage": {
+    "USA": {
+      "mesi_maturati_periodi_u69": 60,
+      "prima_decisione_con_periodi_u69": "2021-11-01"
+    },
+    "EU": {
+      "mesi_maturati_periodi_u69": 60,
+      "prima_decisione_con_periodi_u69": "2021-11-01"
+    },
+    "TR": {
+      "mesi_maturati_periodi_u69": 60,
+      "prima_decisione_con_periodi_u69": "2021-11-01"
+    }
+  },
+  "repeat_clusters": 0
+}
