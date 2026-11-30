@@ -14,7 +14,7 @@ on:
         description: 'Final completed market date in YYYY-MM-DD; no future date allowed'
         required: true
         type: string
-        default: '2026-11-12'
+        default: '2026-11-30'
 permissions:
   contents: read
 concurrency:
@@ -27,7 +27,7 @@ jobs:
     env:
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
-      ASOF: ${{ inputs.asof || 'auto' }}
+      ASOF: ${{ inputs.asof || '2026-11-30' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
