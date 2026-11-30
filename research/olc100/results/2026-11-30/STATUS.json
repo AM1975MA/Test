@@ -1,0 +1,110 @@
+{
+  "schema": "OLC100_FORWARD_GATE_20261130_V1",
+  "signal_date": "2026-11-30",
+  "status": "BLOCCATO",
+  "comparison_eligible": false,
+  "prospective_signal_published": false,
+  "source": {
+    "run_id": 46516696697,
+    "run_url": "https://github.com/AM1975MA/Test/actions/runs/46516696697",
+    "workflow_commit": "650b301871611f1dca1174a3d0fca1a11cea8496",
+    "conclusion": "failure",
+    "status": "SOURCE_QA_INCOMPLETE",
+    "captured_at_utc": "2026-11-30T21:26:20.415859+00:00",
+    "completed_at_utc": "2026-11-30T21:26:39.811978+00:00",
+    "artifact_id": 15424723068,
+    "artifact_sha256": "e217dee1178034bb28a05816d815027abb37620522f14c52ed9f6ac51cd44f14",
+    "artifact_sha256_recomputed_match": true,
+    "manifest_files_verified": 630,
+    "manifest_files_failed": 0,
+    "offline_tests_passed": 5,
+    "coverage": {
+      "EU": {
+        "requested": 165,
+        "downloaded": 165,
+        "last_date_20261130": 165,
+        "ok": 158,
+        "ohlc_anomaly": 7
+      },
+      "USA": {
+        "requested": 149,
+        "downloaded": 149,
+        "last_date_20261130": 149,
+        "ok": 146,
+        "ohlc_anomaly": 3
+      }
+    },
+    "raw_invalid_bars": 89,
+    "overlap_invalid_bars": 4,
+    "post_anchor_invalid_bars": 85,
+    "post_anchor_rows": 33452,
+    "anomalous_tickers": {
+      "EU": [
+        "BEL.BR",
+        "EM1015.MI",
+        "IMIB.MI",
+        "ISFA.AS",
+        "LYXIB.MC",
+        "TELE.PA",
+        "UTI.MI"
+      ],
+      "USA": [
+        "FXI",
+        "RWO",
+        "USL"
+      ]
+    },
+    "anomalous_tickers_on_cutoff": {
+      "EU": [
+        "IMIB.MI"
+      ],
+      "USA": [
+        "FXI",
+        "RWO",
+        "USL"
+      ]
+    },
+    "maximum_anchor_overlap_relative_error": 0.0015560100359572,
+    "universe_sha256": "4b25e6230363abf917d6e5c7627e1383510fa643a1a25b3c80ecf4920d1f0794",
+    "anchor_sha256": "ab5ce38dde7e20a92c28f04ebb6daeb2707f1c7ec35fa1da292f4acba2dc95b8"
+  },
+  "point_in_time": {
+    "capture_before_next_month_open": true,
+    "full_pit_certified": false,
+    "reason": "Provider daily date and capture timestamps are present; per-observation publication/availability timestamps, original exchange timezone/session completion and historical PIT eligibility/USA original observation mask are not certified. Revisable Yahoo adjusted prices and unresolved OHLC errors are not an execution-certified snapshot."
+  },
+  "models": {
+    "verified_local_archive_hashes": {
+      "OLC19": "3b5799dae060c104408f581c70280cef8ce4d84c3978434d4e6ba81108f16540",
+      "OLC56": "f22b92a5c4b5024d6f8afef6504b794e1f46ff53ffa87adfaa8f3a2e0e3e2573",
+      "OLC67": "dbfb2cec587fa7b1a118209856d474236707692b6f7ed68fa99c1c27df9661c4"
+    },
+    "upstream_archives_materialized_not_rehashed_due_to_runtime_error": [
+      "OLC11_01_Input_Verificati_20261101.zip",
+      "OLC11_02_Modelli_Verificati_20261101.zip",
+      "OLC14_Heads_Checkpoint_20261101.zip",
+      "OLC08_03_RSI_Confronto_Verificato_20261101.zip"
+    ],
+    "historical_parity_reference": "2026-11-12 upstream parity (6 months per market), 2026-11-13 native replay parity 20 daily-prefix comparisons max abs log error 6.67e-16, baseline 7 matrices per market; not a new verification of November predictions",
+    "full_current_chain_parity": "NOT_VERIFIED",
+    "november_scores_generated": false,
+    "november_v6_states_certified": false
+  },
+  "missing_or_unverified_inputs": [
+    "Correct independent OHLC for all flagged bars (including 4 on 2026-11-30), corporate actions/dividend/FX policy and original US observation mask.",
+    "Per-observation available_at and actual completed session/market timezone plus point-in-time eligibility history.",
+    "Complete upstream archive rehash and fresh historical prediction/ledger/V6 parity checks.",
+    "True 2026-11-30 Return125, ET/XGB Hybrid42, memory, FUSION/contextual score output on certified inputs for EU and USA.",
+    "Causal V6 risk stream and separate carried portfolio states through November 30 (cash, quantities, risk budget, stop locks and re-entry eligibility) for preregistered arms; earlier retrospective replay ended November 12."
+  ],
+  "top2": null,
+  "weights": null,
+  "timing_action": null,
+  "protection_state": null,
+  "orders_generated": false,
+  "real_orders": false,
+  "performance_forecast": false,
+  "decision": "Fail closed under PROTOCOL_FREEZE_20261112.md. Do not emit a signal, impute missing data or promote candidate. Source artifact preserved; no model changes.",
+  "main_sha": "a87e84bc4e53e94a4a4e4c5ecc157e338f2716a3",
+  "main_matches_freeze": true
+}
