@@ -9,6 +9,7 @@ from conti import HERE, PROJECT, SOURCE, drawdown
 
 def historical_u44(inputs,out):
     reference=[]
+    paths={}
     cut=pd.Timestamp("2026-07-01")
     start=pd.Timestamp("2024-01-02")
     end=pd.Timestamp("2026-11-02")
@@ -31,11 +32,13 @@ def historical_u44(inputs,out):
         series=pd.concat([history,history.iloc[-1]*tail.iloc[1:]/tail.iloc[0]])
         assert series.index.is_unique and np.isfinite(series).all()
         np.testing.assert_allclose(tail.iloc[-1]/tail.iloc[0]-1,july_check.loc[market,'ret'],atol=2e-8)
+        paths[market]=series
         gain=series.iloc[-1]/series.iloc[0]
         reference.append(dict(market=market,start=start,end=end,cagr=gain**(365.25/(end-start).days)-1,
                               maxdd=drawdown(series.to_numpy()),cumulative=gain-1,
                               july_oct=tail.iloc[-1]/tail.iloc[0]-1))
     pd.DataFrame(reference).to_csv(out/'U44_STORICO.csv',index=False,float_format='%.12g')
+    return paths
 
 
 def diagnose(out):
