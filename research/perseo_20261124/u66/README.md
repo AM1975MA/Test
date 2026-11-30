@@ -1,5 +1,7 @@
 # Perseo U66
 
+**Correzione del confronto Top 2 TR.** Le coppie BASE e CURVA qui archiviate precedono l’applicazione obbligatoria del veto fra cluster. Per le scelte corrette di entrambe le versioni consultare [U67](../u67/RAPPORTO_PERSEO_U67.md).
+
 I [risultati](RAPPORTO_PERSEO_U66.md) si riferiscono al paniere TR deduplicato di U64. U65 fornisce la base verificata. Il [primo protocollo](PROTOCOLLO.md) fissa la prova sui precedenti di famiglia e la correlazione del secondo ETF. La [prova successiva](PROTOCOLLO_CURVA.md) è stata formulata dopo la lettura del primo esperimento. I blocchi di ricampionamento misurano l'incertezza della singola prova. Le precedenti esplorazioni sugli stessi mesi possono aumentare l'ottimismo della valutazione.
 
 ## Riproduzione

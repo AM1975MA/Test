@@ -1,0 +1,20 @@
+{
+  "date": 62,
+  "selezioni": 124,
+  "coppie_selezionate": 124,
+  "stessa_famiglia": 0,
+  "stesso_cluster": 0,
+  "candidati_senza_cluster": 0,
+  "esiti_verificati": 246,
+  "casi_limite_verificati": 8,
+  "violazioni_U66": {
+    "BASE": 19,
+    "CURVA": 11
+  },
+  "differenze_da_primo_cluster_diverso": 0,
+  "cluster_verificati_con_sklearn": [
+    "2021-10-01",
+    "2026-09-01",
+    "2026-11-02"
+  ]
+}
