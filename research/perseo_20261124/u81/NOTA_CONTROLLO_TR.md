@@ -1,0 +1,3 @@
+# Controllo esplorativo del risultato TR con la stima puntuale
+
+Dopo aver visto il CAGR TR del confronto PUNTUALE globale U76, applicare la stessa regola globale anche alla candidata U78 e completare l'attribuzione locale/USA della regola puntuale su TR per entrambi i genitori. Aggiungere un controllo globale senza stato di Kalman sugli stessi due conti TR: se la storia del confronto è valutabile con i criteri già congelati e la variazione relativa di prezzo delle ultime 21 sedute è disponibile, applicare la stessa soglia economica alla variazione logaritmica osservata. L'esecuzione, i costi e il criterio di abbinamento sono identici. Questa verifica è successiva alla lettura dei rendimenti U76. I confronti sono diagnostici e non costituiscono osservazioni nuove.
