@@ -17,6 +17,7 @@ from verify76 import rebuild_account, load_candidates, verify_buys
 MODES = ("SCALA", "SEDUTA", "NOTTE", "TOTALE")
 from estensioni import MACRO, WEIGHTS, ladder, history_weight
 SPLITS = ("CONSENSO","DISACCORDO","TOTALE_INV")
+SLOTS=("PRIMO","SECONDO","TOTALE55","TOTALE60")
 CUT = pd.Timestamp("2023-06-15")
 
 
@@ -121,6 +122,11 @@ def run(parent, market, mode, until, out):
             hn,avg,se=0,np.nan,np.nan
             if mode in WEIGHTS:
                 weight,hn,avg,se=history_weight(mode,edge["SEDUTA"],matured)
+            elif mode in SLOTS:
+                if mode in ("PRIMO","SECONDO"):
+                    weight=.5+(1 if mode=="PRIMO" else -1)*int(n>=50)/6
+                else:
+                    weight=.5+np.sign(edge["TOTALE"])*(.05 if mode=="TOTALE55" else .10)
             elif mode in SPLITS:
                 agreement=np.sign(edge["SEDUTA"])*np.sign(edge["NOTTE"])
                 use=(mode=="TOTALE_INV" or (mode=="CONSENSO" and agreement>0)
@@ -179,7 +185,7 @@ def run(parent, market, mode, until, out):
 if __name__=="__main__":
     p=argparse.ArgumentParser()
     p.add_argument("parent",choices=("U76","U78"));p.add_argument("market",choices=("USA","EU","TR"))
-    p.add_argument("mode",choices=(*MODES,*MACRO,*WEIGHTS,*SPLITS));p.add_argument("out",type=Path)
+    p.add_argument("mode",choices=(*MODES,*MACRO,*WEIGHTS,*SPLITS,*SLOTS));p.add_argument("out",type=Path)
     p.add_argument("--cut",action="store_true")
     args=p.parse_args()
     run(args.parent,args.market,args.mode,CUT if args.cut else END,args.out)
