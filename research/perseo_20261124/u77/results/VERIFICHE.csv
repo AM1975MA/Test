@@ -1,0 +1,8 @@
+test,detail,status
+formula_parity,15 native features × 4 dates × 12 tickers,PASS
+prefix,"USA 2023-06-15: 126 model/date rows, 3480 NAV rows, 1832 orders",PASS
+prefix,"USA 2026-10-15: 246 model/date rows, 6824 NAV rows, 3120 orders",PASS
+prefix,"EU 2023-06-15: 126 model/date rows, 3552 NAV rows, 1186 orders",PASS
+prefix,"EU 2026-10-15: 246 model/date rows, 6960 NAV rows, 2134 orders",PASS
+prefix,"TR 2023-06-15: 210 model/date rows, 3528 NAV rows, 1678 orders",PASS
+prefix,"TR 2026-10-15: 410 model/date rows, 6920 NAV rows, 3008 orders",PASS
