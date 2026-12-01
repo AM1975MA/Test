@@ -15,6 +15,7 @@ import run76
 from verify76 import rebuild_account, load_candidates, verify_buys
 
 MODES = ("SCALA", "SEDUTA", "NOTTE", "TOTALE")
+from estensioni import MACRO, WEIGHTS, ladder, history_weight
 CUT = pd.Timestamp("2023-06-15")
 
 
@@ -98,6 +99,7 @@ def run(parent, market, mode, until, out):
         dates = pd.DatetimeIndex(q["dates"])
         rotations = np.flatnonzero(q["events"])
         adjusted = target.copy()
+        matured = []
         for i,k in enumerate(rotations):
             day = dates[k]
             a,b = plans[day]["pair"]
@@ -105,8 +107,24 @@ def run(parent, market, mode, until, out):
             n = 0
             if a and b and a != b:
                 n, edge = session_stats(a,b,day,bars)
-            weight = 0.5 if mode=="SCALA" else 0.5+np.sign(edge[mode])/6
-            records.append(dict(day=day,known=plans[day]["known"],a=a,b=b,n=n,weight_a=weight,**edge))
+            if i>=2:
+                old=records[i-2]
+                maturity=dates[rotations[i-1]]
+                assert old["day"]<maturity<day
+                if old["SEDUTA"] and old["a"] and old["b"]:
+                    px=bars["O"].loc[[old["day"],maturity],[old["a"],old["b"]]]
+                    if (px>0).all().all():
+                        spread=np.log(px.iloc[1]/px.iloc[0])
+                        value=np.sign(old["SEDUTA"])*(spread.iloc[0]-spread.iloc[1])
+                        matured.append(np.clip(value,-.2,.2))
+            hn,avg,se=0,np.nan,np.nan
+            if mode in WEIGHTS:
+                weight,hn,avg,se=history_weight(mode,edge["SEDUTA"],matured)
+            elif mode in MODES[1:]:
+                weight=0.5+np.sign(edge[mode])/6
+            else:
+                weight=.5
+            records.append(dict(day=day,known=plans[day]["known"],a=a,b=b,n=n,weight_a=weight,history_n=hn,history_mean=avg,history_se=se,**edge))
             if weight != .5:
                 left,right = [pd.Index(q["tickers"]).get_loc(t) for t in (a,b)]
                 stop = rotations[i+1] if i+1 < len(rotations) else len(dates)
@@ -121,6 +139,26 @@ def run(parent, market, mode, until, out):
 
     engine.scores = lambda source: parent_scores(source,parent,until)
     engine.decide,engine.same_engine = decide,signal
+    if mode in MACRO:
+        native=engine.gross_ladder
+        def macro_source(close,us,market):
+            original=native(close,us,market)
+            control=ladder(close,us,market,False,False)
+            np.testing.assert_array_equal(original,control.to_numpy())
+            result=ladder(close,us,market,mode!="OROLOGIO",mode!="COPERTURA")
+            if mode!="OROLOGIO":
+                blanks=pd.DataFrame(np.nan,index=close.index,columns=["missing_"+str(i) for i in range(250)])
+                wide=pd.concat([close,blanks],axis=1)
+                invariant=ladder(wide,us,market,True,mode!="COPERTURA")
+                np.testing.assert_array_equal(result,invariant)
+                placebo=ladder(wide,us,market,False,False)
+            else:
+                placebo=control
+            comparable=(close.notna()&close.shift(63).notna()).sum(axis=1).shift()
+            pd.DataFrame(dict(native=original,applied=result,placebo=placebo,available63=comparable,
+                              columns=len(close.columns))).rename_axis("day").to_csv(folder/"RISCHIO.csv")
+            return result.to_numpy()
+        engine.gross_ladder=macro_source
     run76.main(market,cache,folder.parent,until)
     pd.DataFrame(records).to_csv(folder/"SEGNALI.csv",index=False)
     pd.DataFrame(transfers,columns=["day","slot","parent","chosen","source","source_rank","error","correlation","known"]).to_csv(folder/"TRASFERIMENTI.csv",index=False)
@@ -134,7 +172,7 @@ def run(parent, market, mode, until, out):
 if __name__=="__main__":
     p=argparse.ArgumentParser()
     p.add_argument("parent",choices=("U76","U78"));p.add_argument("market",choices=("USA","EU","TR"))
-    p.add_argument("mode",choices=MODES);p.add_argument("out",type=Path)
+    p.add_argument("mode",choices=(*MODES,*MACRO,*WEIGHTS));p.add_argument("out",type=Path)
     p.add_argument("--cut",action="store_true")
     args=p.parse_args()
     run(args.parent,args.market,args.mode,CUT if args.cut else END,args.out)
