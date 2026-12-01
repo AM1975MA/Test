@@ -1,0 +1,18 @@
+market,test,cut,detail,status
+TR,local_only_vs_U76,2026-11-13,NAV.csv.gz: all 3502 portfolio rows identical at both costs,PASS
+TR,local_only_vs_U76,2026-11-13,ORDINI.csv.gz: all 1538 portfolio rows identical at both costs,PASS
+USA,raw_cut,2026-10-15,Regenerated raw extension and historical matrices match,PASS
+USA,source_parity,2026-06-30,COMPACT: 125 columns on 149 rows,PASS
+USA,source_parity,2026-06-30,HYBRID: 42 columns on 149 rows,PASS
+USA,decision_cut,2023-06-15,"168 fits/dates, 3480 nav rows, 1832 orders",PASS
+USA,decision_cut,2026-10-15,"328 fits/dates, 6824 nav rows, 3112 orders",PASS
+EU,raw_cut,2026-10-15,Regenerated raw extension and historical matrices match,PASS
+EU,source_parity,2026-06-30,COMPACT: 125 columns on 165 rows,PASS
+EU,source_parity,2026-06-30,HYBRID: 42 columns on 164 rows,PASS
+EU,decision_cut,2023-06-15,"168 fits/dates, 3552 nav rows, 1186 orders",PASS
+EU,decision_cut,2026-10-15,"328 fits/dates, 6960 nav rows, 2114 orders",PASS
+TR,raw_cut,2026-10-15,Regenerated raw extension and historical matrices match,PASS
+TR,source_parity,2026-06-30,COMPACT: 125 columns on 1846 rows,PASS
+TR,source_parity,2026-06-30,HYBRID: 42 columns on 1839 rows,PASS
+TR,decision_cut,2023-06-15,"168 fits/dates, 3528 nav rows, 1678 orders",PASS
+TR,decision_cut,2026-10-15,"328 fits/dates, 6920 nav rows, 3028 orders",PASS
