@@ -1,0 +1,3 @@
+# Attribuzione esplorativa del filtro sui punteggi
+
+A seguito del miglioramento della precisione locale e del peggioramento del conto USA osservati nella prova primaria, si aggiunge il controllo sui conti EU e TR mantenendo i leader USA U76. Cambia soltanto la distribuzione dei punteggi locali secondo K_RANGO. Sul TR si ripete il controllo sul ramo candidato U78 COMPACT125: si filtra direttamente la serie dei suoi punteggi locali, lasciando quelli USA esattamente nella versione COMPACT125. Nessun nuovo parametro e nessuna ottimizzazione. Questi confronti sono successivi alla lettura dei risultati principali.
