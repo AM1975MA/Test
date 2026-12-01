@@ -1,0 +1,7 @@
+# Diagnosi secondaria · trasferimento e volumi
+
+Registrata dopo aver visto i risultati di ranking dei tre panieri e il primo conto JOINT USA ed Europa. Il confronto principale continua a essere JOINT come da protocollo.
+
+* JOINT_LOCALE adotta una sola regola per tutte le piazze. Cambia la graduatoria soltanto nel mercato su cui sono stati calcolati il fit e il filtro. Nei conti europei il modello di ETF Trader applicato agli USA non ha validato la sua capacità di migliorare il trasferimento. Si mantengono quindi i leader USA di riferimento per i trasferimenti nei conti in euro. Si provano tutti e tre i conti e le due tariffe.
+* Nel TR, FLOW a cinque variabili ha al massimo 23 mesi maturati utili e nessuna previsione producibile prima del 13 novembre 2026. Si prova FLOW21, che richiede soltanto il flusso firmato a 21 sedute presente nella stessa fonte originaria. Nella verifica di sola copertura, 56 date presentano otto nomi con questa misura, contro 25 del blocco completo. Formula, ridge, 24 mesi minimi, validazione su 12 mesi, limite al riordino e criteri di esecuzione restano identici. Il modello non utilizza gli esiti per scegliere questa variabile.
+* Attribuire i cambiamenti del patrimonio a mesi di detenzione e controllare il peso del singolo mese migliore. I due esperimenti secondari sono esplorativi, soprattutto la separazione geografica formulata osservando già due conti.
