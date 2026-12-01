@@ -1,0 +1,9 @@
+# U79 · Diagnosi dei divari tra panieri
+
+1 dicembre 2026. Riferimento U76 e confronto di promozione U78 COMPACT125 su Trade Republic. Tutti gli universi, costi, calendari e regole operative sono quelli già archiviati. Le prove sono diagnostiche sullo stesso storico esplorato.
+
+1. Misurare l'informazione del ranking locale sul suo universo valutabile, sulla rosa dei primi dieci e sulle due prime selezioni. Confrontare ciascun paniere con la propria distribuzione mensile. Misurare accesso ai vincitori, rango relativo e rendimenti delle selezioni, riportando gli esiti mancanti.
+2. Separare le opportunità del paniere, la selezione locale, il trasferimento USA, il ripiego quando entrambe le repliche mancano e il percorso effettivo del conto. Usare portafogli mensili lordi a pesi uguali solo per attribuzione. Tenere separati i massimi ex post, inaccessibili alla decisione.
+3. Per testare il trasferimento rigiocare EU e TR con i due migliori punteggi locali, sopprimendo il trasferimento e il relativo ripiego automatico. Conservare modello di veto, protezioni, riserva di concentrazione, esecuzione e costi U76 con riaddestramento sugli esiti disponibili. Confrontare i conti a 15 e 30 punti base per lato più ticket 1.
+4. Per U78 COMPACT125 sul TR misurare quanti mesi cambiano, i contributi su rendimenti logaritmici, la sensibilità all'eliminazione dei mesi migliori e gli intervalli appaiati per blocchi di sei mesi. Per le differenze nella capacità predittiva usare osservazioni mensili appaiate. Novembre 2026 è un mese parziale nei conti, escluso dalle metriche predittive mensili.
+5. Le conclusioni di diagnosi e l'eventuale candidatura di ricerca non autorizzano modifiche operative o ordini. La scelta dei ticker nei replay avviene soltanto tramite i dati disponibili a ogni decisione.
