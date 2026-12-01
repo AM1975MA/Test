@@ -1,0 +1,9 @@
+# Conferma locale · approfondimento esplorativo successivo
+
+Dopo i risultati delle cinque regole iniziali, MERCATO ha limitato meglio il calo recente TR, ma con un costo di CAGR americano di circa 3,2 punti. U44 può scegliere due titoli sostenuti direttamente dal modello locale oppure una coppia che differisce dalla graduatoria locale per effetto del trasferimento o di altri filtri. Ci interessa verificare se questa distinzione spiega una parte del costo. Il test è motivato dai primi risultati e va interpretato separatamente.
+
+## Una sola regola aggiuntiva
+
+Con correlazione di coppia almeno 0,80, applicare MERCATO soltanto se almeno uno dei due ETF non trova conferma tra i dieci punteggi locali più alti disponibili alla rotazione. Se entrambi trovano conferma mantenere U44 piena. Usare le dieci righe native archiviate prima della decisione e trattare più cloni della medesima famiglia economica come una sola conferma. Un ETF è confermato dal proprio ticker, ISIN o famiglia locale verificata nel catalogo U69/U64. Una corrispondenza di settore generica non basta. Se il gruppo o l'ISIN non sono disponibili vale l'identità di ticker. Usare le stesse regole nei tre mercati. Con classifica mancante astenersi. A novembre completare il roster con l'ultimo file di punteggi disponibile a fine ottobre. Una verifica separata usa esclusivamente l'identità del ticker per misurare la sensibilità alle classificazioni retrospettive. Non si aggiungono date al campione e non si alternano le varianti per mercato.
+
+Misurare esattamente quando il segnale cambia le scelte di MERCATO e la loro conseguenza mensile. Applicare gli stessi costi, il ritardo, l'audit per ETF su TR e i criteri iniziali. Estendere il controllo statistico simultaneo anche al sesto confronto senza cambiare la soglia economica. Tener distinto l'eventuale successo retrospettivo da una promozione operativa.
