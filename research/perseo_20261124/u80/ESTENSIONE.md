@@ -1,0 +1,7 @@
+# Estensione esplorativa · Kalman come modello predittivo
+
+Congelata dopo aver visto il primo conto USA del filtro mensile e prima di calcolare le previsioni di questa estensione. Il suo risultato non è un test indipendente del protocollo principale. È un confronto distinto: si aggiornano con Kalman i coefficienti che legano i segnali al rango del rendimento del mese successivo.
+
+Due regressori prefissati: sorpresa del percentile nativo rispetto al livello filtrato mensile e rango del trend di prezzo filtrato a 21 sedute. Neutralizzare entrambi sul rango nativo e sul suo quadrato, come nella diagnostica U78. Il target è il rango del rendimento da apertura ad apertura fra i candidati osservabili, depurato nello stesso modo. Minimo otto candidati e ventiquattro mesi di training maturati prima del segnale. La coppia mensile può essere corretta al massimo con il contributo di rango 0,25 già adottato. Ogni mese ha lo stesso peso iniziale.
+
+Confrontare DLM e DLM_STATICO con regressori, prior e target identici. Il modello dinamico usa un fattore di sconto della precisione pari a 2 elevato a −1/24 per mese (emivita dell'informazione 24 mesi), quello statico lo fissa a 1. Prior media zero, precisione identità, varianza d'osservazione normalizzata a uno. La dimensione 2 consente l'aggiornamento ricorsivo in forma informativa. Conservare solo i momenti di mesi già maturati per il filtro. Testare i due conti sugli stessi tre panieri e ai due costi.
