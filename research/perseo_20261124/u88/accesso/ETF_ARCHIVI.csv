@@ -1,0 +1,8 @@
+ticker_us_or_isin_ucits,region,first_nav_date_checked,last_nav_date_checked,unique_dates_with_nav_shares_aum,url
+XLK,US,2020-01-02,2026-11-13,1727,https://www.ssga.com/library-content/products/fund-data/etfs/us/navhist-us-en-xlk.xlsx
+XRT,US,2020-01-02,2026-11-13,1727,https://www.ssga.com/library-content/products/fund-data/etfs/us/navhist-us-en-xrt.xlsx
+XLE,US,2020-01-02,2026-11-13,1727,https://www.ssga.com/library-content/products/fund-data/etfs/us/navhist-us-en-xle.xlsx
+XLF,US,2020-01-02,2026-11-13,1727,https://www.ssga.com/library-content/products/fund-data/etfs/us/navhist-us-en-xlf.xlsx
+IE00BKWQ0K51,EMEA,2020-01-02,2026-11-13,1760,https://www.ssga.com/library-content/products/fund-data/etfs/emea/navhist-emea-en-stk-fp.xlsx
+IE00BWBXM278,EMEA,2020-01-02,2026-11-13,1760,https://www.ssga.com/library-content/products/fund-data/etfs/emea/navhist-emea-en-zpdd-gy.xlsx
+IE00BWBXM948,EMEA,2020-01-02,2026-11-13,1760,https://www.ssga.com/library-content/products/fund-data/etfs/emea/navhist-emea-en-zpdt-gy.xlsx
