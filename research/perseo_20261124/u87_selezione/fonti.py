@@ -15,7 +15,7 @@ HERE = Path(__file__).resolve().parent
 PROJECT = HERE.parent
 REPO = PROJECT.parents[1]
 PREFIX = PROJECT.relative_to(REPO).as_posix()
-PARENT = 'fe891dc2c549a5d0abaced2235c8ca34364a439f'
+PARENT = '97efcdda3c03bebac2abcaa048c5bd804cd7ec1e'
 MARKETS = {'USA':'SPY','EU':'SXR8.DE','TR':'IE00B5BMR087'}
 EXTERNAL = ('PERSEO_U19_CODICE_RISULTATI.zip','PERSEO_U19_DATI_COMPLETI.zip',
             'OLC108_ETF_EUR_UNIVERSO_AMPIO_20261115.zip','OLC100_20261112_SOURCE_FINAL.zip',

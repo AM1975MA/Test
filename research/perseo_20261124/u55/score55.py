@@ -12,7 +12,6 @@ from zipfile import ZipFile
 import joblib
 import numpy as np
 import pandas as pd
-import xgboost as xgb
 
 HERE = Path(__file__).resolve().parent
 BEGIN = pd.Timestamp("2026-07-01")
@@ -151,6 +150,8 @@ def rebuild(captures, u19, cache, last_signal=None):
 
 
 def predict(u19, compact, hybrid, market="EU"):
+    import xgboost as xgb
+
     model_dir = u19 / "rebuild/results/fits" / f"{market}_2026"
     fit = json.loads((model_dir / "DONE.json").read_text())
     audit = json.loads((model_dir / "FINALIZED.json").read_text())

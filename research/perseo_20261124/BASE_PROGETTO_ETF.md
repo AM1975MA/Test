@@ -18,6 +18,10 @@ Confronto storico comune dal 2 gennaio 2020 all’apertura del 13 novembre 2026,
 
 U86 ha già provato una foresta ExtraTrees riaddestrata ogni mese e una ridge di controllo. La foresta con facoltà di uscire e rientrare ha abbassato il CAGR sui tre panieri. Solo 7 uscite su 26 hanno evitato una perdita superiore allo 0,38% indicativo di andata e ritorno. Nella verifica del solo rientro dopo U75, gli episodi utili sono stati 0 USA, 2 Europa e 6 TR. Su TR il CAGR dal 2022 è 38,70% col riacquisto automatico anticipato, 40,16% col rientro ML e 41,30% mantenendo U75. Saper scegliere fra alcuni giorni di riacquisto ha ridotto il danno dell’anticipo, ma attendere il calendario originario ha reso di più. [Protocollo, ordini e risultati U86](https://github.com/AM1975MA/Test/blob/8694fc9d22ab07b923e1144787888d019e2b55f3/research/perseo_20261124/u86/README.md)
 
+### U87 · Stato del controllo mensile e settimanale
+
+Il replay con ordini e commissioni per ciascun ETF copre il periodo comune 2 gennaio 2020–13 novembre 2026. Il mensile su TR ottiene 28,93% CAGR e −17,22% MaxDD contro 28,63% e −21,55% di U75; il settimanale ottiene 23,05% e −24,87%. Il vantaggio di crescita del mensile ha un intervallo ampio e cambia segno nello stress aggregato con esecuzione ritardata. U75 rimane il riferimento comune. Con le uscite congelate, rientrare prima ha aiutato in 3 episodi su 3 in Europa e in 2 su 7 su TR, con zero episodi USA. La regola comune di adozione basata sui tre anni passati recupera 7,14 punti di drawdown in Europa dal 2023 e cede 0,12 punti di CAGR. Le differenze fra nastro aggregato e singoli strumenti sono documentate nel [rapporto U87](u87_esecuzione/RAPPORTO_STORIA.md).
+
 ## Ricerche che cambiano la scelta del prossimo test
 
 Sono privilegiati studi con strumenti negoziabili, orizzonte vicino alla decisione Perseo, confronto fuori campione o un’ipotesi verificabile con i dati già presenti. Un premio long–short pubblicato e il vantaggio netto di due ETF long-only hanno significati economici diversi.
