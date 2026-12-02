@@ -1,0 +1,17 @@
+# U87 · Revisione settimanale della riserva
+
+Protocollo del 2 dicembre 2026 fissato prima del calcolo del nuovo conto. Genitore U44 con il calendario di protezione U75 conferma locale, dati archiviati in U86. Il precedente controllo U74 applicava uno stop settimanale sul patrimonio e dimezzava l’intero conto. Questa prova interviene solo sulla gamba U44 rimasta in U75 e consente di restare investiti nell’indice del conto durante una debolezza relativa della coppia.
+
+## Decisione
+
+Alla prima apertura locale osservata di ogni nuova settimana si confrontano gli ultimi rendimenti a 5 e 20 sedute del NAV ombra U44 con la riserva disponibile. Il NAV e il benchmark provengono dalle aperture, incluse solo fino alla seduta precedente. Il confronto usa sempre il conto ombra a 15 pb per avere gli stessi segnali negli stress. La riserva tattica è l’ETF ampio già previsto da U75 se il suo rendimento locale a 20 sedute è positivo, altrimenti liquidità a rendimento zero. Ai due orizzonti si considerano i rendimenti delle rispettive alternative in quella valuta. Richiedere i tre prezzi di benchmark effettivamente osservati alle date esatte, altrimenti mantenere lo stato fino al prossimo controllo.
+
+- Entrare in protezione se U44 perde a 20 sedute e rende meno della riserva sia a 5 sia a 20 sedute. In protezione trasferire metà del *peso obiettivo* U44 originario alla riserva tattica. Preservare la riserva già istituita da U75. L’obiettivo U44 risulta quindi 50% se U75 era pienamente investita in U44 e 25% se U75 aveva già dimezzato U44.
+- Rientrare se U44 sale a 5 sedute e batte la riserva sullo stesso orizzonte. Se la difesa continua, aggiornare solo gli eventuali cambi fra ETF ampio e liquidità. Al cambiamento dello stato U75 ricalcolare i pesi combinati. Le quantità poi fluttuano tra cambi di stato. Effettuare gli ordini compensati nello stesso conto U44, indice e cash. Rispettare aperture mancanti e commissioni del motore U75.
+- Controlli prestabiliti: U75, identica decisione ma frequenza mensile, e identico calendario settimanale con quota separata sempre liquida. Nessuna ricalibrazione dei periodi o delle soglie sui mercati. Riportare P&L evitato nelle sedute negative e rialzo perso in quelle positive, distinguendo contributo del benchmark e costi. Per l’attribuzione al giorno usare identità sui rendimenti effettivi da apertura ad apertura.
+
+## Verifica
+
+Confrontare 15/30 pb per lato inclusi ticket come U75, più una seduta di ritardo nelle sole nuove istruzioni, senza ritardare il genitore. Controllare calendario, riproduzione integrale del conto U75 e previsioni/conti su un prefisso. Il confronto primario riguarda MaxDD giornaliero alle aperture e CAGR sul periodo comune 2 gennaio 2020–13 novembre 2026. Riportare separatamente 2020–23, dal 2024 e luglio–novembre 2026 con ricalcolo dei massimi entro finestra. Riportare anche episodi, costi e incertezza appaiata dei rendimenti mensili. L’intero storico è già stato utilizzato per sviluppare il progetto.
+
+La decisione privilegia una regola che riduca il MaxDD di almeno due punti in ciascun conto, senza perdere CAGR in alcuno, e conservi i segni con costi maggiorati e in esecuzione ritardata. Se utili, indicare separatamente configurazioni con compromesso rischio/rendimento e il prezzo della protezione. Le altre prove U87 misurano il valore del dimensionamento per volatilità e del ML settimanale. La selezione della seconda gamba è un esperimento distinto. Non combinare a posteriori i migliori segnali dei singoli mercati.
