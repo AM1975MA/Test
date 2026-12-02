@@ -1,0 +1,5 @@
+__pycache__/
+risultati/DECISIONI_*.csv.gz
+risultati/NAV_*.csv.gz
+risultati/STRESS_*.csv.gz
+risultati/ORDINI_*.csv.gz
