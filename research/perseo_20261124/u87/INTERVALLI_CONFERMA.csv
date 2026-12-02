@@ -1,0 +1,10 @@
+market,method,control,cycles,delta_cagr,lo95,hi95
+EU,conferma_mensile,U75,82,-0.0215534313403,-0.0550490732985,-2.41647207269e-05
+EU,rientro_settimanale,U75,82,-0.0107689983794,-0.0282018591876,-8.88237225623e-06
+EU,rientro_settimanale,conferma_mensile,82,0.010784432961,1.25011627641e-05,0.0269836807642
+TR,conferma_mensile,U75,82,0.0049331456046,-0.0305322872017,0.0329137541306
+TR,rientro_settimanale,U75,82,0.000156381269426,-0.0122090231294,0.0123563224433
+TR,rientro_settimanale,conferma_mensile,82,-0.00477676433517,-0.0325617148156,0.0361556870914
+USA,conferma_mensile,U75,82,0,0,0
+USA,rientro_settimanale,U75,82,0,0,0
+USA,rientro_settimanale,conferma_mensile,82,0,0,0
