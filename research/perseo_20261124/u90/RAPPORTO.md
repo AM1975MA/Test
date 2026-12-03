@@ -10,6 +10,8 @@
 
 Simulazione con 15 punti base per lato più una unità monetaria per ordine, prima delle imposte. Il MaxDD misura la perdita massima da un precedente picco alle aperture. I punti di differenza sono calcolati prima dell'arrotondamento.
 
+[Risultati anno per anno e origine del divario europeo](europa/RAPPORTO.md)
+
 ## Quanto cambia includendo il biennio iniziale
 
 | Paniere | CAGR U75 2020–21 | CAGR momentum 2020–21 | Δ 2020–21 | Δ CAGR da gennaio 2022 | Rotazioni con pesi modificati, 2020–21 / intero periodo |
