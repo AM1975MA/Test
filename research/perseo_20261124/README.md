@@ -1,5 +1,7 @@
 # Perseo — checkpoint U20–U24, 24 novembre 2026
 
+**Riferimento di ricerca dal 3 dicembre 2026.** U90 con pesi momentum su USA, Europa e Trade Republic. U75 è il controllo storico. [Decisione di promozione](U90_PROMOZIONE.md) · [Stato corrente](riferimento_ricerca.json)
+
 Archivio della ricerca, non configurazione live. Il ramo parte da main a87e84bc4e53e94a4a4e4c5ecc157e338f2716a3; non modifica le automazioni OLC100.
 
 - u20: codice, risultati dei 107 conti e tutti i 17 stati necessari al replay autonomo; vedere README_U20.md. Il riaddestramento dell'intera catena precedente richiede ancora U19, come dichiarato nel README originale.
