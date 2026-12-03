@@ -1,5 +1,7 @@
 # Perseo U90 dal 2020 e origine del divario europeo
 
+**Cataloghi storici USA149, EU165 e TR1846.** Il progetto ha corretto la geografia dei panieri con U91. I rendimenti riportati qui si riferiscono alla composizione precedente. [Panieri attivi e verifica delle rotazioni](../../u91/README.md)
+
 U90 è il riferimento di ricerca promosso sui tre panieri. I risultati riguardano il periodo dalla prima apertura del 2 gennaio 2020 all’apertura del 13 novembre 2026. Si parte con 10.000 unità di valuta locale. Il caso base usa 15 punti base per lato più una unità monetaria per ordine, prima delle imposte. Il massimo drawdown è misurato alle aperture.
 
 | Paniere | Capitale finale | Rendimento cumulato | CAGR | MaxDD |

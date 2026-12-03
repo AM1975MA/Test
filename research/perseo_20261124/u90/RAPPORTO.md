@@ -1,5 +1,7 @@
 # Perseo U90 · Quanto vale il momentum sui pesi dal 2020?
 
+**Cataloghi storici USA149, EU165 e TR1846.** Il progetto ha corretto la geografia dei panieri con U91. I rendimenti riportati qui si riferiscono alla composizione precedente. [Panieri attivi e verifica delle rotazioni](../u91/README.md)
+
 **Trade Republic è il risultato più promettente.** Dal 2 gennaio 2020 all'apertura del 13 novembre 2026 la ponderazione guadagna 3,38 punti di CAGR e riduce di 1,36 punti il massimo drawdown. Negli USA guadagna 2,40 punti di CAGR con un drawdown peggiore di 0,35 punti. In Europa perde 0,67 punti di CAGR. Dopo il test il progetto ha promosso U90 su tutti e tre i panieri. [Decisione del 3 dicembre 2026](../U90_PROMOZIONE.md)
 
 | Paniere | CAGR U75 | CAGR momentum | Δ CAGR | MaxDD U75 | MaxDD momentum | Capitale finale da 10.000, U75 → momentum |

@@ -1,0 +1,88 @@
+market,originale,macro,causa,alternative_catalogo,esposizione_disponibile_su_TR,nota_TR,acquisti_storici
+USA,QQQ,C01_US_BROAD_STYLE,Il mandato ammette società estere o quotate USA senza vincolo USA di origine,IWF|VUG,,,0
+USA,PPA,C02_US_SECTOR_THEME,Il mandato ammette società estere o quotate USA senza vincolo USA di origine,ITA,,,0
+USA,SMH,C02_US_SECTOR_THEME,Il mandato ammette società estere o quotate USA senza vincolo USA di origine,XSD,IE00BMC38736,"esposizione affine, classe distinta",18
+USA,SOXX,C02_US_SECTOR_THEME,Il mandato ammette società estere o quotate USA senza vincolo USA di origine,XSD,IE00BMC38736,"esposizione affine, classe distinta",30
+USA,IGV,C02_US_SECTOR_THEME,Il mandato ammette società estere o quotate USA senza vincolo USA di origine,,,,6
+USA,HACK,C02_US_SECTOR_THEME,Il mandato ammette società estere o quotate USA senza vincolo USA di origine,,,,6
+USA,IBB,C02_US_SECTOR_THEME,Il mandato ammette società estere o quotate USA senza vincolo USA di origine,XBI,,,0
+USA,ICLN,C02_US_SECTOR_THEME,Il mandato ammette società estere o quotate USA senza vincolo USA di origine,,,,6
+USA,TAN,C02_US_SECTOR_THEME,Il mandato ammette società estere o quotate USA senza vincolo USA di origine,,,,17
+USA,ACWI,C03_DEVELOPED_GLOBAL,"Indice internazionale, regionale o paese estero",,,,0
+USA,EWL,C03_DEVELOPED_GLOBAL,"Indice internazionale, regionale o paese estero",,,,0
+USA,EWP,C03_DEVELOPED_GLOBAL,"Indice internazionale, regionale o paese estero",,,,1
+USA,EWA,C03_DEVELOPED_GLOBAL,"Indice internazionale, regionale o paese estero",,,,0
+USA,EWN,C03_DEVELOPED_GLOBAL,"Indice internazionale, regionale o paese estero",,,,3
+USA,IEFA,C03_DEVELOPED_GLOBAL,"Indice internazionale, regionale o paese estero",,,,0
+USA,EFA,C03_DEVELOPED_GLOBAL,"Indice internazionale, regionale o paese estero",,,,0
+USA,EWH,C03_DEVELOPED_GLOBAL,"Indice internazionale, regionale o paese estero",,,,0
+USA,EWQ,C03_DEVELOPED_GLOBAL,"Indice internazionale, regionale o paese estero",,,,0
+USA,EWC,C03_DEVELOPED_GLOBAL,"Indice internazionale, regionale o paese estero",,,,0
+USA,EWD,C03_DEVELOPED_GLOBAL,"Indice internazionale, regionale o paese estero",,,,1
+USA,EWJ,C03_DEVELOPED_GLOBAL,"Indice internazionale, regionale o paese estero",,,,0
+USA,EWG,C03_DEVELOPED_GLOBAL,"Indice internazionale, regionale o paese estero",,,,0
+USA,EWI,C03_DEVELOPED_GLOBAL,"Indice internazionale, regionale o paese estero",,,,0
+USA,EWU,C03_DEVELOPED_GLOBAL,"Indice internazionale, regionale o paese estero",,,,0
+USA,VEA,C03_DEVELOPED_GLOBAL,"Indice internazionale, regionale o paese estero",,,,0
+USA,VEU,C03_DEVELOPED_GLOBAL,"Indice internazionale, regionale o paese estero",,,,0
+USA,VGK,C03_DEVELOPED_GLOBAL,"Indice internazionale, regionale o paese estero",,,,0
+USA,EWK,C03_DEVELOPED_GLOBAL,"Indice internazionale, regionale o paese estero",,,,0
+USA,EWO,C03_DEVELOPED_GLOBAL,"Indice internazionale, regionale o paese estero",,,,0
+USA,EIRL,C03_DEVELOPED_GLOBAL,"Indice internazionale, regionale o paese estero",,,,1
+USA,EIS,C03_DEVELOPED_GLOBAL,"Indice internazionale, regionale o paese estero",,,,0
+USA,EPOL,C03_DEVELOPED_GLOBAL,"Indice internazionale, regionale o paese estero",,,,7
+USA,ENZL,C03_DEVELOPED_GLOBAL,"Indice internazionale, regionale o paese estero",,,,0
+USA,EPP,C03_DEVELOPED_GLOBAL,"Indice internazionale, regionale o paese estero",,,,0
+USA,EWS,C04_EMERGING,"Indice internazionale, regionale o paese estero",,,,0
+USA,EWY,C04_EMERGING,"Indice internazionale, regionale o paese estero",,,,0
+USA,FXI,C04_EMERGING,"Indice internazionale, regionale o paese estero",,,,0
+USA,ASHR,C04_EMERGING,"Indice internazionale, regionale o paese estero",,,,0
+USA,INDA,C04_EMERGING,"Indice internazionale, regionale o paese estero",,,,0
+USA,VWO,C04_EMERGING,"Indice internazionale, regionale o paese estero",,,,0
+USA,EWT,C04_EMERGING,"Indice internazionale, regionale o paese estero",,,,0
+USA,IEMG,C04_EMERGING,"Indice internazionale, regionale o paese estero",,,,0
+USA,KWEB,C04_EMERGING,"Indice internazionale, regionale o paese estero",,,,9
+USA,EEM,C04_EMERGING,"Indice internazionale, regionale o paese estero",,,,0
+USA,MCHI,C04_EMERGING,"Indice internazionale, regionale o paese estero",,,,0
+USA,TUR,C04_EMERGING,"Indice internazionale, regionale o paese estero",,LU1900067601,"esposizione affine, classe distinta",16
+USA,AAXJ,C04_EMERGING,"Indice internazionale, regionale o paese estero",,,,0
+USA,EWZ,C04_EMERGING,"Indice internazionale, regionale o paese estero",,,,8
+USA,EZA,C04_EMERGING,"Indice internazionale, regionale o paese estero",,,,12
+USA,EIDO,C04_EMERGING,"Indice internazionale, regionale o paese estero",,,,1
+USA,EWM,C04_EMERGING,"Indice internazionale, regionale o paese estero",,,,0
+USA,THD,C04_EMERGING,"Indice internazionale, regionale o paese estero",,,,0
+USA,EPHE,C04_EMERGING,"Indice internazionale, regionale o paese estero",,,,3
+USA,SCHE,C04_EMERGING,"Indice internazionale, regionale o paese estero",,,,0
+USA,DEM,C04_EMERGING,"Indice internazionale, regionale o paese estero",,,,0
+USA,DGS,C04_EMERGING,"Indice internazionale, regionale o paese estero",,,,0
+USA,EPI,C04_EMERGING,"Indice internazionale, regionale o paese estero",,,,0
+USA,ARGT,C04_EMERGING,"Indice internazionale, regionale o paese estero",,,,6
+USA,AGG,C05_BONDS_CASH_CREDIT,Mandato estero o credito/obbligazioni con emittenti esteri ammissibili,,,,0
+USA,EMB,C05_BONDS_CASH_CREDIT,Mandato estero o credito/obbligazioni con emittenti esteri ammissibili,,,,0
+USA,LQD,C05_BONDS_CASH_CREDIT,Mandato estero o credito/obbligazioni con emittenti esteri ammissibili,,,,0
+USA,BNDX,C05_BONDS_CASH_CREDIT,Mandato estero o credito/obbligazioni con emittenti esteri ammissibili,,,,0
+USA,HYG,C05_BONDS_CASH_CREDIT,Mandato estero o credito/obbligazioni con emittenti esteri ammissibili,,,,0
+USA,BND,C05_BONDS_CASH_CREDIT,Mandato estero o credito/obbligazioni con emittenti esteri ammissibili,,,,0
+USA,JNK,C05_BONDS_CASH_CREDIT,Mandato estero o credito/obbligazioni con emittenti esteri ammissibili,,,,0
+USA,VCIT,C05_BONDS_CASH_CREDIT,Mandato estero o credito/obbligazioni con emittenti esteri ammissibili,,,,0
+USA,VCSH,C05_BONDS_CASH_CREDIT,Mandato estero o credito/obbligazioni con emittenti esteri ammissibili,,,,0
+USA,BKLN,C05_BONDS_CASH_CREDIT,Mandato estero o credito/obbligazioni con emittenti esteri ammissibili,,,,0
+USA,ANGL,C05_BONDS_CASH_CREDIT,Mandato estero o credito/obbligazioni con emittenti esteri ammissibili,,,,0
+USA,GDX,C06_REAL_ASSETS,"Azioni globali o immobiliari estere, distinte dalla detenzione della materia prima",,IE00BQQP9F84,"esposizione affine, classe distinta",10
+USA,GDXJ,C06_REAL_ASSETS,"Azioni globali o immobiliari estere, distinte dalla detenzione della materia prima",,IE00BQQP9G91,"esposizione affine, classe distinta",3
+USA,RWO,C06_REAL_ASSETS,"Azioni globali o immobiliari estere, distinte dalla detenzione della materia prima",,,,0
+USA,RWX,C06_REAL_ASSETS,"Azioni globali o immobiliari estere, distinte dalla detenzione della materia prima",,,,0
+USA,WOOD,C06_REAL_ASSETS,"Azioni globali o immobiliari estere, distinte dalla detenzione della materia prima",,,,0
+USA,URA,C06_REAL_ASSETS,"Azioni globali o immobiliari estere, distinte dalla detenzione della materia prima",,,,15
+EU,EUNL.DE,EU_EQUITY_BROAD,msci world | APERTO,EUNK.DE|IMEU.AS,IE00B4L5Y983,stessa classe,0
+EU,IS3N.DE,EU_EQUITY_COUNTRY,msci emerging markets investable market imi | APERTO,,IE00BKM4GZ66,stessa classe,11
+EU,IUSN.DE,EU_EQUITY_FACTOR,msci world small cap | APERTO,XXSC.DE|SXRJ.DE,IE00BF4RFH31,stessa classe,10
+EU,IUSQ.DE,EU_EQUITY_BROAD,msci all country world acwi | APERTO,EXSA.DE|EUNK.DE,IE00B6R52259,stessa classe,0
+EU,QDVE.DE,EU_EQUITY_SECTOR,s p 500 capped 35 20 information technology | APERTO,EXV3.DE|LTUG.DE,IE00B3WJKG14,stessa classe,8
+EU,SXR8.DE,EU_EQUITY_BROAD,s p 500 | APERTO,EXSA.DE|EUNK.DE,IE00B5BMR087,stessa classe,35
+EU,SXRV.DE,EU_EQUITY_BROAD,nasdaq 100 | APERTO,EXSA.DE|EUNK.DE,IE00B53SZB19,stessa classe,12
+EU,VVSM.DE,EU_EQUITY_SECTOR,marketvector us listed semiconductor 10 capped screened | APERTO,,IE00BMC38736,stessa classe,34
+EU,VWCE.DE,EU_EQUITY_BROAD,ftse all world | APERTO,EXSA.DE|EUNK.DE,IE00BK5BQT80,stessa classe,0
+EU,XDWT.DE,EU_EQUITY_SECTOR,msci world information technology 20 35 custom | APERTO,EXV3.DE|LTUG.DE,IE00BM67HT60,stessa classe,14
+TR,LU1377382103,TR,Assente dall’elenco ufficiale consultato,IE00BQN1K562,,,0
+TR,LU2244387887,TR,Assente dall’elenco ufficiale consultato,LU1598688189,,,0

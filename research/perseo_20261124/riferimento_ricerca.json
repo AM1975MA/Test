@@ -5,9 +5,9 @@
   "policy": "MOMENTUM_2020",
   "comparison_control": "U75",
   "catalogs": [
-    "USA149",
-    "EU165",
-    "TR1846"
+    "USA76",
+    "EU159",
+    "TR1848"
   ],
   "common_period": {
     "start": "2020-01-02",
@@ -16,9 +16,9 @@
   "policy_source": {
     "veto": "u44/veto.py",
     "local_inputs_and_replay": "u45/run45.py",
-    "full_period_replay": "u90/momentum.py",
     "weight_rule": "u89/pesi_nativi.py",
-    "execution": "u88/flussi/motore.py"
+    "execution": "u88/flussi/motore.py",
+    "historical_full_period_replay": "u90/momentum.py"
   },
   "primary_execution": {
     "bps_per_side": 15,
@@ -28,9 +28,10 @@
   "proposals": "BASE_PROGETTO_ETF.md",
   "last_review": {
     "date": "2026-12-03",
-    "repo_evidence": "u90/RAPPORTO.md",
     "u51_followup": "u52/RAPPORTO_PERSEO_U52.md",
-    "latest_experiment": "u90/RAPPORTO.md"
+    "latest_experiment": "u91/README.md",
+    "historical_performance_evidence": "u90/RAPPORTO.md",
+    "active_catalog_evidence": "u91/risultati/sintesi.csv"
   },
   "candidate_for_prospective_research": {
     "version": "U53",
@@ -51,5 +52,23 @@
       "TR": "2022-09-01"
     },
     "pre_fit_policy": "U38_STATIC"
+  },
+  "catalog_revision": "U91",
+  "active_universe": {
+    "source": "u91/risultati/panieri_attivi.csv.gz",
+    "selection_and_order_checks": "u91/panieri.py",
+    "selection_on_archived_scores": "u91/applica.py",
+    "broker_italy_isin_register": "u91/fonti/tr_italia_isin.csv",
+    "reserve_benchmark": {
+      "USA": "SPY",
+      "EU": "EXSA.DE",
+      "TR": "IE00B5BMR087"
+    },
+    "performance_status": "pending_full_native_replay",
+    "historical_catalogs": [
+      "USA149",
+      "EU165",
+      "TR1846"
+    ]
   }
 }

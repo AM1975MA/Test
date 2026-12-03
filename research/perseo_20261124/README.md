@@ -1,6 +1,6 @@
 # Perseo — checkpoint U20–U24, 24 novembre 2026
 
-**Riferimento di ricerca dal 3 dicembre 2026.** U90 con pesi momentum su USA, Europa e Trade Republic. U75 è il controllo storico. [Decisione di promozione](U90_PROMOZIONE.md) · [Stato corrente](riferimento_ricerca.json)
+**Riferimento di ricerca dal 3 dicembre 2026.** Regole U90 con pesi momentum, panieri U91 USA76, EU159 e TR1848 e riserva europea EXSA.DE. Le curve U90 pubblicate si riferiscono ai cataloghi precedenti. [Panieri e verifica degli acquisti](u91/README.md). U75 è il controllo storico. [Decisione di promozione](U90_PROMOZIONE.md) · [Stato corrente](riferimento_ricerca.json)
 
 Archivio della ricerca, non configurazione live. Il ramo parte da main a87e84bc4e53e94a4a4e4c5ecc157e338f2716a3; non modifica le automazioni OLC100.
 

@@ -1,0 +1,9 @@
+isin,ticker,indice,rotazioni_con_punteggio,miglior_rango_archiviato,volte_in_coppia
+IE00B4L5Y983,EUNL.DE,MSCI World,83,23.0,0
+IE00B6R52259,IUSQ.DE,MSCI All Country World (ACWI),83,60.0,0
+IE00BF4RFH31,IUSN.DE,MSCI World Small Cap,83,5.0,0
+IE00BK5BQT80,VWCE.DE,FTSE All-World,83,74.0,0
+IE00BL25JL35,XDEQ.DE,MSCI World Sector Neutral Quality,83,30.0,0
+IE00BL25JM42,XDEV.DE,MSCI World Enhanced Value,83,72.0,0
+IE00BL25JN58,XDEB.DE,MSCI World Minimum Volatility,83,279.0,0
+IE00BL25JP72,XDEM.DE,MSCI World Momentum,83,4.0,0
