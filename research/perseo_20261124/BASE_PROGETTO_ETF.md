@@ -22,6 +22,10 @@ U86 ha già provato una foresta ExtraTrees riaddestrata ogni mese e una ridge di
 
 Il replay con ordini e commissioni per ciascun ETF copre il periodo comune 2 gennaio 2020–13 novembre 2026. Il mensile su TR ottiene 28,93% CAGR e −17,22% MaxDD contro 28,63% e −21,55% di U75; il settimanale ottiene 23,05% e −24,87%. Il vantaggio di crescita del mensile ha un intervallo ampio e cambia segno nello stress aggregato con esecuzione ritardata. U75 rimane il riferimento comune. Con le uscite congelate, rientrare prima ha aiutato in 3 episodi su 3 in Europa e in 2 su 7 su TR, con zero episodi USA. La regola comune di adozione basata sui tre anni passati recupera 7,14 punti di drawdown in Europa dal 2023 e cede 0,12 punti di CAGR. Le differenze fra nastro aggregato e singoli strumenti sono documentate nel [rapporto U87](u87_esecuzione/RAPPORTO_STORIA.md).
 
+### U90 · Pesi momentum dalla prima rotazione 2020
+
+La stessa ripartizione mensile 2/3–1/3 fra i due ETF di U75, attiva dal 2020, cambia il CAGR di +2,40 punti negli USA, −0,67 in Europa e +3,38 su TR. TR guadagna nei due sottoperiodi e riduce il drawdown di 1,36 punti nel caso base. Con un’apertura di ritardo il suo vantaggio di drawdown si inverte. Tutti gli intervalli della differenza media mensile includono lo zero. U75 resta il riferimento comune. [Protocollo, ordini e risultati U90](u90/RAPPORTO.md)
+
 ## Ricerche che cambiano la scelta del prossimo test
 
 Sono privilegiati studi con strumenti negoziabili, orizzonte vicino alla decisione Perseo, confronto fuori campione o un’ipotesi verificabile con i dati già presenti. Un premio long–short pubblicato e il vantaggio netto di due ETF long-only hanno significati economici diversi.

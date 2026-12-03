@@ -1,0 +1,3 @@
+market,method,days,max_abs_nav_error
+USA,U75,1727,4.9476511776447e-10
+USA,CONTROLLO_U89,1727,4.9913069233298e-07

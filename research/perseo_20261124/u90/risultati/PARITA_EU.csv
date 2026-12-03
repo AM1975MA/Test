@@ -1,0 +1,3 @@
+market,method,days,max_abs_nav_error
+EU,U75,1761,5.0931703299284e-11
+EU,CONTROLLO_U89,1761,4.996036295779e-08
