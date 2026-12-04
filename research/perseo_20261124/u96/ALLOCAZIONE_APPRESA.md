@@ -1,0 +1,7 @@
+# Secondo livello walk-forward per decidere esposizione e numero di ETF
+
+Definito dopo aver osservato che i pesi teorici del primo allocatore sono prossimi al pieno investimento. Questo esperimento usa le stesse previsioni personali e impara anche la decisione di portafoglio. Non si scelgono coefficienti in base alle performance ottenute.
+
+A ogni chiusura confrontare liquidità e portafogli da uno a venti cluster disponibili. Costruire le alternative usando i punteggi per ETF e le correlazioni osservate sui 63 rendimenti precedenti, regolarizzate a metà verso indipendenza. Ripartire i pesi tra i titoli scelti in proporzione inversa alla volatilità. Confrontare quote investite del 25%, 50%, 75% e 100% e la possibilità di mantenere il portafoglio precedente.
+
+Un secondo fit per sede si addestra soltanto sui portafogli ipotetici generati in passato dalle previsioni individuali walk-forward effettivamente disponibili allora. Campionare ogni dieci sedute, con lo stesso peso totale per data e almeno 24 origini di portafoglio mature. Prevedere rendimento a dieci aperture, secondo momento e massima perdita rispetto all'apertura iniziale. Usare questi valori, incertezza della media, rischio e costi per scegliere quota e portafoglio. Conto in liquidità finché mancano storia del singolo ticker e storia del secondo livello. Pubblicare anche lo stesso allocatore con la previsione comune come ablazione della personalizzazione.
