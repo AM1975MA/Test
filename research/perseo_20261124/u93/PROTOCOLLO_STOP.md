@@ -1,0 +1,9 @@
+# Seconda ipotesi, registrata prima di aprire il periodo di verifica
+
+Le sei proposte iniziali non superano lo sviluppo. Su 47 cicli il controllo conta 50 stop negli USA, 17 in EU e 24 su TR. L'estensione indaga due scelte già presenti nel motore. Un acquisto appena aperto eredita la barriera calcolata dalla chiusura prima di entrare. La distanza del 5,5% è identica anche fra titoli con volatilità ordinaria molto diversa. Fissiamo tre alternative sulla selezione e sulle esposizioni del controllo, senza tarature per mercato.
+
+* INGRESSO usa per la prima seduta di una posizione nuova la barriera del 5,5% dal prezzo di acquisto. Per un titolo già in portafoglio mantiene il prezzo di riferimento originario. L'ordine protettivo si arma appena eseguito l'acquisto. I dati OHLC giornalieri trattano una toccata successiva come eseguibile, inclusi i limiti già presenti nella simulazione originaria.
+* VOL_STOP usa una distanza compresa fra il 5,5% e il 12%, pari a tre deviazioni standard dei rendimenti log giornalieri dell'ETF. Finestra di 63 sedute scadute e minimo 50 osservazioni, quindi 5,5% se la storia è insufficiente. La soglia si aggiorna prima di ogni apertura. Il riferimento rimane la chiusura precedente.
+* STOP_COMBINATO unisce soltanto i due cambiamenti. U30 misura la gravità dello shock sul riferimento effettivo della barriera. Il vincolo di coppia, il veto di correlazione e il capitale restano gli stessi.
+
+Il controllo dell'ammissione in sviluppo è lo stesso del primo protocollo. Le tre ulteriori ipotesi concorrono separatamente, con un solo possibile candidato da sviluppo. Gli intervalli simultanei di verifica includeranno tutte e nove le ipotesi. La soglia finale vale in ogni paniere, anche per questa estensione. Data la precedente ricerca su queste date, ogni variante ammessa rimane una candidata retrospettiva. Se nessuna supera lo sviluppo, si pubblicano solo i risultati diagnostici.
