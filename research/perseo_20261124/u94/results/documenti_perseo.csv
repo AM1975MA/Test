@@ -1,0 +1,228 @@
+path,titolo,sha256
+AGENTS.md,Lavorare su Perseo,9d468c0edd5dba71e53b07b0d2e47d349ace152b90d271e3d6d3d45665e06ef1
+BASE_PROGETTO_ETF.md,Perseo · Base di lavoro del progetto ETF,a28a85cda5a119ae08b3075a1a689a51479aa4b03fbcecf47bd5e64fd0366d9d
+CHECKPOINT_COMPLETO.md,Checkpoint completo Perseo U20–U24,9ac1c0095b34cbc342f88cfccd9ebc466b7e3b72f3f7b30d804b014875098ce5
+CHECKPOINT_U20_U27.md,Checkpoint riproducibile Perseo U20–U27,13ec8ac189f3d1a75ed9fc1be73e3d1b01756b1740c423bcb07ed58cba27c0ca
+PROSSIMI_TEST_U44.md,Esperimenti proposti dopo U44,499eade9c83c33c704a5d7b1ed6f323cb5ff57b4736530738f1669acbaf2ff6b
+README.md,"Perseo — checkpoint U20–U24, 24 novembre 2026",79e3129d3bfba33b6899e48afc756e5045819b736336a0521eaf32efe1bdf542
+U44_PROMOZIONE.md,"U44, riferimento di ricerca",38ec0e3eace6ebc0c123ba54791e252f479ab843370645160f50f1138773e513
+U90_PROMOZIONE.md,Perseo · Promozione di U90 sui tre panieri,b0e126ffdc6a99ede3ff709049da5bbe4216befa16112cb1321ec34f5a4eecf1
+forecast_quantile/PROTOCOLLO.md,Perseo · Quantile di perdita a cinque aperture,9671a4654c626bd055af236fef6ffcf8d431a8df286ceb1e43a5ef6e446d3aad
+riesame_20261129/MATRICE_VERSIONI.md,Che cosa prendere da ogni versione,3d60d6ec31fc921ddfbbcdb91964009a5de78b541c7a2ab1229c91eacc6b192e
+riesame_20261129/PROPOSTA_U53.md,Proposta U53 · Destinazione della quota dopo uno stop,fcffda85191446494117bddef08bc985d470bb11133b2d342e0c38e2ff401672
+riesame_20261129/RIESAME_PERSEO.md,Perseo · Riesame della ricerca e prossima priorità,f2abc6caeed2c4bae18eda7f683c551ed56d43f3bf035f29c3b0739e40348711
+u20/PROTOCOL_U20.md,U20 — localizzare la protezione e validare il processo di scelta,d2b93c8cc5819afe99942cfba54d794b87819e7b12088d80c624dbd259b8b256
+u20/PROTOCOL_U20B.md,"U20B — trasferimento delle esposizioni, estensione esplorativa",af78052106ac3b01aa3f39a749d4702f345b911d2a896ec55df0377d499c2b51
+u20/PROTOCOL_U20C.md,U20C — prosecuzione dopo diagnosi della copertura,9d4234039c9a0053801488556fdf4f5be3188e89cc6eb4a4d6aa8b0a59862b52
+u20/PROTOCOL_U20D.md,U20D — selezione walk-forward dell'architettura,5d49d399b44d1368c669512f0e7b739a88c032e5a605129395ad7207129e2ccd
+u20/RAPPORTO_PERSEO_U20.md,"Perseo U20 — un miglioramento strutturale, non ancora una strategia validata",5f2b9051413f5da866e703edbe4f6cdb6085ab6d98dc503dd79c0bc3b2dd2b05
+u20/README_U20.md,Perseo U20 — riproduzione,dcf8f2d8bc1111aff6b2a4c15f605f1e8be9624fed6fd16cccefdf222b2c661b
+u21/PERSEO_U21_RICERCA_E_BENCHMARK.md,Perseo U21 — ricerca esterna e benchmark più esigenti,ce0ab5c23c7d8bf1c180efe5d00fbca62800047a09cd4cd1713750c50932c38a
+u21/README.md,"Perseo U21 — ricerca e benchmark, 23 novembre 2026",80c8d44c1b9f9183d30cd9bb37e20c23ff5468fc04553eaff7e5adbe5a903c23
+u22/PROTOCOL_U22.md,"U22 — valore economico del cambio, 23 novembre 2026",0e17ef0c1dd18cc5ac28d79c59aa9e17624449595b8860de89818102b2e28ce9
+u22/RAPPORTO_PERSEO_U22.md,Perseo U22 — prova del filtro economico di cambio,5bc11ae72fcce2262c7c9e108099402ee5f5f79583fca4cadc7830188a69f9a8
+u22/README.md,Perseo U22 — filtro economico del cambio,047d22ffb9b2eaacf9274984a910f2be5ea89dbe60294de47a7f06dc5c98e1c1
+u23/PROTOCOL_U23.md,"Perseo U23 — altre linee, 24 novembre 2026",9943dcbb815b4a5855101f22d854949ae0487fffa7ddbb0a0f08b0c7fb1f4687
+u23/RAPPORTO_PERSEO_U23.md,Perseo U23 — nove altre strade e selezione walk-forward,0d6e2387d05dc9eaaa4ec7a3e705388a912a71ee37047ce9883e81eec1307ffa
+u23/README.md,"Perseo U23 — altre linee, 24 novembre 2026",260fa393852e1fec4565c801c68cf3dbe36984e5ab583c7363e71bdd72880eca
+u24/PROTOCOL_U24.md,"U24 — protezione condizionata e rientro, 24 novembre 2026",116e47bb75300ace7cce617e52e2e9e837dd7601b3449898f8acc3b2e6c1a2b3
+u24/RAPPORTO_PERSEO_U24.md,Perseo U24 — protezione condizionata e rientro,61336fd7f7b98b96ce4d226448491870a33972f3106936358c26eb6f404b5cf9
+u24/README.md,Perseo U24 — esiti e riproduzione,da6951f618c99107581d8ed77ff2b8be152734d5de345b7daf84e83007512dde
+u25/PROTOCOL_U25.md,Perseo U25 — selezione locale quando manca un proxy,95e20c8ab0ddfc8e270745c8212664f5be5cc8c9bf8bcdd5677f4967931c1e06
+u26/PROTOCOL_U26.md,Perseo U26 — verifica della conferma e della protezione sulle rotazioni,f5d8c5fc385fe7cdacb8938c232fd6ef24ffef2e78a2ad340fae70d9a02c2218
+u27/PROTOCOL_U27.md,Perseo U27 — stop locale con PROFIT_RAMP,db6d18e39baa17ddfc4faaaae7603e6a7b53d059773e068adba4fe8972a53ee0
+u27/RAPPORTO_PERSEO_U27.md,Perseo U25–U27 — rotazioni locali e stop individuali,f1020797955c182f24bb20ebcafc0bc9a49d64a97d3da362d73ed4345f99cb1b
+u27/STRESS_PROTOCOL.md,Verifica aggiuntiva U27 CORR70,983ff82b636cd3eaf7ce108200936992bd7ee4200bb578f9044082d0cf4e60fc
+u40/PROTOCOLLO.md,Perseo U40 · Applicazione di U39 a Europa e Trade Republic,df256847087722ba0276b73ac708ad6cf2ff2401c17363bf1fd42fe0af9aff76
+u40/RAPPORTO_PERSEO_U40.md,Perseo U40 · Verifica della previsione su Europa e Trade Republic,34f7e89210ce02cf29310b84411ec385eb211493352ad28d78c5de7647bb1017
+u40/README.md,Perseo U40 · Europa e Trade Republic,a30938596b659b0c38f659fd5d9ffd5e08e8aafe36a7ea73a1b88a0b82f36e67
+u44/PROTOCOLLO.md,Perseo U44 · Veto sul secondo ETF USA,8e6ba1c1bf9677762195f82322cc3ac27f4252750fe2618384dd0e11a2e91891
+u44/RAPPORTO_PERSEO_U44.md,Perseo U44 · Veto economico sul secondo ETF USA,2e42ddc16873ae976ee16041815b64d64b098142f49b97721f9e02f22a0f1b5e
+u45/PROTOCOLLO.md,Perseo U45 · Verifica comune del veto U44,c39fa114f7c1465dd2911d9e638c38e62b779c40553cad3d7eb954a974b196d9
+u45/RAPPORTO_PERSEO_U45.md,Perseo U45 · Il veto U44 alla prova sui tre panieri,e4295f17f42cb0c4bba984263abf6ec4c6354cb11006e94048712e2279f89f6a
+u46/NOTA_CALENDARI.md,Chiusure non osservate sul calendario misto,be83ea0bd98cced00a3d5acea40182d5cb573312cfad55dc5f40031b66487091
+u46/PROTOCOLLO.md,"Perseo U46 · Universo locale, previsione e concentrazione",78233cb0e1681bdccb70d86431acf2b9ac72ffb4de26985d9db4e2a9e0bd17e9
+u46/PROTOCOLLO_ALLOCAZIONE.md,U46 · Approfondimento sulle quattro posizioni,0e9b0254dab203dfa19526ec7f1b99dbc0b28f6174bed220e309cae942c78069
+u46/RAPPORTO_PERSEO_U46.md,"Perseo U46 · Riferimento di mercato locale, previsione e diversificazione",c6c20ca0591a01c5351214910ea85425441c2811c9c40177df3db0c042f813d4
+u46/README.md,Riproduzione Perseo U46,8be2cd81b8fa06ce90b06db21c46ed088ba1913fce8150a6e1656d7bfd26caf8
+u47/PROTOCOLLO.md,Perseo U47 · Tre esperimenti appaiati su U44,a65f45ee69cd7bf8d9352a36df2011bd114197eb9b2468338887ab9044125007
+u47/RAPPORTO_PERSEO_U47.md,Perseo U47 · Verifica dei tre miglioramenti su U44,7bb07b3b673ef9d618fb3c72ac69036c143e88cf856cb8c315b2d579ed6a3e11
+u47/README.md,Riproduzione Perseo U47,cc05c3f3e1149e9780f6743cdff1c100d4c6ebcf0e9716f1a52980976e3defed
+u48/PROTOCOLLO.md,Perseo U48 · Ranking relativo con addestramento settimanale,690bd83f9765b85a71fceeacb6e95a7e8921bea5a16ac3a591bae0c6c551948b
+u48/PROTOCOLLO_TOP10.md,U48 · Confronti diretti nella rosa nativa,37902660f916d88470aa328a21185c6772e7ef667ed874998af426b00980244e
+u48/RAPPORTO_PERSEO_U48.md,Perseo U48 · Verifica della capacità di ordinare i ticker,1a40a2e2fee23ed85261e53f0d3499a7c1099aa321d88c08b75b4b1ddc2e4583
+u48/README.md,Riproduzione U48,f239cd47f2761d8595c1c756bcc92d2b65c05039fee78af3cf4cbb397f46f3c3
+u49/DIAGNOSI_ROSA.md,U49 · Quanta scelta serve per la seconda posizione,39832e5b1f15620db2a86da8ca0c78e713507a619987988aac9fe4afac1d36fd
+u49/PROTOCOLLO.md,Perseo U49 · Quando sostituire il secondo ETF di U44,1a1410b491fea008d084bf80770d905d8859fb9cb906d3476f95c2c7f0632fa8
+u49/RAPPORTO_PERSEO_U49.md,Perseo U49 · Quando il secondo ETF è battibile,92f3d310fadd618a72a9b68cca0e936426a04a208b4b198e0c2e2a568a9c65df
+u49/README.md,Riproduzione U49,6838c52dc24c15c97023ccfdc50bd50bcde22c62d304a9a4d208d67410f49d1e
+u50/PROTOCOLLO.md,Perseo U50 · Conferma intermercato per i quattro sostituti,b36d282ba4fdc93f132b94dd864847d885f3332e9ef43d9ea4aaecce4d72f313
+u50/PROTOCOLLO_DUE_STADI.md,U50 · Separare il ranking dal vantaggio economico di cambiare,ca0e6a0b0575f3586139743fea5387d47cdc7df8a1879911bd4a79449a28b6ff
+u50/PROTOCOLLO_STABILITA.md,U50 · Controllo di stabilità del corrispondente,bd592e903954f3f4ae141633d2bbcbc4d0030199dd84df109ffddd92572841e4
+u50/RAPPORTO_PERSEO_U50.md,Perseo U50 · Scegliere il sostituto con una conferma intermercato,31d79efe80a9011385cb87a0f2f09c7ba61251220e232259c425cad83262092e
+u50/README.md,Riproduzione U50,f3f4bd093515eb916dd4c8fc1a230131ba21b97e2c183672bd2e987e5822d35b
+u51/PROTOCOLLO.md,Perseo U51 · Storia del ticker e scelta della coppia,0d8b6cdd365853e2ad9ac046b22baf1ab9de9e506608f23c17351f4927c0606c
+u51/PROTOCOLLO_POSIZIONI.md,U51 · Controlli simmetrici sulle due posizioni,9bba7a4cc1b9a9b644edb28b2822054e4d0c26feb18140566ff89a0096103bd3
+u51/RAPPORTO_PERSEO_U51.md,Perseo U51 · Può migliorare la scelta del primo ETF e della coppia?,3a42e336caff0ee1cb43422284612c7b63ad52b1af5304dfd659de14ca1524cd
+u51/README.md,Riproduzione U51,1ae061b6192d1f8c84758bb90ee87641ccf7ae36b76ea3239d9111c8d299308b
+u52/PROTOCOLLO.md,U52 · Verifica di A locale e scelta economica della coppia,3ae37398451638114e7a57c215fc8cdc4ce80c9cdbc27e783bfc8f1bc6c2718b
+u52/RAPPORTO_PERSEO_U52.md,Perseo U52 · La verifica di A locale e della coppia,09efa1c263a7b0028413e85b6b74d4048d271de8fffb1385a4d24b23bd1dcc87
+u52/README.md,Riproduzione U52,0830d8e3029ffbdb6df58146316385765e1559f5a471028781a7529e192fdc2d
+u53/PROTOCOLLO.md,U53 · Destinazione del rientro dopo uno stop,46f64c797cc4cd5a6a2e5523aff2ffcc841e9bb6867811480a18b9e54e5a9247
+u53/RAPPORTO_PERSEO_U53.md,Perseo U53 · Dove rientrare dopo uno stop,8ac61876da02662aec29f8b2df865bac97fec1cabed83e9a89abd9df96cf19ae
+u53/README.md,Riproduzione U53,596898b639470fd2968a530ed515a8b65ba19addecc5a52833d90978202ffbe0
+u54/PROTOCOLLO.md,Perseo U54 · Quando riacquistare lo stesso ETF dopo uno stop,90de1566e1e72685d1ccd43efe9875cc5d8217ea4dc675cb7e7e3df671eb4981
+u54/RAPPORTO_PERSEO_U54.md,Perseo U54 · Attendere prima di rientrare sullo stesso ETF,0b2096c61ea7be069c5642f681c21068fce3bf9586fd4274abbbc8afffd7b74e
+u54/README.md,Riproduzione U54,0a2e666d4d5cf4cc465c9ab363c36fc69f63a8b736b9a795f3c20b2494199d0e
+u55/PROTOCOLLO.md,U55 · Verifica del rientro U53 sul paniere europeo dopo giugno 2026,c95aa1394d996728b02e57b6c351dc354060f8102a334bc5e2cc7bc2fd5e40ac
+u55/RAPPORTO_PERSEO_U55.md,Perseo U55 · U53 Europa fuori campione,1575d066fb6da613b7728e9ba4bfe69ceae146c561e211b3b8f3b101e8d7c43e
+u55/README.md,Riproduzione U55,c136eea0b4a3746cdc3e03c8f1f2035691c99ddf45eb0d07b00e01c5a1c31619
+u56/RAPPORTO_PERSEO_U56.md,Perseo U56 · Estensione europea fino al 26 novembre,876c207c07c6cd7a6d2963607cfc0ec0d1ac58508c014e02186a5d269490abe7
+u57/PROTOCOLLO.md,Perseo U57 · L'accordo dei due modelli di ETF Trader V2,3352d0c35008065bbb2e8e3e31de49118ea846a5d089e0211d3b5994dbae59ab
+u57/RAPPORTO_PERSEO_U57.md,Perseo U57 · Il consenso di ETF Trader V2 nel conto U44,187f5e98e48cb8eae3023dd12f836da7e756b7d84bfa00e0d8bd74afa9ee77e0
+u57/README.md,Riproduzione U57,4418e78693e0f7cbbdacd92ce640d00c94b7fcf56251493de24e548a6d241559
+u58/PROTOCOLLO.md,Perseo U58 · Partecipazione al rialzo e al ribasso,29fd4acd609003f3c4df11621ed7fb770e527f82a5a4b6c57b9f5e12f0d009ae
+u58/PROTOCOLLO_SETTIMANALE.md,Verifica settimanale della leadership tra cluster,aa3b37d4b140a370721a04346f0f13a0e2646920a10bce2f2ea8b7cd6afd9141
+u58/RAPPORTO_PERSEO_U58.md,"Perseo U58 · Ampiezza del mercato, composizione degli ETF e scelta di A",e50566cff9442c17cbd18c2e9c6ce663c5f97a13ebe4f80b32bbe8ad56e6532b
+u58/README.md,Perseo U58,735ef0301eb5dcaf11ba0c4c09f44ff7ba070e433a7891fc3c9a059422f29d3d
+u59/PROTOCOLLO.md,Perseo U59 · Calendario fisso su TR1846 dopo luglio,3409cffa15373099fa2b8045222fe4ebd57f3d0f5ab1343b294a56d6b2296399
+u59/RAPPORTO_PERSEO_U59.md,Perseo U59 · Revisione a calendario su TR1846 dopo luglio,1b2a6b749438a7c314a707e18b369149ee910c30f18481ff882aa2af717bd647
+u59/README.md,Perseo U59,6b04e8440ede8d1c01c69817aee7adfd6eb2ca4300f93759e62c492f07f8ddec
+u60/NOTA_ATTRIBUZIONE.md,Diagnosi aggiuntiva dei livelli di portafoglio,f50e15f989faabf1c3fb5006b7302304f4cbb9d2e85aaf61cbbf865dd992b783
+u60/PROTOCOLLO.md,U60 · Regolarità del rialzo e selezione di A e B,b84042859cac6ea2486d517575d22646a9e205f58f4881b4e918a6c0452a6997
+u60/RAPPORTO_PERSEO_U60.md,Perseo U60 · La regolarità del rialzo aiuta a scegliere A e B?,089d78fd128e1ef2ea812e2ab383092cf8e6af153e16439317d032b7f8bd975f
+u60/README.md,Riproduzione U60,0cf3a2adadc67a08b8a83131e36557e45a9775b62b568e5adab53ddf67658931
+u61/PROTOCOLLO.md,U61 · Metodo unico di selezione sui tre panieri,6bee4ed9bebb32c11bab7b5b1ac64d58a9c19091792608426dfa5031877bc361
+u61/PROTOCOLLO_EVENTI.md,U61 · Verifica separata su una notizia monetaria datata,42f2e2bd98a270f44adb54ab4bc6f68743704fc0d7ee73704adab01dc5e87c65
+u61/RAPPORTO_PERSEO_U61.md,Perseo U61 · Una regola di selezione valida in tutti i panieri,a74e5a53d5892c9c1f0b5a0fde52b840dcee4c20572a1ba9e2ec235785a63519
+u61/README.md,Riprodurre U61,aa7ca231bcb3d11fa0ea1e17b676ebcc77e0e433f77af3e50b2a0fb806ad9349
+u62/PROTOCOLLO.md,U62 · Riesame trasversale e prova di permanenza nella graduatoria,9006c8df9f42bd1230c7ee035053a3e5578b51e6a9506cf4138d5c1ab9537de4
+u62/PROTOCOLLO_SCELTA_LOCALE.md,Confronto supplementare tra piano e scelta locale,6534b23d38d9b082142e59b6d653b16789446b724f2582ae489b2ae7ef60f176
+u62/RAPPORTO_PERSEO_U62.md,Perseo · Review del modello sui tre panieri,c91b5b1b6c87f6369881bfbd0243ada6c57e050e2038343a70b7811eca9d82ac
+u62/README.md,Perseo U62,3e43d53dd3874b348a970e38329183f91a7f15b8bceb7da1cd2d541111912565
+u63/PROTOCOLLO.md,U63 · Accelerazione prima della scelta degli ETF,5fff8acb2d20ca98af576c9d5e63bd17be1f5e00da208d7de24f9f1f6107c946
+u63/RAPPORTO_PERSEO_U63.md,Perseo U63 · Accelerazione e scelta locale,e9a6b805e12fd7036eebd42607d95152abda6359ba16cba91c83b2da36dba381
+u64/PROTOCOLLO.md,U64 · Addestramento TR con una sola candidatura per esposizione,393a7ca0d4e9c3fac46c739a5975f1d58d72fa06a54d830c4673779ce7049611
+u64/RAPPORTO_PERSEO_U64.md,Perseo U64 · Il catalogo autonomo di Trade Republic,3191d3da3067e94bda0c41505cd748e968d5f7cd1cbfa6f3cd89e78fc4db726d
+u64/README.md,Perseo U64 · Modello locale Trade Republic,c4c5ae2f95748d86af06bcc99aaf329f588cdf523b917b51ae00ef1b8d07c1e4
+u65/PROTOCOLLO.md,U65 · Apprendimento sul catalogo TR deduplicato,0104a660963ec4f3239552cf9d711e2adc04482cdc87fb5d4b3ff4cab28f3fe7
+u65/PROTOCOLLO_VOLATILITA.md,Controllo esplorativo · Apprendimento fra ETF di volatilità simile,eaf47d702f08eb6592e60ad9f9b64ea91a0c7fd43cda8c8dd7cdf78a991a64c8
+u65/RAPPORTO_PERSEO_U65.md,Perseo U65 · Come addestrare TR sui suoi ETF,3ec1948434ac0b4c60191e9e0469c74a6813a820dca037d73f01e92d97263eb9
+u65/README.md,U65 · Addestramento locale su famiglie deduplicate,9c7e523ad96397766cf2f1105eec607169635cab3d62048399f0bf766bac4c37
+u66/PROTOCOLLO.md,Perseo U66 · Scelta dei due ETF locali,d81f8fec19b7b49f9b957669b326127481997a8f1e6bc2eef43422d166a911b2
+u66/PROTOCOLLO_CURVA.md,Seconda prova U66 · Apprendere fin dove un segnale è utile,239a8bcacc1715294bd0af93dfebc1a47b4a134ad564ef155191f86257b4b9f6
+u66/RAPPORTO_PERSEO_U66.md,Perseo U66 · Scegliere meglio i due ETF,f5420880e8a066472e1b541ac6312ee7d16516cc749f4ef93f93f56cd7714c55
+u66/README.md,Perseo U66,c5b98e7c8df54205ed5efc8dcdb9f6dab24cb400de871ee12912063256924509
+u67/PROTOCOLLO.md,U67 · Vincolo obbligatorio per i due ETF di Trade Republic,0435978d2d342322bbb7e4223405a94aeb767fc550cf997ca813e842e1b0e520
+u67/RAPPORTO_PERSEO_U67.md,"Perseo U67 · Due ETF, due cluster",f95c541da51337567e0d76ce8489a9b2c56af3bf8aeaa8ee6cd43f046e04d8b8
+u67/README.md,U67 · Veto obbligatorio sui cluster del paniere TR deduplicato,4330b5c705411772e87eb67ab23fd45379b4e213b13d3792f1e93f3360cf34f4
+u68/PROTOCOLLO.md,Perseo U68 · Quando si poteva superare il 70%?,25b59f2ccea17f99c26a4013a8ca427cb9e514767543119c3a1168f684b4c97b
+u68/PROTOCOLLO_TOP10.md,Seconda prova · Imparare la scelta all'interno dei primi dieci,53f8d05dc00a1de398b1b2c05bc705b1df62e5f8d9d11d030c879297364c96ce
+u68/RAPPORTO_PERSEO_U68.md,Perseo U68 · Cosa serviva per superare il 70%,9af4512171b9ce95bb1c838b0a7b25b920bcac3af30cc97018483962112d77da
+u68/README.md,Perseo U68,08a73b1e4638b3d61dff9147918d823131378981369c44e37d882f8d71ad01e5
+u69/NOTA_DATI.md,,d5b2c0f7e6bf43018660653438467d7faa917244e5f39f1f5d7b994bb8023fd0
+u69/PROTOCOLLO.md,Perseo U69 · Scelta e graduatoria in tre panieri,7b848122d6888f8399e84731e60685f762fd03f2e03843e16ea5125659593651
+u69/PROTOCOLLO_ADATTIVO.md,Prova esplorativa successiva · Scegliere il metodo con i soli esiti maturi,f476461bd9a10f9b84f8f212725408299bbbf957a0b4ac356da6af7c1dea102d
+u69/RAPPORTO_PERSEO_U69.md,Perseo U69 · Quanto migliora la scelta degli ETF,7441bb902ba439da45919ff3fad6dc124074100cc8ae8d8b838d2d98e46894a4
+u69/README.md,Perseo U69 · Ranking e selezione locale,e3744ddd295ea7f6f87b8ec5faddbae396f4dc49460926bbce3423d80c9de649
+u70/CONFRONTO_DIRETTO_U44.md,Perseo · Confronto diretto con U44,18c2f549b2970d2b0e3cc4dffe85cde2c9bbc764fdfc7b0f78efa6c8003365a7
+u70/RAPPORTO_PERSEO_U70.md,Perseo U70 · Quanto rendono le scelte U69,235b5a0dfa75bfb00fdea2c1fc80a0804248c4fbaefc6aac2aad2a5d779e5949
+u70/README.md,Perseo U70 · Rendimento e drawdown delle selezioni U69,449631f401986a64bee27f77b5524b525a045e0e685dd075c326409d07352b00
+u71/PROTOCOLLO.md,Perseo U71 · Obiettivo 80% dal 2020,1a1e9759fa7a3b51070c2a7eef62962f10ea7f6a5037679d0bc9fab2a031dcf3
+u71/PROTOCOLLO_TRAIETTORIE.md,Seconda definizione di periodo simile valida nei tre panieri,0f3b13f06f124cabb37aae34bb97a30660a36f6745d1a5aeb8635b67b4d6d2c6
+u71/RAPPORTO_PERSEO_U71.md,Perseo U71 · I periodi simili aiutano a scegliere?,ace86081b54e7cd3a72913f7513f29f5274fb9e4b6ee3220eca8181a7bc98bcf
+u71/README.md,Perseo U71 · Precedenti storici e precisione delle scelte,0b6a4b74d10f9d45816c0b4c50d08808639f5efb9d288f0d66cfba282df79d64
+u72/PROTOCOLLO.md,Perseo U72 · Riaddestramento per il quarto migliore,42db220faeba841d67b38ed8d8121b7fbcbcac14f15fdc8570d5daea141dc8d4
+u72/PROTOCOLLO_FINALE100.md,Riordino locale dei primi cento,e8457ddf98d17fad1b5683f5913c41a51253c3e2273d6b4ab3ed7827b3601e90
+u72/PROTOCOLLO_PRIMI_DUE.md,Terza prova esplorativa: i primi due assoluti,d1b69722ff95f4d6f0ff5e153531180417002677e089e66a956300cc838d2cab
+u72/PROTOCOLLO_RICOMBINAZIONE.md,Seconda prova U72: imparare sui singoli nominati,cc2cce74af1c161ee9a243f1379ac8e6a670b151ef79463ce80741297080542b
+u72/RAPPORTO_PERSEO_U72.md,Perseo U72 · Dove arrivano i futuri vincitori?,5ca29e6d34ef84d33f65b115c7c7de5c62d013bce0844b2d198165d59db54a74
+u72/README.md,Perseo U72 · Riaddestramento locale e primi due assoluti,e295f132a66d5ffc91bd69e3f1d8852a7220eedd2555d399c8024515775c25d6
+u72/diagnosi_cluster/README.md,Quale decisione limita la scelta dei vincitori?,f8001045720ba9e9b4026eb56d7e66ed8a577e81caada270cab93ad758a7cab4
+u73/PERIODI.md,Controllo aggiuntivo sui precedenti degli altri panieri,04ea16d6a708714a5ba0cd9aa547ecab1bf22d037fb45bdacc86109fd5651797
+u73/PROTOCOLLO.md,"U73 · Scegliere i gruppi, poi gli ETF",c30c11eeaac9e999ec9f2932685766ce2f186a031262b0df038c6b7be9279ae7
+u73/RAPPORTO_PERSEO_U73.md,Perseo U73 · Scegliere prima il gruppo,21ed0c47e17bae04b4c3b0716706dce5dd61defa44b1ae2591a3e2c9813bea58
+u73/README.md,U73 · Gruppi locali e conferma internazionale,ad281c4dc0e1b368c325abe57a2c18fef3db182662d246230f47c8a6290794e4
+u73/confronto_completo/README.md,U73 e U44 sugli stessi panieri · 82 rotazioni,a498700aa72533c83090205a1dd5631084ba3f55fba8b73cdf39114cca651fc4
+u74/PROTOCOLLO.md,U44 con riserva temporanea di liquidità,affbc71b0faacabe8b15fb6fe7b6b872ede7f7287f68d6ce897b43c97edb7ac8
+u74/PROTOCOLLO_COPPIA.md,"Seconda ipotesi, concentrazione della coppia U44",9794a659e7b92b7ff58e90aee0eead3fdbbc055b0046295c8d2a829f5a785db4
+u74/README.md,U44 · Protezione dalla concentrazione dei due ETF,7b4e691a5adcfc1168812db9300db591767525361630c0fa40ce5d8e7c604e4f
+u75/PROTOCOLLO.md,U75 · Ridurre il rischio comune di U44 mantenendo parte dei rialzi,53c49901e50cb4dfbb53fd463cd412bd6abc2313473b4c12bb496babd1392520
+u75/PROTOCOLLO_CONFERMA.md,Conferma locale · approfondimento esplorativo successivo,1f9969748d560e4194bcba5ea953fee344d5dae389f18c98b44ef862ee3b06e8
+u75/README.md,Perseo U75 · Ridurre il rischio delle coppie concentrate,9a01c0e66804c2bd9d816f8617c2c133bd840271ca44dffc94d71ee51dc418eb
+u76/PROTOCOLLO.md,Perseo U76 — selezione delle destinazioni prima dell'ordine,66ceee1e49532251508f5d49a3270f5fb4523c533eea24da27a4d6c47f7e0a00
+u76/README.md,Perseo U76 · Come vengono scelti gli ETF,1fecb179a6b56a8f093237bb9006fc0d63e44642d7e8386211d9c74dba1d8bd5
+u77/ADDENDUM.md,Diagnosi secondaria · trasferimento e volumi,c4f2961334cde41ede071c7034d095815842bf067ff1f2ccea1317f8315e8e3d
+u77/PROTOCOLLO.md,Perseo U77 · Informazione aggiuntiva di ETF Trader,aa5c7d1b018a0f2e3d13ab360e31697b639060186988998b61a28ab8e61b5309
+u77/README.md,Perseo U77 · Che cosa aggiungono le feature di ETF Trader?,4c17f41dc2a342346340b55aecca37ba276a4d7adf718d7784448512d4359f40
+u78/NOTA_ATTRIBUZIONE.md,,a5cdd5c2c69f8df3167191f8b4aa60295adb41bc60875950be8b97f8aef842fb
+u78/PROTOCOLLO.md,Perseo U78 · Input effettivi dei modelli ML di ETF Trader,396fd3992357b710cf3a2e32d2e780db61e93cab7ce0bc99c731d727cc2c2629
+u78/README.md,Perseo U78 · Le feature dei modelli di ETF Trader,f5f72ba4553b04086fc94e9a3e2c91f23f2df3d5c9f12b87e909fc21703fe124
+u78/RIPRODUZIONE.md,Riprodurre il confronto,23721e21923567b03e2800984ef42f56329a000423c87643e1ae08158cd3eeb0
+u79/CRITERI_UNIVERSO_TR.md,Criteri del paniere Trade Republic Italia,5c7df15d366fe49fce5a66acde3078e75031c9b23f03f26a9e7ea8e623b7da49
+u79/PROTOCOLLO.md,U79 · Diagnosi dei divari tra panieri,5dcd0d552f2f94b1db2c272fac4a3368d74bb0a727ddd09a3d0f8ad4f52d78bc
+u79/README.md,"Perseo U79 · Dove nasce il divario tra USA, Europa e Trade Republic",beb1c1209a0b97553d8999edb92bc7be6233590f8c68894a9d7b71ba445bb895
+u80/ATTRIBUZIONE.md,Attribuzione esplorativa del filtro sui punteggi,9bb2fec2b757ba4c4a3581d08e58b4a802c5be437ead07e91ca49c74a978678a
+u80/ESTENSIONE.md,Estensione esplorativa · Kalman come modello predittivo,426679e9626afbb98af5c84cbe79277e371958f373c28a9d125e3b8bc4b309d5
+u80/PROTOCOLLO.md,U80 · Filtro di Kalman per il forecasting,fc4c4d888a703ec692a6b5bb097fcfb32026eb253ed2c4668d1615523402e41a
+u80/README.md,Perseo U80 · Kalman e capacità predittiva,8e9db72a070911829482d2bf937559084c5df364bfa974aef505eee953434074
+u81/NOTA_ATTRIBUZIONE.md,Controllo aggiuntivo sul trasferimento,8194242efb8397351b01e41569d671382d9025b3c0462ea5fd212d5ee21b0a1b
+u81/NOTA_CONTROLLO_TR.md,Controllo esplorativo del risultato TR con la stima puntuale,a42ebdf445e13ee8bb0d6696b0fa7a14280c0ff5495a96de2c1d954f270d9906
+u81/PROTOCOLLO.md,U81 · L'incertezza di Kalman al cambio di leader,ea573f97b0a2e4e89349d2ffa4f3348edc75d4f002dde0940a20c477b1521f40
+u81/README.md,Perseo U81 · Taratura di Kalman e cambi di leader,f39adbf31b96905f2c2044ceace9cf1826540018fdf7ed2767daa2975c1ca5d1
+u81/RIPRODUZIONE.md,Riprodurre U81,9dd13a96dc4dbb6b40fb186b78ffb18c8634cec5d89ea15eae866e1dff8ddf82
+u81/TARATURA.md,Taratura causale richiesta prima della scelta della strategia,9f2d6165bcbd707b59559d5e097eea745f0a39e9b155ae544834ad058c3c644b
+u83/ATTRIBUZIONE_ORDINI.md,Ordini del genitore congelati,e43a63892fd20a7b19638ee15e3a00684f9fdabfd7691215f9ca7cc7e6f17f0d
+u83/CONTROLLI_POSIZIONE.md,Confronti per la candidatura TR dopo la lettura delle stime TOTALE,5c51aa19c2b08e8d1ea16afc14bae2ebadae2815cbde6f76b708b718b8b40b9b
+u83/CONTROLLO_TOTALE.md,Attribuzione del momentum complessivo,f69d9ab2919fec445e2e6ea63212b1261117f5cb1a1015555dad111275e74d58
+u83/ESTENSIONI.md,Due verifiche dopo i primi risultati U83,1e734d66d1192cf809f020be00d3a9e45845bb055842442501f6caa77a57b986
+u83/PROTOCOLLO.md,Perseo U83 · Due esperimenti sugli ordini eseguibili,b1d4465846a21bc84fcacef64beea7634be05d508a113385d24c0dc541ec7db2
+u83/README.md,Perseo U83 · Come pesare i due ETF di Trade Republic,c266f347df67338d5c62e3a9eb2f870f28c56d6915010eb0c676012df47e2fdb
+u84/COPPIA.md,Terza prova dopo i test sul singolo strumento,6ac642c3d1ef0f8824a2f6293fc9ee9eb226d0887d9b6af8e8daa5ef0b0bee34
+u84/ESTENSIONE.md,Seconda prova dopo la lettura delle prime 15 varianti,712399a1b515c017791fa46dc231b052969370b61ee258a10bc9d12762666ae2
+u84/PROTOCOLLO.md,U84 · Uscite e rientri sulle posizioni U83,34936afab84e5ee3ab29f0f5f3114f211eafd7426c5cb4ff617c94305810d9f6
+u85/CONFERME.md,"Seconda ipotesi, dopo il test intramensile U85",feae5b1909642a1fab4a884aadcd443f24d3d555e99b6f9889365f7604190329
+u85/PROTOCOLLO.md,Perseo U85 · Timing comune di uscita e rientro,562b9d1863e9e707cf97034f01053441380766e7f28e5526c8988eb5df92432e
+u85/README.md,Perseo U85 · Quando ridurre l’esposizione e quando rientrare,245e4a4d7690483a618330e1116f58d01d9bf57d0443b6331e883131ab410c5d
+u86/PROTOCOLLO.md,Perseo U86 · Machine learning per uscire e rientrare,2d1e74371cabc23ebaeb80881d43b8aadfd1609ae3a35fa18cdd694fde50fd5b
+u86/README.md,Perseo U86 · Machine learning per uscita e rientro,d1f575e40cc6589542572cb3406a646d119adda1475c8152a6da093cfc6f3ec3
+u86/RIENTRO.md,Seconda prova U86 · Rientrare dopo le uscite effettive di U75,3d28d1dde7b1d2c1b2ccf2969b3dc2d9612fccb2013eb63d59ff9f3e77d4f239
+u87/PROTOCOLLO.md,U87 · Revisione settimanale della riserva,a5e74a45b9d819aa648791075496696c426570e9cdee6da5e5af93b2c2eb1c6d
+u87/PROTOCOLLO_CONFERMA.md,U87 · Quando vale la pena riesaminare una posizione nella settimana,f9269859819fdcb4f08fab9ae35298581ba79a86261e949cf5b2fe7e7d06ded8
+u87/README.md,Perseo U87 · Quando intervenire fra due rotazioni mensili,4295878725b81571e9ee45020671446277873c081c23223406bb86a80a78808c
+u87_adozione/PROTOCOLLO.md,Adozione della riserva mensile usando solo i risultati già osservabili,201a6039430dd17965f146d6e486778b4c83bac4ed3f4a5b633de6322eb04790
+u87_allerta/PROTOCOLLO.md,U87 · Allerta settimanale dalla curva di volatilità implicita,1131a12bf3e661c6e5ac4d284d64c74710d3e4ec94c96667661ed1c446d21bc9
+u87_allerta/README.md,U87 · L’inversione della volatilità segnala pochi episodi,057c963ef9c80b6bcc0dc5febb226c1a65ecd19ee9d5f1ed7e62d19cbdd660a2
+u87_esecuzione/RAPPORTO_STORIA.md,Perseo U87 · Confronto sui singoli ETF dal 2020 al 2026,f6293f60bde81e5aedd41a1dd61fe1ce2d75d685fe948488b0ce369bcbd4dbbc
+u87_esecuzione/README.md,U87 · Esecuzione della riserva TR per singolo ETF,5402b7bdce8c51e095b43fc575cb9f0e5b0ba2f46e8ec35e405a07b2cf1d7892
+u87_rientro/PROTOCOLLO.md,U87 · Rientrare prima con le stesse uscite,3dbe8b5812eb5a4bdaeeb433bde5ca5310c5a6ceaa1a3fa7118b7064a489ecc3
+u87_rischio/PROTOCOLLO.md,U87 · Dimensionamento del rischio del conto U75,9e2cfcd0d2ca92d7d6901057b2d0984f3f78b3bbba423c54479e3689730c6690
+u87_rischio/README.md,U87 · Quanto rendimento costa ridurre il drawdown con un budget di volatilità?,e5df3c56ed496a44833ba65a18e3155b8541a529254afe93d7ebe53d804bb4ac
+u87_selezione/PROTOCOLLO.md,U87 — Sostituzione della seconda gamba,c9a6df3081d99f57ea6e45c4a66b004e5a3b4e712cca061817930f0cdee86ba7
+u87_selezione/README.md,U87 — Quanto vale cambiare il secondo ETF?,c34bea1b55f0592dd9dc90c4b426843713e13b5a808d5e956a65756bcf1eab58
+u87_settimanale_ml/PROTOCOLLO.md,U87 · Protezione settimanale appresa sul conto U75,dea8da2722fce8f6ba45c12fefa94999a771717e08cb69d9d507dd073debb820
+u87_settimanale_ml/README.md,U87 · La protezione settimanale ML ha mancato i tre peggiori drawdown,fd2c90ba92fda201c7417bd85f9f889a892597b9fd9eb5918793cd87d7ae55ec
+u88/FONTI_E_TEST.md,U88 · Informazioni aggiuntive per Perseo,5fa918dda4bf9eb06a61e3f48da6370c354eaa5ea94b40cbb3d8a0b4ff971a1c
+u88/accesso/ACCESSO_GRATUITO.md,Perseo U88 · Accesso gratuito ai dati,509c1307d34c894bada91155c1e0df12ba2b5887e779302796ae7abd72d36195
+u88/flussi/PROTOCOLLO.md,U88 · Filtro mensile sui flussi,dce8f99a52807a5b8533acc2ea90b1bb6eb00b29307c55e9712a98d685225150
+u88/flussi/RAPPORTO.md,U88 · Flussi ETF e scelta mensile del secondo titolo,e147ca7fc51bcd2667871cac5a87b9fe3e85c10d1c0b9705007448efb37aaf5c
+u88/flussi/RIPRODUZIONE.md,Riprodurre il test U88,0a7c69725cba4ec644c6528a141d7ebb4ffb1ef847cc12892c9f4af8169db242
+u89/PROTOCOLLO.md,Perseo U89 · protocollo del 3 dicembre 2026,3fd5d61ec88f7053a071246ac2752c94d00f4e37e1443239797a61d07ecfd99e
+u89/PROTOCOLLO_OBIETTIVO.md,Diagnosi successiva al primo replay,d2e4293712e8786755226e0dd244827dc2bae9c8dfa7f741bf71a877013610ad
+u89/PROTOCOLLO_SCORTE.md,Estensione U89 · informazione fisica,e0b854a3a68a97597ca4aa48dd72c38db245d8d7b797302b7537ae062def82a0
+u89/RAPPORTO.md,"Perseo U89 · Selezione, pesi e informazioni esterne",75e3804a849aba81034c8deaadae2e01d94918ea583f5bc820cd11b1555a4cb4
+u89/RIPRODUZIONE.md,Riprodurre U89,12ea4dcc6dd7450283aa807c2a1c24a02d82d4151f4344eddc73372abdd5224d
+u90/PROSSIMA_PROVA.md,Dopo U90 · Verificare quanto conta la data di selezione,a0b0aa8c620315d6ca6da93623f1aa22e99051aefe29e25468be44c634902d28
+u90/PROTOCOLLO.md,Perseo U90 · Pesi momentum dal gennaio 2020,906e9009acaffa884cc89ab739de3180f68ba41beb8cc7fee1d6ed1a9f960db6
+u90/RAPPORTO.md,Perseo U90 · Quanto vale il momentum sui pesi dal 2020?,7ac4d96ff02a66af7ebe4c604195bf9bdfc6e5fba2583657e4a67f0301bd1a7b
+u90/europa/RAPPORTO.md,Perseo U90 dal 2020 e origine del divario europeo,68b125d1b2c4acba3e830be4e103be4fddbdbfda1a60c3592756c2a60bcc2151
+u91/FONTI.md,Fonti e riproduzione,6112e7ef9cf234b52207d5ab6371c8ec18ef071ec6c3e48d1e35251037b36c9d
+u91/README.md,Perseo · Panieri geografici U91,f353ac4a19187535073e76dcfc8b623228dcf519d38045b741d427e048f36dac
+u92/PROTOCOLLO.md,U92 · Informazione nuova prima della scelta degli ETF,65365f2630e7b0ff53d3ab3efae2836c917ca15be3e04a025a05c15ed1762315
+u92/README.md,Perseo U92 · Quali segnali di ETF Trader V2 aiutano a scegliere gli ETF?,4e8cd696622563a6b3dd84e719fdac330eaa3cf8044ad065f27bfa19ca826f4b
+u92/RIDONDANZA.md,Controllo di ridondanza rispetto ai dati di partenza,db6066ac625f9fe317b6cf7ddc78affa65b2d762b66d48a5e790e6898e37dc78
+u92/SINGOLE.md,Selezione a livello di singola feature,f55b50d2024fe47c54cb9bf4ec1ab0a0360e76a885114179ad12095bcfc5206f
+u93/BUDGET_RISCHIO.md,Perdita prevista alla barriera e capitale della posizione,598a67c684f308e12b5022c1ce5ced76bef0e3f913c643baba1b12800e4c7102
+u93/PROTOCOLLO.md,"U93 · Pesi, esposizione e rientri sopra le coppie geografiche U91",4f29e1def83d8d4410fc3c03f8c8b8858179e1626b7e7d0edbe3c3c39312545b
+u93/PROTOCOLLO_STOP.md,"Seconda ipotesi, registrata prima di aprire il periodo di verifica",accbb74205e6af3cac1a617c786a40d6f90030b6346783e737c530451ea10550
+u93/README.md,Perseo U93 · Gestione delle coppie U91,052aad89470c601f983cb68a54ee751f900bd593f0b6f20544cf5b3eb8f17d3e

@@ -113,8 +113,10 @@ class Market:
     reserve:pd.DataFrame
 
 
-def prepare(market,cache,us,end=LAST):
-    cal=pd.read_csv(PROJECT/'u91/risultati/selezione_regionale.csv',parse_dates=['date','known']).query('market==@market').set_index('date').loc[:end].copy()
+def prepare(market,cache,us,end=LAST,*,plans=None):
+    if plans is None:
+        plans=pd.read_csv(PROJECT/'u91/risultati/selezione_regionale.csv',parse_dates=['date','known']).query('market==@market').set_index('date')
+    cal=plans.loc[:end].copy()
     assert (cal.known<cal.index).all()
     bm=BM[market]
     with np.load(cache/(market+'.npz')) as bars:

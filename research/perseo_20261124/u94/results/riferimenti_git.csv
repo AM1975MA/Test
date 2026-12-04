@@ -1,0 +1,440 @@
+branch,commit,gruppo_orientativo
+agent/titanium-v2-official-recovery-20260817,ea7b9de5e8862d7e9dae63bd401c10260e10643b,ETF Trader e modelli ETF
+audit-repository-evidence-20261031,45f76a08cfdebf1f44e76c2f71e421be026deb65,Altri rami
+dummy,44ed8ea5ba84a248c38ff040a61204b5e66e00be,Altri rami
+main,6bc36a4b8d0a18572fa4b56e48d6907b24a99d3b,Altri rami
+noop,44ed8ea5ba84a248c38ff040a61204b5e66e00be,Altri rami
+research-v2-127-allocations-20261020,895fae38a3119e0613a361ac9e168682d46a3606,ETF Trader e modelli ETF
+research-v2-127-free149-20261021,bbdd896302417fbbd67960c4431ce8dd3489a42d,ETF Trader e modelli ETF
+research-v2-deep-leaves-20261020,2bddad5b1a9d936487aadf00ad91a513d0184ef8,ETF Trader e modelli ETF
+research-v2-feature-channel-ablation-20261021,eb449115bf1bce48455f3fb8e192f0ae70bb2333,ETF Trader e modelli ETF
+research-v2-feature-confirmation-20261021,d40bcdbfeb0a174ba4ce27a0a0a2511b6ffebed4,ETF Trader e modelli ETF
+research-v2-feature-pruning-20261021,421c574fb520961a9a5fde828d336a43a6bde672,ETF Trader e modelli ETF
+research-v2-formula-corrections-20261021,65bee21b597ed50d86cd0676630b070901dd1b7b,ETF Trader e modelli ETF
+research-v2-formula-retrain-20261021,51d54bd575838c4d0ae0c95a004229925ea10350,ETF Trader e modelli ETF
+research-v2-leafcaps-20261020,144d7e24ff3c7461b6b8b7693e8960e109c635a9,ETF Trader e modelli ETF
+research-v2-negative-frequency-20261021,bdae7bb8a0f1b992316758d41b1551ddde31e9a1,ETF Trader e modelli ETF
+research-v3-forward-locked-20261024,81e76533067b9462d5748dd91595dc28e9e40706,ETF Trader e modelli ETF
+research-v3-fs04-full149-20261022,16c6005dc3232ead3373fbaaa7423f82619229ba,ETF Trader e modelli ETF
+research-v3-full-stack-v2-parity-20261022,2961ad88cbe0ea8b730bb0234b76b47a7acb130c,ETF Trader e modelli ETF
+research-v3-fullstack-majority-three-vote-20261022,e5865a6391baa66c596ce59837cbcf839c161334,ETF Trader e modelli ETF
+research-v3-fullstack-model-agreement-20261022,ee6b92dc23384f2eb961d6ad4d1fbbfafc820380,ETF Trader e modelli ETF
+research-v3-l00-daily-crosssectional-minmax-20261023,c0c804aac2491454ad8cf9be6087eb0fd39891a2,ETF Trader e modelli ETF
+research-v3-l00-quality-l01-ranker-20261021,1d80cadacf70a341eb8597839d70c15dad11036e,ETF Trader e modelli ETF
+research-v3-l00-rank-reg-fusion-20261023,905cae0ad791acd3a0fd9ecd5ce4c2d21d258704,ETF Trader e modelli ETF
+research-v3-l00-relative-additive171-20261023,e5f00d230f739b02a3966ab9da0cfb9a6e4ef51e,ETF Trader e modelli ETF
+research-v3-l06-absolute-loss-20261021,7f2144791b67d7bd563b0cf9fa35e41b4856968d,ETF Trader e modelli ETF
+research-v3-l06-absolute-soft-policy-20261021,2db955733609271a25328f2619d65271a7d08d40,ETF Trader e modelli ETF
+research-v3-l06-conditional-risk-20261021,c182c2c4bfaae1b484c87f714954a16b2f9390e5,ETF Trader e modelli ETF
+research-v3-l06-soft-risk-20261021,e3658b29f91a0d03e9ff719b5a5c878aa9b06175,ETF Trader e modelli ETF
+research-v3-l07-integrated-replay-20261021,dbf8e3e6e9c7caf810ad251abb483688c9ed1669,ETF Trader e modelli ETF
+research-v3-l08-score-policy-factorial-20261022,0219cdaf06dcd2c90ba06e908880f3440345da49,ETF Trader e modelli ETF
+research-v3-l09-21d-utility-target-20261022,9d6b5c4eebbfce013983d7e62b261c873b61c199,ETF Trader e modelli ETF
+research-v3-l09-utility-economics-20261022,7e8da02c52ceb2ee2fd96d69ed96db8d40a6c1e2,ETF Trader e modelli ETF
+research-v3-l10-candidate-union-20261022,0e05b4c18974f2c96d942a3f0234b42ae4a9241c,ETF Trader e modelli ETF
+research-v3-l10-economic-20261022,b16e8847fb93907235fe90c63485a398b634067c,ETF Trader e modelli ETF
+research-v3-l10-topk-riskpair-20261022,d1c8da88f9e2154b462f108376fa6090dc5a7dda,ETF Trader e modelli ETF
+research-v3-l10d-analytic-signal-20261022,4e53e5d34bc38eadddaa74e7edd3f9e98e4651bd,ETF Trader e modelli ETF
+research-v3-l10e-postrank-trajectory-20261022,154e9efc292993366a05df85604a5f140afac880,ETF Trader e modelli ETF
+research-v3-l10e2-trajectory-coherence-20261022,f15eecb8f99f413a6b0b0ef5c8166d528e9ae804,ETF Trader e modelli ETF
+research-v3-l10e3-pair-review-20261022,e71548b6a38503f646ce80d0352a493b7c7a53ec,ETF Trader e modelli ETF
+research-v3-l10e4-chronocal-20261022,b07b597e5af863abe66e4057e00cb3f835e46c84,ETF Trader e modelli ETF
+research-v3-l11-sigma-shock-reentry-20261022,0ace484ef42bfc41f2dca964d69cb2de92b85166,ETF Trader e modelli ETF
+research-v3-l11-weekly-crossmarket-20261022,4f14d181233860e316b6f31739b4b1d00ec21423,ETF Trader e modelli ETF
+research-v3-l11s3-causal-rank-fallback-20261022,4761171793b2c3fecc407e2610de9f3f64eac100,ETF Trader e modelli ETF
+research-v3-meta-robustness-20261024,29987bffbcb174cf025f0d47d2bbc32aa10dccc3,ETF Trader e modelli ETF
+research-v3-meta-tree-ensemble-20261024,5dbf2d092cd29c85de36518e1f54e4a9498f091b,ETF Trader e modelli ETF
+research-v3-next-layer-gates-20261021,c4acaa5034cbbd64c99c32856903c8afd38b99db,ETF Trader e modelli ETF
+research-v3-utility-regret-20261024,28bd39e558576381d9614dc408b9cf49cf0363d9,ETF Trader e modelli ETF
+research/149-K1-risk-overlay-F3-H1-20261019,a20c27d6be82aa118c77a732cd81b59cda6d1928,Altri rami
+research/149-K1-risk-overlay-pricing-audit-20261019,c57c0679b0e4136c003764431e5893c50bcef78b,Altri rami
+research/149-alt-paradigms-p30-20261019,bc6187eb7afc638f90489aea6debcb3f628cc429,Altri rami
+research/149-complementarity-regime-meta-20261019,98f16f35f39a80604ada47a46665cd33c1dc2c49,Altri rami
+research/149-f3-factor-neutral-diagnostics-20261019,a2d78eada9a0df649efd97b921bdd4cf249f9afa,ETF Trader e modelli ETF
+research/149-factor-residual-distributional-20261019,32d60f2ade7280c0898df17873d2129297f715cf,ETF Trader e modelli ETF
+research/149-features-objectives-tournament-20261019,08b270b2d519ea4d3caf65014ee7ec0800618101,Altri rami
+research/149-foundational-reset-20261018,eb026fe0eb8d62af7abcb402f3d113841f0094ca,Altri rami
+research/149-k1-risk-overlay-20261019,f72478a7176704b1dc41b54da0f82d71fcacf3ca,Altri rami
+research/149-ohlcv-microstructure-predict-20261019,f1685b5f4fa9df3e5484b92d1256002128197388,Altri rami
+research/149-opportunity-physics-m0-20261019,bc6187eb7afc638f90489aea6debcb3f628cc429,Altri rami
+research/149-predictive-ticker-tournament-20261019,4ab6226e1cf08d2f45f7b63b672023a13c23a930,Altri rami
+research/149-relative-expert-utility-20261019,f259509b91fabc23b2ee4a9e45245fc339d850a7,Altri rami
+research/149-selected-nominal-tail-20261019,e5f1497fae2bae1ded20ac52777f2410430c25bb,Altri rami
+research/149-signed-value-predictor-20261019,e55f441821071039d2c844615606a591369d01d9,Altri rami
+research/149-walkforward-two-expert-stacking-20261019,f8f14a12c9b2f984def33b96c5c2048052f2137e,Altri rami
+research/archive-and-calendar-20261101,ad5c66820596ab7855f4dbd098a822aa8191f99a,Altri rami
+research/b0-risk-vs-rotation-20261029,33eaca5c8eec3c2e9962826d42a926e66a6c432f,Altri rami
+research/canonical-v2-source-us149-eu48-20261020,e2c007163a34dd5c111580aa664b5af14b55fa41,ETF Trader e modelli ETF
+research/compact-input-completeness-gate-v1,3a6d86db5c67ded6f466905b29131084284896a0,ETF Trader e modelli ETF
+research/compact21-all-base-raw-coverage-v1,0ebc4d33d886a491ad09a23f848f702a20f34a7d,ETF Trader e modelli ETF
+research/compact21-blockbag-v1,5d5407571c05caf65a6ae7ecfd9d6a366800d192,ETF Trader e modelli ETF
+research/compact21-clean-downvol-source-v1,02593851cbfef9fd096c76f3d2f5edef01f93a43,ETF Trader e modelli ETF
+research/compact21-clean-downvol-training-v1,cde646dcae219c33fbc3bd49f95fa80213fee07c,ETF Trader e modelli ETF
+research/compact21-economic-layer-20261017,aa744bac3a34e86bc6f73b90f122668d2f868493,ETF Trader e modelli ETF
+research/compact21-factorial-v1,b5fcd85e3756c0f5d16947b500e57fd7e09ac879,ETF Trader e modelli ETF
+research/compact21-feature-ablation-v1,d7e9aad436fe335090018883847bd0f9165dd3fc,ETF Trader e modelli ETF
+research/compact21-flip-regret-v1,8596dbc2c2bf29afc216874ed82636f581534037,ETF Trader e modelli ETF
+research/compact21-formula-rootcause-v1,3e89545ff39cfa19a62a098e9ed7d40773fc28a9,ETF Trader e modelli ETF
+research/compact21-k12-forward-ablation-run-v1,e8f3fc68351d9df56adc89b50bd38ad681eafbb2,ETF Trader e modelli ETF
+research/compact21-k12-forward-ablation-v1,8e77395753a7658cfd16e2e0d76a26f1ead3fbaa,ETF Trader e modelli ETF
+research/compact21-learner-swap-recovery-v1,facbdc9c2f488a56abf6a4bf352117810d0c2f9f,ETF Trader e modelli ETF
+research/compact21-learner-swap-v1,74ef7c0a99ee14bae3b6134c74dbc3ca8cf0261c,ETF Trader e modelli ETF
+research/compact21-mad-continuity-v1,d12e2e90aee812db8fb63615f63d4b99dcc101c5,ETF Trader e modelli ETF
+research/compact21-mad-fallback-eval-v1,92fa02849506e55d5876831cf7bc1d3c190e3699,ETF Trader e modelli ETF
+research/compact21-mad-nan-audit-v1,cb0d205ba8d1164333260a6739f51be141050717,ETF Trader e modelli ETF
+research/compact21-mad-stabilized-grid-v1,ede92201d45e3374dc01c2fa0a4fe32cb87337b8,ETF Trader e modelli ETF
+research/compact21-missing-ticker-concentration-20261011,679060aee457a778fe91a56f1dfe8ba40ba33802,ETF Trader e modelli ETF
+research/compact21-orthogonal-feature-ablation-run-v1,a506e4f381cf724c00fa7d35d55387d840e55d0f,ETF Trader e modelli ETF
+research/compact21-orthogonal-feature-ablation-v1,05016c23706983f0680e04b2d72ea37821285c8b,ETF Trader e modelli ETF
+research/compact21-pls-xgbranker-20261017,026c0481280c15b5f404ce9b4422144068f0851c,ETF Trader e modelli ETF
+research/compact21-predictive-v2,48a1479c44010019028284f61e94457355b74f90,ETF Trader e modelli ETF
+research/compact21-rbf-ridge-v1,f6cd13a6e868abadc1c77970200672ab052c2a57,ETF Trader e modelli ETF
+research/compact21-rbf-ridge-verify-v1,f34e504d0b33aa2cb39c665d2aa9b47aabff739e,ETF Trader e modelli ETF
+research/compact21-residual-missingness-classification-v1,079f63008a869b08514b99a6997d516fe7afb9a1,ETF Trader e modelli ETF
+research/compact21-residual-nan-rootcause-v1,2f3e74119a6e053e5f5fe9cba6f76ddd0269f128,ETF Trader e modelli ETF
+research/compact21-return-aware-20261017,4ed83c94e827c2db8779114173c793f0c99376a7,ETF Trader e modelli ETF
+research/compact21-return-rank-attribution-20261017,7433d51521b326e80e0e77fb97bf03239835cc3e,ETF Trader e modelli ETF
+research/compact21-rolling-window-v1,ee9f85eb6d9b25c4d2041442a5f8efe980dbcd7b,ETF Trader e modelli ETF
+research/compact21-semidev-v1,ab41c869b9435d207f32733e31605dcde1e46c3b,ETF Trader e modelli ETF
+research/compact21-signal-lockin-20261016,f3c86036bca4eea3e6b1f26c44a6e4720ab2fb3f,ETF Trader e modelli ETF
+research/compact21-stability-v1,53f43cdd2a618609a47673ade62b3e5e45ddd6d6,ETF Trader e modelli ETF
+research/compact21-tail-factorial-20261017,02aae2e0cf55f0c51a2b88234ca59646beca3fa1,ETF Trader e modelli ETF
+research/compact21-top5-economic-rerank-20261017,3bb2005921aef3d7eba63b494141fc1bbd39a961,ETF Trader e modelli ETF
+research/compact21-training-source-attribution-v1,c094aeb010c36257b641ff3c49adc9b1e80ba414,ETF Trader e modelli ETF
+research/compact21-two-alpha-panels-v1,0aa4ea4a6c889150dbb27979def72553df2ce44d,ETF Trader e modelli ETF
+research/compact21-volume48-exact-replay-v1,6f98d276abb900f9c6b5e728c1504064765a814e,ETF Trader e modelli ETF
+research/compact21-xgb75-ridge25-v1,7eb0f0edfe8763410d8a8548a4c44f39a76b138b,ETF Trader e modelli ETF
+research/component-reconciliation-20261031,2e4a6c80d3236eb395fa258669f2ad1212ad762d,Altri rami
+research/dd-audit-reframing-20260901,f0ed69020784f906a4c282a2761c4e85079f0403,Altri rami
+research/dispersion-switch-20261017,75c80b40372438c4a95398156d258aa4ae94bab6,Altri rami
+research/dual-universe-strategy-20261031,90547e88a69315c322025d75b2357191564fdcfd,Altri rami
+research/etf-data-end-to-end-audit-v1,6a5704ea249db3a318358008801e1884e35856cb,ETF Trader e modelli ETF
+research/etf-decision-model-kalman-spec-20261029,a29e4ca649579cce968f31d8b5c93c77c9a0f581,ETF Trader e modelli ETF
+research/etf-extreme-returns-forensics-v1,d5122c997675255ddf3fdf8a423c3f516805dab8,ETF Trader e modelli ETF
+research/etf-input-quality-gate-v1,ba1a8ebfd5c223312916cc9239e5f7c7380a663d,ETF Trader e modelli ETF
+research/etf-trader-clean-v4-eu165-20261031,a3d77a37670ac3820ad46e51fa87d85fadbe3a75,ETF Trader e modelli ETF
+research/etf-trader-hybrid24-eu48-port-20261019,f57cbfa9f4f9cf9df55b43fc9e1c28d0f6d2fe86,ETF Trader e modelli ETF
+research/etf-trader-negative-feedback-v1,84851b1aeb661a7e2fb70861fb671076261f3873,ETF Trader e modelli ETF
+research/etf-trader-perturbation-forensics-v1,321fceabf4a8703547e192aeb26a88b3c04f8024,ETF Trader e modelli ETF
+research/etf-trader-v5-hierarchical-decision-design-20261031,3ab4c7a0583f009a80ba952b3b4d1398872cbd33,ETF Trader e modelli ETF
+research/etf-trainer-v2-unrestricted-eu48-20261019,0808988403c62e0a534c3cb343e688a1fb47ba8b,ETF Trader e modelli ETF
+research/etf-v2-eu48-causal-audit-20261019,e404036f14a71ede448a40fb112ce8ade843a856,ETF Trader e modelli ETF
+research/etf-v2-eu48-original-us-references-20261019,fa00535c525fc2ed5d047a949e0c27bc7fe9fafd,ETF Trader e modelli ETF
+research/etf-v5-hierarchical-factor-forecast-eu165-20261031,a36a71dc1d02ce6cd54347f61098e5169727b366,ETF Trader e modelli ETF
+research/eu-original39-daily-audit-20261031,5eac57744c92644fb91605a7e825e0ef7ca0cbd9,Altri rami
+research/eu-us-total-forensic-20261019,d0a87ec5b60e0884e6817b1d5909bad1fb323db6,Altri rami
+research/eu120-compact-return-tail-refit-20261017,8d626f60d0bb9e9b17f257031642bff2e5ef25f3,ETF Trader e modelli ETF
+research/eu120-economy-p45-20260929,cf27e8fd7207aa4dd34535a9752b9cdae40f22cd,Altri rami
+research/eu120-margin-agreement-weight-factorial-20261017,7811ed44e9d8668ae0c03f81a117e602b3d87f3b,ETF Trader e modelli ETF
+research/eu120-margin-predictive-validation-20261017,9eb3c89da4d202cb24b17a8113b94c436fd884d7,Altri rami
+research/eu120-p45-retrain-20261002,e2f6575ef83e3dfd30054f5acc0e0791632ff535,Altri rami
+research/eu120-selection-weight-mediation-20261017,0f606e4792f07cc41b9b434513548279e59e9422,Altri rami
+research/eu120-v2-equity-eur-20260929,47fb780036562e463f795689e45f8a3c356c7d48,ETF Trader e modelli ETF
+research/eu155-b0-selection-risk-audit-20261029,213623dce2776e60cb94e869d2d0ebed746dfc41,Altri rami
+research/eu155-fundamental-wrapper-20261028,3c64a3d2a483692e53c7b89f401dc79bcb177769,Altri rami
+research/eu165-economic-sector-leadership-20261030,26d03db0eb3f47f8b60937a7844c133b315aab51,ETF Trader e modelli ETF
+research/eu165-factor-leadership-4v9-oos-20261031,19652349cf70ee547cf3dac85f1aeadfc8606f6f,ETF Trader e modelli ETF
+research/eu165-global-structure-regimes-2019-2024-20261030,2052234b02de464dd90076bb1f8247113436fff1,ETF Trader e modelli ETF
+research/eu165-hold-switch-predictive-utility-20261029,f3b102d2f43f6acae944e25ef63d8ca3e924124f,ETF Trader e modelli ETF
+research/eu165-leadership-geographic-factor-attribution-20261030,6c1476ff2fa410b97276e64c8484cfcf532cf3bc,ETF Trader e modelli ETF
+research/eu165-model-proxies-and-scientific-sensitivities-20261028,2f246b6be62bf7c83d1b89721ae3c2a83823bdda,ETF Trader e modelli ETF
+research/eu165-pairwise-uplift-risk-20261029,af2f1f9d146114dbccaebd575e1dc25b367a6eb4,ETF Trader e modelli ETF
+research/eu165-parallel-v2-v3-ranker-audit-20261029,991e717ad9001a06ed542845424d93fecb3ede89,ETF Trader e modelli ETF
+research/eu165-porting-20261029,4f95fda3e3a228c39a4e2d927ab675668c75daa2,ETF Trader e modelli ETF
+research/eu165-predictive-native-2018-2026-20261029,cbecabe2da48e5f4f75753d7d9332af181508641,ETF Trader e modelli ETF
+research/eu165-specialists-endogenous-allocator-20261029,9a892475cad0f289e1ba6cfc3d1831e59bbddb23,ETF Trader e modelli ETF
+research/eu165-specialists-risk-calibration-cadence-20261029,bfe8b2aa973eb996f734c0430c3c1c30f5ca0974,ETF Trader e modelli ETF
+research/eu165-structural-topk-pit-union-20261029,9efc4a10ba058aeda842d68b2deb3f0f1bc2297d,ETF Trader e modelli ETF
+research/eu165-v2v3-execution-20261029,e932e6581f11e5e9f180f15c40db09ff3d056b96,ETF Trader e modelli ETF
+research/eu48-compact21-base-original-125-20261020,d5fb042504d13324b00c0ee387174ce350e76183,ETF Trader e modelli ETF
+research/eu48-isin-f3h1h3-refit-20261019,b7f42e540e659a93bcdd4f117575ed62b7f1528a,Altri rami
+research/eu48-opportunity-diagnostic-20261019,6133fc41b8c68265d7a5790adaa3f6dc809e25c6,Altri rami
+research/eu48-predictive-skill-free-ranking-20261019,a2638571f025372827e0bee80903b83ef73cadb1,ETF Trader e modelli ETF
+research/eu48-ranker-rootcause-20261024,d616152c9fad54a69ba5bbdf7e381ca628862ac2,ETF Trader e modelli ETF
+research/eu48-source-forensics-20261024,58868912aa5700ce2a1945a787f0458bbe91afca,Altri rami
+research/eu60-original-F3H1H3-refit-20261019,d0a87ec5b60e0884e6817b1d5909bad1fb323db6,Altri rami
+research/europe-isin-download-backtest-ready-20261019,54d80c5da2e0faedd79fb604a94b323614117831,Altri rami
+research/europe-only75-predictive-refit-20261017,1fe6eb0389192dc6203834fddc76d901eed5a776,Altri rami
+research/europe-sector-alternatives-amundi-xtrackers-20261019,a7af7e5c34bad46dec9f710d54ff0ffb3d76ca2d,Altri rami
+research/europe-sector-etf-yfinance-20261019,bf8b183bf1d8ec51d0f31707e63d8a536adc85e1,ETF Trader e modelli ETF
+research/europe60-bayesian-state-space-20261018,e4314d51c6ae699d820926ff94483542796aa3d8,Altri rami
+research/europe60-isolated-risk-20261019,731dc9b8bbcee21836c857535d8d7deeff1fe186,Altri rami
+research/evidence-v1,071090ba85bfb4da9dff2b4b7d0a982b16d45aff,Altri rami
+research/evidence-v2,5d35723235a6931d2b47ba976d409142ec4f9c7d,ETF Trader e modelli ETF
+research/evidence-v3,e706e52bc236cfc6bab08202a0a943879e54bf83,ETF Trader e modelli ETF
+research/evidence-v4,262d31dc6e2acf2db33ea06aabecba77080a89ae,ETF Trader e modelli ETF
+research/f3h1-four-risk-ablations-20261019,54240b4a05f897adc43e4e105631b5d4c376f481,Altri rami
+research/holdout60-20261002,14891a435f46823147d33e387d5a10533935e2de,Altri rami
+research/independent-stochastic-ergodic-20261018,736a9ae918c302937be114959098c810f7e0904d,Altri rami
+research/isin-first-verified-europe-prices-20261019,b59d37b9748d6677f4525b177cd4d151f07d2f18,Altri rami
+research/justetf-isin5-yfinance-20261019,3f72e8cb20b7e2aaa79557e67189f580dd61dfc2,ETF Trader e modelli ETF
+research/justetf-scraping-source-audit-20261019,425d530296eb9b8b9c093b2d5e7ebf5c412782dc,ETF Trader e modelli ETF
+research/kalman-hold-switch-eu155-20261029,d9729d614fafd9fd440820db0ace2efaea954afd,Altri rami
+research/linear-opportunity-20261014,3f6a3cbab10baca12a4f4c5eb644a6d34a78849f,Altri rami
+research/linear-pca95-20261016,e09b9959d6fa4cf23e0f9c98e44f6be376eb37f8,Altri rami
+research/listnet-monthly-20261014,f73d5ba7da2b9f182a0b136a4e643c7bf43c6774,Altri rami
+research/meta-ranker-asset-oos-20261021,db1b941869f1cb1cc5fd6ccaa5fbdd2ddceaa6fc,ETF Trader e modelli ETF
+research/oasis-v2-paired-forecast-g1-20261018,094f39fcfcc0e502053b7295ddfeebee8301cef0,ETF Trader e modelli ETF
+research/oasis149-canonical-rebuild-20261018,9b8553f01357e0f2a6daad5a498f948275b4b73e,Altri rami
+research/oasis149-cboe-impliedvol-g4b-20261018,5b17b664a3c68a35592791b5e62ba6ee3033788e,Altri rami
+research/oasis149-macro-asof-g4-20261018,9e6f3d06a06eeba863bd6d8dc1949f53f27b54f5,Altri rami
+research/oasis150-coverage-20261018,0433c73ab90ed47384d59eba8f8ef7175d402fd6,Altri rami
+research/oasis150-root-cause-20261018,d298a1f7cb6a9a422e477b396351bc615304a511,Altri rami
+research/olc02-incremental-actions-20261031,4be73bdc69b769b399c9ef9d1d295d3777558d07,OLC
+research/olc03-selective-veto-20261031,c8fcf93f8ee8e9b7df62267db348f2be32b7e655,OLC
+research/olc04-relative-information-20261031,ac904e5823172eb38c697958424fec9c0b5a2c34,OLC
+research/olc05-representation-transition-20261031,445944685c14bfe6cbeb4269319df1933176afe3,OLC
+research/olc06-delay-vs-phase-20261101,4ae88f2a183fae783f491adfccd1114eaa43f81f,OLC
+research/olc08-whole-chain-20261101,9f17ba1cb10215f4f87fc992a532e426e83c8f1c,OLC
+research/olc09-representation-20261101,f3b51eae764de679679a813d42c33e37e6e53cf0,OLC
+research/olc10-layer-contracts-20261101,707fd7f4b09e7b71d5140b4143c6dd0cf9e0477a,OLC
+research/olc100-forward-freeze-20261112,be36a63b0925ab6e1f1b0eeb89ff6227b84a0854,OLC
+research/olc102-real-daily-ml-20261113,b48ea2d0797d13391860c0af7a18c23cb820f4fe,OLC
+research/olc103-top2-stability-20261113,b936e1f6e6a8f4b8f94f8a613ec742c89d6aac56,OLC
+research/olc104-native-expansion-transition-20261114,9679022a9eebcd3068bcfc3f4f980fa628014e9a,OLC
+research/olc105-traderepublic-holdout-20261114,afe749193629dd1f03a95d4e1e9e6256d3804942,OLC
+research/olc106-multiuniverse-risk-budget-20261114,f46670a473b9d9ce325593634bc802c7bdfdb505,OLC
+research/olc109-freeze-20261115,12908133d98dba91d09cdb1a5266a64421d9d075,OLC
+research/olc11-selection-objectives-20261101,9180a6d7b0ffefbdac351d0a30d5eb688ecae476,OLC
+research/olc110-protection-reentry-20261115,5752452e565037b790a4099c9d5f8de9d5788509,OLC
+research/olc111-olc112-protection-20261116,26f962502db9fa3eb527423720fdea65f7698ee2,OLC
+research/olc113-reentry-reset-20261116,3fb4b44141bfe18cf8dde771a63e0686d400bdec,OLC
+research/olc114-position-cycles-20261116,1f212eaa061a01278137b1caeb1313e2da85e060,OLC
+research/olc115-variable-timing-20261116,1f212eaa061a01278137b1caeb1313e2da85e060,OLC
+research/olc12-classifier-integration-20261101,8709a652eaa5100e1348c738f34abc05b3709901,OLC
+research/olc13-target-factorial-20261101,c7e831cab0934ac7e51ce94ee39b47a2cb875526,OLC
+research/olc14-fitted-ranking-20261101,6fcc215eeaa9834f5bcf8581e1fa6549a403f5b2,OLC
+research/olc15-regime-gating-20261102,763387eceee4b7fbf131827f10dee7f608abeb68,OLC
+research/olc16-contextual-ranking-20261102,99d6219006df62882cf04ada65db72951fadc419,OLC
+research/olc17-candidate-validation-20261102,2e715c294067ff52015cf946008d1226290e9a2d,OLC
+research/olc18-executable-stops-20261102,adf38a42da93bf4137275da9199df7d90eab53f7,OLC
+research/olc19-risk-reentry-20261102,0c405bb63432cd338a7db84058a1116b161c952c,OLC
+research/olc20-regime-validation-20261102,6c387fac4c2e544bb9dc90f6622cd94faba6d7c2,OLC
+research/olc21-context-shrinkage-20261102,e0ce6920d3e9634afdcc27abf330d7209ffaa8a5,OLC
+research/olc22-target-hysteresis-20261102,31630be990982847940c2863a32f3275c5376006,OLC
+research/olc23-residual-switch-model-20261102,b8e33fae7f269f92fff8fb90b9adbffa04828a04,OLC
+research/olc24-open2open-residual-20261102,8f21914edf35e07b3da7a51b0bb3d01533f87e27,OLC
+research/olc25-leadership-persistence-20261102,6957249c82516843ca2b215ded648679f3a5de6a,OLC
+research/olc26-conditional-leadership-20261102,0b61c9b4c1a1dd10c53451f20551a2315ea3681c,OLC
+research/olc27-top-tail-leadership-20261102,914fc42769be9a173e438279bbe44a112e981e22,OLC
+research/olc28-adaptive-ma-information-20261102,4d5736de6f4015eb9938f917b5566c8c88aaf111,OLC
+research/olc29-kama-leader-gap-20261102,5054f5aaa9b91e697778b8484cdb2e6f9c2acfc4,OLC
+research/olc30-kama-geometry-ranker-20261102,939a751f314ed83f8c282e505d021ae7516da4d0,OLC
+research/olc31-economic-magnitude-20261102,b0eb7b6a4e257b64ec3a13fc068f5f4c3b91ccbe,OLC
+research/olc32-quote-repair-economic-edge-20261103,8cf230bb2e09ea12a666851aef59057449524400,OLC
+research/olc34-external-vix-20261103,cee1f339d68b18a65433d4efc9c84a28a9feca6e,OLC
+research/olc35-attribution-usa-guardrail-20261103,833d2a7e0df72c44cdbc08c1f52e7c0a2e971556,OLC
+research/olc36-eu-dominance-core-20261103,e2a461abe336447b6b58d8f47eaafab7c766addc,OLC
+research/olc37-eu-factor-data-audit-20261103,545686dbaf3d43646f7f0654cecfa52822511041,OLC
+research/olc38-eu-factor-tests-20261103,85fbde2d7368a19acfb424c635f401bc2c80d601,OLC
+research/olc39-eu-holdings-identity-20261103,c5f8393d014a425cfcb889f534df6a77bb2387ac,OLC
+research/olc41-eu165-acc-complete-20261103,c229aa89f24d97a6ca438803d0b0c805b586da34,OLC
+research/olc42-eu165-dedup-opportunity-20261103,f1b8ba89d612ba803e09276ff5b5a3e09e1a9a96,OLC
+research/olc44-causal-score-gate-20261103,40b7833b6f2b2e3d2a44cb97cde51a1a93c8d68a,OLC
+research/olc44-native-extension-20261104,b5e767952adf3d31818cc1eaeb95480407955bce,OLC
+research/olc45-opportunity-factor-audit-20261103,34fcafb881d9cb9277324fb2812920252f6805b8,OLC
+research/olc46-price-reconciliation-20261104,a3fb25416bdc18329f2b57d6dee6826428b09f26,OLC
+research/olc51-olc52-regime-allocation-20261105,3290d8f91d442749322c577c2266e6deb237c1dc,OLC
+research/olc53-ecb-macro-20261105,187a22fc3f9cbbdf44a72c0b3feec4500f418b62,OLC
+research/olc54-ecb-curve-ecfin-readiness-20261105,e8a9815853f4d733de6622bd25e5c03f470f0e62,OLC
+research/olc55-ecfin-vintage-readiness-20261105,b2f113de31347f26d6b30e2a7496e550b709f84d,OLC
+research/olc56-robust-sizing-delay3-20261106,ec57515a604a40a2c1b01e9fd011343961087216,OLC
+research/olc57-delay3-mechanism-20261106,671ba2113dd454c111eff6d0abe9851168b39e65,OLC
+research/olc58-execution-qa-20261106,758c673cab698ea7a9458e38d7a8021a8d3fe98d,OLC
+research/olc60-upstream-opportunity-persistence-20261107,c6064ab0a292226d6cefb8051e0c02e40fca82bb,OLC
+research/olc61-upstream-economic-persistence-20261107,bef9c1779fda55beb44232507595786b26cb5adf,OLC
+research/olc62-feature-trajectories-20261107,3bfa0b6798ac13ed58e80217d83d9a861c7663aa,OLC
+research/olc63-native-fusion-attribution-20261107,7560fff4cb9fa436e14f57ea5794b8bbb5e867d6,OLC
+research/olc64-exante-component-utility-20261107,7c83ab6a643b183e9fe0131178eb438b5ce687e3,OLC
+research/olc65-top2-error-taxonomy-20261107,0cfaec3bc523feabaaffcd565a9d386a54a97340,OLC
+research/olc66-upstream-recomposition-20261107,8cb8bf90ae0137bb34d04b2069feb7ed16aab87b,OLC
+research/olc67-native-policy-factorial-20261107,2e173ecd7b9f0e396241cb54c62a3a8a9e80bf94,OLC
+research/olc68-rally-diagnosis-20261107,91098c49df52f800489df8ba1905e8462104e4cb,OLC
+research/olc69-exante-policy-routing-20261107,fa4650bb7fc2ec4aa2ac124ce8bd280d4099c93f,OLC
+research/olc70-common-state-counterfactual-20261107,f49f5c560d8bf74ba52c314b63b949787cb4492a,OLC
+research/olc71-return125-residual-information-20261107,ab8dc2fb297a51eac13fc805eee9aa17fcca1207,OLC
+research/olc72-return125-family-aware-20261108,4e0b0a86ffceeb4f020f6e282730cf077f72055f,OLC
+research/olc73-top2-allocation-20261108,3594bf27fac06ef2ad7ba437472776f125e52937,OLC
+research/olc74-top2-exante-allocation-20261108,6fd79b849c1f399ab2f2b185151a2b88c14dae2b,OLC
+research/olc75-top2-reliability-20261109,70dc096f699ba24463d12e7de57feb051ef4db0e,OLC
+research/olc76-pit-economic-data-pilot-20261109,a25f278d3295284861ad859cd0cbe3e3ee7666a0,OLC
+research/olc91-yfinance,f581102e60caec555bcb92aa23df2f8ff86a4e8b,OLC
+research/olc94-eu-metadata,920cf23267d97b3febb95978bc4d76fecd2ce5a0,OLC
+research/olc95-europe-futures,af03a830fa1ecb81fee041e636f329419277a3b0,OLC
+research/olc96-cftc-shorts,20aee3a2942f09f4a8e179ef91000a8ae89afa7b,OLC
+research/olc98-model-review-20261112,b32f7b843d07e0939f5b6c860e651137442604b9,OLC
+research/olc99-economic-top10-20261112,b722d706afc503008d8e59d857d8a8b15b89f862,OLC
+research/opportunity-crisis-switching-20261018,c132bad57e6c73f1b1928f46c6f8cad418060563,Altri rami
+research/opportunity-lifecycle-20261031,a45410cedeba2a85448769c231c857c4325dcddf,Altri rami
+research/opportunity-lifecycle-model-20261031,7fabf54213b7405f55b9c12a5490fa8934f3566e,Altri rami
+research/original149-r1r2-daily-20261020,9f9d2863afb5caaae99b95f4bc7a693dde8b2a5e,Altri rami
+research/original149-regime-gating-20261020,7ad64d30e20dfe44e5ba747ef0e51a73a805d4fe,Altri rami
+research/original149-rmt-direct-features-20261020,29d2c0728269822d40499bc0fff5a1766249aed3,Altri rami
+research/original149-softspearman-20261020,090e5ff8d4b4586616882fd56db818e739a6ce84,Altri rami
+research/original149-tcn-listwise-20261020,db45679be01f6faa3356404dc35d9c2b51a9b278,Altri rami
+research/original149-tcn-riskrelative-20261020,511ba950f1cea39e48e8341d54c44aadd552aac2,Altri rami
+research/original149-tcn5d-causal-20261020,63ec31a2fefe76fb63c303316da8bcd7f0620928,Altri rami
+research/original149-two-stage-top5-20261020,1f28f630f0e62e80769166f4f4fdf6ca316924e2,Altri rami
+research/original149-xgb125-depth-sweep-20261020,2ebc4cea5a8765863e5c86ee6aa28313d6078b96,Altri rami
+research/paired-frontier-20261031,764a957668a4b2de231e02cc3f57360a446a37de,Altri rami
+research/paper-ltr-feasibility-20261012,fecbca7979b72cf2d7309e0d642185f6b2d084c9,Altri rami
+research/pca-discarded-audit-20261016,b42d2240dff537ccc19786cc78c438f0fad6bcdf,Altri rami
+research/pca-residual-refit-20261016,3b1012c6e1787e4166b7f102db4fb4ef494829be,Altri rami
+research/pca-residual-thresholds-20261016,7839f705fe6e3200c786ea178f91b4e513e79fbf,Altri rami
+research/perseo-cluster-only-20261124,57d39f993cfc6dca40ca4c5e2a8e134b743b8068,Perseo
+research/perseo-cluster-soft-20261124,a28d8cec384329b1547ef45564ac7cfb44320557,Perseo
+research/perseo-u20-u24-20261124,adf147ad579b55df772224fe108f44b539bd499b,Perseo
+research/perseo-u25-u27-20261124,c58fa5df4fc780f27d176c8fad8a6db091a180dc,Perseo
+research/perseo-u28-timing-20261125,c2ef237dbbfe51399111bc0e0aa618ff046e864d,Perseo
+research/perseo-u40-eu-trade-20261127,d7cd37ec930adf0fa8461ab40d375184bc285ed7,Perseo
+research/perseo-u44-u46-20261128,cd11f30654db92ea97e0410a07d0839386f231ca,Perseo
+research/perseo-u47-robustezza-20261128,90621fcc563e3b99d5b8fb1524049b7f03f2ec14,Perseo
+research/perseo-u48-ranking-20261128,a0bdb4a7b3ba14d946f7ea57a65c9498ccd5b120,Perseo
+research/perseo-u49-quando-cambiare-20261128,50a9d482019b9924479cc205aeaf1a6f755aa851,Perseo
+research/perseo-u50-intermercato-20261128,a7f2bbe7340a675f09bd1ede80ad554a247e787e,Perseo
+research/perseo-u51-ranking-integrale-20261129,66e62780e71b711e70a956308d00a180732facf6,Perseo
+research/perseo-u52-conferma-coppia-20261129,36590993629c96149c0602bd4ad15106ec15aea9,Perseo
+research/perseo-u53-rientro-20261129,1c4d5017b8f466058dec7d87da6ff8ee1673847d,Perseo
+research/perseo-u54-tempo-rientro-20261129,bfaab7f8c8c8b36309719d0f1bbf566e3f518434,Perseo
+research/perseo-u55-u53-fuori-campione-20261129,1a558b76ca532d19b9c4f42ad2e9c4db6ffe3dfd,Perseo
+research/perseo-u56-europa-senza-lseg-20261129,1e4293273ef7d303b457d9854fbf2944ee1e1d7f,Perseo
+research/perseo-u57-accordo-modelli-v2-20261129,0985dc07ee1b3743b4fbf40ce3ffc70a4bff4218,Perseo
+research/perseo-u58-breadth-20261129,744746eb06d4b3eba12473396443aafb080917d7,Perseo
+research/perseo-u59-tr-calendario-oos-20261130,9289e1e75385a4251a62dfd3d4148638794d53ec,Perseo
+research/perseo-u60-regolarita-ranking-20261130,d8c0d2072119c52f480a2b97bbd1e87caf50d24d,Perseo
+research/perseo-u61-ranking-comune-20261130,878897b2170d46ce6c43006116216d846f812d67,Perseo
+research/perseo-u62-review-comune-20261130,3be4122b70fd7cde93fe0e29392a549874ef02da,Perseo
+research/perseo-u63-accelerazione-20261130,345331d93933e62bc1dae3e26d8a8e1ddb2144c0,Perseo
+research/perseo-u64-catalogo-tr-20261130,2c7e09fc1d8a80c608c9a114de83b1f328af248c,Perseo
+research/perseo-u65-tr-deduplicato-20261130,4da1c5d8915cc99b8a274f1c53d4c5dd160f1abf,Perseo
+research/perseo-u66-tr-selezione-20261130,bc070cf9a22f90f6a9d955c152893cd0da9aafbc,Perseo
+research/perseo-u67-veto-cluster-20261130,c6ed797d60f5d76fa1d2933b1e3497d823c639a6,Perseo
+research/perseo-u68-obiettivo70-20261130,a31d1bea5631bbac5480457cd9c4a2dd7d9ddb69,Perseo
+research/perseo-u69-ranking-tre-panieri-20261130,575c30fc778073d6846b28e9c4bcbf4afe76d7a4,Perseo
+research/perseo-u70-cagr-drawdown-20261130,10ef97baff8b8a200c28a7e1296e292cbf695aff,Perseo
+research/perseo-u71-obiettivo80-2020-2026,0686336fdaedd1abaad8ccaabd30839ed0c12718,Perseo
+research/perseo-u72-ranking-regimi-20261130,568f1b6d8108409efba5b2a5d77e7459dc8e3d5f,Perseo
+research/perseo-u73-gruppi-20261201,be82f1bed8cbf77544196abaf508ac9b386aeb30,Perseo
+research/perseo-u74-protezione-u44-20261201,e3cba3ec6f3dfe75b38bc2aacefbe7e95e8e5f56,Perseo
+research/perseo-u75-rischio-condizionale-20261201,4537beab78ca5dce11004471120c19a51ce622c6,Perseo
+research/perseo-u76-selezione-causale-20261201,fb7986e1fce8b01d7de3f070551a0b7c94557522,Perseo
+research/perseo-u77-etf-trader-20261201,fcce7bfa83212a1d612bc7ca28815a2d8cf2274a,Perseo
+research/perseo-u78-ml-etf-trader-20261201,b30106e8b26bdec8faab49154ac4bceb4edb1c39,Perseo
+research/perseo-u79-diagnosi-20261201,b7847568513a816ea238731e42417390e6d1b3e7,Perseo
+research/perseo-u80-kalman-20261201,d434444cc39656be4be4a055b516ddbbf04e1241,Perseo
+research/perseo-u81-incertezza-kalman-20261201,33e63c0942490facca5a0b1003cf6053922d146a,Perseo
+research/perseo-u83-repliche-e-sessioni-20261201,01641a062ef0d67c2eb038bd285f7a68befef319,Perseo
+research/perseo-u84-uscite-rientri-20261202,716153e331a60b92bfaadaa03776ff95951ec490,Perseo
+research/perseo-u85-timing-comune-20261202,a26a2a0d53a772a3da8b9561afd2d58040df1d82,Perseo
+research/perseo-u86-machine-learning-20261202,f20e707306b0c1e2582dabcdcb01e59c77fce269,Perseo
+research/perseo-u87-verifica-settimanale-20261202,c78fceb82572f7ecec7e078e5938cf172f14029e,Perseo
+research/perseo-u88-fonti-ortogonali-20261202,1008136f7e16cb5dcb211678a5d100ecdd3382cc,Perseo
+research/perseo-u89-trasmissione-20261203,2c9ad34d06d8708e2e3853f00baa73301c2f6949,Perseo
+research/perseo-u90-momentum-2020-20261203,69a8503e845c6a35bbc40cc8cf8607e534e7844b,Perseo
+research/perseo-u91-panieri-geografici-20261203,69a8503e845c6a35bbc40cc8cf8607e534e7844b,Perseo
+research/perseo-u92-feature-v2-20261204,e15322bac4f5c717921605250a828170295a944d,Perseo
+research/perseo-u93-layer-superiori-20261204,8439f9e932787329feae30141c27eae41b326ca9,Perseo
+research/ranker-stability-v1,bdb5b277e999e7fb7a066f858b8b9c51d0e334a4,ETF Trader e modelli ETF
+research/ranker-statistical-capacity-54-variants-20261029,95c76f315ee70867009956f75d994407a23eac99,ETF Trader e modelli ETF
+research/raw-flatten-full-20261016,4e2b9c6545258b14c02cee4ff65ec1c0ad75a972,Altri rami
+research/raw-pattern-pilot-20261016,3c5f88d8d0e0063515fd45319fe5f7d23b252ec0,Altri rami
+research/scientific-coordinator-20261018,99629551cb7c223437f59122bb0e3aa5a61dbe1c,Altri rami
+research/sector-opportunity-e1-20261103,1e14a0be016f989311f89241c8aa4820ad9fe8ca,Altri rami
+research/stage19-compact127-one-layer-swap-20261021,f40c16966ebe3be30d8e9bb64626b89725c9f681,ETF Trader e modelli ETF
+research/step06r-causal-calibration-20260831,a41ff4b8ded22acb5beb3fc7b0fbd1a82a57889a,Altri rami
+research/step07a-adaptive-hazard-20260831,4801d234886add5bed95c4d9c68b2ad4ff660144,Altri rami
+research/step07b-direct-action-value-20260831,5ad956fbccd282361f19e66c983a1a3d50be3bdb,Altri rami
+research/step07c-persistent-action-value-20260831,35287d870def6dc7f7980fbb51f61106dd3fecdc,Altri rami
+research/step07d-normalized-floor-20260831,e0c6ac3de9400e03a3a73b5731f57d02a32ba4a1,Altri rami
+research/step08a-defensive-restructure-20260831,e0c817c791e63fdf53b3a71d2847bec87cac58b9,Altri rami
+research/step08b-persistent-diversifier-20260831,6ab4df86f05a1125481dc47bcc3dd360e3648aac,Altri rami
+research/step08c-protective-rotation-20260831,e2a8517d33ee803365d2701eb4b34a5171a75801,Altri rami
+research/step08d-titanium-ranked-rotation-20260831,48c0cf1f16dce20d8277dc29ba8d6cc1a93d5d36,ETF Trader e modelli ETF
+research/step08e-basket-local-rotation-20260831,328151d743736012f6effd3d05d1bb42c664e9ca,Altri rami
+research/step08e2-decorrelation-rotation-20260831,2e5f5970af30661bec2e587ae65189fb4ab55ba1,Altri rami
+research/step08f-eventtime-titanium-20260831,a2be49d61fcdfdb8a2c2863730458389c3b6ed27,Titanium
+research/step08g-treatment-veto-20260831,7f57544b235fafafb69e22e4399204d8584589f4,Altri rami
+research/step08h-shock-resilience-20260831,31f66fe4ba22cef807ef863f66fcb7cdcb5fcec1,Altri rami
+research/step08i-smallset-selector-20260831,bb5a3c4f7ab71122e31402bb5a200c399cf3bc86,Altri rami
+research/step08j-bil-vs-stay-20260831,482063dcfb54fcab11ddfdb98bcb792bf256d315,Altri rami
+research/step08k-regime-adaptive-bil-stay-20260831,29bc57e691db6479109211b3175a8945542f8064,Altri rami
+research/step08l-new-info-bil-stay-20260831,bdcbfce37c7587f1db0672a3d39eff8b6a3257b4,Altri rami
+research/step08m-true-credit-bil-stay-20260831,df06cf0d9f83967b21d32785b4a29f08dd11c4c7,Altri rami
+research/step09a-escape-topology-20260901,9b8d47e0daf3c1a7935088c6b4a10087520f0636,Altri rami
+research/step09a2-robust-escape-target-20260901,7f6803f00a8b923faf9ed65d3bad8c95b825e6c2,Altri rami
+research/step09a3-funding-topology-20260901,cfe3ec950ee8ad3bfb23fa9000066b0261d058d1,Altri rami
+research/step09a4-cftc-positioning-20260901,b7651060ee1c0a0de18d540f89d178841225a12c,Altri rami
+research/tail-only-and-allocation-ablation-20261017,13443836649d0f107d2063eb7acc1039135d6e9b,Altri rami
+research/target-redesign-level2-v1,139be2fe53dedd57e6457fb2a0a15df0057dbfd3,Altri rami
+research/ucits-six-cluster-dataset-20261028,9ae8248bb82ebfd8a40bcb80929a71c6f5a5c495,Altri rami
+research/us149-adapt4-unrestricted-20261020,ab68aea7d1a86b8312670e39547bcacecb245d41,Altri rami
+research/us149-free-vs-500-causal-parity-20261020,b739085010a592d0f48e934584fea5bd124bcba0,Altri rami
+research/v2-alpha-cagr-attribution-v1,af45b252ec5a1a87073bce937512625d3bf23195,ETF Trader e modelli ETF
+research/v2-alpha-leader-drift-diagnosis-v1,a62b472f4c96434034fa655a57635b72708850c0,ETF Trader e modelli ETF
+research/v2-full-temporal-contract-20261011,3a0059eee9ba4434333411a1ea5daff2c4eb56b1,ETF Trader e modelli ETF
+research/v2-historical-results-reconciliation-20261011,9e44c249977caf7fa82e8cfd6c977c76769912a7,ETF Trader e modelli ETF
+research/v2-history-2011-2012-20261011,b29933def3ea5913a9b2e9f5cfc4c6cccd604897,ETF Trader e modelli ETF
+research/v2-history-retention-gate-20261011,3efa2873b27f6f23619baeab5566339cae3fa267,ETF Trader e modelli ETF
+research/v2-mad-alpha-three-source-replay-v1,06cbed217c0471f8adcf5be048d8bafe05ebe7d6,ETF Trader e modelli ETF
+research/v2-point-in-time-eligibility-20261011,bbb65c7abd385616f0dda77334e65f9051e8848f,ETF Trader e modelli ETF
+research/v2-research-evidence-inventory-20261011,3828535d379ce25fc2eb9302e6a523373d1f0032,ETF Trader e modelli ETF
+research/v2-same-input-training-repeatability-v1,b1ec9adaa24a50022ab642f149f555e15b00ad9f,ETF Trader e modelli ETF
+research/v2-same-source-149-vs-70-20261002,68336aeca2d454f1796feab8de7748720bfc96a8,ETF Trader e modelli ETF
+research/v2-three-repeat-downvol-full-replay-v1,3878b0a1078b25d312d9606f909604afed714c2d,ETF Trader e modelli ETF
+research/v2-xgb-immutable-checkpoints-20261008,7d15946e53e2a74e26439214c9069c4cc42f5edd,ETF Trader e modelli ETF
+research/v3-eu48-real-corrected-leaf15-31-20261025,e07d59d25edfe961e30b522b7c782f9fc34aa292,ETF Trader e modelli ETF
+research/v3-europe148-historical-20261024,10b0b34113c02b53fa33cf1e1db3eb851b93b67e,ETF Trader e modelli ETF
+research/v3-europe48-rootcause-leaves-20261024,8ac1e5a8d5cbf4b235a438a4b77e4c6017bb4f7a,ETF Trader e modelli ETF
+research/v3-europe48-tree-transfer-20261024,d050cdba3543fe6e39e27a758e129cb8ce3a3b1c,ETF Trader e modelli ETF
+research/v5-factor-shadow-falsification-eu165-20261031,952f13fd0eb6c9f36f223202d83fc24f194600a0,ETF Trader e modelli ETF
+research/xgb125-factorial-20261017,394b3474fb1e29f60724ab8f92a24ac090659e96,ETF Trader e modelli ETF
+titanium-150-repair-smoke-run-20260807,9498e43649eecd65b75d1b63d0b4b2eed2993989,Titanium
+titanium-150-repair-smoke-run2-20260807,2e7e354ea02f94b7e4ba1b0c8597a96095009fbd,Titanium
+titanium-150-repair-smoke-run3-20260807,efb3c77ec9b1fbbd492f4efb7ec7ee659a652bd8,Titanium
+titanium-archaeology-summary-20260811,af156529515b6176788f594edaf3dded76d5f5ee,Titanium
+titanium-base-exact-parity-20260812,aa2631379742dfc0293a3deabdca70c905a37aa7,Titanium
+titanium-base-parity-probe-20260810,c96ae796719e27eafae345839f33390a13387de2,Titanium
+titanium-broad-tail-parity-20260810,36f6a4aa245e1f708e2b83d99cb9432004baa145,Titanium
+titanium-canonical-downside-rms-20260806,8950f2ec4b188d05e02bbf04be11ba268a211fd6,Titanium
+titanium-canonical-exec-20260806,d260620864f2421412a209f9aac5584bb8bd0070,Titanium
+titanium-canonical-generator-d42-20260811,082e858df1c4584238c0d930b40282d4f111c8da,Titanium
+titanium-compute-base-20260810,05e850b149e9f1c3eecada7a9299ee9385140e31,Titanium
+titanium-d21-relevance-run-20260811,d7e7e0876cda5947b3bc10bcca299e6a22640671,Titanium
+titanium-d42-cluster-rank-audit-20260811,a52b352b2ac867978592c63a0f976b0952c3af91,ETF Trader e modelli ETF
+titanium-d42-cvalid30-run-20260811,e8d22ec6c855028161f2d3f2a69c973d987997eb,Titanium
+titanium-d42-elig126-run-20260811,c21e7461616865ce01d7930d893595d2e4fbf8e8,Titanium
+titanium-d42-v23-combo-run-20260811,7fe15b2d097866b4e842c9010169512393466a54,ETF Trader e modelli ETF
+titanium-data-parity-20260811,2831ba2b5c0a8d8ab4707945d30cedc88f33d33f,Titanium
+titanium-exact-frozen-execution-20260811,69e4bafe2d1c1914777cce2439205d79c09dbcea,Titanium
+titanium-exact-membership-retest-20260810,bcc4d93ad1c6e68d23f831928f819a233864027a,Titanium
+titanium-exact-v23-membership-20260811,80a473968293d7d46c2f0fd931a5701417c216f7,ETF Trader e modelli ETF
+titanium-final-live-smoke-20260811,97f22668060ff9f7d013a0885f0e53332f1b24eb,Titanium
+titanium-final-regeneration-20260805,29dd287dd7cdbfec6d61280304568a1ef8bbabf9,Titanium
+titanium-frozen-protocol-v8-rerun-20260811,bc54b334f68dc3f509f69c363795b04616b7e32e,Titanium
+titanium-frozen-titr-recovery-20260811,71e6be072752b52526f008a774e2bca560670912,Titanium
+titanium-gap-recovery-20260812,00488aa5a9d034fa9941594c05260b4544051f94,Titanium
+titanium-global95-test-20260802,a78cafed2956c321db8a5b1363bb7a067f1c6710,Titanium
+titanium-historical-f2d-recovery-20260811,7cb9a5ecb9ebe5f9b02aac44c55e98b6e1a37f2f,Titanium
+titanium-live-package-final-corrected-20260805,ed564faabc03ac26fdca225472a112dee2ed0f01,Titanium
+titanium-live-package-regeneration-20260804,aa2631379742dfc0293a3deabdca70c905a37aa7,Titanium
+titanium-maturity-audit-base-20260811,7cee38b244462a8cd64d857fb260a4770af88ed7,Titanium
+titanium-maturity-audit-run-20260811,1453929fe98ad57c9a9cbc375535041cc0bb856a,Titanium
+titanium-parity-isolated-root-20260810,d20641ba1947d2ab77d6b51044662461bae7b39b,Titanium
+titanium-prod-package-fix-20260807,49e31a8efc1bfb57da1bfffeb4fe8a1b64ae8ff1,Titanium
+titanium-production-parity-clean-20260810,325b6bd9a8f71d4cb9d26297074efbec101a8f47,Titanium
+titanium-reconstruction-v2-20260803,a1a1cf16389bf2aaeaccd2815ba8f1681fa64e85,ETF Trader e modelli ETF
+titanium-reconstruction-v5-20260803,2e7295575d5b3ae2a3de688499ffb6cd1e5c7000,ETF Trader e modelli ETF
+titanium-reg24-recovery-20260812,4bf8188e61732640abb68f9883ab7aa96f35e8d1,Titanium
+titanium-score-transform-base-20260811,6c60c267950b96f9a96d7ee439ceaf3c038df35d,Titanium
+titanium-score-transform-run-20260811,3e3bbb96f9516c308409bfc68ccfc7ce88b8c5b4,Titanium
+titanium-seed-ensemble-run-20260811,a87b58982f09e7e12252a9176e071d70a1d68159,Titanium
+titanium-source-faithful-20260803,9d1c632aaa7f7150eccaa6f4c39419840d21da00,Titanium
+titanium-target-audit-base-20260811,a1dafecc072df46b04a6bc03189fbecdb9abfeaf,Titanium
+titanium-target-audit-run-20260811,3d55009791d7818179b8d38e0fd1412e6bfa7280,Titanium
+titanium-training-native-rebuild-20260812,e2de98c80ae4278b8ee35b2e1c163d00cca1d5a1,Titanium
+titanium-training-native-v1-20260812,31a24ad5b9392556dc6305a1c85e271c17455229,Titanium
+titanium-v2-data-20260918,f102eaf7a76a6b13c91488178d23aee62c4b9822,ETF Trader e modelli ETF
+titanium-v7-smoke-run-20260807,430336bbf0134e8cab9e3d01acf1ff5f73236fbb,Titanium
+titanium-v8-only-20260809,e10521a291236c6ae007654d4ae8c54247f52f96,Titanium
+titanium-v9-only-20260809,2b61d77b30d125fb0b88e0b4dd8e8c8bb491f5b0,Titanium
+titanium-xgb-version-parity-20260808,a8bb88c49338e4da4b29dd2a531ef4963465c75f,Titanium
