@@ -1,0 +1,21 @@
+{
+  "cutoff": "2024-01-01",
+  "selected": [
+    "atr_ratio",
+    "jerk",
+    "slope_63"
+  ],
+  "fields": [
+    "ret_5",
+    "ret_21",
+    "ret_63",
+    "ret_126",
+    "vol_21",
+    "vol_63",
+    "dd_21",
+    "mom_risk",
+    "atr_ratio",
+    "jerk",
+    "slope_63"
+  ]
+}
