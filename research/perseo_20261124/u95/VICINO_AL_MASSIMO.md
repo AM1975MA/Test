@@ -1,0 +1,5 @@
+# Ipotesi esplorativa di sostituzione del secondo ETF
+
+Dopo aver letto il confronto appaiato sulle traiettorie europee, verifichiamo se il suo vantaggio lordo genera ordini utili. I dati 2020–2026 sono già stati esaminati. Il test costituisce una traduzione economica retrospettiva.
+
+Riferimento mensile U94 in EU, U91 negli USA e TR. Conservare il primo titolo, i pesi e le date. Se il secondo ETF dispone della traiettoria completa, cercare un'altra famiglia che soddisfi il veto rispetto al primo, con rendimento a 63 sedute entro 1 punto percentuale e rapporto di volatilità entro 1,10 nei due sensi. Cambiarlo solo se la distanza dal proprio massimo delle 64 chiusure scende di almeno 3 punti. Fra i sostituti ammissibili scegliere quello più vicino al proprio massimo, sciogliendo le parità per scarto di rendimento e ticker. Confrontare la ricerca nella rosa storica Top10 con quella nell'intero paniere. In assenza di dati o sostituti ammissibili conservare il riferimento. Verificare esecuzione, costi e ritardo dell'ordine, numero di sostituzioni e intervallo sulla differenza mensile netta. Astenersi dalla promozione in base a questa analisi retrospettiva.
