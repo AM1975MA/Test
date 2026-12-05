@@ -1,0 +1,13 @@
+# Confronto locale dei candidati
+
+Il punto di partenza è la diagnosi U105 su copertura, correzione dei punteggi e distanza dalla soglia. Si confrontano i K selezionati da U103 con i K candidati immediatamente successivi. La regola è la stessa per i tre panieri e K resta il decile originale.
+
+Per ciascuna coppia con tenuta stimabile da entrambe le parti si registrano la differenza di punteggio U103, divisa per la deviazione standard dei primi 2K, e la differenza di forza della tenuta U105. Dalla storia maturata prima di ogni ordine si stimano due regressioni ridge sulle differenze. Gli obiettivi sono il vantaggio di appartenenza al futuro miglior decile e il vantaggio di rendimento mensile lordo. Ogni mese di training contribuisce con lo stesso peso. Si conservano la regolarizzazione 0,10, il minimo di 12 mesi e lo storico crescente. I coefficienti sono vincolati a essere non negativi in modo che un punteggio U103 peggiore richieda una tenuta migliore per compensarlo.
+
+La variante principale U106 ammette uno scambio solo se migliora il punteggio per i vincitori e se il vantaggio lordo stimato supera 0,30 punti percentuali, pari a una vendita e un acquisto allo 0,15% ciascuno. I costi effettivi vengono applicati soltanto dal simulatore originario. Fra gli scambi ammessi si scelgono coppie disgiunte che massimizzano l’incremento totale previsto nei vincitori. Se manca evidenza si conserva la selezione U103. Come controllo si misura anche lo stesso confronto prima della condizione sul rendimento. La soglia dei costi, l’ampiezza dei candidati e la regolarizzazione sono comuni e fissate prima del backtest.
+
+Il confronto considera il periodo completo dal 2020, gli anni singoli, il 2024–2026 e le esclusioni di un anno alla volta, compreso quello migliore per la nuova variante. Le basi sono U103 e U105, con U104 come riferimento aggiuntivo. I portafogli conservano numero di posizioni, obiettivi di peso 1/K, calendario, universo e regole di esecuzione esistenti.
+
+## Verifica successiva della memoria
+
+Dopo la prima prova si è osservato che i 171 mesi già maturi prima dell’inizio del 2020 negli USA assegnavano un coefficiente U105 più basso ai rimbalzi rispetto agli esempi maturati dal 2020. Una seconda prova mantiene integralmente il confronto locale U106 e cambia soltanto la storia dei due coefficienti dello scambio, limitandola agli ultimi cinque anni di calendario. Si applica la stessa finestra di 60 mesi su tutti i panieri, conservando la storia originale di U103. L’ipotesi nasce dopo aver visto i risultati della prima prova e la verifica è esplorativa. Si prova una sola finestra.
