@@ -1,0 +1,4 @@
+# Due controlli di interpretazione fissati prima della conferma
+
+* Uno sfasamento relativo può restare pressoché costante mentre prezzo e affini salgono o scendono insieme. Per la sola coppia prezzo/prezzi affini, alla frequenza già scelta in sviluppo, confrontare sullo stesso campione il ciclo proprio orientato (livello e quadratura) con l'aggiunta del ciclo orientato degli affini (stessi due termini). Stimare l'incremento rispetto alla medesima regressione ridotta sulle stesse righe. Riportare separatamente dall'effetto del seno della fase relativa.
+* Per la volatilità futura, aggiungere un controllo semplice: media geometrica tra RMS a 21 e a 63 giorni. Peso dato alla volatilità a 63 sedute scelto esclusivamente sul MAE logaritmico 2020–23 con la griglia 0, 0.25, 0.5, 0.75, 1. Confrontare in conferma la previsione per ticker anche con questa miscela. La scelta non modifica la previsione dei prezzi.
