@@ -1,0 +1,9 @@
+{
+  "lag_vol": 21,
+  "periodi": {
+    "prezzo_vol": 42,
+    "prezzi_affini": 10,
+    "vol_affini": 42
+  },
+  "peso63": 0.5
+}
