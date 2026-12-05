@@ -1,0 +1,7 @@
+{
+  "base": "storico_totale",
+  "velocita": "trestati63",
+  "velocita_migliora_ogni_mercato_sviluppo": false,
+  "curvatura": "curva_lineare60",
+  "curvatura_migliora_ogni_mercato_sviluppo": false
+}

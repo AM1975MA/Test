@@ -1,0 +1,16 @@
+mercato,file,righe_identiche
+EU,impronte.csv,79
+EU,origini.csv.gz,222
+EU,orizzonti_date.csv.gz,4662
+EU,forme.csv.gz,552
+EU,inversioni_note.csv.gz,276
+USA,impronte.csv,79
+USA,origini.csv.gz,222
+USA,orizzonti_date.csv.gz,4662
+USA,forme.csv.gz,672
+USA,inversioni_note.csv.gz,348
+TR,impronte.csv,79
+TR,origini.csv.gz,222
+TR,orizzonti_date.csv.gz,4662
+TR,forme.csv.gz,723
+TR,inversioni_note.csv.gz,360

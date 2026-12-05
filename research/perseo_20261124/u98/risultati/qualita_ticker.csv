@@ -1,0 +1,2084 @@
+mercato,ticker,famiglia,prima,ultima,chiusure,buchi_intermedi,salti_25
+EU,18M2.DE,msci emu high dividend yield | APERTO,2010-03-22,2026-11-02,3118,1103,0
+EU,18MN.DE,msci switzerland | APERTO,2023-01-27,2026-11-02,858,98,0
+EU,540J.DE,msci switzerland | APERTO,2018-03-28,2026-11-02,2091,93,0
+EU,AME6.DE,stoxx europe 600 esg | APERTO,2018-04-20,2026-11-02,2144,25,0
+EU,AMES.DE,ibex 35 | APERTO,2024-04-16,2026-11-02,627,20,0
+EU,BEL.BR,FR0000021842,2010-01-04,2026-11-02,4263,13,0
+EU,C001.DE,dax | APERTO,2024-06-17,2026-11-02,577,27,0
+EU,C030.DE,dow jones switzerland titans 30 | APERTO,2024-01-15,2026-11-02,710,1,0
+EU,CAC.PA,cac 40 | APERTO,2010-01-04,2026-11-02,4274,2,0
+EU,CB3G.DE,bloomberg euro treasury green bond tilted | APERTO,2018-04-09,2026-11-02,2113,65,0
+EU,CEMS.DE,msci europe enhanced value | APERTO,2015-09-21,2026-11-02,2729,96,0
+EU,CEUG.DE,msci europe esg broad ctb select | APERTO,2018-03-23,2026-11-02,2178,9,0
+EU,CG1G.DE,dax | APERTO,2010-03-10,2026-11-02,3808,421,0
+EU,CSX5.AS,euro stoxx 50 | APERTO,2010-03-16,2026-11-02,3706,519,0
+EU,D5BK.DE,ftse epra nareit developed europe | APERTO,2010-06-11,2026-11-02,3824,340,0
+EU,D5BL.DE,msci europe enhanced value | APERTO,2010-06-11,2026-11-02,3177,987,0
+EU,DBXD.DE,dax | APERTO,2010-01-04,2026-11-02,4269,7,0
+EU,DBXP.DE,iboxx eur eurozone 1 3 | APERTO,2010-01-04,2026-11-02,4255,21,0
+EU,DBXQ.DE,markit iboxx eur eurozone 3 5 | APERTO,2010-01-04,2026-11-02,4196,80,0
+EU,DXSA.DE,euro stoxx quality dividend 50 | APERTO,2010-01-04,2026-11-02,4264,12,0
+EU,DXSC.DE,msci europe materials 20 35 capped | APERTO,2010-01-04,2026-11-02,4015,261,0
+EU,DXSE.DE,msci europe health care 20 35 capped | APERTO,2010-01-04,2026-11-02,4200,76,0
+EU,DXSK.DE,msci europe consumer staples 20 35 capped | APERTO,2010-01-04,2026-11-02,4171,105,0
+EU,DXSL.DE,msci europe industrials 20 35 capped | APERTO,2010-01-04,2026-11-02,3512,764,0
+EU,E40.PA,cac 40 esg | APERTO,2010-01-04,2026-11-02,4256,20,0
+EU,EEAA.DE,ftse epra nareit eurozone capped | APERTO,2018-02-09,2026-11-02,1571,646,0
+EU,EEPG.DE,ftse epra nareit developed europe green eu ctb | APERTO,2019-11-18,2026-11-02,1671,99,0
+EU,EHF1.DE,msci europe high dividend yield | APERTO,2018-02-02,2026-11-02,1899,323,0
+EU,EL4A.DE,dax | APERTO,2010-01-04,2026-11-02,4269,7,0
+EU,EL4C.DE,stoxx europe strong growth 20 | APERTO,2010-01-05,2026-11-02,3080,1195,0
+EU,EL4F.DE,dax | APERTO,2010-01-04,2026-11-02,4249,27,0
+EU,EL4G.DE,euro stoxx select dividend 30 | APERTO,2010-01-04,2026-11-02,4003,273,0
+EU,EL4X.DE,daxplus maximum dividend | APERTO,2010-01-04,2026-11-02,4269,7,0
+EU,EM1015.MI,bloomberg euro treasury 50bn 10 15 year bond | APERTO,2017-11-27,2026-11-02,2180,88,0
+EU,EM35.MI,bloomberg euro treasury 50bn 3 5 year bond | APERTO,2017-11-27,2026-11-02,2255,13,0
+EU,EUN0.DE,msci europe minimum volatility | APERTO,2016-07-04,2026-11-02,2618,9,0
+EU,EUN2.DE,euro stoxx 50 | APERTO,2010-01-04,2026-11-02,4268,8,0
+EU,EUN9.DE,bloomberg euro government bond 5 7 | APERTO,2016-06-20,2026-11-02,2126,511,0
+EU,EUNH.DE,bloomberg euro treasury bond | APERTO,2016-06-20,2026-11-02,2629,8,0
+EU,EUNK.DE,msci europe | APERTO,2014-08-12,2026-11-02,3066,38,0
+EU,EXH1.DE,stoxx europe 600 oil gas | APERTO,2011-06-02,2026-11-02,3906,8,0
+EU,EXH2.DE,stoxx europe 600 financial services | APERTO,2011-06-02,2026-11-02,3659,255,0
+EU,EXH3.DE,stoxx europe 600 food beverage | APERTO,2011-06-02,2026-11-02,3904,10,0
+EU,EXH4.DE,stoxx europe 600 industrial goods services | APERTO,2011-06-03,2026-11-02,3808,105,0
+EU,EXH5.DE,stoxx europe 600 insurance | APERTO,2011-06-02,2026-11-02,3831,83,0
+EU,EXH6.DE,stoxx europe 600 media | APERTO,2011-06-02,2026-11-02,3066,848,0
+EU,EXH7.DE,stoxx europe 600 personal household goods | APERTO,2011-06-07,2026-11-02,3811,100,0
+EU,EXH8.DE,stoxx europe 600 retail | APERTO,2016-01-04,2026-11-02,2522,232,0
+EU,EXH9.DE,stoxx europe 600 utilities | APERTO,2011-06-02,2026-11-02,3901,13,0
+EU,EXI1.DE,sli | APERTO,2010-01-04,2026-11-02,4180,96,0
+EU,EXI5.DE,stoxx europe 600 real estate | APERTO,2011-06-03,2026-11-02,3829,84,0
+EU,EXS1.DE,dax | APERTO,2010-01-04,2026-11-02,4269,7,0
+EU,EXS2.DE,tecdax | APERTO,2010-01-04,2026-11-02,4268,8,0
+EU,EXS3.DE,mdax | APERTO,2010-01-04,2026-11-02,4269,7,0
+EU,EXSA.DE,stoxx europe 600 | APERTO,2010-01-04,2026-11-02,4269,7,0
+EU,EXSB.DE,divdax | APERTO,2010-01-04,2026-11-02,4269,7,0
+EU,EXSG.DE,euro stoxx select dividend 30 | APERTO,2010-01-04,2026-11-02,4269,7,0
+EU,EXSH.DE,stoxx europe select dividend 30 | APERTO,2010-01-04,2026-11-02,4258,18,0
+EU,EXSI.DE,euro stoxx | APERTO,2010-01-04,2026-11-02,4269,7,0
+EU,EXV1.DE,stoxx europe 600 banks | APERTO,2011-06-02,2026-11-02,3906,8,0
+EU,EXV2.DE,stoxx europe 600 telecommunications | APERTO,2011-06-02,2026-11-02,3892,22,0
+EU,EXV3.DE,stoxx europe 600 technology | APERTO,2011-06-03,2026-11-02,3700,213,0
+EU,EXV4.DE,stoxx europe 600 health care | APERTO,2011-06-02,2026-11-02,3904,10,0
+EU,EXV5.DE,stoxx europe 600 automobiles parts | APERTO,2011-06-02,2026-11-02,3877,37,0
+EU,EXV6.DE,stoxx europe 600 basic resources | APERTO,2011-06-02,2026-11-02,3907,7,0
+EU,EXV7.DE,stoxx europe 600 chemicals | APERTO,2011-06-03,2026-11-02,3793,120,0
+EU,EXV8.DE,stoxx europe 600 construction materials | APERTO,2011-06-03,2026-11-02,3564,349,0
+EU,EXV9.DE,stoxx europe 600 travel leisure | APERTO,2011-06-03,2026-11-02,3448,465,0
+EU,EXW1.DE,euro stoxx 50 | APERTO,2010-01-04,2026-11-02,4269,7,0
+EU,EXX1.DE,euro stoxx banks 30 15 | APERTO,2010-01-04,2026-11-02,4269,7,0
+EU,EXXX.DE,atx | APERTO,2010-01-04,2026-11-02,4246,30,0
+EU,GC40.DE,cac 40 esg | APERTO,2018-02-14,2026-11-02,2142,72,0
+EU,H4ZA.DE,euro stoxx 50 | APERTO,2020-03-23,2026-11-02,1678,7,0
+EU,IAEX.AS,aex | APERTO,2016-01-04,2026-11-02,2754,0,0
+EU,IBCA.DE,bloomberg euro government bond 1 3 | APERTO,2016-05-23,2026-11-02,2623,34,0
+EU,IBCI.AS,bloomberg euro government inflation linked bond | APERTO,2014-11-11,2026-11-02,3029,11,0
+EU,IBCJ.DE,msci poland | APERTO,2016-07-04,2026-11-02,2617,10,0
+EU,IBCL.DE,bloomberg euro government bond 15 30 | APERTO,2016-06-08,2026-11-02,2569,76,0
+EU,IBCM.DE,bloomberg euro government bond 10 | APERTO,2016-06-08,2026-11-02,2633,12,0
+EU,IBCN.DE,bloomberg euro government bond 5 | APERTO,2016-06-09,2026-11-02,2626,18,0
+EU,IM2A.DE,ftse epra nareit eurozone capped | APERTO,2010-01-04,2026-11-02,3553,723,0
+EU,IMEU.AS,msci europe | APERTO,2014-11-10,2026-11-02,3033,8,0
+EU,IMIB.MI,ftse mib | APERTO,2010-01-04,2026-11-02,4072,204,0
+EU,IPRE.DE,ftse epra nareit developed europe | APERTO,2019-01-02,2026-11-02,1921,72,0
+EU,IQQA.DE,euro stoxx select dividend 30 | APERTO,2016-05-23,2026-11-02,2646,11,0
+EU,IQQD.DE,ftse uk dividend | APERTO,2016-05-23,2026-11-02,2576,81,0
+EU,IQQG.DE,euro stoxx total market tmi growth large | APERTO,2016-05-23,2026-11-02,2358,299,0
+EU,IQQP.DE,ftse epra nareit developed europe ex uk dividend | APERTO,2016-05-23,2026-11-02,2648,9,0
+EU,ISFA.AS,ftse 100 | APERTO,2010-01-04,2026-11-02,4257,19,0
+EU,IUSK.DE,msci europe sri select reduced fossil fuels | APERTO,2016-06-08,2026-11-02,2547,98,0
+EU,KX1G.DE,ftse lowest rated eurozone government bond investment grade | APERTO,2018-04-10,2026-11-02,2026,151,0
+EU,LBNK.DE,stoxx europe 600 banks | APERTO,2024-04-17,2026-11-02,646,0,0
+EU,LBRE.DE,stoxx europe 600 basic resources | APERTO,2024-04-25,2026-11-02,634,6,0
+EU,LEEU.DE,ftse epra nareit developed europe | APERTO,2023-11-14,2026-11-02,708,44,0
+EU,LGWS.DE,msci emu value | APERTO,2024-06-17,2026-11-02,579,25,0
+EU,LGWU.DE,msci emu small cap esg broad ctb select | APERTO,2024-02-20,2026-11-02,648,37,0
+EU,LHTC.DE,stoxx europe 600 health care | APERTO,2024-04-25,2026-11-02,638,2,0
+EU,LIRU.DE,stoxx europe 600 insurance | APERTO,2024-04-15,2026-11-02,638,10,0
+EU,LOGS.DE,stoxx europe 600 energy screened | APERTO,2024-04-25,2026-11-02,633,7,0
+EU,LTUG.DE,stoxx europe 600 technology | APERTO,2024-04-25,2026-11-02,635,5,0
+EU,LYQ2.DE,bloomberg euro treasury 50bn 1 3 year bond | APERTO,2017-11-27,2026-11-02,2233,35,0
+EU,LYQ7.DE,bloomberg euro government inflation linked bond | APERTO,2017-11-24,2026-11-02,2263,6,0
+EU,LYSX.DE,euro stoxx 50 | APERTO,2010-01-04,2026-11-02,4246,30,0
+EU,LYXC.DE,bloomberg euro treasury 50bn 5 7 year bond | APERTO,2016-07-22,2026-11-02,2162,451,0
+EU,LYXD.DE,bloomberg euro treasury 50bn 7 10 year bond | APERTO,2016-07-25,2026-11-02,2354,258,0
+EU,LYXIB.MC,ibex 35 | APERTO,2018-09-24,2026-11-02,2058,1,0
+EU,OSX6.DE,stoxx europe 600 esg broad market equal weight | APERTO,2011-08-09,2026-11-02,2437,1429,0
+EU,S7XE.DE,euro stoxx optimised banks | APERTO,2011-05-03,2026-11-02,3818,118,0
+EU,SC00.DE,stoxx europe 600 optimised chemicals | APERTO,2010-01-04,2026-11-02,3015,1261,0
+EU,SC01.DE,stoxx europe 600 optimised construction materials | APERTO,2010-01-04,2026-11-02,2586,1690,0
+EU,SC02.DE,stoxx europe 600 optimised financial services | APERTO,2010-02-11,2026-11-02,2297,1951,0
+EU,SC03.DE,stoxx europe 600 optimised food beverage | APERTO,2010-01-07,2026-11-02,3032,1241,0
+EU,SC06.DE,stoxx europe 600 optimised media | APERTO,2010-01-26,2026-11-02,1860,2400,0
+EU,SC0E.DE,msci europe | APERTO,2016-01-04,2026-11-02,2523,231,0
+EU,SC0S.DE,stoxx europe 600 optimised industrial goods services | APERTO,2010-01-05,2026-11-02,3183,1092,0
+EU,SC0U.DE,stoxx europe 600 optimised banks | APERTO,2010-01-04,2026-11-02,3797,479,0
+EU,SC0Y.DE,stoxx europe 600 optimised insurance | APERTO,2010-01-04,2026-11-02,2783,1493,0
+EU,SC0Z.DE,stoxx europe 600 optimised utilities | APERTO,2010-01-05,2026-11-02,2323,1952,0
+EU,SELD.DE,stoxx europe select dividend 30 | APERTO,2024-02-19,2026-11-02,684,2,0
+EU,SPYZ.DE,msci europe financials 20 35 capped | APERTO,2014-12-10,2026-11-02,2708,311,0
+EU,SXR7.DE,msci emu | APERTO,2010-05-03,2026-11-02,3662,531,0
+EU,SXRD.DE,msci uk small cap | APERTO,2010-08-12,2026-11-02,2246,1874,0
+EU,SXRJ.DE,msci emu small cap | APERTO,2016-01-04,2026-11-02,2740,14,0
+EU,SXRP.DE,bloomberg euro government bond 3 7 | APERTO,2010-01-13,2026-11-02,3236,1033,0
+EU,SXRQ.DE,bloomberg euro government bond 10 | APERTO,2016-01-07,2026-11-02,2392,359,0
+EU,SXRY.DE,ftse mib | APERTO,2016-01-05,2026-11-02,2539,214,0
+EU,SYB3.DE,bloomberg euro 1 3 year treasury bond | APERTO,2012-02-07,2026-11-02,3346,392,0
+EU,TELE.PA,stoxx europe 600 telecommunications | APERTO,2024-04-17,2026-11-02,643,3,0
+EU,UEFD.DE,msci emu small cap | APERTO,2011-11-25,2026-11-02,2945,844,0
+EU,UIM4.DE,msci emu | APERTO,2010-01-04,2026-11-02,3776,500,0
+EU,UIMA.DE,msci europe | APERTO,2010-04-27,2026-11-02,3042,1155,0
+EU,UIME.DE,msci emu value | APERTO,2010-02-02,2026-11-02,2582,1673,0
+EU,UTI.MI,stoxx europe 600 utilities | APERTO,2024-04-17,2026-11-02,641,5,0
+EU,V50A.DE,euro stoxx 50 | APERTO,2018-02-14,2026-11-02,2174,40,0
+EU,X03G.DE,iboxx eur germany | APERTO,2011-12-21,2026-11-02,2403,1368,0
+EU,X57E.DE,markit iboxx eur eurozone 5 7 | APERTO,2010-01-04,2026-11-02,4175,101,0
+EU,X710.DE,markit iboxx eur eurozone 7 10 | APERTO,2010-01-04,2026-11-02,3987,289,0
+EU,XASX.DE,msci uk imi low carbon sri selection capped | APERTO,2015-08-04,2026-11-02,2115,744,0
+EU,XB4A.DE,atx | APERTO,2012-03-13,2026-11-02,3220,493,0
+EU,XDN0.DE,msci nordic countries | APERTO,2013-10-08,2026-11-02,3230,86,0
+EU,XEIN.DE,bloomberg euro government inflation linked bond | APERTO,2010-01-04,2026-11-02,4198,78,0
+EU,XESC.DE,euro stoxx 50 | APERTO,2010-01-04,2026-11-02,4268,8,0
+EU,XESP.DE,solactive spain 40 | APERTO,2017-07-07,2026-11-02,2317,52,0
+EU,XESX.DE,euro stoxx 50 | APERTO,2010-01-04,2026-11-02,4269,7,0
+EU,XGLE.DE,iboxx eur sovereigns eurozone | APERTO,2010-01-04,2026-11-02,4269,7,0
+EU,XMEU.DE,msci europe | APERTO,2010-01-04,2026-11-02,4267,9,0
+EU,XREA.DE,ftse epra nareit developed europe ex uk capped | APERTO,2014-09-25,2026-11-02,2716,356,0
+EU,XS6R.DE,msci europe utilities 20 35 capped | APERTO,2010-01-04,2026-11-02,3377,899,0
+EU,XS7R.DE,msci europe financials 20 35 capped | APERTO,2010-01-04,2026-11-02,4219,57,0
+EU,XS8R.DE,msci europe information technology 20 35 capped | APERTO,2010-01-04,2026-11-02,3750,526,0
+EU,XSMI.DE,solactive swiss large cap | APERTO,2010-01-04,2026-11-02,4252,24,0
+EU,XSX6.DE,stoxx europe 600 | APERTO,2010-01-04,2026-11-02,4263,13,0
+EU,XXSC.DE,msci europe small cap | APERTO,2010-01-04,2026-11-02,4249,27,0
+EU,ZPRP.DE,ftse epra nareit developed europe ex uk | APERTO,2015-08-12,2026-11-02,2613,240,0
+EU,ZPRX.DE,msci europe small cap value weighted | APERTO,2015-02-25,2026-11-02,2768,201,0
+EU,XAD5.DE,DE000A1E0HR8,2019-02-01,2026-11-02,1966,5,0
+EU,EXXY.DE,DE000A0H0728,2019-02-01,2026-11-02,1967,4,0
+EU,OD7F.DE,GB00B15KXV33,,,0,0,0
+EU,OD7L.DE,JE00BN7KB334,,,0,0,0
+USA,DIA,US indice Dow Jones Industrial Average Net Total Return,2004-01-02,2026-11-02,5745,0,0
+USA,IJR,US indice S&P 600 Small Cap Index (NET),2004-01-02,2026-11-02,5745,0,0
+USA,SCHD,SCHD,2011-10-20,2026-11-02,3780,0,0
+USA,QUAL,US indice MSCI USA Sector Neutral Quality Net Index,2013-07-18,2026-11-02,3343,1,0
+USA,RSP,US indice S&P 500 Equal Weight Net Total Return Index,2004-01-02,2026-11-02,5745,0,0
+USA,DGRO,DGRO,2014-06-12,2026-11-02,3117,0,0
+USA,IJH,US indice S&P MidCap 400 Index,2004-01-02,2026-11-02,5745,0,0
+USA,IWF,IWF,2004-01-02,2026-11-02,5745,0,0
+USA,HDV,HDV,2011-03-31,2026-11-02,3921,0,0
+USA,MDY,US indice S&P MidCap 400 Index,2004-01-02,2026-11-02,5745,0,0
+USA,SCHB,SCHB,2009-11-03,2026-11-02,4275,0,0
+USA,IWM,US indice Russell 2000 Index,2004-01-02,2026-11-02,5745,0,0
+USA,MTUM,MTUM,2013-04-18,2026-11-02,3405,2,0
+USA,SCHX,SCHX,2009-11-03,2026-11-02,4275,0,0
+USA,SPY,US S&P 500,2004-01-02,2026-11-02,5745,0,0
+USA,IVV,US S&P 500,2004-01-02,2026-11-02,5745,0,0
+USA,VTI,VTI,2004-01-02,2026-11-02,5745,0,0
+USA,VO,VO,2004-01-30,2026-11-02,5723,3,0
+USA,VB,VB,2004-01-30,2026-11-02,5726,0,0
+USA,VUG,VUG,2004-01-30,2026-11-02,5724,2,0
+USA,VTV,VTV,2004-01-30,2026-11-02,5726,0,0
+USA,IWD,IWD,2004-01-02,2026-11-02,5745,0,0
+USA,IWN,IWN,2004-01-02,2026-11-02,5745,0,0
+USA,SPLV,US indice S&P 500 Low Volatility Index,2011-05-05,2026-11-02,3897,0,0
+USA,IHI,IHI,2006-05-05,2026-11-02,5156,0,0
+USA,KBE,KBE,2005-11-15,2026-11-02,5273,0,0
+USA,IYT,IYT,2004-01-02,2026-11-02,5745,0,0
+USA,KRE,KRE,2006-06-22,2026-11-02,5123,0,0
+USA,ITA,ITA,2006-05-05,2026-11-02,5156,0,0
+USA,FDN,US indice Dow Jones Internet Composite Index,2006-06-23,2026-11-02,5110,12,0
+USA,XBI,XBI,2006-02-06,2026-11-02,5218,0,0
+USA,XLK,XLK,2004-01-02,2026-11-02,5745,0,0
+USA,XLF,XLF,2004-01-02,2026-11-02,5745,0,0
+USA,XLE,XLE,2004-01-02,2026-11-02,5745,0,0
+USA,XLV,XLV,2004-01-02,2026-11-02,5745,0,0
+USA,XLI,XLI,2004-01-02,2026-11-02,5745,0,0
+USA,XLY,XLY,2004-01-02,2026-11-02,5745,0,0
+USA,XLP,XLP,2004-01-02,2026-11-02,5745,0,0
+USA,XLU,XLU,2004-01-02,2026-11-02,5745,0,0
+USA,XLB,XLB,2004-01-02,2026-11-02,5745,0,0
+USA,XRT,XRT,2006-06-22,2026-11-02,5121,2,0
+USA,BIL,BIL,2007-05-30,2026-11-02,4889,0,0
+USA,IEF,US indice ICE U.S. Treasury 7-10 Year Bond Index,2004-01-02,2026-11-02,5745,0,0
+USA,IEI,US indice ICE U.S. Treasury 3-7 Year Bond Index,2007-01-11,2026-11-02,4984,0,0
+USA,MUB,MUB,2007-09-10,2026-11-02,4818,0,0
+USA,SCHP,SCHP,2010-08-05,2026-11-02,4086,0,0
+USA,EDV,EDV,2008-01-29,2026-11-02,4703,18,0
+USA,SHY,US indice ICE U.S. Treasury 1-3 Year Bond Index,2004-01-02,2026-11-02,5745,0,0
+USA,TLT,US indice ICE U.S. Treasury 20+ Year Bond Index,2004-01-02,2026-11-02,5745,0,0
+USA,TIP,TIP,2004-01-02,2026-11-02,5745,0,0
+USA,SHV,SHV,2007-01-11,2026-11-02,4984,0,0
+USA,VGSH,VGSH,2009-11-23,2026-11-02,4261,0,0
+USA,VGIT,VGIT,2009-11-23,2026-11-02,4258,3,0
+USA,VGLT,VGLT,2010-01-05,2026-11-02,4226,7,0
+USA,MBB,US indice Bloomberg U.S. MBS Index,2007-03-16,2026-11-02,4939,1,0
+USA,COMT,COMT,2014-10-16,2026-11-02,3022,7,0
+USA,GLD,US oro fisico,2004-11-18,2026-11-02,5523,0,0
+USA,SLV,SLV,2006-04-28,2026-11-02,5161,0,1
+USA,GSG,GSG,2006-07-21,2026-11-02,5103,0,0
+USA,IYR,IYR,2004-01-02,2026-11-02,5745,0,0
+USA,PPLT,PPLT,2010-01-08,2026-11-02,4230,0,0
+USA,CPER,CPER,2011-11-15,2026-11-02,3433,329,0
+USA,DBB,DBB,2007-01-05,2026-11-02,4988,0,0
+USA,VNQ,VNQ,2004-09-29,2026-11-02,5559,0,0
+USA,DBC,DBC,2006-02-06,2026-11-02,5218,0,0
+USA,PALL,PALL,2010-01-08,2026-11-02,4230,0,0
+USA,BNO,BNO,2010-06-02,2026-11-02,4104,27,0
+USA,DBA,DBA,2007-01-05,2026-11-02,4988,0,0
+USA,IAU,US oro fisico,2005-01-28,2026-11-02,5475,0,0
+USA,USO,USO,2006-04-10,2026-11-02,5174,0,2
+USA,UNG,UNG,2007-04-18,2026-11-02,4918,0,0
+USA,DBO,DBO,2007-01-05,2026-11-02,4988,0,0
+USA,USL,USL,2007-12-06,2026-11-02,4745,11,0
+USA,CORN,CORN,2010-06-09,2026-11-02,4126,0,0
+USA,KIE,US78464A7899,2024-12-03,2026-11-02,480,0,0
+USA,XSD,US78464A8624,2024-12-03,2026-11-02,480,0,0
+TR,DE0002635265,iboxx pfandbriefe | APERTO,2019-02-01,2026-11-02,1967,4,0
+TR,DE0002635299,stoxx europe select dividend 30 | APERTO,2019-02-01,2026-11-02,1967,4,0
+TR,DE0002635307,stoxx europe 600 | APERTO,2019-02-01,2026-11-02,1967,4,0
+TR,DE0005933923,mdax | APERTO,2019-02-01,2026-11-02,1967,4,0
+TR,DE0005933931,dax | APERTO,2019-02-01,2026-11-02,1967,4,0
+TR,DE0005933964,sli | APERTO,2019-02-01,2026-11-02,1961,10,0
+TR,DE0005933980,stoxx europe large 200 | APERTO,2019-02-01,2026-11-02,1928,43,0
+TR,DE0005933998,stoxx europe mid 200 | APERTO,2019-02-01,2026-11-02,1967,4,0
+TR,DE0006289309,euro stoxx banks 30 15 | APERTO,2019-02-01,2026-11-02,1967,4,0
+TR,DE0006289382,dow jones global titans 50 | APERTO,2019-02-01,2026-11-02,1967,4,0
+TR,DE0006289465,eb rexx government germany | APERTO,2019-02-01,2026-11-02,1958,13,0
+TR,DE000A0D8Q07,euro stoxx | APERTO,2019-02-01,2026-11-02,1967,4,0
+TR,DE000A0D8Q49,dow jones us select dividend | APERTO,2019-02-01,2026-11-02,1950,21,0
+TR,DE000A0D8QZ7,stoxx europe small 200 | APERTO,2019-02-01,2026-11-02,1967,4,0
+TR,DE000A0F5UG3,dow jones sustainability eurozone ex alcohol tobacco gambling and others | APERTO,2019-02-01,2026-11-02,1963,8,0
+TR,DE000A0F5UH1,stoxx global select dividend 100 | APERTO,2019-02-01,2026-11-02,1967,4,0
+TR,DE000A0F5UJ7,stoxx europe 600 banks | APERTO,2019-02-01,2026-11-02,1967,4,0
+TR,DE000A0F5UK5,stoxx europe 600 basic resources | APERTO,2019-02-01,2026-11-02,1967,4,0
+TR,DE000A0H0728,bloomberg commodity | APERTO,2019-02-01,2026-11-02,1967,4,0
+TR,DE000A0H0785,iboxx eur liquid sovereigns capped 1 5 10 5 | APERTO,2019-02-01,2026-11-02,1935,36,0
+TR,DE000A0H08E0,stoxx europe 600 chemicals | APERTO,2019-02-01,2026-11-02,1964,7,0
+TR,DE000A0H08F7,stoxx europe 600 construction materials | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,DE000A0H08G5,stoxx europe 600 financial services | APERTO,2019-02-01,2026-11-02,1949,22,0
+TR,DE000A0H08H3,stoxx europe 600 food beverage | APERTO,2019-02-01,2026-11-02,1967,4,0
+TR,DE000A0H08J9,stoxx europe 600 industrial goods services | APERTO,2019-02-01,2026-11-02,1967,4,0
+TR,DE000A0H08K7,stoxx europe 600 insurance | APERTO,2019-02-01,2026-11-02,1967,4,0
+TR,DE000A0H08L5,stoxx europe 600 media | APERTO,2019-02-01,2026-11-02,1847,124,0
+TR,DE000A0H08M3,stoxx europe 600 oil gas | APERTO,2019-02-01,2026-11-02,1967,4,0
+TR,DE000A0H08N1,stoxx europe 600 personal household goods | APERTO,2019-02-01,2026-11-02,1964,7,0
+TR,DE000A0H08P6,stoxx europe 600 retail | APERTO,2019-02-01,2026-11-02,1890,81,0
+TR,DE000A0H08Q4,stoxx europe 600 technology | APERTO,2019-02-01,2026-11-02,1967,4,0
+TR,DE000A0H08R2,stoxx europe 600 telecommunications | APERTO,2019-02-01,2026-11-02,1967,4,0
+TR,DE000A0H08S0,stoxx europe 600 travel leisure | APERTO,2019-02-01,2026-11-02,1931,40,0
+TR,DE000A0Q4R02,stoxx europe 600 utilities | APERTO,2019-02-01,2026-11-02,1967,4,0
+TR,DE000A0Q4R28,stoxx europe 600 automobiles parts | APERTO,2019-02-01,2026-11-02,1967,4,0
+TR,DE000A0Q4R36,stoxx europe 600 health care | APERTO,2019-02-01,2026-11-02,1967,4,0
+TR,DE000A0Q4R44,stoxx europe 600 real estate | APERTO,2019-02-01,2026-11-02,1967,4,0
+TR,DE000A0Q4R69,dax esg target | APERTO,2021-05-20,2026-11-02,1387,5,0
+TR,DE000A0Q4RZ9,eb rexx government germany 0 1 | APERTO,2019-02-01,2026-11-02,1963,8,0
+TR,DE000A1E0HR8,gold | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,DE000A2QP349,mdax | APERTO,2021-04-29,2026-11-02,1261,146,0
+TR,DE000A2QP4A8,stoxx europe 600 automobiles parts | APERTO,2023-05-22,2026-11-02,697,182,0
+TR,DE000A2QP4B6,stoxx europe 600 | APERTO,2023-03-06,2026-11-02,866,65,0
+TR,DE000A2QP4C4,dow jones global titans 50 | APERTO,2025-07-01,2026-11-02,305,37,0
+TR,FR0007054358,euro stoxx 50 | APERTO,2019-02-01,2026-11-02,1963,8,0
+TR,FR0007056841,dow jones industrial average | APERTO,2019-02-01,2026-11-02,1951,20,0
+TR,FR0010245514,topix | APERTO,2019-02-01,2026-11-02,1945,26,0
+TR,FR0010261198,msci europe | APERTO,2019-02-01,2026-11-02,1920,51,0
+TR,FR0010315770,msci world | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,FR0010361683,msci india | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,FR0010405431,msci greece imi coca cola 20 35 | APERTO,2019-02-01,2026-11-02,1959,12,0
+TR,FR0010429068,msci emerging markets | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,FR0010510800,solactive euro overnight return | APERTO,2019-02-01,2026-11-02,1950,21,0
+TR,FR0010524777,msci acwi imi new energy filtered | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,FR0010527275,msci acwi imi water filtered | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,FR0010655712,dax | APERTO,2019-02-01,2026-11-02,1954,17,0
+TR,FR0010655746,ibex 35 | APERTO,2024-04-16,2026-11-02,627,21,0
+TR,FR0010754200,ftse eurozone government bill 0 6 month capped | APERTO,2019-02-05,2026-11-02,1369,600,0
+TR,FR0010756114,msci world ex emu | APERTO,2019-02-01,2026-11-02,1965,6,0
+TR,FR0010821819,msci europe ex emu esg leaders select 5 issuer capped | APERTO,2019-02-01,2026-11-02,1596,375,0
+TR,FR0011550185,s p 500 | APERTO,2019-02-01,2026-11-02,1964,7,0
+TR,FR0011550193,stoxx europe 600 | APERTO,2019-02-01,2026-11-02,1947,24,0
+TR,FR0011857234,mdax | APERTO,2019-02-04,2026-11-02,469,1501,0
+TR,FR0012739431,euro stoxx 50 | APERTO,2019-02-01,2026-11-02,1752,219,0
+TR,FR0013041530,s p 500 | EUR,2019-02-11,2026-11-02,1891,74,0
+TR,GB00B15KXV33,bloomberg wti crude oil multi tenor | APERTO,,,0,0,0
+TR,IE000004V778,msci world sri filtered pab | APERTO,2024-02-05,2026-11-02,622,75,0
+TR,IE00000EF730,ishares europe equity enhanced active | APERTO,2024-08-07,2026-11-02,485,83,0
+TR,IE00002ZKAP0,xtrackers europe equity enhanced active | APERTO,2025-06-12,2026-11-02,280,75,0
+TR,IE00004PGEY9,jp morgan eurozone research enhanced index equity active | APERTO,2022-05-06,2026-11-02,852,294,0
+TR,IE00004S2680,bloomberg euro aggregate treasury 1 3 year | APERTO,2025-04-01,2026-11-02,335,69,0
+TR,IE00005YSIA4,jp morgan japan research enhanced index equity active | APERTO,2022-06-22,2026-11-02,704,409,0
+TR,IE0000902GT6,wisdomtree global megatrends equity | APERTO,2023-12-12,2026-11-02,691,42,0
+TR,IE0000BH4WF5,bloomberg euro corporate ex financials bond | APERTO,2022-07-05,2026-11-02,777,327,0
+TR,IE0000EAPBT6,jp morgan us equity premium income active | APERTO,2024-11-11,2026-11-02,375,125,0
+TR,IE0000FCGYF9,s p china a midcap 500 | APERTO,2022-05-20,2026-10-28,419,714,0
+TR,IE0000H445G8,marketgrader new china screened | APERTO,2021-10-01,2026-11-02,1228,69,0
+TR,IE0000MMQ5M5,msci usa low carbon sri selection | EUR,2022-04-14,2026-11-02,1006,154,0
+TR,IE0000MR4GH9,bloomberg msci december 2032 maturity eur corporate esg screened | APERTO,2024-11-12,2026-11-02,480,19,0
+TR,IE0000QLH0G6,ftse all world | APERTO,2023-07-03,2026-11-02,837,12,0
+TR,IE0000UW95D6,jp morgan global research enhanced index equity active | EUR,2021-12-16,2026-11-02,1011,232,0
+TR,IE0000VITHT2,bloomberg msci december 2028 maturity usd corporate esg screened | APERTO,2023-08-14,2026-11-02,796,23,0
+TR,IE0000XTDDA8,indxx artificial intelligence | APERTO,2024-09-30,2026-11-02,491,39,0
+TR,IE00013A2XD6,msci acwi sri select reduced fossil fuel | APERTO,2022-12-14,2026-11-02,891,97,0
+TR,IE00016PSX47,msci world esg selection p series 5 issuer capped | APERTO,2023-07-12,2026-11-02,836,6,0
+TR,IE00018LB0D8,s p developed ex korea largemidcap esg enhanced financials | APERTO,2023-07-28,2026-11-02,687,143,0
+TR,IE0001GSQ2O9,msci world esg broad ctb select | APERTO,2023-12-06,2026-11-02,736,1,0
+TR,IE0001J5A2T9,mvis global circular economy esg | APERTO,2022-10-31,2026-11-02,949,71,0
+TR,IE0001JH5CB4,solactive iss esg developed markets europe net zero pathway | APERTO,2022-09-28,2026-11-02,491,552,0
+TR,IE0001R850E1,nasdaq us small mid cap rising dividend achievers | APERTO,2024-09-30,2026-11-02,526,4,0
+TR,IE0001UQQ933,solactive gerd kommer multifactor equity | APERTO,2023-06-21,2026-11-02,851,6,0
+TR,IE0001VDDL68,bloomberg msci global high yield corporate climate transition esg bond | APERTO,2023-02-03,2026-10-30,411,540,0
+TR,IE0001VXZTV7,ftse emerging all cap choice | APERTO,2022-11-04,2026-11-02,679,337,0
+TR,IE00023EZQ82,stoxx global digital entertainment and education | APERTO,2022-07-11,2026-11-02,1036,64,0
+TR,IE000264WWY0,bloomberg msci december 2028 maturity eur corporate esg screened | APERTO,2023-08-14,2026-11-02,806,13,0
+TR,IE00026BEVM6,s p developed ex korea largemidcap sustainability enhanced industrials | APERTO,2022-10-27,2026-11-02,781,241,0
+TR,IE00028H9QJ8,bloomberg msci usd corporate and agency green bond | EUR,2021-07-13,2026-11-02,1216,139,0
+TR,IE0002EI5AG0,s p 500 equal weight | EUR,2021-11-09,2026-11-02,1218,52,0
+TR,IE0002L5QB31,cboe s p 500 buywrite 15 wht | APERTO,2023-07-21,2026-11-02,826,9,0
+TR,IE0002PG6CA6,mvis global rare earth strategic metals | APERTO,2021-09-29,2026-11-02,1294,5,0
+TR,IE0002PGSLZ5,xtrackers us equity enhanced active | APERTO,2025-07-25,2026-11-02,255,69,0
+TR,IE0002RPS3K2,solactive global hydrogen | APERTO,2022-02-10,2026-11-02,1187,18,0
+TR,IE0002SCQ8X0,msci japan esg enhanced focus ctb | EUR,2024-08-14,2026-11-02,515,48,0
+TR,IE0002VEN3U3,msci world | EUR,2025-06-09,2026-11-02,263,95,0
+TR,IE0002Y8CX98,wisdomtree europe defence ucits | APERTO,2025-03-11,2026-11-02,418,1,0
+TR,IE0002ZM3JI1,solactive iss esg united states net zero pathway | APERTO,2024-05-29,2026-11-02,409,209,0
+TR,IE00036F4K40,msci acwi imi sdg 3 good health and well being select | APERTO,2023-03-15,2026-11-02,793,131,0
+TR,IE0003A512E4,ark artificial intelligence robotics | APERTO,2024-04-22,2026-11-02,642,2,0
+TR,IE0003B4BV34,msci usa tech 125 universal | APERTO,2024-08-27,2026-11-02,541,13,0
+TR,IE0003BJ2JS4,wisdomtree uranium and nuclear energy ucits | APERTO,2025-03-12,2026-11-02,414,4,0
+TR,IE0003HUCA83,bloomberg global treasury developed countries float adjusted | EUR,2025-03-31,2026-11-02,317,88,0
+TR,IE0003KQ8JX1,jp morgan us growth equity active | APERTO,2024-01-31,2026-11-02,438,262,0
+TR,IE0003NQ0IY5,msci world quality low carbon sri screened select | APERTO,2023-07-27,2026-11-02,745,86,0
+TR,IE0003RQ9F90,nasdaq 100 | APERTO,2025-04-07,2026-11-02,306,94,0
+TR,IE0003UVYC20,jp morgan global equity premium income active | APERTO,2023-12-08,2026-11-02,733,2,0
+TR,IE0003W9O921,bloomberg msci usd corporate and agency green bond | APERTO,2021-07-13,2026-10-30,682,672,0
+TR,IE0003WEWAX4,solactive sustainable health and wellness | APERTO,2023-08-15,2026-11-02,496,322,0
+TR,IE0003XJA0J9,solactive gbs global markets large mid cap | APERTO,2024-07-15,2026-11-02,583,2,0
+TR,IE0003Z9E2Y3,solactive global copper miners | APERTO,2021-11-25,2026-11-02,1251,7,0
+TR,IE0003ZXNJY5,s p global timber forestry | APERTO,2024-11-06,2026-11-02,425,78,0
+TR,IE00043L4HU0,ice us treasury 10 20 year bond | EUR,2025-06-30,2026-11-02,272,71,0
+TR,IE000472H9T4,nasdaq 100 | APERTO,2025-09-01,2026-11-02,290,8,0
+TR,IE00049TNTV6,jp morgan eur aggregate bond active | APERTO,2025-01-30,2026-11-02,257,190,0
+TR,IE0004CIQ1O4,msci world esg selection p series 5 issuer capped | EUR,2024-08-14,2026-11-02,502,61,0
+TR,IE0004I037N4,ftse emerging | APERTO,2024-12-12,2026-11-02,374,103,0
+TR,IE0004J37T45,s p 500 scored screened | APERTO,2023-08-18,2026-11-02,706,109,0
+TR,IE0004KLW911,iboxx msci esg usd emerging markets sovereigns quality weighted | APERTO,2022-07-08,2026-11-02,415,686,0
+TR,IE0004L9EID2,bloomberg indian government far bond | APERTO,2024-09-27,2026-11-02,384,147,0
+TR,IE0004MFRED4,s p 500 equal weight scored screened | APERTO,2022-12-15,2026-11-02,883,104,0
+TR,IE0004U3TX15,istoxx access metaverse | APERTO,2022-09-19,2026-11-02,836,214,0
+TR,IE0005042456,ftse 100 | APERTO,2019-02-01,2026-11-02,1964,7,0
+TR,IE00050EGWG5,xtrackers dje us equity research | APERTO,2025-02-07,2026-11-02,414,27,0
+TR,IE00052T92P8,s p developed ex korea largemidcap sustainability enhanced utilities | APERTO,2022-10-14,2026-11-02,859,172,0
+TR,IE0005B8WVT6,mvis global future of food esg | APERTO,2022-07-01,2026-11-02,1017,89,0
+TR,IE0005CH3U28,jp morgan us growth equity active | APERTO,2024-03-11,2026-11-02,546,126,0
+TR,IE0005E47AH7,msci acwi imi sdg 9 industry innovation and infrastructure select | APERTO,2023-02-08,2026-11-02,666,283,0
+TR,IE0005E8B9S4,russell 1000 growth | APERTO,2024-10-07,2026-11-02,510,15,0
+TR,IE0005MWBFR7,jp morgan global research enhanced index equity active | APERTO,2024-11-06,2026-11-02,468,35,0
+TR,IE0005NYD352,s p developed ex korea largemidcap sustainability enhanced consumer staples | APERTO,2022-10-14,2026-11-02,849,182,0
+TR,IE0005TF96I9,mvis global bionic healthcare esg | APERTO,2022-12-09,2026-11-02,775,216,0
+TR,IE0005YK6564,north shore sprott uranium miners | APERTO,2025-10-14,2026-11-02,265,2,0
+TR,IE00061J0RC6,s p developed ex korea largemidcap sustainability enhanced consumer discretionary | APERTO,2022-11-07,2026-11-02,788,227,0
+TR,IE00063FT9K6,stoxx global copper miners | APERTO,2023-10-06,2026-11-02,761,19,0
+TR,IE00063GNWK1,msci usa selection | APERTO,2024-08-28,2026-11-02,377,176,0
+TR,IE00069JGT58,jp morgan us research enhanced index equity sri paris aligned active | APERTO,2023-08-21,2026-11-02,480,334,0
+TR,IE0006D3PGW3,ftse emerging ex china | APERTO,2024-11-08,2026-11-02,330,171,0
+TR,IE0006FDYJF8,msci japan select sustainability screened ctb | APERTO,2023-04-06,2026-11-02,490,418,0
+TR,IE0006FFX5U1,msci acwi imi innovation select screened 200 | APERTO,2022-10-19,2026-11-02,411,617,0
+TR,IE0006FM6MI8,s p developed ex korea largemidcap sustainability enhanced health care | APERTO,2022-10-14,2026-11-02,990,41,0
+TR,IE0006GNB732,bloomberg msci euro high yield sustainable and sri pab | APERTO,2022-07-15,2026-11-02,669,427,0
+TR,IE0006HMLPV6,jp morgan us research enhanced index equity sri paris aligned active | EUR,2023-09-05,2026-10-26,369,429,0
+TR,IE0006K7DEL9,franklin sustainable euro green corporate 1 5 year | APERTO,2023-11-01,2026-11-02,358,404,0
+TR,IE0006KNOFD1,fidelity sustainable global high yield bond paris aligned multifactor | EUR,2023-02-08,2026-11-02,519,430,0
+TR,IE0006LBEDV2,invesco eur corporate bond esg multi factor | APERTO,2022-07-13,2026-10-29,352,744,0
+TR,IE0006MM8VN6,jp morgan global aggregate bond active | APERTO,2023-10-23,2026-11-02,278,491,0
+TR,IE0006PTRUI8,msci emu transition aware select | APERTO,2024-07-03,2026-11-02,319,274,0
+TR,IE0006QCIHM0,fidelity sustainable global corporate bond paris aligned multifactor | EUR,2025-10-14,2026-11-02,254,13,0
+TR,IE0006SEWKA2,jp morgan global emerging markets research enhanced index equity active | APERTO,2024-11-04,2026-11-02,401,104,0
+TR,IE0006VDD4K1,ftse all world | EUR,2023-07-07,2026-11-02,700,145,0
+TR,IE0006WW1TQ4,msci world ex usa | APERTO,2024-03-14,2026-11-02,667,2,0
+TR,IE0006YM7D84,bloomberg msci us high yield sustainable and sri | APERTO,2022-07-13,2026-11-02,820,278,0
+TR,IE000716YHJ7,ftse all world | APERTO,2023-07-03,2026-11-02,842,7,0
+TR,IE00072RHT03,s p kensho global cyber security screened | APERTO,2024-11-06,2026-11-02,492,11,0
+TR,IE00074JLU02,solactive iss esg japan net zero pathway | APERTO,2024-06-03,2026-11-02,528,87,0
+TR,IE00075IVKF9,nasdaq sprott junior uranium miners | APERTO,2025-10-14,2026-11-02,265,2,0
+TR,IE00077FRP95,solactive global superdividend | APERTO,2022-02-21,2026-11-02,1168,30,0
+TR,IE000783LRG9,jp morgan eurozone research enhanced index equity active | APERTO,2022-06-01,2026-11-02,605,523,0
+TR,IE0007BT2BH8,invesco eur government and related green transition | APERTO,2023-08-09,2026-11-02,309,513,0
+TR,IE0007HKA9K1,solactive brandfinance global brands | APERTO,2023-10-19,2026-11-02,664,107,0
+TR,IE0007I99HX7,morningstar wide moat focus | APERTO,2024-01-19,2026-11-02,665,43,0
+TR,IE0007M3MLF3,wisdomtree global developed quality dividend growth | EUR,2023-04-11,2026-11-02,543,364,0
+TR,IE0007P4PBU1,msci china | APERTO,2022-08-05,2026-11-02,808,273,0
+TR,IE0007ULOZS8,s p 500 scored screened | APERTO,2022-12-13,2026-11-02,755,234,0
+TR,IE0007WJ6B10,msci acwi imi sdg 6 clean water and sanitation select | APERTO,2023-03-13,2026-11-02,853,73,0
+TR,IE0007WMHDE3,vettafi making europe great again | APERTO,2023-08-16,2026-11-02,503,314,0
+TR,IE0007Y8Y157,marketvector global quantum leaders | APERTO,2025-05-26,2026-11-02,366,2,0
+TR,IE0008119MO8,s p india tech | APERTO,2024-03-11,2026-11-02,620,52,0
+TR,IE00082MOBL9,solactive european superdividend | APERTO,2025-09-12,2026-11-02,287,2,0
+TR,IE0008470928,stoxx europe 50 | APERTO,2019-02-01,2026-11-02,1893,78,0
+TR,IE0008471009,euro stoxx 50 | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00085PWS28,msci world ex usa | APERTO,2024-09-20,2026-11-02,512,24,0
+TR,IE0008BA4TY1,rex crypto equity income growth | APERTO,2025-07-08,2026-11-02,333,4,0
+TR,IE0008GRJRO8,s p europe defense vision | APERTO,2025-08-28,2026-11-02,299,1,0
+TR,IE0008LRGGP4,hanetf infrastructure capital preferred income | APERTO,2025-09-29,2026-11-02,275,3,0
+TR,IE0008M1R3N4,solactive us mega cap 100 select | APERTO,2025-05-14,2026-11-02,313,63,0
+TR,IE0008QIFH42,jp morgan eur aggregate bond active | APERTO,2025-02-03,2026-11-02,364,81,0
+TR,IE0008RX29L5,wilderhill wind energy | APERTO,2025-06-19,2026-11-02,343,7,0
+TR,IE0008SEV3B2,invesco eur government and related green transition | APERTO,2023-07-14,2026-10-30,466,373,0
+TR,IE0008T6IUX0,ftse developed asia pacific all cap choice | APERTO,2022-11-28,2026-11-02,785,215,0
+TR,IE0008TKP6O7,msci usa select esg rating and trend leaders | APERTO,2023-11-28,2026-11-02,732,11,0
+TR,IE0008YN0OY8,msci world minimum volatility low carbon sri screened select | APERTO,2023-08-15,2026-11-02,580,238,0
+TR,IE00091SR7N7,iboxx global developed markets liquid high yield capped | EUR,2023-10-06,2026-11-02,642,138,0
+TR,IE00093SKUY4,bloomberg us aggregate bond | EUR,2024-03-01,2026-10-30,394,283,0
+TR,IE000940RNE6,wisdomtree blockchain ucits | APERTO,2022-09-19,2026-11-02,941,109,0
+TR,IE00094FRAA6,solactive china electric vehicle and battery | APERTO,2022-01-27,2026-11-02,1022,193,0
+TR,IE0009BI8Z04,msci world ex usa | APERTO,2025-03-12,2026-11-02,358,60,0
+TR,IE0009DRDY20,solactive gbs developed markets large mid cap | APERTO,2024-11-25,2026-11-02,488,2,0
+TR,IE0009EDBBS3,goldman sachs eur investment grade corporate bond active | APERTO,2025-01-31,2026-11-02,314,132,0
+TR,IE0009HF1MK9,solactive gbs global markets large mid cap | APERTO,2024-03-15,2026-11-02,666,2,0
+TR,IE0009SJ3GE3,s p developed ex korea largemidcap sustainability enhanced energy | APERTO,2022-10-28,2026-11-02,837,184,0
+TR,IE0009TJ5T70,solactive j p morgan asset management carbon transition global equity ctb | APERTO,2024-11-19,2026-11-02,320,174,0
+TR,IE0009VWHAE6,ishares us equity enhanced active | APERTO,2024-08-06,2026-11-02,490,79,0
+TR,IE0009W21NT4,msci world selection | EUR,2024-08-28,2026-11-02,390,163,0
+TR,IE0009Y1MQJ2,ishares world equity factor rotation active | APERTO,2025-01-23,2026-11-02,350,102,0
+TR,IE000A0RC215,bloomberg 2028 maturity usd corporate bond screened | APERTO,2024-07-11,2026-11-02,263,324,0
+TR,IE000A7N3IV0,jp morgan all country research enhanced index equity active | APERTO,2024-12-18,2026-11-02,314,159,0
+TR,IE000AIFGRB9,s p developed ex korea largemidcap esg enhanced energy | APERTO,2023-05-12,2026-11-02,579,306,0
+TR,IE000AK4O3W6,bloomberg msci euro corporate 0 3 esg sri | APERTO,2022-06-01,2026-11-02,1038,90,0
+TR,IE000ANYHV73,s p developed ex korea largemidcap sustainability enhanced communication services | APERTO,2022-10-27,2026-11-02,848,174,0
+TR,IE000APK27S2,bloomberg msci global aggregate green bond esg sri | EUR,2021-08-27,2026-11-02,1304,18,0
+TR,IE000AQ7A2X6,bloomberg global aggregate bond | EUR,2023-02-22,2026-11-02,776,163,0
+TR,IE000AWRDWI7,chinext 50 capped | APERTO,2024-06-24,2026-11-02,496,104,0
+TR,IE000AWT6D61,iboxx usd liquid investment grade 0 5 | EUR,2023-10-27,2026-11-02,546,219,0
+TR,IE000AZOUN82,msci world select catholic principles esg universal and low carbon | APERTO,2024-05-02,2026-11-02,500,137,0
+TR,IE000B1A2798,bloomberg global treasury developed countries float adjusted | EUR,2025-03-28,2026-11-02,372,34,0
+TR,IE000B5UZSG9,fidelity japan equity research enhanced | APERTO,2023-09-29,2026-11-02,273,512,0
+TR,IE000B9PQW54,mvis global future healthcare esg | APERTO,2022-09-21,2026-11-02,876,172,0
+TR,IE000BI0GCN3,ftse actuaries uk conventional gilts all stocks | EUR,2022-10-18,2026-11-02,880,149,0
+TR,IE000BI8OT95,msci world | APERTO,2024-11-04,2026-11-02,503,2,0
+TR,IE000BO2Y0T8,msci nordic countries | APERTO,2025-02-14,2026-11-02,426,10,0
+TR,IE000BRM9046,s p kensho global future defense | APERTO,2024-11-06,2026-11-02,501,2,0
+TR,IE000BWKUES1,solactive global clean water industry | APERTO,2021-12-17,2026-11-02,1087,155,0
+TR,IE000BXC49I6,jp morgan global research enhanced index equity sri paris aligned active | APERTO,2023-08-31,2026-11-02,435,371,0
+TR,IE000BZ1HVL2,msci world | EUR,2023-07-20,2026-11-02,761,75,0
+TR,IE000C5YJ791,msci usa leaders select | APERTO,2024-10-24,2026-11-02,363,149,0
+TR,IE000C692SN6,msci world small cap selection screens | APERTO,2022-10-25,2026-11-02,958,66,0
+TR,IE000C7DDDX4,ftse saudi arabia 30 18 capped | APERTO,2024-11-21,2026-11-02,402,90,0
+TR,IE000C7EUDG1,vettafi future of defence indo pac ex china | APERTO,2025-07-30,2026-11-02,313,8,0
+TR,IE000CH3OQ51,msci usa | EUR,2024-05-16,2026-11-02,450,177,0
+TR,IE000CK5G8J7,ftse global core infrastructure | APERTO,2023-02-27,2026-11-02,538,398,0
+TR,IE000CL68Z69,msci world climate paris aligned filtered pab | APERTO,2023-12-06,2026-11-02,731,6,0
+TR,IE000CM02H85,ftse taiwan 30 18 capped | APERTO,2022-03-30,2026-11-02,877,294,0
+TR,IE000CN8T855,jp morgan us research enhanced index equity active | EUR,2022-05-24,2026-11-02,906,228,0
+TR,IE000CNSFAR2,msci world | APERTO,2022-07-19,2026-11-02,927,167,0
+TR,IE000COQKPO9,nasdaq 100 esg | APERTO,2021-10-29,2026-11-02,1267,10,0
+TR,IE000CQQ22C8,jp morgan us value equity active | EUR,2024-03-11,2026-10-29,309,361,0
+TR,IE000CR3ZDF9,bloomberg msci euro aggregate and green bond esg sri | APERTO,2023-04-28,2026-11-02,845,49,0
+TR,IE000CR424L6,msci europe sri select reduced fossil fuels | EUR,2021-08-03,2026-11-02,764,576,0
+TR,IE000CR7DJI8,s p 500 scored screened | EUR,2022-08-04,2026-11-02,1054,28,0
+TR,IE000CVOSY02,ftse developed | APERTO,2024-07-02,2026-11-02,475,119,0
+TR,IE000CXLGK86,s p 500 equal weight | APERTO,2023-03-24,2026-11-02,802,115,0
+TR,IE000CXVOXQ1,wisdomtree us quality dividend growth | EUR,2023-08-09,2026-10-30,334,487,0
+TR,IE000D0T0BO1,ftse japan | APERTO,2024-08-08,2026-11-02,413,154,0
+TR,IE000D5R9C23,ishares asia ex japan equity enhanced active | APERTO,2024-08-09,2026-11-02,459,107,0
+TR,IE000D8FCSD8,s p listed private equity | APERTO,2023-02-07,2026-11-02,860,90,0
+TR,IE000D8XC064,ishares world equity enhanced active | APERTO,2024-08-09,2026-11-02,524,42,0
+TR,IE000DD75KQ5,msci all country world investable market acwi imi | APERTO,2025-03-21,2026-11-02,409,2,0
+TR,IE000DNSAS54,msci emerging markets select sustainability screened ctb | APERTO,2023-10-30,2026-11-02,492,272,0
+TR,IE000DS9ZCL4,jp morgan china a research enhanced index equity active | APERTO,2022-03-10,2026-11-02,484,701,0
+TR,IE000DTA2ZH9,jp morgan us value equity active | APERTO,2024-03-11,2026-11-02,304,368,0
+TR,IE000DVLBQ03,s p 500 equal weight | EUR,2025-05-23,2026-11-02,312,57,0
+TR,IE000E0NL9T3,bloomberg msci december 2033 maturity eur corporate esg screened | APERTO,2024-11-12,2026-11-02,456,43,0
+TR,IE000E0V65D8,iss stoxx developed world biodiversity focus sri | APERTO,2024-01-10,2026-11-02,457,258,0
+TR,IE000E4BATC9,msci world low carbon sri selection | APERTO,2025-01-14,2026-11-02,264,195,0
+TR,IE000E7EI9P0,s p developed ex korea largemidcap sustainability enhanced information technology | APERTO,2022-10-12,2026-11-02,991,42,0
+TR,IE000EBFYWX3,solactive agtech and food innovation | APERTO,2022-02-21,2026-11-02,974,224,0
+TR,IE000EBPC0Z7,msci china climate paris aligned | APERTO,2022-06-21,2026-11-02,767,347,0
+TR,IE000EEJLWG1,bloomberg us mortgage backed securities | EUR,2024-04-02,2026-11-02,359,299,0
+TR,IE000EFHIFG3,s p developed ex korea largemidcap sustainability enhanced communication services | APERTO,2022-10-14,2026-11-02,968,63,0
+TR,IE000EJ2EHO7,msci world selection minimum volatility | APERTO,2024-08-26,2026-11-02,299,256,0
+TR,IE000ENYES77,s p developed ex korea largemidcap sustainability enhanced financials | APERTO,2022-11-18,2026-11-02,813,193,0
+TR,IE000EPX8KB7,cboe s p 500 15 wht quarterly 9 3 to 12 buffer protect | APERTO,2023-03-15,2026-11-02,412,512,0
+TR,IE000F354Q61,msci world small cap | APERTO,2025-09-03,2026-11-02,285,11,0
+TR,IE000F37PGZ3,bloomberg msci eur corporate liquid bond screened | APERTO,2022-12-01,2026-11-02,670,327,0
+TR,IE000F472DU7,j p morgan china custom liquid esg capped | APERTO,2021-07-27,2026-11-02,386,959,0
+TR,IE000F6G1DE0,bloomberg euro corporate 1 5 year bond | APERTO,2022-05-03,2026-11-02,1058,91,0
+TR,IE000FCGBU62,s p developed ex korea largemidcap sustainability enhanced materials | APERTO,2022-10-14,2026-11-02,961,70,0
+TR,IE000FF2EBQ8,ecpi global esg infrastructure equity | APERTO,2023-11-07,2026-11-02,734,24,0
+TR,IE000FI414K7,ftse epra nareit united kingdom | EUR,2022-05-20,2026-11-02,614,522,0
+TR,IE000FJJZA01,s p 500 quality fcf aristocrats | APERTO,2024-12-13,2026-11-02,443,33,0
+TR,IE000FNVOB27,msci emerging markets climate paris aligned | APERTO,2024-01-24,2026-11-02,671,34,0
+TR,IE000FP52WM7,solactive disruptive materials | APERTO,2022-09-09,2026-11-02,874,182,0
+TR,IE000FPWSL69,solactive gerd kommer multifactor equity | APERTO,2023-06-21,2026-11-02,845,12,0
+TR,IE000FXHG8D6,bloomberg us long treasury | EUR,2024-05-10,2026-11-02,588,43,0
+TR,IE000G0E83X3,ishares ai innovation active | APERTO,2025-01-22,2026-11-02,451,2,0
+TR,IE000G6GSP88,ftse epra nareit developed | APERTO,2022-08-16,2026-11-02,886,188,0
+TR,IE000GA3D489,ark innovation | APERTO,2024-04-22,2026-11-02,642,2,0
+TR,IE000GB2EQ90,bloomberg 2030 maturity usd corporate bond screened | APERTO,2024-06-12,2026-10-30,261,346,0
+TR,IE000GEHNQU9,s p developed ex korea largemidcap sustainability enhanced information technology | APERTO,2022-11-18,2026-11-02,930,76,0
+TR,IE000GHXL2Q3,iboxx eur eurozone 20 target duration | APERTO,2024-06-18,2026-11-02,548,56,0
+TR,IE000GOJO2A3,ftse developed asia pacific all cap choice | APERTO,2022-11-09,2026-11-02,892,121,0
+TR,IE000GSIFIB0,solactive 1 3 month us t bill | APERTO,2024-11-19,2026-11-02,438,56,0
+TR,IE000GYDNJS5,msci usa select sustainability screened ctb | APERTO,2023-04-05,2026-11-02,468,441,0
+TR,IE000H0TSO96,franklin euro ig corporate | APERTO,2023-11-24,2026-11-02,304,441,0
+TR,IE000H1H16W5,msci world value advanced select | APERTO,2021-11-01,2026-11-02,1264,12,0
+TR,IE000H3AH951,ftse epra nareit developed green | APERTO,2024-08-28,2026-11-02,337,216,0
+TR,IE000H5X52W8,bloomberg msci december 2027 maturity eur corporate esg screened | APERTO,2023-11-30,2026-11-02,729,12,0
+TR,IE000H92C4B8,bloomberg msci euro corporate high yield climate paris aligned esg | APERTO,2023-12-12,2026-11-02,541,192,0
+TR,IE000HARFTG3,bloomberg euro aggregate treasury 1 3 year | APERTO,2025-03-18,2026-11-02,323,91,0
+TR,IE000HARJEE2,ftse 100 | EUR,2024-09-24,2026-11-02,499,35,0
+TR,IE000HF69TA9,rex tech innovation premium income | APERTO,2025-07-28,2026-11-02,321,2,0
+TR,IE000HFXP0D2,jp morgan global research enhanced index equity active | APERTO,2021-09-23,2026-11-02,974,329,0
+TR,IE000HPBRE54,solactive iss esg developed markets paris aligned benchmark | APERTO,2022-10-26,2026-11-02,256,767,0
+TR,IE000HT7E0B1,solactive iss esg nordic investable universe net zero pathway | APERTO,2023-04-26,2026-11-02,795,101,0
+TR,IE000I25S1V5,bloomberg 2030 maturity eur corporate bond screened | APERTO,2024-06-26,2026-11-02,284,314,0
+TR,IE000I2WYEU9,bloomberg msci december 2031 maturity eur corporate esg screened | APERTO,2024-11-12,2026-11-02,478,21,0
+TR,IE000I7E6HL0,vettafi european future of defence screened | APERTO,2025-10-15,2026-11-02,262,4,0
+TR,IE000I8IKC59,msci japan esg climate paris aligned benchmark select | APERTO,2024-05-30,2026-11-02,612,5,0
+TR,IE000I8KRLL9,msci acwi imi semiconductors semiconductor equipment esg screened select capped | APERTO,2021-08-06,2026-11-02,1332,5,0
+TR,IE000IAXNM41,stoxx europe targeted defence | APERTO,2025-06-02,2026-11-02,362,1,0
+TR,IE000IDLWOL4,s p 500 equal weight scored screened | EUR,2023-05-26,2026-11-02,757,118,0
+TR,IE000IEOQSJ3,jp morgan eur high yield bond active | APERTO,2024-12-17,2026-10-30,290,183,0
+TR,IE000IHURBR0,bloomberg msci december 2029 maturity eur corporate esg screened | APERTO,2024-05-21,2026-11-02,619,5,0
+TR,IE000IIED424,bloomberg pab us large mid cap | APERTO,2022-11-07,2026-11-02,266,749,0
+TR,IE000IISJT64,s p developed quality fcf aristocrats | APERTO,2024-12-17,2026-11-02,472,2,0
+TR,IE000IP0UC52,msci usa esg selection p series 5 issuer capped | EUR,2024-07-22,2026-11-02,525,55,0
+TR,IE000IQQEL77,nasdaq sprott copper miners screened | APERTO,2025-10-14,2026-11-02,265,2,0
+TR,IE000IUNJSL2,bloomberg euro corporate bond 0 3 | APERTO,2024-04-08,2026-10-30,338,315,0
+TR,IE000IZO7033,bloomberg msci euro green bond sri including nuclear power | APERTO,2022-08-09,2026-11-02,696,383,0
+TR,IE000J0LN0R5,s p developed ex korea largemidcap sustainability enhanced energy | APERTO,2022-10-14,2026-11-02,1000,31,0
+TR,IE000J6CHW80,ice us fallen angel high yield 10 constrained | APERTO,2023-09-27,2026-10-30,457,329,0
+TR,IE000J80JTL1,nasdaq omx clean edge smart grid infrastructure | APERTO,2022-04-22,2026-11-02,989,167,0
+TR,IE000JCW3DZ3,mirae asset defence tech | APERTO,2024-09-16,2026-11-02,527,13,0
+TR,IE000JHYO4T6,msci japan climate paris aligned | EUR,2022-08-16,2026-11-02,382,692,0
+TR,IE000JJPY166,ishares eur cash | APERTO,2024-11-27,2026-11-02,486,2,0
+TR,IE000JKS50V3,s p developed ex korea largemidcap sustainability enhanced health care | APERTO,2022-10-14,2026-11-02,912,119,0
+TR,IE000JLXYKJ8,ice 0 3 month euro government bill | APERTO,2024-12-02,2026-11-02,424,61,0
+TR,IE000JNHCBM6,solactive wind energy | APERTO,2022-02-10,2026-11-02,1113,92,0
+TR,IE000JNKVS10,morningstar us small cap target market exposure | APERTO,2022-08-24,2026-11-02,944,124,0
+TR,IE000JTPK610,msci acwi sri select reduced fossil fuel | APERTO,2023-05-30,2026-11-02,763,110,0
+TR,IE000JZ473P7,s p 500 | APERTO,2022-07-21,2026-11-02,818,274,0
+TR,IE000JZYIUN0,msci acwi imi sdg 7 affordable and clean energy select | APERTO,2023-02-14,2026-11-02,870,75,0
+TR,IE000K1P4V37,msci world sri filtered pab | EUR,2024-01-19,2026-11-02,703,5,0
+TR,IE000K1VI152,ice us treasury 7 10 year | EUR,2025-08-07,2026-11-02,276,39,0
+TR,IE000K9Z3SF5,s p china a 300 | APERTO,2023-04-26,2026-11-02,565,331,0
+TR,IE000KCS7J59,msci emerging markets | APERTO,2022-07-13,2026-11-02,1009,89,0
+TR,IE000KD0BZ68,msci acwi imi genomic innovation select screened 100 | APERTO,2022-08-10,2026-11-02,317,761,0
+TR,IE000KDY10O3,vettafi american future of defence | APERTO,2024-09-26,2026-11-02,447,85,0
+TR,IE000KEFZYE7,goldman sachs alpha enhanced emerging markets equity active | APERTO,2025-10-14,2026-11-02,263,4,0
+TR,IE000KHX9DX6,wisdomtree strategic metals and rare earths miners | APERTO,2024-05-07,2026-11-02,583,51,0
+TR,IE000KJPDY61,ishares world equity high income active | APERTO,2024-04-02,2026-11-02,653,5,0
+TR,IE000KPJJWM6,ftse emerging all cap choice | APERTO,2022-10-17,2026-11-02,775,255,0
+TR,IE000KXCEXR3,s p 500 scored screened | APERTO,2023-10-19,2026-11-02,766,5,0
+TR,IE000KYX7IP4,s p developed ex korea largemidcap sustainability enhanced financials | APERTO,2022-10-14,2026-11-02,953,78,0
+TR,IE000L2IS494,msci acwi imi sdg social fairness select | APERTO,2024-04-05,2026-11-02,294,361,0
+TR,IE000L2SA8K5,nasdaq 100 equal weighted | APERTO,2023-07-19,2026-11-02,784,53,0
+TR,IE000L2TO2T2,bloomberg msci euro corporate esg sri | APERTO,2022-05-09,2026-11-02,1063,82,0
+TR,IE000L2ZNB07,ftse north america all cap choice | APERTO,2022-08-18,2026-11-02,828,244,0
+TR,IE000L4EH2K5,s p developed ex korea largemidcap esg enhanced health care | APERTO,2023-05-10,2026-11-02,714,173,0
+TR,IE000L5NW549,msci world momentum advanced select | APERTO,2021-11-01,2026-11-02,1236,40,0
+TR,IE000LAP5Z18,s p 500 equal weight esg | APERTO,2022-06-27,2026-11-02,1082,28,0
+TR,IE000LAUZQT6,msci world value low carbon sri screened select | APERTO,2023-07-25,2026-11-02,593,240,0
+TR,IE000LGHLQ71,bloomberg 2027 maturity eur corporate bond screened | APERTO,2024-06-28,2026-10-19,255,331,0
+TR,IE000LGWDNE5,s p kensho global artificial intelligence enablers screened | APERTO,2024-11-07,2026-11-02,498,4,0
+TR,IE000LJ2O0V5,ice 0 3 month euro government bill | APERTO,2025-02-10,2026-11-02,265,175,0
+TR,IE000LSRKCB4,cboe s p 500 15 wht quarterly 5 buffer protect | APERTO,2023-02-27,2026-11-02,412,524,0
+TR,IE000LTA2082,s p developed ex korea largemidcap sustainability enhanced industrials | APERTO,2022-10-14,2026-11-02,977,54,0
+TR,IE000LUZJNI7,msci europe equal weighted | APERTO,2025-03-14,2026-11-02,404,12,0
+TR,IE000LX17BP9,bloomberg msci december 2030 maturity eur corporate esg screened | APERTO,2024-05-20,2026-11-02,623,2,0
+TR,IE000LXEN6X4,euro stoxx 50 esg | APERTO,2023-08-03,2026-11-02,760,66,0
+TR,IE000LYBU7X5,msci world value select screens advanced | APERTO,2022-10-25,2026-11-02,840,184,0
+TR,IE000LZI2UH4,jp morgan usd high yield bond active | APERTO,2024-12-06,2026-11-02,365,116,0
+TR,IE000M02BVY5,goldman sachs eur high yield bond active | APERTO,2025-02-19,2026-11-02,326,107,0
+TR,IE000M7V94E1,marketvector global uranium and nuclear energy infrastructure | APERTO,2023-02-13,2026-11-02,941,5,0
+TR,IE000M86QRT4,s p 500 equal weight esg | EUR,2023-08-16,2026-11-02,656,161,0
+TR,IE000MAO75G5,msci europe | APERTO,2024-03-25,2026-11-02,611,51,0
+TR,IE000MCVFK47,bloomberg msci eur corporate and agency green bond | APERTO,2021-07-13,2026-11-02,1340,15,0
+TR,IE000MINO564,j p morgan esg embi global diversified short term custom maturity | EUR,2022-05-16,2026-11-02,1069,71,0
+TR,IE000MJIXFE0,msci north america esg broad ctb select | APERTO,2023-11-21,2026-11-02,704,44,0
+TR,IE000MLMNYS0,s p 500 equal weight | APERTO,2025-02-27,2026-11-02,425,2,0
+TR,IE000MMRLY96,yieldmax big tech option income | APERTO,2025-03-31,2026-11-02,400,5,0
+TR,IE000MO2MB07,centersquare new economy real estate | APERTO,2022-02-17,2026-11-02,570,630,0
+TR,IE000MUAJIF4,invesco eur corporate bond esg short duration multi factor | APERTO,2024-01-31,2026-10-23,262,432,0
+TR,IE000N42HDP2,invesco global active defensive esg equity | APERTO,2022-08-12,2026-11-02,426,650,0
+TR,IE000N6I8IU2,jp morgan nasdaq equity premium income active | APERTO,2024-11-11,2026-11-02,487,13,0
+TR,IE000N9MLVT1,msci europe select sustainability screened ctb | APERTO,2023-06-05,2026-11-02,551,318,0
+TR,IE000NBRE3P7,iboxx msci esg sri eur liquid investment grade ultrashort | APERTO,2024-11-11,2026-11-02,482,18,0
+TR,IE000NDWFGA5,solactive global uranium nuclear components | APERTO,2022-04-22,2026-11-02,1151,5,0
+TR,IE000NFR7C63,msci china technology sub industries esg screened select capped | APERTO,2022-04-11,2026-11-02,1133,30,0
+TR,IE000NHAIBN0,ishares eur flexible income bond active | APERTO,2025-02-24,2026-11-02,408,22,0
+TR,IE000NM0ALX6,s p developed ex korea largemidcap sustainability enhanced consumer discretionary | APERTO,2022-10-14,2026-11-02,978,53,0
+TR,IE000NRGX9M3,ftse developed europe all cap choice | APERTO,2022-09-07,2026-11-02,796,262,0
+TR,IE000NS5HRY9,msci world high dividend yield low carbon sri screened select | APERTO,2023-10-11,2026-11-02,722,55,0
+TR,IE000NVDQXE1,indxx global advanced aerospace defence | APERTO,2024-12-27,2026-11-02,451,18,0
+TR,IE000NVM56L3,bloomberg msci eur frn corporate 3 issuer cap bond sustainable sri | APERTO,2025-04-11,2026-11-02,333,63,0
+TR,IE000NVVIF88,msci emerging markets value select screens advanced | APERTO,2022-12-13,2026-11-02,811,178,0
+TR,IE000NXF88S1,marketvector us listed oil services 10 capped | APERTO,2023-04-14,2026-11-02,861,43,0
+TR,IE000O58J820,ftse north america all cap choice | APERTO,2022-08-19,2026-11-02,972,99,0
+TR,IE000O5FBC47,s p 500 pab esg | APERTO,2023-11-27,2026-11-02,739,5,0
+TR,IE000O5M6XO1,ark genomic revolution | APERTO,2024-04-22,2026-11-02,639,5,0
+TR,IE000O8KMPM1,wisdomtree biorevolution esg screened | APERTO,2021-12-10,2026-11-02,1070,177,0
+TR,IE000O8S1EX4,jp morgan climate change solutions | APERTO,2022-06-30,2026-11-02,990,117,0
+TR,IE000OBK3UE0,rex tech innovation income growth | APERTO,2025-07-28,2026-11-02,321,2,0
+TR,IE000OEF25S1,msci world equal weighted | APERTO,2024-09-26,2026-11-02,516,16,0
+TR,IE000OJ5TQP4,eqm future of defence | APERTO,2023-07-04,2026-11-02,841,7,0
+TR,IE000ONQ3X90,msci world | EUR,2023-11-07,2026-11-02,670,88,0
+TR,IE000OVF8Q66,ishares emerging markets equity enhanced active | APERTO,2024-08-19,2026-11-02,510,50,0
+TR,IE000P0R7WK6,franklin sustainable euro green sovereign | APERTO,2023-11-07,2026-10-29,429,327,0
+TR,IE000P3D0W60,wisdomtree renewable energy | APERTO,2023-06-20,2026-11-02,613,245,0
+TR,IE000P4AYI47,msci world select sustainability screened ctb | APERTO,2023-03-08,2026-11-02,707,222,0
+TR,IE000P5IB8I8,bloomberg 2029 maturity eur corporate bond screened | APERTO,2024-07-01,2026-11-02,254,341,0
+TR,IE000PA766T7,invesco eur corporate bond esg short duration multi factor | APERTO,2022-07-05,2026-11-02,634,470,0
+TR,IE000PJL7R74,msci emerging markets esg climate paris aligned benchmark select | APERTO,2025-10-27,2026-11-02,257,1,0
+TR,IE000PLCL3C9,bloomberg global aggregate corporate | EUR,2025-08-01,2026-11-02,277,42,0
+TR,IE000PMX0MW6,s p developed ex korea largemidcap sustainability enhanced utilities | APERTO,2022-10-14,2026-11-02,957,74,0
+TR,IE000PQQLZM7,jp morgan active global aggregate bond | EUR,2023-10-23,2026-11-02,546,223,0
+TR,IE000PS0J481,mirae asset european infrastructure development | APERTO,2024-09-11,2026-11-02,469,74,0
+TR,IE000PSF3A70,msci acwi imi sdg impact select | APERTO,2023-03-03,2026-11-02,694,238,0
+TR,IE000PY7F8J9,solactive rize etf usa environmental impact | APERTO,2023-08-25,2026-11-02,671,139,0
+TR,IE000Q0IU5T1,s p developed ex korea largemidcap esg enhanced information technology | APERTO,2023-05-05,2026-11-02,815,75,0
+TR,IE000Q6C8036,s p 500 scored screened | EUR,2024-04-04,2026-10-30,382,273,0
+TR,IE000Q9W2IR3,stoxx global ai adopters applications | APERTO,2024-12-10,2026-11-02,474,5,0
+TR,IE000QADMYA3,bloomberg msci eur corporate liquid bond screened | APERTO,2023-01-24,2026-11-02,740,220,0
+TR,IE000QF66PE6,s p 500 scored screened | EUR,2021-11-15,2026-11-02,1082,184,0
+TR,IE000QGWZZO0,jp morgan japan research enhanced index equity active | EUR,2022-07-14,2026-11-02,751,346,0
+TR,IE000QIF5N15,solactive gbs developed markets large mid cap | APERTO,2024-11-25,2026-11-02,488,2,0
+TR,IE000QLV3SY5,msci emerging markets climate paris aligned | APERTO,2023-05-11,2026-11-02,349,537,0
+TR,IE000QMIHY81,msci world | EUR,2022-12-15,2026-11-02,789,198,0
+TR,IE000QQ8Z0D8,msci usa esg broad ctb select | APERTO,2023-11-20,2026-11-02,745,4,0
+TR,IE000QRDCYW2,jp morgan saudi arabia aggregate | APERTO,2024-12-13,2026-11-02,277,199,0
+TR,IE000QUCVEN9,solactive rize etf global sustainable infrastructure | APERTO,2023-08-25,2026-11-02,546,264,0
+TR,IE000QUOSE01,ftse developed europe all cap choice | APERTO,2022-08-19,2026-11-02,959,112,0
+TR,IE000QZ7JON9,msci usa | EUR,2025-05-07,2026-11-02,283,98,0
+TR,IE000R4ZNTN3,msci world ex usa | APERTO,2025-02-04,2026-11-02,442,2,0
+TR,IE000R9FA4A0,s p 500 scored screened | APERTO,2022-09-20,2026-11-02,1001,48,0
+TR,IE000RDRMSD1,nyse factset global blockchain technologies capped | APERTO,2022-10-26,2026-11-02,997,26,0
+TR,IE000RHYOR04,markit iboxx eur liquid investment grade ultrashort | APERTO,2022-06-10,2026-11-02,1073,48,0
+TR,IE000RITWOD4,goldman sachs alpha enhanced europe equity active | APERTO,2025-10-14,2026-11-02,266,1,0
+TR,IE000RLUE8E9,msci usa esg climate paris aligned benchmark select | APERTO,2024-06-04,2026-11-02,511,103,0
+TR,IE000RMSPY39,solactive rize etf circular economy enablers | APERTO,2023-05-31,2026-11-02,458,414,0
+TR,IE000RN036E0,alerian disruptive technology real estate | APERTO,2022-04-26,2026-11-02,294,860,0
+TR,IE000RN58M26,stoxx global metaverse | APERTO,2023-01-09,2026-11-02,957,14,0
+TR,IE000ROSD5J6,s p global essential metals producers | APERTO,2023-11-20,2026-11-02,727,22,0
+TR,IE000RSCXLM4,jp morgan us equity active | APERTO,2024-03-11,2026-11-02,281,391,0
+TR,IE000SAXJ1M1,euro stoxx 50 covered call atm | APERTO,2025-05-27,2026-11-02,366,1,0
+TR,IE000SB4G4I4,nasdaq 100 | APERTO,2025-03-24,2026-11-02,375,35,0
+TR,IE000SBJO6L2,bloomberg msci december 2034 maturity eur corporate esg screened | APERTO,2024-11-12,2026-11-02,477,22,0
+TR,IE000SBU19F7,morningstar us small mid cap moat focus | APERTO,2024-01-19,2026-11-02,644,64,0
+TR,IE000SE6KPV2,bloomberg msci euro corporate climate paris aligned esg select | APERTO,2022-07-05,2026-11-02,881,223,0
+TR,IE000ST40PX8,solactive cyber security innovation | APERTO,2022-09-13,2026-11-02,880,174,0
+TR,IE000STIHQB2,franklin euro short maturity | APERTO,2023-04-25,2026-11-02,627,270,0
+TR,IE000SU1VJ03,msci world small cap | APERTO,2025-04-02,2026-11-02,351,52,0
+TR,IE000SVXJH05,nasdaq 100 ex top 30 ucits | APERTO,2025-03-27,2026-11-02,286,121,0
+TR,IE000T9EOCL3,msci world small cap esg enhanced focus ctb | APERTO,2021-12-17,2026-11-02,1201,41,0
+TR,IE000TB15RC6,msci world | EUR,2024-05-10,2026-11-02,516,115,0
+TR,IE000TD3TI26,jp morgan us value equity active | APERTO,2024-03-11,2026-11-02,331,341,0
+TR,IE000TG1LGI4,msci world selection | APERTO,2024-08-26,2026-11-02,528,27,0
+TR,IE000TI21P14,msci europe esg climate paris aligned benchmark select | APERTO,2024-05-31,2026-11-02,498,118,0
+TR,IE000TL3PL69,msci world momentum low carbon sri screened select | APERTO,2023-08-08,2026-11-02,751,72,0
+TR,IE000TSML5I8,msci usa select screened | EUR,2022-02-22,2026-10-30,864,332,0
+TR,IE000TY854T9,bloomberg japan treasury | EUR,2024-07-19,2026-11-02,326,255,0
+TR,IE000TZ4SIN6,invesco global enhanced equity | APERTO,2025-05-27,2026-11-02,280,87,0
+TR,IE000TZT8TI0,solactive iss esg emerging markets net zero pathway | APERTO,2022-12-27,2026-11-02,605,375,0
+TR,IE000U3XZQN5,msci europe transition aware select | APERTO,2024-07-01,2026-11-02,274,321,0
+TR,IE000U58J0M1,s p global clean energy transition | APERTO,2024-11-18,2026-11-02,493,2,0
+TR,IE000U6ABUJ7,rba american industrial renaissance | APERTO,2025-10-15,2026-11-02,255,11,0
+TR,IE000U7L59A3,msci usa esg enhanced focus ctb | EUR,2021-06-30,2026-11-02,1240,124,0
+TR,IE000U9J8HX9,jp morgan nasdaq equity premium income active | APERTO,2024-11-08,2026-11-02,499,2,0
+TR,IE000U9ODG19,s p developed bmi select aerospace defense 35 20 capped | APERTO,2025-04-24,2026-11-02,379,10,0
+TR,IE000UBAW7M3,s p 500 | APERTO,2025-05-06,2026-11-02,358,24,0
+TR,IE000UFAX9L6,goldman sachs alpha enhanced world equity active | APERTO,2025-10-14,2026-11-02,265,2,0
+TR,IE000UL6CLP7,solactive global silver miners | APERTO,2022-05-19,2026-11-02,1120,17,0
+TR,IE000UQND7H4,msci world | APERTO,2022-07-22,2026-11-02,1031,60,0
+TR,IE000UU299V4,msci japan climate paris aligned | APERTO,2022-01-31,2026-10-30,637,575,0
+TR,IE000UX5WPU4,iboxx eur corporates yield plus | APERTO,2022-06-30,2026-11-02,997,110,0
+TR,IE000UZCJS58,solactive iss esg developed markets net zero pathway | APERTO,2022-03-03,2026-11-02,901,289,0
+TR,IE000UZIKD07,jp morgan global research enhanced index equity sri paris aligned active | EUR,2023-10-09,2026-11-02,300,479,0
+TR,IE000UZTA1X0,s p 500 pab esg | APERTO,2025-02-24,2026-11-02,284,146,0
+TR,IE000UZZ5D45,msci world small cap esg broad ctb select | APERTO,2024-11-21,2026-11-02,453,39,0
+TR,IE000UZZ5SU2,jp morgan us growth equity active | EUR,2024-03-11,2026-11-02,459,213,0
+TR,IE000V04SL39,msci usa high dividend yield low carbon sri screened select | APERTO,2023-10-13,2026-11-02,505,270,0
+TR,IE000V0GDVU7,msci acwi imi sdg 11 sustainable cities and communities select | APERTO,2023-03-29,2026-11-02,657,257,0
+TR,IE000V93BNU0,msci world esg climate paris aligned benchmark select | APERTO,2024-05-30,2026-11-02,551,66,0
+TR,IE000VA628D5,s p 500 top 20 select 35 20 capped | APERTO,2024-11-18,2026-11-02,493,2,0
+TR,IE000VCBWFL8,msci emu high dividend yield low carbon sri screened select | APERTO,2023-10-18,2026-11-02,676,96,0
+TR,IE000VDI16Q5,msci europe equal weighted | APERTO,2025-03-17,2026-10-30,260,154,0
+TR,IE000VMAR5O6,iss stoxx europe 600 biodiversity focus sri | APERTO,2023-11-09,2026-11-02,450,306,0
+TR,IE000VML2GZ3,msci usa select esg rating and trend leaders | APERTO,2022-11-22,2026-11-02,805,199,0
+TR,IE000VNGJFV0,iboxx usd liquid investment grade 0 5 | EUR,2024-11-15,2026-10-30,301,194,0
+TR,IE000VSFIC94,ice bofaml us high yield constrained | EUR,2023-03-30,2026-11-02,683,230,0
+TR,IE000VXC51U5,msci acwi select screened | EUR,2022-06-14,2026-11-02,868,251,0
+TR,IE000W080FK3,msci emerging markets small cap universal screens | APERTO,2022-11-11,2026-11-02,793,218,0
+TR,IE000W336086,bloomberg china treasury policy bank | EUR,2024-05-08,2026-11-02,261,372,0
+TR,IE000W6L2AI3,msci emu select sustainability screened ctb | APERTO,2023-03-08,2026-11-02,528,401,0
+TR,IE000W6YTDH7,bloomberg 2030 maturity eur corporate bond screened | APERTO,2024-07-01,2026-10-30,260,334,0
+TR,IE000W85O7M4,jp morgan us research enhanced index equity active | APERTO,2024-10-28,2026-11-02,353,157,0
+TR,IE000W8HP9L8,msci world select filtered min te | APERTO,2023-10-20,2026-11-02,482,288,0
+TR,IE000W8WMSL2,wisdomtree classiq quantum computing | APERTO,2025-09-08,2026-11-02,291,2,0
+TR,IE000W95TAE6,solactive j p morgan asset management carbon transition global equity ctb | EUR,2022-02-04,2026-11-02,634,575,0
+TR,IE000WGK3YY5,jp morgan europe research enhanced index equity active | APERTO,2021-11-10,2026-11-02,912,357,0
+TR,IE000WHL2ZK1,ishares u s equity high income active | APERTO,2024-04-02,2026-11-02,637,21,0
+TR,IE000WIQIPT2,ice us treasury inflation linked bond 0 5 years | EUR,2022-04-26,2026-11-02,961,193,0
+TR,IE000WJWZK35,iboxx gbp corporates 0 5 | EUR,2023-10-27,2026-11-02,315,450,0
+TR,IE000WP7CVZ7,s p developed ex korea largemidcap sustainability enhanced materials | APERTO,2022-11-18,2026-11-02,854,152,0
+TR,IE000WQ16XQ4,msci europe high dividend yield low carbon sri screened select | APERTO,2023-10-11,2026-11-02,640,137,0
+TR,IE000WV38GP5,bloomberg euro short treasury 0 12 months bond | APERTO,2025-09-10,2026-11-02,263,28,0
+TR,IE000WXLHR76,solactive iss paris aligned select 0 1 year euro corporate ig | APERTO,2023-10-13,2026-10-30,260,514,0
+TR,IE000WYTQSF9,inqq the india internet esg screened | APERTO,2023-11-22,2026-11-02,695,52,0
+TR,IE000X59ZHE2,stoxx global ai infrastructure | APERTO,2024-12-10,2026-11-02,477,2,0
+TR,IE000X7DRW38,wisdomtree global developed ex us quality dividend growth | APERTO,2025-10-13,2026-11-02,265,3,0
+TR,IE000X9TLGN8,centersquare new economy real estate | APERTO,2022-02-17,2026-10-30,576,623,0
+TR,IE000XAGSCY5,solactive blockchain | APERTO,2022-01-28,2026-11-02,1140,74,0
+TR,IE000XC6EVL9,nasdaq cta global climate technology | APERTO,2023-11-28,2026-11-02,400,343,0
+TR,IE000XD7KCJ7,solactive solar | APERTO,2022-02-28,2026-11-02,1109,84,0
+TR,IE000XFORJ80,msci ac asia pacific ex japan climate paris aligned | APERTO,2024-06-03,2026-11-02,361,254,0
+TR,IE000XFP47S2,bloomberg global aggregate treasuries | EUR,2025-06-17,2026-11-02,269,83,0
+TR,IE000XFXBGR0,msci usa small cap selection | APERTO,2024-08-28,2026-11-02,550,3,0
+TR,IE000XG0ZRI7,bloomberg msci global high yield corporate climate transition esg bond | EUR,2023-07-20,2026-11-02,372,464,0
+TR,IE000XGNMWE1,bloomberg msci global aggregate 1 3 sri carbon esg weighted | APERTO,2022-01-18,2026-11-02,722,500,0
+TR,IE000XIBT2R7,invesco global active defensive esg equity | EUR,2022-08-01,2026-11-02,560,525,0
+TR,IE000XLJ2JQ9,s p smallcap 600 scored screened | APERTO,2023-01-23,2026-11-02,933,28,0
+TR,IE000XNILW20,solactive wisdomtree global sustainable equity ucits | APERTO,2024-06-13,2026-11-02,335,272,0
+TR,IE000XOQ9TK4,msci acwi imi next generation internet innovation select screened 100 | APERTO,2022-10-21,2026-11-02,402,624,0
+TR,IE000XZSV718,s p 500 | APERTO,2023-11-03,2026-11-02,706,54,0
+TR,IE000Y2JPPS4,invesco eur aaa clo | APERTO,2025-02-20,2026-11-02,327,105,0
+TR,IE000Y6L6LE6,solactive iss esg developed markets eurozone net zero pathway | APERTO,2022-03-03,2026-11-02,776,414,0
+TR,IE000Y6ZXZ48,msci acwi imi sdg 12 responsible consumption and production select | APERTO,2023-01-19,2026-11-02,618,345,0
+TR,IE000Y77LGG9,msci world sri filtered pab | APERTO,2024-01-19,2026-11-02,706,2,0
+TR,IE000Y83YZ44,wisdomtree global quality growth ucits | APERTO,2025-03-04,2026-11-02,351,73,0
+TR,IE000Y9MG996,solactive united states technology 100 equal weight | APERTO,2022-11-30,2026-11-02,937,61,0
+TR,IE000YBGJ9I4,msci usa mega cap select | APERTO,2024-11-28,2026-11-02,452,35,0
+TR,IE000YDOORK7,msci acwi imi fintech innovation select screened 100 | APERTO,2022-08-04,2026-11-02,414,668,0
+TR,IE000YGEAK03,wisdomtree us quality growth ucits | APERTO,2024-05-03,2026-11-02,590,46,0
+TR,IE000YIXESS9,s p 500 3 capped | APERTO,2025-04-29,2026-11-02,315,71,0
+TR,IE000YK1TO74,jp morgan global high yield corporate bond multi factor active | EUR,2022-08-01,2026-11-02,639,446,0
+TR,IE000YU9K6K2,marketvector global space industry screened | APERTO,2022-07-05,2026-11-02,1069,35,0
+TR,IE000YUTMIU2,fidelity global quality income | APERTO,2024-11-06,2026-11-02,439,64,0
+TR,IE000YYE6WK5,marketvector global defense industry | APERTO,2023-04-06,2026-11-02,903,5,0
+TR,IE000YZIVX22,ice emerging markets esg values external sovereign | APERTO,2022-07-07,2026-10-29,335,765,0
+TR,IE000Z3S26J2,s p 500 | EUR,2024-11-18,2026-11-02,418,77,0
+TR,IE000Z7P04F4,nasdaq 100 top 30 ucits | APERTO,2025-03-26,2026-11-02,394,14,0
+TR,IE000Z9SJA06,s p 500 | APERTO,2022-06-23,2026-11-02,1087,25,0
+TR,IE000Z9UVQ99,foxberry sustainability consensus pacific ex japan | APERTO,2022-12-05,2026-11-02,718,277,0
+TR,IE000ZIJ5B20,s p developed ex korea largemidcap sustainability enhanced consumer staples | APERTO,2022-10-12,2026-11-02,985,48,0
+TR,IE000ZOKLHY7,solactive sustainable food | APERTO,2023-07-28,2026-11-02,445,385,0
+TR,IE000ZWSN3F7,bloomberg msci global high yield corporate climate transition esg bond | APERTO,2023-01-30,2026-10-30,365,590,0
+TR,IE000ZX8CQG2,bloomberg msci euro corporate climate paris aligned esg select | APERTO,2022-06-23,2026-11-02,1050,62,0
+TR,IE0031442068,s p 500 | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE0032077012,nasdaq 100 | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE0032523478,iboxx eur liquid corporates large cap | APERTO,2019-02-01,2026-11-02,1965,6,0
+TR,IE0032895942,iboxx usd liquid investment grade | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B02KXH56,msci japan | APERTO,2019-02-01,2026-11-02,1941,30,0
+TR,IE00B02KXK85,ftse china 50 | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B02KXL92,euro stoxx mid | APERTO,2019-02-01,2026-11-02,1960,11,0
+TR,IE00B02KXM00,euro stoxx small | APERTO,2019-02-01,2026-11-02,1960,11,0
+TR,IE00B0M62Q58,msci world | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B0M62S72,euro stoxx select dividend 30 | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B0M62V02,euro stoxx total market tmi growth large | APERTO,2019-02-01,2026-11-02,1933,38,0
+TR,IE00B0M62X26,bloomberg euro government inflation linked bond | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B0M63060,ftse uk dividend | APERTO,2019-02-01,2026-11-02,1963,8,0
+TR,IE00B0M63177,msci emerging markets | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B0M63284,ftse epra nareit developed europe ex uk dividend | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B0M63391,msci korea 20 35 | APERTO,2019-02-01,2026-11-02,1962,9,0
+TR,IE00B0M63516,msci brazil | APERTO,2019-02-01,2026-11-02,1960,11,0
+TR,IE00B0M63623,msci taiwan 20 35 | APERTO,2019-02-01,2026-11-02,1927,44,0
+TR,IE00B0M63730,msci ac far east ex japan | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B14X4M10,msci north america | APERTO,2019-02-01,2026-11-02,1964,7,0
+TR,IE00B14X4N27,msci europe ex uk | APERTO,2019-02-01,2026-11-02,1913,58,0
+TR,IE00B14X4Q57,bloomberg euro government bond 1 3 | APERTO,2019-02-01,2026-11-02,1949,22,0
+TR,IE00B14X4S71,ice us treasury 1 3 year | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B14X4T88,dow jones asia pacific select dividend 50 | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B1FZS244,ftse epra nareit developed asia dividend | APERTO,2019-02-01,2026-11-02,1961,10,0
+TR,IE00B1FZS350,ftse epra nareit developed dividend | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B1FZS467,ftse global core infrastructure | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B1FZS681,bloomberg euro government bond 5 | APERTO,2019-02-01,2026-11-02,1960,11,0
+TR,IE00B1FZS798,ice us treasury 7 10 year | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B1FZS806,bloomberg euro government bond 10 | APERTO,2019-02-01,2026-11-02,1965,6,0
+TR,IE00B1FZS913,bloomberg euro government bond 15 30 | APERTO,2019-02-01,2026-11-02,1963,8,0
+TR,IE00B1FZSC47,bloomberg us government inflation linked bond | APERTO,2019-02-01,2026-11-02,1965,6,0
+TR,IE00B1FZSF77,ftse epra nareit united states dividend | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B1TXHL60,s p listed private equity | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B1TXK627,s p global water | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B1W57M07,ftse bic 50 | APERTO,2019-02-01,2026-11-02,1960,11,0
+TR,IE00B1XNHC34,s p global clean energy transition | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B1YZSC51,msci europe | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B23D8S39,rafi fundamental us | APERTO,2019-02-05,2026-11-02,1769,200,0
+TR,IE00B23D8X81,rafi fundamental europe | APERTO,2019-02-01,2026-11-02,1356,615,0
+TR,IE00B23D9570,rafi fundamental emerging markets | APERTO,2019-02-01,2026-11-02,1723,248,0
+TR,IE00B23LNQ02,rafi fundamental global | APERTO,2019-02-07,2026-11-02,1682,285,0
+TR,IE00B27YCF74,s p global timber forestry | APERTO,2021-04-01,2026-11-02,1420,5,0
+TR,IE00B27YCK28,msci emerging markets latin america 10 40 | APERTO,2019-02-01,2026-11-02,1964,7,0
+TR,IE00B2NPKV68,jp morgan embi global core | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B2QWCY14,s p smallcap 600 | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B2QWDY88,msci japan small cap | APERTO,2019-02-01,2026-11-02,1964,7,0
+TR,IE00B3B8PX14,bloomberg world government inflation linked bond | APERTO,2019-02-01,2026-11-02,1962,9,0
+TR,IE00B3B8Q275,iboxx eur covered | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B3BPCH51,ftse eurozone government bill 0 6 month capped | APERTO,2019-02-01,2026-11-02,1345,626,0
+TR,IE00B3CNHG25,stoxx global gold miners | APERTO,2020-04-20,2026-11-02,1637,30,0
+TR,IE00B3CNHJ55,russell 2000 0 4 quality target exposure factor | APERTO,2020-04-21,2026-11-02,1560,106,0
+TR,IE00B3DKXQ41,bloomberg msci euro aggregate and green bond esg sri | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B3DWVS88,msci emerging markets | APERTO,2019-06-05,2026-11-02,1731,155,0
+TR,IE00B3F81409,bloomberg global aggregate bond | APERTO,2019-02-01,2026-11-02,1965,6,0
+TR,IE00B3F81G20,msci emerging markets small cap | APERTO,2019-02-01,2026-11-02,1960,11,0
+TR,IE00B3F81K65,ftse g7 government bond | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B3F81R35,bloomberg euro corporate bond | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B3FH7618,bloomberg euro short treasury 0 12 months bond | APERTO,2019-02-01,2026-11-02,1809,162,0
+TR,IE00B3Q19T94,euro stoxx optimised banks | APERTO,2019-02-01,2026-11-02,1952,19,0
+TR,IE00B3RBWM25,ftse all world | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B3S5XW04,bloomberg euro treasury bond | APERTO,2019-02-01,2026-11-02,1941,30,0
+TR,IE00B3T9LM79,bloomberg euro corporate bond | APERTO,2019-02-01,2026-11-02,1965,6,0
+TR,IE00B3VTML14,bloomberg euro government bond 3 7 | APERTO,2019-02-01,2026-11-02,1959,12,0
+TR,IE00B3VTN290,bloomberg euro government bond 10 | APERTO,2019-02-01,2026-11-02,1948,23,0
+TR,IE00B3VVMM84,ftse emerging | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B3VWLG82,msci uk small cap | APERTO,2019-02-04,2026-11-02,1673,297,0
+TR,IE00B3VWM098,msci usa small cap esg enhanced focus ctb | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B3VWMM18,msci emu small cap | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B3W74078,bloomberg uk gilt | APERTO,2019-02-14,2026-11-02,1226,736,0
+TR,IE00B3WJKG14,s p 500 capped 35 20 information technology | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B3XXRP09,s p 500 | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B3Y8D011,xtrackers portfolio income | APERTO,2019-02-01,2026-11-02,1884,87,0
+TR,IE00B3YLTY66,msci all country world investable market acwi imi | APERTO,2019-02-01,2026-11-02,1967,4,0
+TR,IE00B3ZW0K18,s p 500 | EUR,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B40B8R38,s p 500 capped 35 20 consumer staples | APERTO,2019-02-04,2026-11-02,1901,69,0
+TR,IE00B41RYL63,bloomberg euro aggregate bond | APERTO,2019-02-01,2026-11-02,1967,4,0
+TR,IE00B428Z604,bloomberg spain treasury bond | APERTO,2019-02-01,2026-11-02,1965,6,0
+TR,IE00B42NKQ00,s p 500 capped 35 20 energy | APERTO,2019-02-01,2026-11-02,1962,9,0
+TR,IE00B42WWV65,bloomberg sterling gilt float adjusted | APERTO,2019-02-04,2026-11-02,1658,312,0
+TR,IE00B42Z5J44,msci japan | EUR,2019-02-01,2026-11-02,1964,7,0
+TR,IE00B43HR379,s p 500 capped 35 20 health care | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B43QJJ40,bloomberg global aggregate bond | APERTO,2019-02-01,2026-11-02,1889,82,0
+TR,IE00B441G979,msci world | EUR,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B44CGS96,bloomberg us aggregate bond | APERTO,2019-02-01,2026-11-02,1937,34,0
+TR,IE00B44CND37,bloomberg us treasury | APERTO,2019-02-01,2026-11-02,1819,152,0
+TR,IE00B44T3H88,msci china | APERTO,2020-03-23,2026-11-02,1680,5,0
+TR,IE00B44Z5B48,msci all country world acwi | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B459R192,bloomberg us aggregate bond | APERTO,2019-02-01,2026-11-02,1464,507,0
+TR,IE00B4613386,bloomberg emerging markets local currency liquid government bond | APERTO,2019-02-01,2026-11-02,1958,13,0
+TR,IE00B466KX20,msci emerging markets asia | APERTO,2019-02-01,2026-11-02,1965,6,0
+TR,IE00B4694Z11,bloomberg sterling corporate bond | APERTO,2019-02-05,2026-11-02,977,992,0
+TR,IE00B469F816,msci emerging markets | APERTO,2019-02-01,2026-11-02,1961,10,0
+TR,IE00B46G8275,msci indonesia | APERTO,2020-03-24,2026-11-02,1610,74,0
+TR,IE00B48X4842,msci emerging markets small cap | APERTO,2019-02-01,2026-11-02,1965,6,0
+TR,IE00B4JNQZ49,s p 500 capped 35 20 financials | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B4K48X80,msci europe | APERTO,2019-02-01,2026-11-02,1964,7,0
+TR,IE00B4K6B022,euro stoxx 50 | APERTO,2020-03-23,2026-11-02,1678,7,0
+TR,IE00B4KBBD01,s p 500 capped 35 20 utilities | APERTO,2019-02-01,2026-11-02,1964,7,0
+TR,IE00B4L5Y983,msci world | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B4L5YC18,msci emerging markets | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B4L5YX21,msci japan imi | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B4L5ZG21,bloomberg euro corporate ex financials bond | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B4L5ZY03,bloomberg msci euro corporate bond ex financials 1 5 year esg sri | APERTO,2019-02-01,2026-11-02,1967,4,0
+TR,IE00B4L60045,bloomberg euro corporate 1 5 year bond | APERTO,2019-02-01,2026-11-02,1965,6,0
+TR,IE00B4LN9N13,s p 500 capped 35 20 industrials | APERTO,2019-02-05,2026-11-02,1877,92,0
+TR,IE00B4M7GH52,msci poland | APERTO,2019-02-01,2026-11-02,1964,7,0
+TR,IE00B4MCHD36,s p 500 capped 35 20 consumer discretionary | APERTO,2019-02-01,2026-11-02,1957,14,0
+TR,IE00B4MKCJ84,s p 500 capped 35 20 materials | APERTO,2019-02-01,2026-11-02,1850,121,0
+TR,IE00B4PY7Y77,iboxx usd liquid high yield capped | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B4WXJD03,msci pacific ex japan | APERTO,2019-02-01,2026-11-02,1821,150,0
+TR,IE00B4WXJG34,bloomberg euro government bond 5 7 | APERTO,2019-02-01,2026-11-02,1861,110,0
+TR,IE00B4WXJH41,bloomberg euro government bond 10 15 | APERTO,2019-02-01,2026-11-02,1821,150,0
+TR,IE00B4WXJJ64,bloomberg euro treasury bond | APERTO,2019-02-01,2026-11-02,1967,4,0
+TR,IE00B4X9L533,msci world | APERTO,2020-03-23,2026-11-02,1680,5,0
+TR,IE00B4YBJ215,s p midcap 400 | APERTO,2019-02-01,2026-11-02,1969,2,0
+TR,IE00B52MJD48,nikkei 225 | APERTO,2019-02-01,2026-11-02,1957,14,0
+TR,IE00B52MJY50,msci pacific ex japan | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B52SF786,msci canada | APERTO,2019-02-01,2026-11-02,1964,7,0
+TR,IE00B52SFT06,msci usa | APERTO,2019-02-01,2026-11-02,1951,20,0
+TR,IE00B52VJ196,msci europe sri select reduced fossil fuels | APERTO,2019-02-01,2026-11-02,1965,6,0
+TR,IE00B52XQP83,msci south africa capped | APERTO,2019-02-01,2026-11-02,1960,11,0
+TR,IE00B5377D42,msci australia | APERTO,2019-02-01,2026-11-02,1964,7,0
+TR,IE00B53HP851,ftse 100 | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B53L3W79,euro stoxx 50 | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B53L4350,dow jones industrial average | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B53L4X51,ftse mib | APERTO,2019-02-01,2026-11-02,1879,92,0
+TR,IE00B53QDK08,msci japan | APERTO,2019-02-01,2026-11-02,1746,225,0
+TR,IE00B53QG562,msci emu | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B53SZB19,nasdaq 100 | APERTO,2019-02-01,2026-11-02,1968,3,0
+TR,IE00B57X3V84,dow jones global best in class | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B5B5TG76,euro stoxx 50 | APERTO,2019-02-01,2026-11-02,1773,198,0
+TR,IE00B5BD5K76,msci europe | APERTO,2020-03-25,2026-11-02,1654,29,0
+TR,IE00B5BMR087,s p 500 | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B5KQNG97,s p 500 | APERTO,2020-03-23,2026-11-02,1680,5,0
+TR,IE00B5L01S80,ftse epra nareit developed | APERTO,2023-01-02,2026-11-02,971,5,0
+TR,IE00B5L8K969,msci emerging markets asia | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B5M1WJ87,s p euro high yield dividend aristocrats | APERTO,2019-02-01,2026-11-02,1967,4,0
+TR,IE00B5M4WH52,jp morgan embi global diversified 10 cap 1 floor | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B5MJYB88,stoxx europe 600 optimised telecommunications | APERTO,2019-02-01,2026-11-02,1230,741,0
+TR,IE00B5MJYC95,stoxx europe 600 optimised travel leisure | APERTO,2019-02-05,2026-11-02,1636,333,0
+TR,IE00B5MJYX09,stoxx europe 600 optimised industrial goods services | APERTO,2019-02-01,2026-11-02,1659,312,0
+TR,IE00B5MJYY16,stoxx europe 600 optimised health care | APERTO,2019-02-01,2026-11-02,1776,195,0
+TR,IE00B5MTWD60,stoxx europe 600 optimised banks | APERTO,2019-02-01,2026-11-02,1800,171,0
+TR,IE00B5MTWH09,stoxx europe 600 optimised oil gas | APERTO,2019-02-04,2026-11-02,1769,201,0
+TR,IE00B5MTWY73,stoxx europe 600 optimised basic resources | APERTO,2019-02-01,2026-11-02,1823,148,0
+TR,IE00B5MTWZ80,stoxx europe 600 optimised technology | APERTO,2019-02-01,2026-11-02,1697,274,0
+TR,IE00B5MTXJ97,stoxx europe 600 optimised insurance | APERTO,2019-02-01,2026-11-02,1694,277,0
+TR,IE00B5MTXK03,stoxx europe 600 optimised utilities | APERTO,2019-02-01,2026-11-02,1402,569,0
+TR,IE00B5MTY077,stoxx europe 600 optimised chemicals | APERTO,2019-02-01,2026-11-02,1635,336,0
+TR,IE00B5MTY309,stoxx europe 600 optimised construction materials | APERTO,2019-02-06,2026-11-02,1566,402,0
+TR,IE00B5MTYK77,stoxx europe 600 optimised financial services | APERTO,2019-02-11,2026-11-02,1480,485,0
+TR,IE00B5MTYL84,stoxx europe 600 optimised food beverage | APERTO,2019-02-07,2026-11-02,1629,338,0
+TR,IE00B5MTZ488,stoxx europe 600 optimised media | APERTO,2019-02-11,2026-11-02,1215,750,0
+TR,IE00B5MTZ595,stoxx europe 600 optimised personal household goods | APERTO,2019-02-01,2026-11-02,1304,667,0
+TR,IE00B5MTZM66,stoxx europe 600 optimised retail | APERTO,2019-02-01,2026-11-02,1219,752,0
+TR,IE00B5NLX835,stoxx europe 600 optimised automobiles parts | APERTO,2019-02-01,2026-11-02,1831,140,0
+TR,IE00B5SSQT16,msci emerging markets | APERTO,2020-03-24,2026-11-02,1679,5,0
+TR,IE00B5V94313,bloomberg euro treasury germany | APERTO,2019-02-01,2026-11-02,1884,87,0
+TR,IE00B5WHFQ43,msci mexico capped | APERTO,2019-02-01,2026-11-02,1844,127,0
+TR,IE00B5ZR2157,pimco euro short maturity | APERTO,2019-02-01,2026-11-02,1938,33,0
+TR,IE00B60SWW18,stoxx europe 600 | APERTO,2019-02-01,2026-11-02,1955,16,0
+TR,IE00B60SWX25,euro stoxx 50 | APERTO,2019-02-01,2026-11-02,1967,4,0
+TR,IE00B60SWY32,msci europe | APERTO,2019-02-04,2026-11-02,1832,138,0
+TR,IE00B60SX170,msci usa | APERTO,2019-02-01,2026-11-02,1960,11,0
+TR,IE00B60SX287,msci japan | APERTO,2019-02-01,2026-11-02,1341,630,0
+TR,IE00B60SX394,msci world | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B60SX402,russell 2000 | APERTO,2019-02-01,2026-11-02,1734,237,0
+TR,IE00B652H904,dow jones emerging markets select dividend | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B66F4759,iboxx eur liquid high yield | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B6QGFW01,bloomberg emerging markets asia local currency government country capped bond | APERTO,2019-02-01,2026-11-02,1804,167,0
+TR,IE00B6R51Z18,s p commodity producers oil gas exploration production | APERTO,2019-02-01,2026-11-02,1965,6,1
+TR,IE00B6R52036,s p commodity producers gold | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B6R52259,msci all country world acwi | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B6S2Z822,s p uk high yield dividend aristocrats | APERTO,2019-02-01,2026-11-02,1884,87,0
+TR,IE00B6SPMN59,s p 500 minimum volatility | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B6TLBW47,jp morgan cembi broad diversified core | APERTO,2019-02-01,2026-11-02,1961,10,0
+TR,IE00B6X2VY59,bloomberg msci eur corporate interest rate hedged esg sri | APERTO,2019-02-01,2026-11-02,1939,32,0
+TR,IE00B6YX5B26,s p emerging markets high yield dividend aristocrats | APERTO,2019-02-01,2026-11-02,1953,18,0
+TR,IE00B6YX5C33,s p 500 | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B6YX5D40,s p high yield dividend aristocrats | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B6YX5F63,bloomberg euro 1 3 year treasury bond | APERTO,2019-02-01,2026-11-02,1950,21,0
+TR,IE00B6YX5H87,bloomberg sasb scored euro corporate 0 3 year ex controversies select | APERTO,2022-05-23,2026-11-02,812,323,0
+TR,IE00B6YX5K17,bloomberg uk gilt 1 5 | APERTO,2019-02-11,2026-11-02,1203,762,0
+TR,IE00B6YX5L24,bloomberg uk gilt 15 | APERTO,2019-02-01,2026-11-02,1558,413,0
+TR,IE00B6YX5M31,bloomberg liquidity screened euro high yield bond | APERTO,2019-02-01,2026-11-02,1965,6,0
+TR,IE00B7452L46,ftse all share | APERTO,2019-02-01,2026-11-02,1877,94,0
+TR,IE00B74DQ490,iboxx global developed markets liquid high yield capped | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B77D4428,msci usa | APERTO,2019-02-01,2026-11-02,1369,602,0
+TR,IE00B78JSG98,msci usa value | APERTO,2019-02-01,2026-11-02,1962,9,0
+TR,IE00B7J7TB45,bloomberg global aggregate corporate | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B7K93397,s p 500 | APERTO,2019-02-01,2026-11-02,1926,45,0
+TR,IE00B7KMNP07,solactive global pure gold miners | APERTO,2019-02-01,2026-11-02,1962,9,0
+TR,IE00B7KQ7B66,msci world | APERTO,2019-02-01,2026-11-02,1922,49,0
+TR,IE00B7LW6Y90,bloomberg italy treasury bond | APERTO,2019-02-01,2026-11-02,1964,7,0
+TR,IE00B7WK2W23,msci ac asia ex japan | APERTO,2019-02-01,2026-11-02,1703,268,0
+TR,IE00B802KR88,s p 500 low volatility | APERTO,2019-02-01,2026-11-02,1963,8,0
+TR,IE00B810Q511,ftse 100 | APERTO,2019-02-01,2026-11-02,1955,16,0
+TR,IE00B86MWN23,msci europe minimum volatility | APERTO,2019-02-01,2026-11-02,1965,6,0
+TR,IE00B87G8S03,bloomberg global government aaa aa capped bond | APERTO,2019-02-01,2026-11-02,1941,30,0
+TR,IE00B87RLX93,bloomberg euro aggregate financial | APERTO,2019-02-01,2026-11-02,1950,21,0
+TR,IE00B8CJW150,morningstar mlp composite | APERTO,2019-06-03,2026-11-02,1845,43,0
+TR,IE00B8FHGS14,msci world minimum volatility | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B8GF1M35,dow jones global select real estate securities | APERTO,2019-02-01,2026-11-02,1963,8,0
+TR,IE00B8GKDB10,ftse all world high dividend yield | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B8KGV557,msci emerging markets minimum volatility | APERTO,2019-02-01,2026-11-02,1960,11,0
+TR,IE00B8X9NW27,nasdaq alphadex large cap core | APERTO,2020-06-16,2026-10-29,663,963,0
+TR,IE00B8X9NY41,nasdaq alphadex eurozone | APERTO,2020-05-18,2026-11-02,1513,135,0
+TR,IE00B910VR50,msci emu | APERTO,2019-02-01,2026-11-02,1933,38,0
+TR,IE00B945VV12,ftse developed europe | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B94ZB998,morningstar mlp composite | APERTO,2019-06-03,2026-11-02,1536,352,0
+TR,IE00B95PGT31,ftse japan | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B979GK47,s p high yield dividend aristocrats | EUR,2019-06-27,2026-11-02,1626,245,0
+TR,IE00B99FL386,bloomberg sasb scored us corporate high yield ex controversies select | APERTO,2019-02-01,2026-11-02,1697,274,0
+TR,IE00B9CQXS71,s p global dividend aristocrats | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B9F5YL18,ftse developed asia pacific ex japan daily capped | APERTO,2019-02-01,2026-11-02,1962,9,0
+TR,IE00B9KNR336,s p pan asia dividend aristocrats | APERTO,2019-02-01,2026-11-02,1965,6,0
+TR,IE00B9M6RS56,jp morgan embi global core | EUR,2019-02-01,2026-11-02,1966,5,0
+TR,IE00B9M6SJ31,bloomberg global aggregate corporate | EUR,2019-02-01,2026-11-02,1967,4,0
+TR,IE00B9MRHC27,msci nordic countries | APERTO,2019-02-01,2026-11-02,1967,4,0
+TR,IE00B9MRJJ36,mdax esg screened | APERTO,2019-02-01,2026-11-02,1956,15,0
+TR,IE00BC7GZW19,bloomberg euro corporate bond 0 3 | APERTO,2019-02-01,2026-11-02,1965,6,0
+TR,IE00BCBJF711,bloomberg sterling corporate bond 0 5 | APERTO,2019-02-01,2026-10-26,685,1281,0
+TR,IE00BCBJG560,msci world small cap | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00BCHWNQ94,msci world select screened | APERTO,2019-02-01,2026-11-02,1953,18,0
+TR,IE00BCHWNS19,msci usa energy 20 35 custom | APERTO,2019-02-01,2026-11-02,1775,196,0
+TR,IE00BCHWNT26,msci usa financials | APERTO,2019-02-01,2026-11-02,1744,227,0
+TR,IE00BCHWNV48,msci usa industrials | APERTO,2021-01-27,2026-11-02,1091,380,0
+TR,IE00BCHWNW54,msci usa health care | APERTO,2019-02-01,2026-11-02,1893,78,0
+TR,IE00BCLWRB83,iboxx usd liquid investment grade interest rate hedged | APERTO,2019-02-04,2026-11-02,1647,323,0
+TR,IE00BCLWRD08,msci emu mid cap | APERTO,2019-02-01,2026-11-02,1918,53,0
+TR,IE00BCLWRF22,msci emu large cap | APERTO,2019-02-14,2026-11-02,1571,391,0
+TR,IE00BCRY5Y77,iboxx usd liquid investment grade 0 5 | APERTO,2019-02-01,2026-11-02,1943,28,0
+TR,IE00BCRY6003,iboxx usd liquid high yield 0 5 capped | APERTO,2019-02-01,2026-11-02,1960,11,0
+TR,IE00BCRY6227,iboxx usd liquid investment grade ultrashort | APERTO,2019-02-01,2026-11-02,1838,133,0
+TR,IE00BCRY6557,markit iboxx eur liquid investment grade ultrashort | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00BD0B9B76,refinitiv global large mid diversity inclusion ex controversial weapons equal weight | APERTO,2019-02-01,2026-11-02,1855,116,0
+TR,IE00BD0Q9673,ftse time weighted us fallen angel bond select | APERTO,2019-02-04,2026-11-02,1625,345,0
+TR,IE00BD1F4K20,msci usa mid cap equal weighted | APERTO,2019-02-01,2026-11-02,1767,204,0
+TR,IE00BD1F4L37,msci usa sector neutral quality | APERTO,2019-02-05,2026-11-02,1945,24,0
+TR,IE00BD1F4M44,msci usa enhanced value | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00BD1F4N50,msci usa momentum | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00BD34DK07,s p 500 | EUR,2019-02-05,2026-11-02,1510,459,0
+TR,IE00BD3V0B10,s p 900 banks 7 4 capped | APERTO,2019-02-01,2026-11-02,1899,72,0
+TR,IE00BD45KH83,msci emerging markets investable market imi | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00BD4DX952,iboxx msci esg usd emerging markets sovereigns quality weighted | APERTO,2019-02-01,2026-11-02,1645,326,0
+TR,IE00BD4DXB77,iboxx msci esg usd emerging markets sovereigns quality weighted | EUR,2019-02-01,2026-10-30,1670,300,0
+TR,IE00BD4TXS21,msci usa | APERTO,2023-01-09,2026-11-02,901,70,0
+TR,IE00BD4TXV59,msci world | APERTO,2019-06-18,2026-11-02,1643,235,0
+TR,IE00BD4TYG73,msci usa | EUR,2019-02-01,2026-11-02,1816,155,0
+TR,IE00BD6GCF16,nasdaq us high equity income | APERTO,2022-11-10,2026-10-30,315,696,0
+TR,IE00BD6RZT93,wisdomtree us high dividend ucits | APERTO,2020-08-14,2026-11-02,897,688,0
+TR,IE00BD6RZW23,wisdomtree us high dividend ucits | EUR,2020-11-23,2026-11-02,491,1023,0
+TR,IE00BD8D5G25,pimco advantage euro short term high yield corporate bond | APERTO,2019-02-01,2026-11-02,1825,146,0
+TR,IE00BD8D5H32,pimco advantage euro short term high yield corporate bond | APERTO,2019-02-07,2026-11-02,1328,639,0
+TR,IE00BD8PGZ49,ice us treasury 20 year | EUR,2021-04-01,2026-11-02,1369,56,0
+TR,IE00BD9MMD49,jp morgan government bond us 1 3 | APERTO,2019-02-14,2026-10-26,979,978,0
+TR,IE00BD9MMF62,jp morgan eur ultra short income active | APERTO,2019-02-06,2026-11-02,1725,243,0
+TR,IE00BDBRDM35,bloomberg global aggregate bond | EUR,2019-02-01,2026-11-02,1967,4,0
+TR,IE00BDBRT036,nasdaq clean edge green energy | APERTO,2021-02-19,2026-11-02,1383,71,0
+TR,IE00BDD48R20,bloomberg global aggregate corporate usd 1 3 | APERTO,2019-02-01,2026-11-02,1915,56,0
+TR,IE00BDD48S37,bloomberg euro corporate 500 1 3y | APERTO,2025-03-18,2026-11-02,328,86,0
+TR,IE00BDDRDW15,jp morgan esg embi global diversified | APERTO,2019-03-14,2026-11-02,1797,145,0
+TR,IE00BDDRDY39,jp morgan emerging markets risk aware bond | EUR,2019-03-12,2026-11-02,1819,125,0
+TR,IE00BDDRF478,s p 500 capped 35 20 communication services | APERTO,2019-02-04,2026-11-02,1915,55,0
+TR,IE00BDF12W49,wisdomtree emerging markets high dividend ucits | APERTO,2020-08-10,2026-11-02,1053,536,0
+TR,IE00BDF16114,wisdomtree europe smallcap dividend | APERTO,2020-08-18,2026-11-02,1060,523,0
+TR,IE00BDFBTQ78,s p global mining reduced coal | APERTO,2019-02-01,2026-11-02,1805,166,0
+TR,IE00BDFC6G93,jp morgan emerging markets risk aware bond | APERTO,2019-02-07,2026-11-02,1391,576,0
+TR,IE00BDFC6Q91,jp morgan usd ultra short income active | APERTO,2019-02-05,2026-11-02,1341,628,0
+TR,IE00BDFK1573,ice us treasury 1 3 year | EUR,2021-04-01,2026-11-02,1389,36,0
+TR,IE00BDGN9Z19,msci emu select screened | APERTO,2019-02-01,2026-11-02,1638,333,0
+TR,IE00BDGV0415,msci usa select factor mix | APERTO,2020-02-18,2026-10-29,1262,445,0
+TR,IE00BDQYWQ65,ice us treasury inflation linked bond 0 5 years | APERTO,2019-02-01,2026-11-02,1846,125,0
+TR,IE00BDQZ5152,bloomberg us intermediate credit bond | APERTO,2019-02-07,2026-11-02,1615,352,0
+TR,IE00BDR55471,msci acwi sri low carbon select 5 issuer capped | APERTO,2022-02-24,2026-11-02,1105,90,0
+TR,IE00BDR55927,msci acwi sri low carbon select 5 issuer capped | EUR,2019-02-01,2026-11-02,1913,58,0
+TR,IE00BDR5H073,solactive equileap global gender equality 100 | EUR,2020-02-17,2026-11-02,983,727,0
+TR,IE00BDR5HM97,bloomberg us high yield very liquid ex 144a | APERTO,2019-02-01,2026-11-02,1925,46,0
+TR,IE00BDS67326,jp morgan gbi emerging markets global core | APERTO,2019-02-01,2026-11-02,1752,219,0
+TR,IE00BDT6FP91,ftse qualified global convertible | EUR,2019-02-04,2026-11-02,1959,11,0
+TR,IE00BDT8V027,bofa merrill lynch diversified core plus fixed rate preferred securities | EUR,2019-02-01,2026-11-02,1671,300,0
+TR,IE00BDVPNG13,nasdaq cta artificial intelligence | APERTO,2020-08-10,2026-11-02,1584,5,0
+TR,IE00BDZCKK11,s p 500 quality value momentum multi factor | APERTO,2019-02-04,2026-11-02,1531,439,0
+TR,IE00BDZVH966,bloomberg us government inflation linked bond | EUR,2019-02-01,2026-11-02,1916,55,0
+TR,IE00BDZZTM54,msci world sri select reduced fossil fuels | APERTO,2019-02-28,2026-11-02,1920,32,0
+TR,IE00BF0H7608,solactive pharma breakthrough value | APERTO,2020-04-20,2026-11-02,1529,138,0
+TR,IE00BF0M2Z96,solactive battery value chain | APERTO,2020-04-20,2026-11-02,1662,5,0
+TR,IE00BF0M6N54,solactive ecommerce logistics | APERTO,2020-04-20,2026-11-02,1654,13,0
+TR,IE00BF11F458,bloomberg us floating rate notes 1 5 | EUR,2019-02-01,2026-11-02,1492,479,0
+TR,IE00BF16M727,nasdaq cta cybersecurity | APERTO,2020-10-09,2026-11-02,1522,23,0
+TR,IE00BF1B7389,msci acwi | EUR,2019-11-29,2026-11-02,1509,252,0
+TR,IE00BF1QPL78,bloomberg global aggregate bond | EUR,2019-02-01,2026-11-02,1884,87,0
+TR,IE00BF2B0K52,libertyq emerging markets equity | APERTO,2019-02-01,2026-11-02,1897,74,0
+TR,IE00BF2B0L69,libertyq european dividend | APERTO,2019-02-01,2026-11-02,1920,51,0
+TR,IE00BF2B0M76,libertyq global dividend | APERTO,2019-02-01,2026-11-02,1899,72,0
+TR,IE00BF2B0P08,franklin us equity | APERTO,2019-02-01,2026-11-02,1448,523,0
+TR,IE00BF2FN646,bloomberg us 7 10 year treasury bond | APERTO,2019-03-25,2026-11-02,1642,293,0
+TR,IE00BF2FN869,bloomberg us 7 10 year treasury bond | EUR,2019-03-20,2026-11-02,1648,290,0
+TR,IE00BF2FNG46,bloomberg us 1 3 year treasury bond | APERTO,2019-03-25,2026-11-02,1409,526,0
+TR,IE00BF2FNH52,bloomberg us 1 3 year treasury bond | APERTO,2024-03-01,2026-11-02,280,398,0
+TR,IE00BF2FNJ76,bloomberg us 1 3 year treasury bond | EUR,2022-04-04,2026-11-02,1003,165,0
+TR,IE00BF2FNQ44,bloomberg us 3 7 year treasury bond | APERTO,2019-03-13,2026-11-02,1126,817,0
+TR,IE00BF2FPB31,bloomberg us 3 7 year treasury bond | EUR,2022-04-05,2026-10-30,630,536,0
+TR,IE00BF2GFH28,bloomberg us treasury | APERTO,2019-03-29,2026-11-02,1180,751,0
+TR,IE00BF2GFK56,bloomberg us treasury | EUR,2022-02-21,2026-11-02,1037,161,0
+TR,IE00BF3N7102,iboxx usd liquid high yield capped | EUR,2019-02-01,2026-11-02,1929,42,0
+TR,IE00BF3N7219,bloomberg global corporate ex em fallen angels 3 capped | EUR,2019-02-01,2026-11-02,1821,150,0
+TR,IE00BF4G6Y48,jp morgan global research enhanced index equity active | APERTO,2019-02-05,2026-11-02,1556,413,0
+TR,IE00BF4G6Z54,jp morgan global emerging markets research enhanced index equity active | APERTO,2019-02-27,2026-11-02,1579,374,0
+TR,IE00BF4G7076,jp morgan us research enhanced index equity active | APERTO,2019-02-01,2026-11-02,1533,438,0
+TR,IE00BF4G7183,jp morgan europe research enhanced index equity active | APERTO,2019-02-04,2026-11-02,1630,340,0
+TR,IE00BF4NQ904,msci china a inclusion | APERTO,2020-03-24,2026-11-02,1519,165,0
+TR,IE00BF4RFH31,msci world small cap | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00BF51K025,bloomberg msci usd liquid corporate climate transition esg bond | APERTO,2019-12-13,2026-11-02,824,927,0
+TR,IE00BF51K132,bloomberg emerging markets usd sovereign | APERTO,2022-02-24,2026-10-30,575,619,0
+TR,IE00BF51K249,bloomberg msci euro liquid corporate climate transition esg bond | APERTO,2019-04-16,2026-11-02,1327,592,0
+TR,IE00BF540Z61,ice global fallen angel high yield 10 constrained | APERTO,2019-02-01,2026-11-02,1634,337,0
+TR,IE00BF541080,ice bofaml diversified high yield us emerging markets corporate plus | APERTO,2019-02-01,2026-11-02,1500,471,0
+TR,IE00BF59RV63,jp morgan usd ig corporate bond active | APERTO,2019-02-07,2026-11-02,587,1380,0
+TR,IE00BF59RW70,jp morgan eur 1 5 yr ig corporate bond active | APERTO,2019-04-04,2026-11-02,969,958,0
+TR,IE00BF59RX87,jp morgan eur ig corporate bond active | APERTO,2019-02-06,2026-11-02,1100,868,0
+TR,IE00BF5GB717,bloomberg msci eur frn corporate 3 issuer cap bond sustainable sri | APERTO,2019-02-01,2026-11-02,1714,257,0
+TR,IE00BF8HV717,pimco covered bond | APERTO,2019-02-01,2026-11-02,1383,588,0
+TR,IE00BF8J5974,bloomberg msci usd corporate sri 0 5 years pab | APERTO,2019-02-06,2026-11-02,1232,736,0
+TR,IE00BF92J153,solactive digital payments | APERTO,2021-05-27,2026-11-02,1181,207,0
+TR,IE00BFD2H405,ise cloud computing | APERTO,2025-10-14,2026-11-02,263,4,0
+TR,IE00BFMNHK08,msci europe low carbon sri selection | APERTO,2019-02-04,2026-11-02,1857,113,0
+TR,IE00BFMNPS42,msci usa low carbon sri selection | APERTO,2019-02-04,2026-11-02,1828,142,0
+TR,IE00BFMXVQ44,ftse 250 | APERTO,2023-03-17,2026-11-02,580,342,0
+TR,IE00BFMXXD54,s p 500 | APERTO,2024-12-30,2026-11-02,466,2,0
+TR,IE00BFMXYP42,ftse 100 | APERTO,2023-03-10,2026-11-02,769,158,0
+TR,IE00BFMXYX26,ftse japan | APERTO,2019-10-07,2026-11-02,1667,133,0
+TR,IE00BFMXYY33,ftse japan | EUR,2020-02-05,2026-11-02,1432,286,0
+TR,IE00BFNM3B99,msci emu screened | APERTO,2019-02-01,2026-11-02,1938,33,0
+TR,IE00BFNM3C07,msci emu screened | APERTO,2019-02-01,2026-11-02,1753,218,0
+TR,IE00BFNM3D14,msci europe screened | APERTO,2019-02-01,2026-11-02,1960,11,0
+TR,IE00BFNM3F38,msci europe screened | APERTO,2019-02-01,2026-11-02,1952,19,0
+TR,IE00BFNM3G45,msci usa screened | APERTO,2019-02-01,2026-11-02,1955,16,0
+TR,IE00BFNM3H51,msci usa screened | APERTO,2019-02-01,2026-11-02,1894,77,0
+TR,IE00BFNM3J75,msci world screened | APERTO,2019-02-01,2026-11-02,1947,24,0
+TR,IE00BFNM3K80,msci world screened | APERTO,2019-02-01,2026-11-02,1941,30,0
+TR,IE00BFNM3L97,msci japan screened | APERTO,2019-02-08,2026-11-02,1911,55,0
+TR,IE00BFNM3M05,msci japan screened | APERTO,2019-02-01,2026-11-02,1820,151,0
+TR,IE00BFNM3N12,msci emerging markets imi screened | APERTO,2019-02-01,2026-11-02,1938,33,0
+TR,IE00BFNM3P36,msci emerging markets imi screened | APERTO,2019-02-01,2026-11-02,1963,8,0
+TR,IE00BFTWP510,euro stoxx low risk weighted 100 | APERTO,2019-02-01,2026-11-02,1844,127,0
+TR,IE00BFWFPX50,s p communication services select sector daily capped 35 20 | APERTO,2019-02-01,2026-11-02,1958,13,0
+TR,IE00BFWFPY67,bloomberg emerging markets local currency liquid government bond | APERTO,2019-02-01,2026-10-30,1676,294,0
+TR,IE00BFWXDV39,ftse asia ex japan ex china | APERTO,2019-02-27,2026-11-02,1349,604,0
+TR,IE00BFWXDX52,franklin usd investment grade corporate bond | APERTO,2019-02-08,2026-11-02,804,1162,0
+TR,IE00BFWXDY69,franklin euro short maturity | APERTO,2019-02-15,2026-11-02,1416,545,0
+TR,IE00BFXR5Q31,solactive core united states large mid cap | APERTO,2020-04-28,2026-11-02,1176,485,0
+TR,IE00BFXR5S54,solactive core developed markets large mid cap | APERTO,2020-05-18,2026-11-02,1341,307,0
+TR,IE00BFXR5T61,solactive core japan large mid cap | APERTO,2020-04-21,2026-11-02,1163,503,0
+TR,IE00BFXR5V83,solactive core developed markets europe ex uk large mid cap | APERTO,2020-05-08,2026-11-02,1013,641,0
+TR,IE00BFXR5W90,solactive core developed markets pacific ex japan large mid cap | APERTO,2020-04-20,2026-11-02,1659,8,0
+TR,IE00BFXYHY63,ice us treasury 3 7 year | APERTO,2019-02-07,2026-11-02,1810,157,0
+TR,IE00BFY0GT14,msci world | APERTO,2019-03-04,2026-11-02,1930,20,0
+TR,IE00BFYN8Y92,emqq the emerging markets internet esg screened | APERTO,2025-10-14,2026-11-02,265,2,0
+TR,IE00BFZXGZ54,nasdaq 100 | APERTO,2022-02-21,2026-11-02,1191,7,0
+TR,IE00BG04LT92,bloomberg us high yield very liquid ex 144a | EUR,2022-01-10,2026-11-02,743,485,0
+TR,IE00BG04M077,msci usa | EUR,2019-02-01,2026-11-02,1966,5,0
+TR,IE00BG0J4841,stoxx global digital security | APERTO,2019-02-01,2026-11-02,1915,56,0
+TR,IE00BG0J4957,ice bofaml us high yield constrained | APERTO,2022-04-13,2026-11-02,873,288,0
+TR,IE00BG0J4B71,ice bofaml euro high yield constrained | APERTO,2022-04-14,2026-11-02,974,186,0
+TR,IE00BG0J4C88,stoxx global digital security | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00BG0NY640,msci europe select catholic principles selection 10 40 | APERTO,2019-02-01,2026-11-02,1350,621,0
+TR,IE00BG0SKF03,msci emerging markets select value factor focus | APERTO,2023-09-18,2026-11-02,789,5,0
+TR,IE00BG11HV38,msci world esg enhanced focus ctb | APERTO,2019-05-07,2026-11-02,1775,132,0
+TR,IE00BG143G97,ftse germany all cap | APERTO,2019-02-01,2026-11-02,1958,13,0
+TR,IE00BG36TC12,msci japan low carbon sri selection | APERTO,2019-02-01,2026-11-02,1914,57,0
+TR,IE00BG370F43,msci emerging markets low carbon sri selection | APERTO,2019-10-18,2026-11-02,1772,19,0
+TR,IE00BG47KB92,bloomberg global aggregate float adjusted and scaled | EUR,2019-06-20,2026-11-02,1846,30,0
+TR,IE00BG47KH54,bloomberg global aggregate float adjusted and scaled | EUR,2019-06-21,2026-11-02,1844,31,0
+TR,IE00BG5QQ390,bloomberg msci us corporate 0 3 esg sri | EUR,2019-02-07,2026-11-02,1679,288,0
+TR,IE00BG8BCY43,jp morgan usd ultra short income active | APERTO,2019-04-15,2026-11-02,949,971,0
+TR,IE00BGBN6P67,coinshares blockchain global equity | APERTO,2019-03-15,2026-11-02,1695,246,0
+TR,IE00BGDPWV87,ftse epra nareit developed asia dividend | APERTO,2019-02-04,2026-11-02,1782,188,0
+TR,IE00BGDPWW94,msci europe sri select reduced fossil fuels | APERTO,2019-03-04,2026-11-02,1824,126,0
+TR,IE00BGDQ0L74,ftse epra nareit developed europe | APERTO,2019-02-06,2026-11-02,1910,58,0
+TR,IE00BGDQ0T50,msci emerging markets sri select reduced fossil fuels | APERTO,2019-03-05,2026-11-02,1880,69,0
+TR,IE00BGDQ0V72,msci japan sri select reduced fossil fuels | APERTO,2019-03-22,2026-11-02,1791,145,0
+TR,IE00BGHQ0G80,msci acwi select screened | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00BGJWWT11,bloomberg euro government select 5 7 | APERTO,2019-12-11,2026-11-02,654,1099,0
+TR,IE00BGJWWV33,bloomberg euro government select 3 5 | APERTO,2019-10-14,2026-11-02,1337,458,0
+TR,IE00BGJWWW40,bloomberg euro government select 7 10 | APERTO,2020-01-30,2026-11-02,723,999,0
+TR,IE00BGJWWX56,bloomberg euro treasury majors bond | APERTO,2019-12-04,2026-11-02,820,938,0
+TR,IE00BGJWWY63,bloomberg euro government select 1 3 | APERTO,2019-10-21,2026-11-02,1451,339,0
+TR,IE00BGL86Z12,stoxx global electric vehicles driving technology | APERTO,2019-02-27,2026-11-02,1948,5,0
+TR,IE00BGPP6473,ice us treasury 3 7 year | EUR,2019-03-08,2026-11-02,1764,182,0
+TR,IE00BGPP6697,ice us treasury 7 10 year | EUR,2019-03-08,2026-11-02,1898,48,0
+TR,IE00BGQYRQ28,msci usa consumer staples | APERTO,2019-02-01,2026-11-02,1818,153,0
+TR,IE00BGQYRR35,msci usa consumer discretionary 20 35 custom | APERTO,2019-02-01,2026-11-02,1765,206,0
+TR,IE00BGQYRS42,msci usa information technology 20 35 custom | APERTO,2019-02-01,2026-11-02,1950,21,0
+TR,IE00BGR7L912,ice u s treasury short bond | APERTO,2019-02-26,2026-11-02,1856,98,0
+TR,IE00BGV5VM45,s p europe ex uk largemidcap | APERTO,2019-02-07,2026-11-02,1909,58,0
+TR,IE00BGV5VN51,nasdaq global artificial intelligence and big data | APERTO,2019-02-05,2026-11-02,1964,5,0
+TR,IE00BGV5VR99,nasdaq global future mobility | APERTO,2019-02-05,2026-11-02,1945,24,0
+TR,IE00BGYWCB81,bloomberg em usd sovereign quasi sov | APERTO,2023-03-21,2026-11-02,782,138,0
+TR,IE00BGYWFK87,bloomberg global aggregate corporate usd | APERTO,2019-06-18,2026-11-02,1693,185,0
+TR,IE00BGYWFL94,bloomberg global aggregate corporate usd | EUR,2020-09-03,2026-11-02,1505,66,0
+TR,IE00BGYWFS63,bloomberg global aggregate us treasury float adjusted | APERTO,2023-03-09,2026-11-02,887,41,0
+TR,IE00BGYWSV06,bloomberg global aggregate corporate usd 1 3 | APERTO,2023-03-13,2026-11-02,749,177,0
+TR,IE00BGYWSW13,bloomberg global aggregate corporate usd 1 3 | EUR,2023-10-16,2026-11-02,478,296,0
+TR,IE00BGYWT403,bloomberg euro corporate bond | APERTO,2019-02-26,2026-11-02,1863,91,0
+TR,IE00BH04FZ00,bloomberg euro corporate 500 1 3y | APERTO,2025-03-28,2026-11-02,300,106,0
+TR,IE00BH04GL39,bloomberg euro aggregate treasury | APERTO,2019-03-01,2026-11-02,1838,113,0
+TR,IE00BH04GW44,bloomberg sterling gilt float adjusted | APERTO,2023-03-23,2026-11-02,653,265,0
+TR,IE00BH361H73,msci north america high dividend yield | APERTO,2019-02-01,2026-11-02,1963,8,0
+TR,IE00BH3YZ803,s p smallcap 600 | APERTO,2021-04-19,2026-11-02,1378,37,0
+TR,IE00BH4G7D40,bloomberg msci us corporate esg sri | EUR,2020-06-02,2026-11-02,1594,44,0
+TR,IE00BH4GPZ28,s p 500 scored screened leaders | APERTO,2019-12-06,2026-11-02,1698,58,0
+TR,IE00BH4GR342,dow jones global select real estate securities | APERTO,2019-10-25,2026-11-02,1606,180,0
+TR,IE00BHJYDV33,mdax | APERTO,2019-02-18,2026-11-02,1938,22,0
+TR,IE00BHXMHK04,s p 500 scored screened | APERTO,2025-02-20,2026-11-02,347,85,0
+TR,IE00BHXMHL11,s p 500 scored screened | APERTO,2020-07-15,2026-11-02,1376,231,0
+TR,IE00BHXMHQ65,s p 500 scored screened | EUR,2019-04-12,2026-11-02,1607,314,0
+TR,IE00BHZPHZ28,msci emu esg enhanced focus ctb | APERTO,2023-04-28,2026-11-02,523,371,0
+TR,IE00BHZPJ015,msci emu esg enhanced focus ctb | APERTO,2019-04-24,2026-11-02,1754,161,0
+TR,IE00BHZPJ239,msci emerging markets esg enhanced focus ctb | APERTO,2019-10-28,2026-11-02,1735,50,0
+TR,IE00BHZPJ346,msci japan esg enhanced focus ctb | APERTO,2019-05-07,2026-11-02,1213,694,0
+TR,IE00BHZPJ452,msci japan esg enhanced focus ctb | APERTO,2019-06-12,2026-11-02,1768,114,0
+TR,IE00BHZPJ569,msci world esg enhanced focus ctb | APERTO,2019-04-24,2026-11-02,1828,87,0
+TR,IE00BHZPJ676,msci europe esg enhanced focus ctb | APERTO,2019-05-07,2026-11-02,1555,352,0
+TR,IE00BHZPJ783,msci europe esg enhanced focus ctb | APERTO,2019-04-25,2026-11-02,1777,137,0
+TR,IE00BHZPJ890,msci usa esg enhanced focus ctb | APERTO,2019-05-09,2026-11-02,1647,258,0
+TR,IE00BHZPJ908,msci usa esg enhanced focus ctb | APERTO,2019-04-23,2026-11-02,1827,89,0
+TR,IE00BHZRQY00,ftse brazil 30 18 capped | APERTO,2019-06-07,2026-11-02,1679,205,0
+TR,IE00BHZRQZ17,ftse india 30 18 capped | APERTO,2019-06-28,2026-11-02,1785,85,0
+TR,IE00BHZRR030,ftse korea 30 18 capped | APERTO,2019-06-07,2026-11-02,1713,171,0
+TR,IE00BHZRR147,ftse china 30 18 capped | APERTO,2019-06-05,2026-11-02,1810,76,0
+TR,IE00BHZRR253,franklin sustainable euro green bond | APERTO,2019-05-02,2026-11-02,1605,305,0
+TR,IE00BJ06C044,jp morgan us research enhanced index equity active | APERTO,2019-12-20,2026-11-02,1455,291,0
+TR,IE00BJ06C937,jp morgan emerging markets risk aware bond | APERTO,2019-12-11,2026-10-29,346,1405,0
+TR,IE00BJ0KDQ92,msci world | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00BJ0KDR00,msci usa | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00BJ38QD84,russell 2000 | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00BJ5CNR11,goldman sachs activebeta us large cap equity | APERTO,2019-10-11,2026-11-02,924,872,0
+TR,IE00BJ5JNY98,msci world information technology advanced select 20 35 capped | APERTO,2019-10-24,2026-11-02,1780,7,0
+TR,IE00BJ5JNZ06,msci world health care advanced select 20 35 capped | APERTO,2019-10-22,2026-11-02,1775,14,0
+TR,IE00BJ5JP105,msci world energy | APERTO,2019-10-30,2026-11-02,1753,30,0
+TR,IE00BJ5JP212,msci world consumer discretionary advanced select 20 35 capped | APERTO,2019-12-03,2026-11-02,1575,184,0
+TR,IE00BJ5JP329,msci world consumer staples advanced select 20 35 capped | APERTO,2019-10-24,2026-11-02,1752,35,0
+TR,IE00BJ5JPG56,msci china | APERTO,2019-07-02,2026-11-02,1846,22,0
+TR,IE00BJ5JPH63,jp morgan embi global core | EUR,2019-05-06,2026-11-02,1864,44,0
+TR,IE00BJ5JPJ87,msci saudi arabia 20 35 | APERTO,2019-05-06,2026-11-02,1567,341,0
+TR,IE00BJGWQN72,bvp nasdaq emerging cloud | APERTO,2020-08-10,2026-11-02,1584,5,0
+TR,IE00BJK3WF00,ice us treasury 0 1 year | APERTO,2019-07-16,2026-11-02,1251,607,0
+TR,IE00BJK55C48,bloomberg msci euro corporate high yield esg sri bond | APERTO,2021-04-01,2026-11-02,1391,34,0
+TR,IE00BJK9H753,morningstar us target market exposure | APERTO,2019-04-10,2026-11-02,1271,652,0
+TR,IE00BJK9HD13,jp morgan emu government bond | APERTO,2019-06-18,2026-11-02,857,1021,0
+TR,IE00BJK9HH50,jp morgan government bond us | APERTO,2019-08-02,2026-11-02,1136,709,0
+TR,IE00BJL36X53,ice bofaml 0 5 em usd government bond | EUR,2019-10-29,2026-10-16,1593,180,0
+TR,IE00BJP26D89,iboxx msci esg sri eur liquid investment grade ultrashort | APERTO,2020-03-19,2026-11-02,1516,171,0
+TR,IE00BJQRDK83,msci world universal select business screens | APERTO,2019-09-24,2026-11-02,1671,137,0
+TR,IE00BJQRDL90,msci europe universal select business screens | APERTO,2019-08-26,2026-11-02,1634,195,0
+TR,IE00BJQRDM08,msci usa universal select business screens | APERTO,2019-09-23,2026-11-02,1469,340,0
+TR,IE00BJQRDN15,invesco global active esg equity | APERTO,2019-08-12,2026-11-02,1491,348,0
+TR,IE00BJQRDP39,invesco global active esg equity | EUR,2019-08-22,2026-11-02,1226,605,0
+TR,IE00BJQTJ848,harbor health care | APERTO,2020-08-03,2026-11-02,1427,167,0
+TR,IE00BJRCLL96,jp morgan diversified factor global developed region aware equity | APERTO,2019-07-25,2026-11-02,1668,183,0
+TR,IE00BJSBCS90,ftse goldman sachs china government bond | APERTO,2019-10-28,2026-11-02,1218,567,0
+TR,IE00BJSFQW37,bloomberg global aggregate corporate | EUR,2019-05-07,2026-11-02,1758,149,0
+TR,IE00BJSFR200,iboxx global developed markets liquid high yield capped | EUR,2019-05-08,2026-11-02,1818,88,0
+TR,IE00BJXRZJ40,solactive cybersecurity leaders | APERTO,2020-02-20,2026-11-02,1679,28,0
+TR,IE00BJXT3B87,msci usa sri low carbon select 5 issuer capped | APERTO,2020-05-08,2026-11-02,1309,345,0
+TR,IE00BJXT3C94,msci usa sri low carbon select 5 issuer capped | APERTO,2020-05-20,2026-11-02,1220,426,0
+TR,IE00BJXT3G33,msci usa sri low carbon select 5 issuer capped | EUR,2021-11-29,2026-11-02,497,759,0
+TR,IE00BJZ2DC62,msci usa select screened | APERTO,2019-02-01,2026-11-02,1947,24,0
+TR,IE00BJZ2DD79,russell 2000 | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00BK1PV445,msci usa | APERTO,2021-02-23,2026-11-02,1316,136,0
+TR,IE00BK1PV551,msci world | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00BK4W7N32,bloomberg msci us corporate esg sri | APERTO,2020-03-11,2026-11-02,1180,513,0
+TR,IE00BK5BC677,robo global healthcare technology and innovation | APERTO,2020-04-20,2026-11-02,1653,14,0
+TR,IE00BK5BC891,solactive clean water | APERTO,2020-04-20,2026-11-02,1640,27,0
+TR,IE00BK5BCD43,robo global artificial intelligence | APERTO,2020-04-20,2026-11-02,1653,14,0
+TR,IE00BK5BCH80,solactive clean energy | APERTO,2020-11-24,2026-11-02,1508,5,0
+TR,IE00BK5BQT80,ftse all world | APERTO,2019-07-29,2026-11-02,1844,5,0
+TR,IE00BK5BQV03,ftse developed | APERTO,2020-02-05,2026-11-02,1708,10,0
+TR,IE00BK5BQW10,ftse north america | APERTO,2019-08-12,2026-11-02,1756,83,0
+TR,IE00BK5BQX27,ftse developed europe | APERTO,2019-08-02,2026-11-02,1783,62,0
+TR,IE00BK5BQY34,ftse developed europe ex uk | APERTO,2019-07-26,2026-11-02,1745,105,0
+TR,IE00BK5BQZ41,ftse developed asia pacific ex japan daily capped | APERTO,2019-10-25,2026-11-02,1714,72,0
+TR,IE00BK5BR626,ftse all world high dividend yield | APERTO,2020-06-03,2026-11-02,1605,32,0
+TR,IE00BK5BR733,ftse emerging | APERTO,2019-09-27,2026-11-02,1782,23,0
+TR,IE00BK5H8015,stoxx europe 600 sri | APERTO,2019-10-16,2026-11-02,1605,188,0
+TR,IE00BK5LYT47,msci usa | APERTO,2022-02-18,2026-11-02,939,260,0
+TR,IE00BK72HH44,msci world sri low carbon select 5 issuer capped | APERTO,2020-06-18,2026-11-02,1514,112,0
+TR,IE00BK72HJ67,msci world sri low carbon select 5 issuer capped | APERTO,2021-03-04,2026-11-02,1340,105,0
+TR,IE00BK72HM96,msci world sri low carbon select 5 issuer capped | EUR,2020-05-14,2026-11-02,1352,298,0
+TR,IE00BK8JH525,bloomberg emerging markets local currency liquid government bond | EUR,2019-11-21,2026-11-02,990,777,0
+TR,IE00BK95B138,ice us treasury core bond | APERTO,2019-09-03,2026-11-02,1379,444,0
+TR,IE00BKBF6H24,msci world | EUR,2019-06-07,2026-11-02,1868,16,0
+TR,IE00BKFB6K94,msci china a | APERTO,2020-03-05,2026-11-02,1226,471,0
+TR,IE00BKKCKJ46,jp morgan global high yield corporate bond multi factor active | APERTO,2020-02-12,2026-11-02,1013,700,0
+TR,IE00BKKKWJ26,bloomberg msci us corporate esg sri | APERTO,2020-03-30,2026-11-02,1354,326,0
+TR,IE00BKLF1R75,wisdomtree battery solutions | APERTO,2020-08-10,2026-11-02,1584,5,0
+TR,IE00BKLTRN76,msci acwi select climate 500 europe subset | APERTO,2020-04-20,2026-11-02,1034,633,0
+TR,IE00BKLWY790,foxberry sustainability consensus us | APERTO,2020-04-20,2026-11-02,1061,606,0
+TR,IE00BKM4GZ66,msci emerging markets investable market imi | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00BKM4H197,msci acwi emerging market consumer growth | APERTO,2019-02-01,2026-11-02,1913,58,0
+TR,IE00BKM4H312,msci usa high dividend yield advanced select | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00BKP5L730,jp morgan esg embi global diversified | EUR,2019-11-27,2026-11-02,1691,72,0
+TR,IE00BKPT2S34,bloomberg world government inflation linked bond | EUR,2020-04-30,2026-11-02,1655,4,0
+TR,IE00BKPTXQ89,alerian midstream energy corporation dividend | APERTO,2020-08-07,2026-11-02,1565,25,0
+TR,IE00BKRWN659,ftse world broad investment grade usd multilateral development bank bond capped | APERTO,2021-04-01,2026-11-02,987,438,0
+TR,IE00BKS7L097,s p 500 scored screened | APERTO,2020-03-24,2026-11-02,1649,35,0
+TR,IE00BKSBGS44,fidelity us equity research enhanced | APERTO,2020-06-03,2026-11-02,1296,341,0
+TR,IE00BKSBGT50,fidelity europe equity research enhanced | APERTO,2020-06-04,2026-11-02,1210,426,0
+TR,IE00BKSBGV72,fidelity global equity research enhanced | APERTO,2020-06-08,2026-11-02,959,675,0
+TR,IE00BKSCBX74,msci world small cap sri low carbon select 5 issuer capped | APERTO,2021-08-26,2026-11-02,1297,26,0
+TR,IE00BKT1CS59,jp morgan cembi broad diversified core | EUR,2020-03-31,2026-11-02,1590,89,0
+TR,IE00BKTLJB70,stoxx global smart city infrastructure | APERTO,2021-04-01,2026-11-02,1336,89,0
+TR,IE00BKTLJC87,stoxx global smart city infrastructure | APERTO,2021-04-01,2026-11-02,1419,6,0
+TR,IE00BKVKW020,value line dividend | APERTO,2022-07-21,2026-11-02,277,815,0
+TR,IE00BKVL7331,msci usa minimum volatility advanced select | APERTO,2020-04-24,2026-11-02,1526,137,0
+TR,IE00BKVL7778,msci world minimum volatility advanced select | APERTO,2020-04-24,2026-11-02,1627,36,0
+TR,IE00BKVL7D31,msci europe minimum volatility advanced select | APERTO,2020-04-22,2026-11-02,1533,132,0
+TR,IE00BKWD3743,bloomberg us long treasury | APERTO,2022-11-04,2026-11-02,578,438,0
+TR,IE00BKWD3966,bloomberg euro universal corporate ex financials hybrid capital securities 8 capped bond | APERTO,2020-10-02,2026-11-02,1379,171,0
+TR,IE00BKWD3B81,bloomberg euro universal corporate ex financials hybrid capital securities 8 capped bond | APERTO,2020-09-29,2026-11-02,1077,476,0
+TR,IE00BKWD3C98,bloomberg us treasury coupons | APERTO,2020-03-02,2026-11-02,1198,502,0
+TR,IE00BKWQ0C77,msci europe consumer discretionary 20 35 capped | APERTO,2019-02-05,2026-11-02,1729,240,0
+TR,IE00BKWQ0D84,msci europe consumer staples 20 35 capped | APERTO,2019-02-06,2026-11-02,1840,128,0
+TR,IE00BKWQ0F09,msci europe energy 20 35 capped | APERTO,2019-02-01,2026-11-02,1896,75,0
+TR,IE00BKWQ0G16,msci europe financials 20 35 capped | APERTO,2019-02-01,2026-11-02,1921,50,0
+TR,IE00BKWQ0H23,msci europe health care 20 35 capped | APERTO,2019-02-04,2026-11-02,1859,111,0
+TR,IE00BKWQ0J47,msci europe industrials 20 35 capped | APERTO,2019-02-06,2026-11-02,1662,306,0
+TR,IE00BKWQ0K51,msci europe information technology 20 35 capped | APERTO,2019-02-05,2026-11-02,1768,201,0
+TR,IE00BKWQ0L68,msci europe materials 20 35 capped | APERTO,2019-02-01,2026-11-02,1543,428,0
+TR,IE00BKWQ0N82,msci europe communication services 20 35 capped | APERTO,2019-03-13,2026-11-02,1271,672,0
+TR,IE00BKWQ0P07,msci europe utilities 20 35 capped | APERTO,2019-02-01,2026-11-02,1724,247,0
+TR,IE00BKWQ0Q14,msci europe | APERTO,2019-02-01,2026-11-02,1870,101,0
+TR,IE00BKX55Q28,ftse 250 | APERTO,2019-02-01,2026-11-02,1888,83,0
+TR,IE00BKX55R35,ftse north america | APERTO,2019-02-01,2026-11-02,1960,11,0
+TR,IE00BKX55S42,ftse developed europe ex uk | APERTO,2019-02-01,2026-11-02,1951,20,0
+TR,IE00BKX55T58,ftse developed | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00BKY40J65,ftse usa esg low carbon select | APERTO,2020-07-15,2026-11-02,1124,483,0
+TR,IE00BKY55S33,ftse japan esg low carbon select | APERTO,2020-07-29,2026-11-02,1062,535,0
+TR,IE00BKY58G26,ftse asia pacific ex japan esg low carbon select | APERTO,2020-09-23,2026-11-02,1505,52,0
+TR,IE00BKY59G90,ftse emerging esg low carbon select | APERTO,2020-09-23,2026-11-02,1179,378,0
+TR,IE00BKY59K37,ftse developed esg low carbon select | APERTO,2020-08-07,2026-11-02,1206,384,0
+TR,IE00BL0BMZ89,morningstar global wide moat focus | APERTO,2020-07-09,2026-11-02,1606,5,0
+TR,IE00BL25JL35,msci world sector neutral quality | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00BL25JM42,msci world enhanced value | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00BL25JN58,msci world minimum volatility | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00BL25JP72,msci world momentum | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00BL58LJ19,bloomberg msci usd liquid investment grade corporate sri pab | APERTO,2020-09-11,2026-11-02,1323,242,0
+TR,IE00BL58LL31,bloomberg msci usd liquid investment grade corporate sri pab | EUR,2020-12-03,2026-11-02,1041,465,0
+TR,IE00BL643144,global balance fund | APERTO,2020-10-19,2026-10-29,1234,303,0
+TR,IE00BL6K6H97,j p morgan india government fully accessible route far bonds | APERTO,2021-11-10,2026-11-02,1006,263,0
+TR,IE00BL6K8C82,msci europe climate paris aligned benchmark select | APERTO,2022-03-30,2026-11-02,1110,61,0
+TR,IE00BLCH1X54,bloomberg us treasury coupons | EUR,2020-04-20,2026-11-02,907,760,0
+TR,IE00BLCHJ534,indxx u s infrastructure development | APERTO,2021-11-11,2026-11-02,1136,132,0
+TR,IE00BLCHJB90,indxx global robotics artificial intelligence thematic | APERTO,2021-11-25,2026-11-02,1238,20,0
+TR,IE00BLCHJH52,indxx renewable energy producers | APERTO,2021-12-14,2026-11-02,1127,118,0
+TR,IE00BLCHJN13,solactive global lithium | APERTO,2021-12-10,2026-11-02,1242,5,0
+TR,IE00BLCHJT74,indxx global internet of things thematic | APERTO,2021-11-22,2026-11-02,1059,202,0
+TR,IE00BLCHJZ35,indxx global fintech thematic | APERTO,2021-11-24,2026-11-02,1113,146,0
+TR,IE00BLDGH447,ftse advanced climate risk adjusted european monetary union government bond | APERTO,2020-10-08,2026-11-02,1225,321,0
+TR,IE00BLDGH553,ftse advanced climate risk adjusted european monetary union government bond | APERTO,2020-10-07,2026-11-02,1492,55,0
+TR,IE00BLF7VX27,bloomberg sasb scored us corporate ex controversies select | APERTO,2020-11-06,2026-10-30,1078,446,0
+TR,IE00BLNMYC90,s p 500 equal weight | APERTO,2019-02-01,2026-11-02,1951,20,0
+TR,IE00BLPK3577,wisdomtree team8 cybersecurity ucits | APERTO,2021-01-29,2026-11-02,1464,5,0
+TR,IE00BLR6Q544,solactive video games esports | APERTO,2021-02-04,2026-11-02,1415,50,0
+TR,IE00BLR6QB00,solactive telemedicine digital health | APERTO,2021-02-05,2026-11-02,1378,86,0
+TR,IE00BLRB0028,wilderhill new energy global innovation | APERTO,2022-02-25,2026-11-02,900,294,0
+TR,IE00BLRB0242,wilderhill new energy global innovation | APERTO,2021-03-08,2026-11-02,1438,5,0
+TR,IE00BLRPN388,fidelity emerging markets equity research enhanced | APERTO,2020-11-30,2026-11-02,870,639,0
+TR,IE00BLRPPV00,bloomberg short treasury | APERTO,2023-03-10,2026-11-02,911,16,0
+TR,IE00BLRPQH31,solactive rize etf sustainable future of food | APERTO,2020-09-03,2026-11-02,1562,9,0
+TR,IE00BLRPQL76,j p morgan china custom liquid esg capped | APERTO,2020-12-14,2026-11-02,488,1011,0
+TR,IE00BLRPQP15,j p morgan esg embi global diversified short term custom maturity | APERTO,2021-01-15,2026-11-02,902,577,0
+TR,IE00BLRPRD67,j p morgan gci esg investment grade usd custom maturity | APERTO,2021-01-25,2026-10-27,677,792,0
+TR,IE00BLRPRF81,jp morgan esg cembi broad diversified custom maturity | APERTO,2021-01-25,2026-11-02,591,882,0
+TR,IE00BLRPRR04,solactive rize etf environmental impact 100 | APERTO,2021-07-23,2026-11-02,1342,5,0
+TR,IE00BLSN7P11,s p 500 esg elite | APERTO,2021-03-22,2026-11-02,1062,371,0
+TR,IE00BLSNMW37,nasdaq global buyback achievers | APERTO,2019-02-01,2026-11-02,1648,323,0
+TR,IE00BM67HJ62,msci emerging markets ex china | APERTO,2024-08-09,2026-11-02,543,23,0
+TR,IE00BM67HK77,msci world health care | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00BM67HL84,msci world financials | APERTO,2019-02-01,2026-11-02,1965,6,0
+TR,IE00BM67HM91,msci world energy | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00BM67HN09,msci world consumer staples | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00BM67HP23,msci world consumer discretionary | APERTO,2019-02-01,2026-11-02,1965,6,0
+TR,IE00BM67HQ30,msci world utilities | APERTO,2019-02-01,2026-11-02,1965,6,0
+TR,IE00BM67HR47,msci world communication services 20 35 custom | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00BM67HS53,msci world materials | APERTO,2019-02-01,2026-11-02,1959,12,0
+TR,IE00BM67HT60,msci world information technology 20 35 custom | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00BM67HV82,msci world industrials | APERTO,2019-02-01,2026-11-02,1964,7,0
+TR,IE00BM67HW99,s p 500 | EUR,2019-02-01,2026-11-02,1967,4,0
+TR,IE00BM8QRY62,s p 500 equal weight | APERTO,2022-03-01,2026-11-02,967,225,0
+TR,IE00BM8QRZ79,mac global solar energy | APERTO,2021-08-10,2026-11-02,1328,7,0
+TR,IE00BM8QS095,msci china technology all shares stock connect select | APERTO,2021-06-18,2026-11-02,1347,25,0
+TR,IE00BM8R0J59,cboe nasdaq 100 buywrite | APERTO,2022-11-28,2026-11-02,989,11,0
+TR,IE00BM8R0N95,solactive genomics | APERTO,2021-11-15,2026-11-02,1224,42,0
+TR,IE00BM97MR69,ftse us treasury short duration | APERTO,2020-09-10,2026-11-02,1327,239,0
+TR,IE00BM9TSP27,wisdomtree emerging markets ex state owned enterprises esg screened | APERTO,2021-08-24,2026-10-30,488,836,0
+TR,IE00BMC38736,marketvector us listed semiconductor 10 capped screened | APERTO,2020-12-11,2026-11-02,1495,5,0
+TR,IE00BMCZLH06,ftse world broad investment grade usd multilateral development bank bond capped | EUR,2020-08-24,2026-11-02,1477,102,0
+TR,IE00BMCZLJ20,msci world minimum volatility | APERTO,2020-08-24,2026-11-02,1372,207,0
+TR,IE00BMD8KP97,nasdaq next generation 100 | APERTO,2021-03-26,2026-11-02,1418,11,0
+TR,IE00BMDBMK72,msci pacific ex japan esg enhanced focus ctb | APERTO,2022-03-30,2026-11-02,1046,125,0
+TR,IE00BMDBMN04,bloomberg msci euro green bond sri including nuclear power | APERTO,2021-03-29,2026-11-02,1392,36,0
+TR,IE00BMDBMT65,msci pacific ex japan universal select business screens | APERTO,2021-08-30,2026-10-29,709,610,0
+TR,IE00BMDBMV87,msci japan universal select business screens | APERTO,2022-03-21,2026-11-02,377,801,0
+TR,IE00BMDBMW94,msci europe ex uk universal select business screens | APERTO,2021-03-18,2026-11-02,557,878,0
+TR,IE00BMDBMY19,msci emerging markets universal select business screens | APERTO,2021-07-14,2026-11-02,743,611,0
+TR,IE00BMDFDY08,bloomberg msci us corporate high yield esg sri bond | EUR,2020-09-02,2026-11-02,1532,40,0
+TR,IE00BMDH1538,mvis global hydrogen economy esg | APERTO,2021-03-31,2026-11-02,1421,5,0
+TR,IE00BMDKNW35,mvis global digital assets equity | APERTO,2021-05-06,2026-11-02,1397,5,0
+TR,IE00BMDPBY65,stoxx europe 600 paris aligned | APERTO,2020-08-05,2026-11-02,1434,158,0
+TR,IE00BMDPBZ72,s p 500 net zero 2050 paris aligned esg | APERTO,2020-08-03,2026-11-02,1548,46,0
+TR,IE00BMDV7354,jpmorgan ac asia pacific ex japan research enhanced index equity active | APERTO,2022-03-09,2026-11-02,711,475,0
+TR,IE00BMDV7578,jp morgan china a research enhanced index equity active | APERTO,2022-02-28,2026-11-02,618,575,0
+TR,IE00BMDWYZ92,solactive j p morgan asset management carbon transition global equity ctb | APERTO,2020-11-16,2026-11-02,1250,269,0
+TR,IE00BMFKG444,nasdaq 100 | APERTO,2021-01-28,2026-11-02,1464,6,0
+TR,IE00BMFNW783,us global investors travel | APERTO,2025-10-14,2026-11-02,260,7,0
+TR,IE00BMG6Z448,msci emerging markets ex china | APERTO,2023-11-03,2026-11-02,754,6,0
+TR,IE00BMH5XY61,solactive e commerce | APERTO,2021-11-30,2026-11-02,962,293,0
+TR,IE00BMH5Y327,solactive data center reits digital infrastructure | APERTO,2021-12-10,2026-11-02,1096,151,0
+TR,IE00BMH5Y871,indxx cybersecurity | APERTO,2021-11-22,2026-11-02,1239,22,0
+TR,IE00BMH5YF48,indxx global cloud computing | APERTO,2021-11-12,2026-11-02,1123,144,0
+TR,IE00BMH5YL08,indxx global cleantech | APERTO,2021-11-22,2026-11-02,1141,120,0
+TR,IE00BMH5YR69,solactive autonomous electric vehicles | APERTO,2021-11-23,2026-11-02,1072,188,0
+TR,IE00BMP3HG27,s p developed esg dividend aristocrats | APERTO,2019-02-01,2026-11-02,1941,30,0
+TR,IE00BMTX1Y45,s p 500 | APERTO,2020-10-02,2026-11-02,1506,44,0
+TR,IE00BMVB5K07,vanguard lifestrategy 20 equity | APERTO,2020-12-10,2026-11-02,1313,188,0
+TR,IE00BMVB5L14,vanguard lifestrategy 20 equity | APERTO,2020-12-11,2026-11-02,1081,419,0
+TR,IE00BMVB5M21,vanguard lifestrategy 40 equity | APERTO,2020-12-10,2026-11-02,1452,49,0
+TR,IE00BMVB5N38,vanguard lifestrategy 40 equity | APERTO,2020-12-11,2026-11-02,1151,349,0
+TR,IE00BMVB5P51,vanguard lifestrategy 60 equity | APERTO,2020-12-11,2026-11-02,1494,6,0
+TR,IE00BMVB5Q68,vanguard lifestrategy 60 equity | APERTO,2020-12-10,2026-11-02,1414,87,0
+TR,IE00BMVB5R75,vanguard lifestrategy 80 equity | APERTO,2020-12-10,2026-11-02,1496,5,0
+TR,IE00BMVB5S82,vanguard lifestrategy 80 equity | APERTO,2020-12-11,2026-11-02,1449,51,0
+TR,IE00BMW3QX54,robo stox global robotics and automation | APERTO,2020-04-20,2026-11-02,1662,5,0
+TR,IE00BMW42074,msci europe consumer staples 20 35 capped | APERTO,2020-11-23,2026-11-02,1440,74,0
+TR,IE00BMW42181,msci europe health care 20 35 capped | APERTO,2020-11-23,2026-11-02,1497,17,0
+TR,IE00BMW42298,msci europe consumer discretionary 20 35 capped | APERTO,2020-11-23,2026-11-02,1444,70,0
+TR,IE00BMW42306,msci europe financials 20 35 capped | APERTO,2020-11-24,2026-11-02,1484,29,0
+TR,IE00BMW42413,msci europe information technology 20 35 capped | APERTO,2020-11-23,2026-11-02,1499,15,0
+TR,IE00BMW42520,msci europe industrials 20 35 capped | APERTO,2021-05-19,2026-11-02,1334,59,0
+TR,IE00BMW42637,msci europe energy 20 35 capped | APERTO,2020-11-20,2026-11-02,1459,56,0
+TR,IE00BMWXKN31,hang seng tech | APERTO,2021-01-04,2026-11-02,1483,5,0
+TR,IE00BMX0B524,bloomberg sterling gilt float adjusted | EUR,2020-09-04,2026-11-02,1419,151,0
+TR,IE00BMX0B631,bloomberg global aggregate us treasury float adjusted | EUR,2020-09-02,2026-11-02,1502,70,0
+TR,IE00BMX0DF60,dow jones us select medical equipment capped 35 20 | APERTO,2025-09-29,2026-11-02,276,2,0
+TR,IE00BMXC7V63,s p 500 paris aligned climate sustainability screened | APERTO,2022-03-29,2026-11-02,1149,23,0
+TR,IE00BMXC7W70,msci world climate paris aligned benchmark select | APERTO,2025-08-25,2026-11-02,300,3,0
+TR,IE00BMY76136,msci world low carbon sri selection | EUR,2020-09-15,2026-11-02,1521,42,0
+TR,IE00BMYDM794,solactive hydrogen economy | APERTO,2021-02-10,2026-11-02,1456,5,0
+TR,IE00BMYDM802,ftse all share ex it ex cw ex tc ex reits dividend growth with quality | APERTO,2023-07-03,2026-11-02,624,225,0
+TR,IE00BMYDM919,ftse developed europe ex uk all cap ex cw ex tc ex reits dividend growth with quality | APERTO,2021-07-22,2026-11-02,910,438,0
+TR,IE00BMYDMB35,ftse developed asia pacific ex japan all cap ex cw ex tc ex reits dividend growth with quality | APERTO,2021-07-19,2026-11-02,873,478,0
+TR,IE00BMYDMC42,ftse emerging all cap ex cw ex tc ex reits dividend growth with quality | APERTO,2023-06-26,2026-11-02,593,261,0
+TR,IE00BMYMHS24,hanetf saturna al kawthar global focused equity | APERTO,2025-10-14,2026-11-02,265,2,0
+TR,IE00BMZ17W23,msci world sri select reduced fossil fuels | EUR,2020-10-16,2026-11-02,1503,37,0
+TR,IE00BN2BCY94,dow jones developed green real estate | APERTO,2024-12-06,2026-11-02,293,188,0
+TR,IE00BN4PXC48,solactive ubs climate aware global developed equity ctb | APERTO,2021-03-17,2026-10-30,454,981,0
+TR,IE00BN4Q0370,msci world ex usa climate paris aligned | APERTO,2021-04-14,2026-11-02,1070,348,0
+TR,IE00BN4Q0602,msci usa climate paris aligned | APERTO,2021-04-14,2026-11-02,994,424,0
+TR,IE00BN4Q0933,msci europe climate paris aligned | APERTO,2021-04-16,2026-10-30,754,661,0
+TR,IE00BN4Q0L55,msci emu climate paris aligned | APERTO,2021-04-09,2026-10-29,494,925,0
+TR,IE00BN4Q0P93,msci acwi climate paris aligned | APERTO,2021-08-23,2026-11-02,817,509,0
+TR,IE00BN4Q0X77,msci japan climate paris aligned | APERTO,2021-04-27,2026-11-02,1014,395,0
+TR,IE00BN4Q1675,msci emerging markets climate paris aligned | APERTO,2021-08-31,2026-11-02,721,599,0
+TR,IE00BNC0M350,msci usa universal low carbon select 5 issuer capped | APERTO,2021-08-20,2026-10-30,262,1064,0
+TR,IE00BNC0M913,msci emu universal low carbon select 5 issuer capped | APERTO,2021-08-17,2026-11-02,550,780,0
+TR,IE00BNC0MD55,msci japan universal low carbon select 5 issuer capped | APERTO,2022-01-27,2026-11-02,334,881,0
+TR,IE00BNC0MH93,msci emerging markets ex china sri low carbon select 5 issuer capped | APERTO,2024-04-02,2026-11-02,420,238,0
+TR,IE00BNC1F287,guinness sustainable energy | APERTO,2020-12-11,2026-11-02,1421,79,0
+TR,IE00BNC1G699,msci emu low carbon sri selection | APERTO,2021-01-27,2026-11-02,1268,203,0
+TR,IE00BNC1G707,msci usa communication services 20 35 custom | APERTO,2021-01-27,2026-11-02,1186,285,0
+TR,IE00BNDS1P30,bloomberg msci global corporate float adjusted liquid bond screened | EUR,2021-05-26,2026-11-02,1203,186,0
+TR,IE00BNDS1Q47,bloomberg msci global corporate float adjusted liquid bond screened | EUR,2021-06-07,2026-11-02,1215,166,0
+TR,IE00BNG8L278,ftse global all cap choice | APERTO,2021-03-25,2026-11-02,1425,5,0
+TR,IE00BNG8L385,ftse global all cap choice | APERTO,2021-03-25,2026-11-02,1421,9,0
+TR,IE00BNGFMX61,fidelity japan equity research enhanced | APERTO,2021-01-11,2026-11-02,1084,399,0
+TR,IE00BNGFMY78,fidelity pacific ex japan equity research enhanced | APERTO,2021-01-11,2026-11-02,1067,416,0
+TR,IE00BNGJJT35,s p 500 equal weight | APERTO,2021-04-13,2026-11-02,1306,113,0
+TR,IE00BNH72088,ftse qualified global convertible | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00BNKF6C99,stoxx europe total market leaders | APERTO,2021-07-29,2026-11-02,971,372,0
+TR,IE00BNRQM384,nasdaq 100 | APERTO,2021-04-16,2026-11-02,1303,113,0
+TR,IE00BNTVVR89,vettafi gold miners screened | APERTO,2021-07-15,2025-05-21,979,4,0
+TR,IE00BP2C0316,msci europe climate paris aligned | APERTO,2021-08-12,2026-10-28,578,752,0
+TR,IE00BP2C1S34,msci usa climate paris aligned | APERTO,2021-08-16,2026-10-29,421,908,0
+TR,IE00BP2C1V62,msci world climate paris aligned | APERTO,2021-08-11,2026-11-02,923,411,0
+TR,IE00BP2NF958,jp morgan japan research enhanced index equity active | APERTO,2022-05-25,2026-11-02,739,394,0
+TR,IE00BP3QZ601,msci world sector neutral quality | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00BP3QZ825,msci world momentum | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00BP3QZB59,msci world enhanced value | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00BP3QZD73,msci world mid cap equal weighted | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00BP3QZJ36,msci france | APERTO,2019-02-01,2026-11-02,1920,51,0
+TR,IE00BP46NG52,ice bofa emerging markets usd government bond 0 5 ex 144a | APERTO,2019-02-11,2026-10-30,697,1267,0
+TR,IE00BP8FKB21,ftse epra nareit developed europe ex uk capped | APERTO,2019-02-01,2026-11-02,1948,23,0
+TR,IE00BP9F2J32,pimco advantage euro low duration corporate bond | APERTO,2019-02-01,2026-11-02,1843,128,0
+TR,IE00BPRCH686,jpx nikkei 400 | APERTO,2019-06-03,2026-11-02,1758,130,0
+TR,IE00BPVLQD13,msci japan select screened | APERTO,2019-02-01,2026-11-02,1928,43,0
+TR,IE00BQ70R696,nasdaq biotechnology | APERTO,2019-10-22,2026-11-02,1779,10,0
+TR,IE00BQN1K562,msci europe sector neutral quality | APERTO,2019-02-01,2026-11-02,1902,69,0
+TR,IE00BQN1K786,msci europe momentum | APERTO,2019-02-01,2026-11-02,1964,7,0
+TR,IE00BQN1K901,msci europe enhanced value | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00BQQ3Q067,wisdomtree emerging markets high dividend ucits | APERTO,2020-08-12,2026-11-02,1453,134,0
+TR,IE00BQQP9F84,marketvector global gold miners | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00BQQP9G91,mvis global junior gold miners | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00BQQP9H09,morningstar us sustainability moat focus | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00BQT3WG13,msci china a inclusion | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00BQWJFQ70,morningstar global multi asset infrastructure | APERTO,2019-02-04,2026-11-02,1934,36,0
+TR,IE00BQXKVQ19,msci gcc countries ex select securities | APERTO,2019-02-01,2026-11-02,1761,210,0
+TR,IE00BQZJBM26,wisdomtree emerging markets smallcap dividend | APERTO,2020-08-13,2026-11-02,1437,149,0
+TR,IE00BQZJBQ63,wisdomtree us high dividend ucits | APERTO,2020-08-11,2026-10-30,1199,388,0
+TR,IE00BQZJBX31,wisdomtree europe high dividend | APERTO,2020-08-12,2026-11-02,1355,232,0
+TR,IE00BQZJC527,wisdomtree europe smallcap dividend | APERTO,2020-08-10,2026-11-02,1339,250,0
+TR,IE00BRB36B93,msci japan select screened | EUR,2019-02-01,2026-11-02,1785,186,0
+TR,IE00BRKWGL70,s p 500 | EUR,2019-02-01,2026-11-02,1961,10,0
+TR,IE00BS7K8821,bloomberg euro treasury 50bn 3 5 year bond | APERTO,2019-02-01,2026-11-02,743,1228,0
+TR,IE00BSJCQV56,ftse epra nareit developed europe ex uk | APERTO,2019-02-01,2026-11-02,1961,10,0
+TR,IE00BSKRJX20,iboxx eur eurozone 20 target duration | APERTO,2019-08-05,2026-11-02,1833,11,0
+TR,IE00BSKRJZ44,ice us treasury 20 year | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00BSKRK281,iboxx eur corporates bbb bb | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00BSPLC298,msci europe small cap value weighted | APERTO,2019-02-01,2026-11-02,1963,8,0
+TR,IE00BSPLC306,msci europe value exposure select | APERTO,2019-02-04,2026-11-02,1638,332,0
+TR,IE00BSPLC413,msci usa small cap value weighted | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00BSPLC520,msci usa value weighted | APERTO,2019-02-04,2026-11-02,1660,310,0
+TR,IE00BTJRMP35,msci emerging markets | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00BVGC6645,jpx nikkei 400 | EUR,2019-02-01,2026-11-02,1683,288,0
+TR,IE00BVXBH163,wisdomtree europe equity | USD,2020-08-13,2026-11-02,690,896,0
+TR,IE00BVXC4854,wisdomtree japan equity | USD,2020-08-11,2026-11-02,1219,369,0
+TR,IE00BVZ6SP04,pimco euro short maturity | APERTO,2019-02-07,2026-11-02,1567,400,0
+TR,IE00BWBXM278,s p consumer discretionary select sector daily capped 35 20 | APERTO,2019-02-01,2026-11-02,1921,50,0
+TR,IE00BWBXM385,s p consumer staples select sector daily capped 35 20 | APERTO,2019-02-01,2026-11-02,1937,34,0
+TR,IE00BWBXM492,s p energy select sector daily capped 35 20 | APERTO,2019-02-01,2026-11-02,1954,17,0
+TR,IE00BWBXM500,s p financials select sector daily capped 35 20 | APERTO,2019-02-01,2026-11-02,1957,14,0
+TR,IE00BWBXM617,s p health care select sector daily capped 35 20 | APERTO,2019-02-01,2026-11-02,1965,6,0
+TR,IE00BWBXM724,s p industrial select sector daily capped 35 20 | APERTO,2019-02-01,2026-11-02,1878,93,0
+TR,IE00BWBXM831,s p materials select sector daily capped 35 20 | APERTO,2019-02-01,2026-11-02,1804,167,0
+TR,IE00BWBXM948,s p technology select sector daily capped 35 20 | APERTO,2019-02-01,2026-11-02,1965,6,0
+TR,IE00BWBXMB69,s p utilities select sector daily capped 35 20 | APERTO,2019-02-01,2026-11-02,1939,32,0
+TR,IE00BWT3KJ20,msci usa select dynamic 50 risk weighted | EUR,2019-02-05,2026-11-02,561,1408,0
+TR,IE00BWT3KL42,msci usa prime value esg low carbon select | EUR,2019-02-05,2026-11-02,1175,794,0
+TR,IE00BWT3KN65,msci usa quality esg low carbon select | EUR,2019-02-04,2026-10-30,1122,847,0
+TR,IE00BWTN6Y99,s p 500 low volatility high dividend | APERTO,2019-02-01,2026-11-02,1964,7,0
+TR,IE00BX7RQY03,msci usa select dynamic 50 risk weighted | APERTO,2019-02-05,2026-11-02,1240,729,0
+TR,IE00BX7RR706,msci usa prime value esg low carbon select | APERTO,2019-02-15,2026-11-02,1646,315,0
+TR,IE00BX7RRJ27,msci usa quality esg low carbon select | APERTO,2019-02-05,2026-11-02,1881,88,0
+TR,IE00BYM31M36,bloomberg global corporate ex em fallen angels 3 capped | APERTO,2019-02-01,2026-11-02,1956,15,0
+TR,IE00BYML9W36,s p 500 | APERTO,2019-06-04,2026-11-02,1882,5,0
+TR,IE00BYMS5W68,kbw nasdaq financial technology | APERTO,2019-10-21,2026-11-02,1764,26,0
+TR,IE00BYPC1H27,bloomberg china treasury policy bank | APERTO,2019-07-31,2026-11-02,1823,24,0
+TR,IE00BYPHT736,iboxx eur corporates yield plus | APERTO,2019-02-01,2026-11-02,1959,12,0
+TR,IE00BYPLS672,ise cyber security ucits | APERTO,2020-04-20,2026-11-02,1662,5,0
+TR,IE00BYQCZJ13,wisdomtree japan equity | EUR,2020-08-25,2026-11-02,1108,470,0
+TR,IE00BYQCZN58,wisdomtree japan equity | APERTO,2020-09-21,2026-11-02,1088,471,0
+TR,IE00BYQCZX56,wisdomtree europe equity | APERTO,2020-08-31,2026-10-30,780,793,0
+TR,IE00BYSX4176,fidelity europe quality income | APERTO,2019-09-30,2026-11-02,1434,370,0
+TR,IE00BYSX4283,fidelity europe quality income | APERTO,2019-02-05,2026-11-02,1456,513,0
+TR,IE00BYSX4739,fidelity emerging markets quality income | APERTO,2019-09-18,2026-11-02,1395,417,0
+TR,IE00BYSX4846,fidelity emerging markets quality income | APERTO,2019-02-01,2026-11-02,1278,693,0
+TR,IE00BYSZ5R67,bloomberg us 3 7 year treasury bond | APERTO,2019-02-01,2026-11-02,973,998,0
+TR,IE00BYSZ5T81,bloomberg us 7 10 year treasury bond | APERTO,2019-02-01,2026-11-02,1058,913,0
+TR,IE00BYSZ5V04,bloomberg us 10 year treasury bond | APERTO,2019-02-01,2026-11-02,1895,76,0
+TR,IE00BYSZ6062,bloomberg euro government bond 10 | APERTO,2019-02-05,2026-10-23,1561,402,0
+TR,IE00BYTH5R14,s p high yield dividend aristocrats screened | APERTO,2021-06-16,2026-11-02,1068,306,0
+TR,IE00BYTH5S21,s p global dividend aristocrats screened quality income | APERTO,2021-06-09,2026-11-02,1313,66,0
+TR,IE00BYTH5T38,s p euro high yield dividend aristocrats screened | APERTO,2021-06-07,2026-11-02,1101,280,0
+TR,IE00BYTRRB94,msci world health care | APERTO,2023-11-20,2026-11-02,704,45,0
+TR,IE00BYTRRD19,msci world information technology | APERTO,2023-11-21,2026-11-02,737,11,0
+TR,IE00BYV12Y75,bloomberg us intermediate corporate bond | APERTO,2019-03-15,2026-11-02,1090,851,0
+TR,IE00BYV1Y969,fidelity us quality income | EUR,2019-02-19,2026-11-02,1203,756,0
+TR,IE00BYV1YH46,fidelity global quality income | EUR,2019-02-13,2026-11-02,1703,260,0
+TR,IE00BYVJRP78,msci emerging markets sri select reduced fossil fuels | APERTO,2019-02-01,2026-11-02,1937,34,0
+TR,IE00BYVJRR92,msci usa sri select reduced fossil fuels | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00BYVQ9F29,nasdaq 100 | EUR,2019-02-01,2026-11-02,1950,21,0
+TR,IE00BYVTMS52,nasdaq 100 | EUR,2019-02-01,2026-11-02,1913,58,0
+TR,IE00BYVTMZ20,ftse time weighted us fallen angel bond select | EUR,2019-02-01,2026-11-02,1159,812,0
+TR,IE00BYVZV757,jp morgan emu government bond 1 3 | APERTO,2019-02-04,2026-10-30,1597,372,0
+TR,IE00BYWQWR46,marketvector global video gaming esports screened | APERTO,2019-06-26,2026-11-02,1866,6,0
+TR,IE00BYWZ0333,istoxx factset automation robotics | APERTO,2019-02-01,2026-11-02,1961,10,0
+TR,IE00BYX2JD69,msci world sri select reduced fossil fuels | APERTO,2019-02-27,2026-11-02,1941,12,0
+TR,IE00BYX5K108,msci europe ex uk | APERTO,2019-06-07,2026-11-02,1724,160,0
+TR,IE00BYX8XC17,msci japan sri select reduced fossil fuels | APERTO,2019-02-01,2026-11-02,1938,33,0
+TR,IE00BYX8XD24,s p 500 minimum volatility | EUR,2019-02-01,2026-11-02,1965,6,0
+TR,IE00BYXG2H39,nasdaq biotechnology | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00BYXPXK00,stoxx developed world equity factor screened | EUR,2019-02-01,2026-11-02,1760,211,0
+TR,IE00BYXPXL17,msci world minimum volatility | EUR,2019-02-01,2026-11-02,1965,6,0
+TR,IE00BYXVGX24,fidelity us quality income | APERTO,2019-02-05,2026-11-02,1692,277,0
+TR,IE00BYXVGY31,fidelity us quality income | APERTO,2019-02-04,2026-11-02,1780,190,0
+TR,IE00BYXVGZ48,fidelity global quality income | APERTO,2019-02-01,2026-11-02,1916,55,0
+TR,IE00BYXYYK40,jp morgan embi global core | APERTO,2020-08-14,2026-11-02,1560,25,0
+TR,IE00BYYHSM20,msci europe high dividend yield advanced select | APERTO,2019-02-01,2026-11-02,1962,9,0
+TR,IE00BYYHSQ67,msci world high dividend yield advanced select | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00BYYR0489,msci saudi arabia 20 35 | APERTO,2019-04-18,2026-11-02,1862,55,0
+TR,IE00BYYW2V44,s p 500 | EUR,2019-02-13,2026-11-02,1808,155,0
+TR,IE00BYYXBF44,ftse emerging markets high dividend low volatility | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00BYZK4552,istoxx factset automation robotics | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00BYZK4669,istoxx factset ageing population | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00BYZK4776,istoxx factset breakthrough healthcare | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00BYZK4883,istoxx factset digitalisation | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00BYZNF849,dow jones brookfield global green infrastructure | APERTO,2024-10-14,2026-11-02,381,139,0
+TR,IE00BYZTVT56,bloomberg msci euro corporate esg sri | APERTO,2019-02-01,2026-11-02,1949,22,0
+TR,IE00BYZTVV78,bloomberg msci euro corporate 0 3 esg sri | APERTO,2019-02-01,2026-11-02,1967,4,0
+TR,IE00BZ02LR44,msci world low carbon sri selection | APERTO,2019-02-01,2026-11-02,1963,8,0
+TR,IE00BZ036H21,bloomberg usd liquid investment grade corporate | APERTO,2019-02-01,2026-11-02,1958,13,0
+TR,IE00BZ036J45,bloomberg usd liquid investment grade corporate | EUR,2019-02-01,2026-11-02,1966,5,0
+TR,IE00BZ048462,bloomberg us floating rate notes 1 5 | APERTO,2019-02-01,2026-11-02,1855,116,0
+TR,IE00BZ048579,bloomberg msci us corporate 0 3 esg sri | APERTO,2019-03-19,2026-11-02,1464,475,0
+TR,IE00BZ0G8860,bloomberg us corporate 10 | APERTO,2019-02-01,2026-11-02,1836,135,0
+TR,IE00BZ0G8977,bloomberg us government inflation linked bond | APERTO,2019-02-05,2026-11-02,1452,517,0
+TR,IE00BZ0G8B96,msci japan | APERTO,2019-02-07,2026-11-02,1467,500,0
+TR,IE00BZ0G8C04,msci japan | EUR,2019-02-01,2026-11-02,1256,715,0
+TR,IE00BZ0PKT83,stoxx developed world equity factor screened | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00BZ0PKV06,stoxx developed europe equity factor screened | APERTO,2019-02-01,2026-11-02,1937,34,0
+TR,IE00BZ0XVG69,iboxx contingent convertible liquid developed europe at1 | APERTO,2025-04-30,2026-10-22,311,67,0
+TR,IE00BZ163G84,bloomberg euro corporate bond | APERTO,2019-02-01,2026-11-02,1961,10,0
+TR,IE00BZ163H91,bloomberg euro aggregate treasury | APERTO,2019-02-01,2026-11-02,1964,7,0
+TR,IE00BZ163K21,bloomberg global aggregate corporate usd | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00BZ163L38,bloomberg em usd sovereign quasi sov | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00BZ163M45,bloomberg global aggregate us treasury float adjusted | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,IE00BZ173T46,msci usa sri select reduced fossil fuels | APERTO,2019-02-27,2026-11-02,1867,86,1
+TR,IE00BZ173V67,msci usa sri select reduced fossil fuels | EUR,2019-02-04,2026-11-02,1809,161,0
+TR,IE00BZ4BMM98,euro istoxx high dividend low volatility 50 | APERTO,2019-02-01,2026-11-02,1902,69,0
+TR,IE00BZ56RG20,wisdomtree us quality dividend growth | APERTO,2020-08-12,2026-11-02,1449,138,0
+TR,IE00BZ56RN96,wisdomtree global developed quality dividend growth | APERTO,2022-04-29,2026-11-02,1141,10,0
+TR,IE00BZ56SW52,wisdomtree global developed quality dividend growth | APERTO,2020-08-10,2026-11-02,1581,8,0
+TR,IE00BZ56TQ67,wisdomtree eurozone quality dividend growth | APERTO,2020-08-11,2026-11-02,1543,45,0
+TR,IE00BZ6V7883,bloomberg us mortgage backed securities | APERTO,2019-02-04,2026-11-02,1660,310,0
+TR,IE00BZCQB185,msci india | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,JE00BN7KB334,bloomberg natural gas | APERTO,,,0,0,0
+TR,LU0136234068,euro stoxx 50 | APERTO,2019-02-01,2026-11-02,1828,143,0
+TR,LU0136234654,msci usa | APERTO,2019-02-01,2026-11-02,1754,217,0
+TR,LU0136240974,msci japan | APERTO,2019-02-01,2026-11-02,1918,53,0
+TR,LU0136242590,ftse 100 | APERTO,2019-02-08,2026-10-28,823,1140,0
+TR,LU0147308422,msci emu | APERTO,2019-02-01,2026-11-02,1947,24,0
+TR,LU0252633754,dax | APERTO,2025-05-02,2026-11-02,384,0,0
+TR,LU0274208692,msci world | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,LU0274209237,msci europe | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,LU0274209740,msci japan | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,LU0274210672,msci usa | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,LU0274211217,euro stoxx 50 | APERTO,2019-02-01,2026-11-02,1967,4,0
+TR,LU0274211480,dax | APERTO,2019-02-01,2026-11-02,1967,4,0
+TR,LU0274212538,ftse mib | APERTO,2019-02-01,2026-11-02,1905,66,0
+TR,LU0274221281,solactive swiss large cap | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,LU0290355717,iboxx eur sovereigns eurozone | APERTO,2019-02-01,2026-11-02,1967,4,0
+TR,LU0290356871,iboxx eur eurozone 1 3 | APERTO,2019-02-01,2026-11-02,1961,10,0
+TR,LU0290356954,markit iboxx eur eurozone 3 5 | APERTO,2019-02-01,2026-11-02,1940,31,0
+TR,LU0290357176,markit iboxx eur eurozone 5 7 | APERTO,2019-02-01,2026-11-02,1951,20,0
+TR,LU0290357259,markit iboxx eur eurozone 7 10 | APERTO,2019-02-01,2026-11-02,1950,21,0
+TR,LU0290357507,iboxx eur eurozone 15 30 | APERTO,2019-02-01,2026-11-02,1755,216,0
+TR,LU0290357846,iboxx eur eurozone 25 | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,LU0290357929,bloomberg world government inflation linked bond | EUR,2019-02-01,2026-11-02,1967,4,0
+TR,LU0290358224,bloomberg euro government inflation linked bond | APERTO,2019-02-01,2026-11-02,1965,6,0
+TR,LU0290358497,solactive str 8 5 daily | APERTO,2019-02-01,2026-11-02,1958,13,0
+TR,LU0292095535,euro stoxx quality dividend 50 | APERTO,2019-02-01,2026-11-02,1967,4,0
+TR,LU0292096186,stoxx global select dividend 100 | APERTO,2019-02-01,2026-11-02,1967,4,0
+TR,LU0292097234,ftse 100 | APERTO,2019-02-01,2026-11-02,1920,51,0
+TR,LU0292097317,ftse 250 | APERTO,2019-02-01,2026-11-02,1534,437,0
+TR,LU0292097747,msci uk imi low carbon sri selection capped | APERTO,2019-02-01,2026-11-02,1747,224,0
+TR,LU0292100046,msci korea 20 35 custom | APERTO,2019-02-01,2026-11-02,1930,41,0
+TR,LU0292100806,msci europe materials 20 35 capped | APERTO,2019-02-01,2026-11-02,1843,128,0
+TR,LU0292103222,msci europe health care 20 35 capped | APERTO,2019-02-01,2026-11-02,1951,20,0
+TR,LU0292103651,msci europe financials 20 35 capped | APERTO,2019-02-01,2026-11-02,1926,45,0
+TR,LU0292104030,msci europe communication services 20 35 capped | APERTO,2019-02-01,2026-11-02,1365,606,0
+TR,LU0292104469,msci europe information technology 20 35 capped | APERTO,2019-02-01,2026-11-02,1923,48,0
+TR,LU0292104899,msci europe utilities 20 35 capped | APERTO,2019-02-01,2026-11-02,1683,288,0
+TR,LU0292105359,msci europe consumer staples 20 35 capped | APERTO,2019-02-01,2026-11-02,1933,38,0
+TR,LU0292106084,msci europe industrials 20 35 capped | APERTO,2019-02-01,2026-11-02,1660,311,0
+TR,LU0292107645,msci emerging markets | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,LU0292107991,msci emerging markets asia select screened | APERTO,2019-02-01,2026-11-02,1961,10,0
+TR,LU0292108619,msci emerging markets latin america | APERTO,2019-02-01,2026-11-02,1964,7,0
+TR,LU0292109005,msci emerging markets emea low carbon sri selection capped | APERTO,2019-02-01,2026-11-02,1756,215,0
+TR,LU0292109187,msci taiwan 20 35 custom | APERTO,2019-02-01,2026-11-02,1937,34,0
+TR,LU0292109344,msci brazil | APERTO,2019-02-01,2026-11-02,1965,6,0
+TR,LU0292109690,nifty 50 | APERTO,2019-02-01,2026-11-02,1958,13,0
+TR,LU0292109856,msci china a inclusion | APERTO,2019-02-01,2026-11-02,1963,8,0
+TR,LU0321462953,jp morgan emerging markets bond index global diversified 1bn country | EUR,2019-02-01,2026-11-02,1965,6,0
+TR,LU0321464652,solactive sonia daily | APERTO,2019-02-01,2026-11-02,1324,647,0
+TR,LU0321465469,solactive fedl daily | APERTO,2019-02-01,2026-11-02,1834,137,0
+TR,LU0322248146,sli | APERTO,2019-02-01,2026-11-02,1823,148,0
+TR,LU0322250712,lpx major market | APERTO,2019-02-01,2026-11-02,1967,4,0
+TR,LU0322250985,cac 40 | APERTO,2019-02-01,2026-11-02,1961,10,0
+TR,LU0322252171,msci ac asia ex japan low carbon sri selection capped | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,LU0322252338,msci pacific ex japan | APERTO,2019-02-01,2026-11-02,1904,67,0
+TR,LU0322252924,stoxx vietnam total market liquid | APERTO,2023-11-13,2026-11-02,753,1,0
+TR,LU0322253229,s p global infrastructure | APERTO,2019-02-01,2026-11-02,1958,13,0
+TR,LU0322253732,msci europe select screened | APERTO,2019-02-01,2026-11-02,1883,88,0
+TR,LU0322253906,msci europe small cap | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,LU0328474803,s p asx 200 | APERTO,2019-02-01,2026-11-02,1921,50,0
+TR,LU0328475792,stoxx europe 600 | APERTO,2019-02-01,2026-11-02,1967,4,0
+TR,LU0328476410,s p select frontier | APERTO,2019-02-01,2026-11-02,1961,10,0
+TR,LU0335044896,solactive str 8 5 daily | APERTO,2019-02-01,2026-11-02,1147,824,0
+TR,LU0340285161,msci world | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,LU0378818131,ftse world government bond developed markets | EUR,2019-02-01,2026-11-02,1967,4,0
+TR,LU0380865021,euro stoxx 50 | APERTO,2019-02-01,2026-11-02,1967,4,0
+TR,LU0397221945,xtrackers portfolio | APERTO,2019-02-01,2026-11-02,1967,4,0
+TR,LU0429458895,iboxx usd treasuries 1 3 | APERTO,2019-02-01,2026-11-02,1883,88,0
+TR,LU0429459356,iboxx usd treasuries | APERTO,2019-02-01,2026-11-02,1956,15,0
+TR,LU0446734104,msci europe | APERTO,2019-02-01,2026-11-02,1890,81,0
+TR,LU0446734369,msci emu value | APERTO,2019-02-01,2026-11-02,1762,209,0
+TR,LU0446734526,msci pacific ex japan | APERTO,2019-02-01,2026-11-02,1499,472,0
+TR,LU0446734872,msci canada | APERTO,2019-02-01,2026-11-02,1962,9,0
+TR,LU0468896575,iboxx eur germany | APERTO,2019-02-01,2026-11-02,1873,98,0
+TR,LU0468897110,iboxx eur germany 1 3 | APERTO,2019-02-01,2026-11-02,1752,219,0
+TR,LU0476289466,msci mexico | APERTO,2019-02-01,2026-11-02,1949,22,0
+TR,LU0476289540,msci canada select screened | APERTO,2019-02-01,2026-11-02,1950,21,0
+TR,LU0476289623,msci indonesia | APERTO,2019-02-01,2026-11-02,1959,12,0
+TR,LU0478205379,bloomberg euro corporate bond | APERTO,2019-02-01,2026-11-02,1967,4,0
+TR,LU0478205965,bloomberg euro corporate bond | APERTO,2021-10-20,2026-11-02,1104,180,0
+TR,LU0480132876,msci emerging markets | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,LU0484968812,bloomberg msci euro corporate sri pab | APERTO,2019-02-01,2026-11-02,1967,4,0
+TR,LU0484968903,bloomberg msci euro corporate sri pab | APERTO,2021-10-21,2026-11-02,966,317,0
+TR,LU0484969463,iboxx eur sovereigns italy spain fixed maturity 2029 | APERTO,2019-02-01,2026-11-02,1391,580,0
+TR,LU0486851024,msci europe enhanced value | APERTO,2019-02-01,2026-11-02,1834,137,0
+TR,LU0489337690,ftse epra nareit developed europe | APERTO,2019-02-01,2026-11-02,1967,4,0
+TR,LU0490618542,s p 500 | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,LU0494592974,ftse australian government bond | APERTO,2019-02-01,2026-11-02,929,1042,0
+TR,LU0496786574,s p 500 | APERTO,2019-02-01,2026-11-02,1967,4,0
+TR,LU0496786905,s p asx 200 | APERTO,2019-02-01,2026-11-02,1905,66,0
+TR,LU0514694370,msci malaysia | APERTO,2019-02-01,2026-11-02,1821,150,0
+TR,LU0514694701,msci thailand | APERTO,2019-02-01,2026-11-02,1937,34,0
+TR,LU0514695187,msci india | APERTO,2019-02-01,2026-11-02,1965,6,0
+TR,LU0514695690,msci china | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,LU0524480265,iboxx eur sovereigns eurozone yield plus | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,LU0533032859,msci world financials | APERTO,2019-02-05,2026-11-02,1666,303,0
+TR,LU0533033238,msci world health care | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,LU0533033667,msci world information technology | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,LU0592215403,msci philippines investable market imi | APERTO,2019-02-01,2026-11-02,1935,36,0
+TR,LU0592216393,solactive spain 40 | APERTO,2019-02-01,2026-11-02,1949,22,0
+TR,LU0592217524,msci emerging and frontier efm africa top 50 capped | APERTO,2019-02-01,2026-11-02,1961,10,0
+TR,LU0599612842,ossiam europe esg machine learning | APERTO,2019-02-01,2026-11-02,1342,629,0
+TR,LU0599613147,stoxx europe 600 esg broad market equal weight | APERTO,2019-02-01,2026-11-02,1488,483,0
+TR,LU0613540268,ftse eurozone bot | APERTO,2019-02-01,2026-11-02,667,1304,0
+TR,LU0614173549,iboxx eur eurozone 1 3 | APERTO,2019-02-01,2026-11-02,1628,343,0
+TR,LU0614173895,markit iboxx eur eurozone 3 5 | APERTO,2019-02-01,2026-11-02,1213,758,0
+TR,LU0629459743,msci world sri low carbon select 5 issuer capped | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,LU0629460089,msci usa sri low carbon select 5 issuer capped | APERTO,2019-02-01,2026-11-02,1962,9,0
+TR,LU0629460675,msci emu sri low carbon select 5 issuer capped | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,LU0629460832,msci pacific sri low carbon select 5 issuer capped | APERTO,2025-08-25,2026-11-02,301,2,0
+TR,LU0643975161,iboxx eur germany | APERTO,2019-02-01,2026-11-02,1965,6,0
+TR,LU0643975591,iboxx eur sovereigns eurozone | APERTO,2019-02-01,2026-11-02,1967,4,0
+TR,LU0659578842,msci singapore investable market imi | APERTO,2025-03-27,2026-11-02,405,2,0
+TR,LU0659579733,msci world | EUR,2019-02-01,2026-11-02,1967,4,0
+TR,LU0659580079,msci japan | EUR,2019-02-01,2026-11-02,1966,5,0
+TR,LU0671493277,msci emu small cap | APERTO,2019-02-01,2026-11-02,1865,106,0
+TR,LU0677077884,jp morgan emerging markets bond index global diversified 1bn country | APERTO,2019-02-01,2026-11-02,1934,37,0
+TR,LU0690964092,ftse world government bond developed markets | EUR,2019-02-01,2026-11-02,1911,60,0
+TR,LU0721552544,bloomberg us 1 3 year treasury bond | APERTO,2019-02-06,2026-11-02,1089,879,0
+TR,LU0721552973,bloomberg us 7 10 year treasury bond | APERTO,2019-02-01,2026-10-27,1294,673,0
+TR,LU0779800910,csi 300 | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,LU0832436512,sg global quality income | APERTO,2019-02-01,2026-11-02,1885,86,0
+TR,LU0838780707,ftse 100 | APERTO,2019-02-01,2026-11-02,1950,21,0
+TR,LU0838782315,dax esg screened | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,LU0839027447,nikkei 225 | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,LU0846194776,msci emu | APERTO,2019-02-01,2026-11-02,1967,4,0
+TR,LU0875160326,csi 300 | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,LU0879397742,sbi esg foreign aaa bbb 1 5 | APERTO,2019-02-01,2026-11-02,1510,461,0
+TR,LU0879399441,sbi esg foreign aaa bbb 5 10 | APERTO,2019-02-01,2026-11-02,1125,846,0
+TR,LU0908500753,stoxx europe 600 | APERTO,2024-02-19,2026-11-02,685,2,0
+TR,LU0908501058,msci emu esg broad ctb select | APERTO,2024-02-19,2026-11-02,686,1,0
+TR,LU0908508731,ftse world government bond developed markets | APERTO,2019-02-01,2026-11-02,1948,23,0
+TR,LU0908508814,bloomberg world government inflation linked bond | APERTO,2019-02-01,2026-11-02,1897,74,0
+TR,LU0925589839,iboxx eur sovereigns eurozone yield plus 1 3 | APERTO,2019-02-01,2026-11-02,1915,56,0
+TR,LU0942970103,bloomberg msci global aggregate sustainable and sri currency neutral | APERTO,2019-02-01,2026-11-02,1954,17,0
+TR,LU0942970798,bloomberg msci global aggregate sustainable and sri currency neutral | EUR,2019-02-01,2026-11-02,1966,5,0
+TR,LU0950381748,ftse epra nareit eurozone capped | APERTO,2019-02-01,2026-11-02,1504,467,0
+TR,LU0950668524,msci europe | APERTO,2025-08-25,2026-11-02,267,36,0
+TR,LU0950669845,msci emu value | APERTO,2022-09-12,2026-11-02,616,439,0
+TR,LU0950674332,msci world sri low carbon select 5 issuer capped | APERTO,2019-02-01,2026-11-02,1964,7,0
+TR,LU0950674928,msci pacific sri low carbon select 5 issuer capped | APERTO,2024-07-09,2026-11-02,577,12,0
+TR,LU0952581584,ftse japanese government bond | APERTO,2019-02-01,2026-11-02,1940,31,0
+TR,LU0959211243,s p 500 | EUR,2021-01-20,2026-11-02,1438,38,0
+TR,LU0962078753,bloomberg world government inflation linked bond | EUR,2019-02-01,2026-11-02,1769,202,0
+TR,LU0969639128,bloomberg euro treasury 1 10 bond | APERTO,2023-01-06,2026-11-02,887,85,0
+TR,LU0994505336,solactive spain 40 | APERTO,2019-02-01,2026-11-02,1649,322,0
+TR,LU1048313891,msci emerging markets sri low carbon select 5 issuer capped | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,LU1048313974,msci emerging markets sri low carbon select 5 issuer capped | APERTO,2019-06-21,2026-11-02,1562,313,0
+TR,LU1048314196,bloomberg euro area liquid corporates 1 5 | APERTO,2019-02-01,2026-11-02,1957,14,0
+TR,LU1048314949,bloomberg us liquid corporates 1 5 | APERTO,2019-02-01,2026-11-02,1330,641,0
+TR,LU1048315243,bloomberg us liquid corporates 1 5 | EUR,2019-02-01,2026-10-30,1281,689,0
+TR,LU1048316647,bloomberg us liquid corporates | APERTO,2019-02-05,2026-11-02,1344,625,0
+TR,LU1048317025,bloomberg us liquid corporates | EUR,2019-02-01,2026-11-02,1686,285,0
+TR,LU1079841273,shiller barclays cape us sector value | APERTO,2019-02-01,2026-11-02,1915,56,0
+TR,LU1079842321,shiller barclays cape europe sector value | APERTO,2019-02-15,2026-11-02,1354,607,0
+TR,LU1094612022,ftse chinese government and policy bank bond 1 10 years capped | APERTO,2019-02-01,2026-11-02,1754,217,0
+TR,LU1109939865,iboxx eur liquid high yield 2027 3 year rolling | APERTO,2019-02-01,2026-11-02,1903,68,0
+TR,LU1109942653,iboxx eur liquid high yield | APERTO,2019-02-01,2026-11-02,1967,4,0
+TR,LU1109943388,iboxx eur liquid high yield | APERTO,2019-02-01,2026-11-02,1927,44,0
+TR,LU1169821292,msci uk | EUR,2020-07-27,2026-11-02,1503,96,0
+TR,LU1169822266,msci japan | EUR,2020-09-22,2026-11-02,1467,91,0
+TR,LU1190417599,estr compounded | APERTO,2025-03-17,2026-11-02,414,1,0
+TR,LU1215451524,msci emu quality advanced target select | APERTO,2019-02-01,2026-11-02,1688,283,0
+TR,LU1215452928,msci emu prime value advanced target select | APERTO,2019-02-01,2026-11-02,1347,624,0
+TR,LU1215454460,msci emu select dynamic 50 risk weighted | APERTO,2019-02-05,2026-10-28,1202,764,0
+TR,LU1215461325,bloomberg msci us liquid corporates sustainable | EUR,2019-02-05,2026-11-02,1821,148,0
+TR,LU1220245556,msci pacific ex japan | APERTO,2020-08-28,2026-11-02,1131,444,0
+TR,LU1230561679,msci japan sri low carbon select 5 issuer capped | APERTO,2019-02-01,2026-11-02,1868,103,0
+TR,LU1233598447,solactive fed funds effective rate | APERTO,2024-05-30,2026-11-02,590,27,0
+TR,LU1242369327,msci europe | APERTO,2019-02-01,2026-11-02,1876,95,0
+TR,LU1273488715,msci japan sri low carbon select 5 issuer capped | EUR,2019-02-01,2026-11-02,1210,761,0
+TR,LU1280303014,msci usa sri low carbon select 5 issuer capped | EUR,2019-02-04,2026-11-02,1813,157,0
+TR,LU1287022708,sgi pan africa | APERTO,2019-02-01,2026-11-02,1883,88,0
+TR,LU1287023003,bloomberg euro treasury 50bn 5 7 year bond | APERTO,2019-02-01,2026-11-02,1711,260,0
+TR,LU1287023185,bloomberg euro treasury 50bn 7 10 year bond | APERTO,2019-02-01,2026-11-02,1881,90,0
+TR,LU1287023342,mts mid price highest rated macro weighted all maturity eur | APERTO,2019-02-01,2026-11-02,1881,90,0
+TR,LU1291097779,msci emerging markets select filtered min te | APERTO,2019-02-01,2026-11-02,1735,236,0
+TR,LU1291098827,msci emu select filtered min te | APERTO,2019-02-01,2026-11-02,1621,350,0
+TR,LU1291099718,msci europe select filtered min te | APERTO,2019-03-18,2026-11-02,1591,349,0
+TR,LU1291101555,msci europe small cap sri s series pab 5 capped | APERTO,2019-02-01,2026-11-02,1694,277,0
+TR,LU1291102447,msci japan select filtered min te | APERTO,2019-02-01,2026-11-02,1694,277,0
+TR,LU1291104575,msci usa select filtered min te | APERTO,2019-02-01,2026-11-02,1646,325,0
+TR,LU1291106356,msci pacific ex japan select filtered min te | APERTO,2019-02-01,2026-11-02,1806,165,0
+TR,LU1310477036,csi a 500 | APERTO,2019-02-11,2026-11-02,1871,94,0
+TR,LU1324516050,bloomberg emerging markets usd sovereign agency 3 country capped | APERTO,2019-02-01,2026-11-02,1594,377,0
+TR,LU1324516308,bloomberg emerging markets usd sovereign agency 3 country capped | EUR,2019-02-01,2026-11-02,1791,180,0
+TR,LU1377381717,bnp paribas low vol europe | APERTO,2019-02-01,2026-11-02,1502,469,0
+TR,LU1377382285,bnp paribas value europe | APERTO,2019-02-04,2026-11-02,1423,547,0
+TR,LU1377382368,low carbon 100 europe pab | APERTO,2019-02-01,2026-11-02,1935,36,0
+TR,LU1390062245,iboxx eur breakeven euro inflation france germany | APERTO,2019-02-01,2026-11-02,1768,203,0
+TR,LU1390062831,iboxx usd breakeven 10 year inflation | APERTO,2019-02-05,2026-11-02,1589,380,0
+TR,LU1399300455,iboxx usd treasuries | EUR,2019-02-01,2026-11-02,1967,4,0
+TR,LU1407887915,bloomberg us 7 10 year treasury bond | APERTO,2024-08-02,2026-11-02,500,71,0
+TR,LU1407888137,bloomberg us 7 10 year treasury bond | EUR,2023-06-06,2026-11-02,864,4,0
+TR,LU1407890620,bloomberg us long treasury | APERTO,2019-06-20,2026-11-02,1829,47,0
+TR,LU1435356495,bloomberg msci us corporate high yield sri sustainable | EUR,2024-02-19,2026-11-02,552,135,0
+TR,LU1437018168,bloomberg msci euro corporate esg sustainability sri | APERTO,2022-03-24,2026-11-02,1142,33,0
+TR,LU1437018598,bloomberg euro treasury 50bn bond | APERTO,2024-04-29,2026-11-02,596,43,0
+TR,LU1452600270,bloomberg us government inflation linked bond | APERTO,2019-02-01,2026-11-02,1879,92,0
+TR,LU1459802754,bloomberg us government 10 year inflation linked bond | APERTO,2019-02-04,2026-11-02,1777,193,0
+TR,LU1481202692,j p morgan esg emu government bond ig | APERTO,2019-02-01,2026-11-02,1550,421,0
+TR,LU1481203070,msci japan select filtered min te | EUR,2019-02-01,2026-11-02,1500,471,0
+TR,LU1484799769,bloomberg msci euro area liquid corporates sustainable | APERTO,2019-02-04,2026-11-02,1941,29,0
+TR,LU1484799843,bloomberg msci euro area liquid corporates sustainable | APERTO,2021-04-19,2026-11-02,1285,130,0
+TR,LU1525418643,bloomberg msci esg euro corporate 1 5 year select | APERTO,2023-06-21,2026-11-02,758,99,0
+TR,LU1547515137,jp morgan esg embi global diversified | EUR,2021-02-25,2026-11-02,1432,18,0
+TR,LU1563454310,solactive green bond | APERTO,2020-02-04,2026-11-02,1660,59,0
+TR,LU1563454823,solactive green bond | EUR,2019-02-01,2026-11-02,1921,50,0
+TR,LU1598688189,msci europe growth | APERTO,2024-04-25,2026-11-02,562,79,0
+TR,LU1598689153,msci emu small cap esg broad ctb select | APERTO,2024-02-20,2026-11-02,648,38,0
+TR,LU1598690169,msci emu value | APERTO,2024-06-17,2026-11-02,579,26,0
+TR,LU1600334798,msci europe | EUR,2019-04-08,2026-11-02,1068,857,0
+TR,LU1602144575,msci emu esg selection p series 5 issuer capped | APERTO,2019-02-01,2026-11-02,1821,150,0
+TR,LU1602144732,msci japan esg broad ctb select | APERTO,2019-02-01,2026-11-02,1963,8,0
+TR,LU1602144906,msci pacific ex japan sri filtered pab | APERTO,2019-02-01,2026-11-02,1861,110,0
+TR,LU1615090864,bnp paribas high dividend europe | APERTO,2019-02-15,2026-11-02,1307,654,0
+TR,LU1615092217,msci world sri s series pab 5 capped | APERTO,2019-02-01,2026-11-02,1923,48,0
+TR,LU1617164998,iboxx msci esg eur high yield corporates 1 3 | APERTO,2025-04-08,2026-11-02,355,44,0
+TR,LU1645380368,bloomberg euro government inflation linked 1 10 year | APERTO,2019-02-04,2026-11-02,1588,382,0
+TR,LU1645381689,bloomberg euro government inflation linked 10 year | APERTO,2019-02-07,2026-11-02,1620,347,0
+TR,LU1645385839,jp morgan usd emerging markets diversified 3 capped 1 5 year bond | APERTO,2019-02-01,2026-11-02,1083,888,0
+TR,LU1645386308,jp morgan usd emerging markets diversified 3 capped 1 5 | EUR,2019-12-12,2026-11-02,635,1117,0
+TR,LU1645386480,jp morgan usd emerging markets diversified 3 capped 1 5 | EUR,2019-02-01,2026-11-02,1775,196,0
+TR,LU1646360971,msci emu | APERTO,2019-02-01,2026-11-02,1635,336,0
+TR,LU1650487413,bloomberg euro treasury 50bn 1 3 year bond | APERTO,2019-02-01,2026-11-02,1939,32,0
+TR,LU1650488494,bloomberg euro treasury 50bn 3 5 year bond | APERTO,2019-02-01,2026-11-02,1604,367,0
+TR,LU1650489385,bloomberg euro treasury 50bn 10 15 year bond | APERTO,2019-02-01,2026-11-02,1692,279,0
+TR,LU1650491282,bloomberg euro government inflation linked bond | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,LU1655103643,bloomberg pab japan large mid cap | APERTO,2022-09-23,2026-11-02,381,665,0
+TR,LU1655103726,bloomberg pab japan large mid cap | EUR,2022-09-23,2026-10-30,299,746,0
+TR,LU1659681230,msci emerging sri s series pab 5 capped | APERTO,2022-01-31,2026-11-02,804,409,0
+TR,LU1659681313,msci emerging sri s series pab 5 capped | APERTO,2019-02-01,2026-11-02,1766,205,0
+TR,LU1659681586,msci usa sri s series pab 5 capped | APERTO,2022-01-27,2026-11-02,844,371,0
+TR,LU1659681669,msci usa sri s series pab 5 capped | APERTO,2019-02-01,2026-11-02,1783,188,0
+TR,LU1681037864,topix | EUR,2019-02-01,2026-11-02,1839,132,0
+TR,LU1681038243,nasdaq 100 | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,LU1681038599,nasdaq 100 | EUR,2019-02-01,2026-11-02,1952,19,0
+TR,LU1681038672,russell 2000 | APERTO,2019-02-01,2026-11-02,1865,106,0
+TR,LU1681038912,jpx nikkei 400 | APERTO,2019-02-01,2026-11-02,1757,214,0
+TR,LU1681039647,bloomberg msci euro corporate esg sustainability sri | APERTO,2019-02-01,2026-11-02,1877,94,0
+TR,LU1681040223,stoxx europe 600 esg | APERTO,2019-02-01,2026-11-02,1952,19,0
+TR,LU1681040900,iboxx msci esg usd frn investment grade corporates | APERTO,2019-02-01,2026-11-02,1891,80,0
+TR,LU1681041114,iboxx msci esg eur frn investment grade corporates | APERTO,2019-02-01,2026-11-02,1743,228,0
+TR,LU1681041460,msci europe momentum | APERTO,2019-02-05,2026-11-02,1827,142,0
+TR,LU1681041627,msci europe minimum volatility | APERTO,2019-02-01,2026-11-02,1837,134,0
+TR,LU1681041890,msci europe quality | APERTO,2019-02-01,2026-11-02,1891,80,0
+TR,LU1681041973,msci europe high dividend yield | APERTO,2019-02-01,2026-11-02,1833,138,0
+TR,LU1681042609,msci europe esg broad ctb select | APERTO,2019-02-01,2026-11-02,1964,7,0
+TR,LU1681042864,msci usa esg selection p series 5 issuer capped | APERTO,2019-02-01,2026-11-02,1847,124,0
+TR,LU1681043086,msci india | APERTO,2019-02-01,2026-11-02,1853,118,0
+TR,LU1681043599,msci world | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,LU1681044480,msci emerging markets asia | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,LU1681044647,msci nordic countries | APERTO,2019-02-01,2026-11-02,1914,57,0
+TR,LU1681044720,msci switzerland | APERTO,2019-02-01,2026-11-02,1960,11,0
+TR,LU1681044993,msci switzerland | APERTO,2023-01-27,2026-11-02,858,99,0
+TR,LU1681045024,msci emerging markets latin america | APERTO,2019-02-01,2026-11-02,1923,48,0
+TR,LU1681045370,msci emerging markets | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,LU1681045537,msci world ex europe | APERTO,2019-02-01,2026-11-02,1961,10,0
+TR,LU1681046261,bloomberg euro treasury green bond tilted | APERTO,2019-02-01,2026-11-02,1935,36,0
+TR,LU1681046774,ftse lowest rated eurozone government bond investment grade | APERTO,2019-02-01,2026-11-02,1865,106,0
+TR,LU1681046857,ftse lowest rated eurozone government bond investment grade | APERTO,2021-08-27,2026-11-02,1068,254,0
+TR,LU1681046931,cac 40 esg | APERTO,2019-02-01,2026-11-02,1936,35,0
+TR,LU1681047236,euro stoxx 50 | APERTO,2019-02-01,2026-11-02,1950,21,0
+TR,LU1681047319,euro stoxx 50 | APERTO,2019-02-01,2026-11-02,1817,154,0
+TR,LU1681048127,s p 500 buyback | APERTO,2019-02-01,2026-11-02,1763,208,0
+TR,LU1681048630,s p global luxury | APERTO,2019-02-01,2026-11-02,1921,50,0
+TR,LU1681048804,s p 500 | APERTO,2019-02-01,2026-11-02,1964,7,0
+TR,LU1681049109,s p 500 | EUR,2019-02-01,2026-11-02,1872,99,0
+TR,LU1691909508,solactive equileap global gender equality | APERTO,2024-06-17,2026-11-02,595,10,0
+TR,LU1708330235,jp morgan government bond global | EUR,2023-04-14,2026-11-02,844,60,0
+TR,LU1720938841,jp morgan emerging markets multi factor enhanced local currency bond | APERTO,2019-02-06,2026-11-02,846,1122,0
+TR,LU1737652310,msci europe | APERTO,2019-02-01,2026-11-02,1848,123,0
+TR,LU1737652583,msci emerging markets | APERTO,2019-02-01,2026-11-02,1967,4,0
+TR,LU1737652823,ftse epra nareit developed | APERTO,2019-02-01,2026-11-02,1944,27,0
+TR,LU1737653631,jp morgan government bond | APERTO,2019-02-01,2026-11-02,1511,460,0
+TR,LU1737653714,bloomberg euro treasury 50bn bond | APERTO,2019-02-01,2026-11-02,1358,613,0
+TR,LU1737653987,bloomberg msci euro corporate esg sustainability sri | APERTO,2019-02-01,2026-11-02,1898,73,0
+TR,LU1737654019,bloomberg global aggregate bond | APERTO,2019-02-01,2026-11-02,1450,521,0
+TR,LU1753045332,msci europe sri s series pab 5 capped | APERTO,2022-01-31,2026-11-02,1145,68,0
+TR,LU1753045415,msci europe sri s series pab 5 capped | APERTO,2019-02-01,2026-11-02,1848,123,0
+TR,LU1753045845,msci japan sri s series pab 5 capped | APERTO,2022-01-28,2026-11-02,859,355,0
+TR,LU1753045928,msci japan sri s series pab 5 capped | APERTO,2019-02-01,2026-11-02,1781,190,0
+TR,LU1772333404,stoxx europe 600 | EUR,2019-02-11,2026-11-02,1287,678,0
+TR,LU1781541096,morningstar uk | APERTO,2019-02-06,2026-11-02,1577,391,0
+TR,LU1781541252,msci japan | APERTO,2019-02-01,2026-11-02,1944,27,0
+TR,LU1781541849,msci em asia esg broad ctb select | APERTO,2024-11-25,2026-11-02,488,2,0
+TR,LU1804202403,msci emu select factor mix | APERTO,2019-02-01,2026-10-30,775,1195,0
+TR,LU1805389258,bloomberg euro area liquid corporates | APERTO,2019-03-08,2026-11-02,990,956,0
+TR,LU1806495575,bloomberg msci us corporate sri | APERTO,2019-04-26,2026-11-02,1727,186,0
+TR,LU1812091194,ftse epra nareit developed europe | APERTO,2023-11-14,2026-11-02,709,44,0
+TR,LU1812092168,stoxx europe select dividend 30 | APERTO,2024-02-19,2026-11-02,684,3,0
+TR,LU1829219127,bloomberg msci euro corporate paris aligned green tilted | APERTO,2019-02-01,2026-11-02,1904,67,0
+TR,LU1829219556,mts mid price highest rated macro weighted 1 3 eur | APERTO,2019-02-01,2026-11-02,1956,15,0
+TR,LU1829219713,mts mid price highest rated macro weighted 3 5 eur | APERTO,2019-02-01,2026-11-02,1590,381,0
+TR,LU1829220216,msci all country world acwi | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,LU1829221024,nasdaq 100 | APERTO,2019-02-01,2026-11-02,1966,5,0
+TR,LU1834983477,stoxx europe 600 banks | APERTO,2024-04-17,2026-11-02,646,1,0
+TR,LU1834983550,stoxx europe 600 basic resources | APERTO,2024-04-25,2026-11-02,635,6,0
+TR,LU1834983634,stoxx europe 600 industry basic materials 30 15 | APERTO,2024-06-24,2026-11-02,478,122,0
+TR,LU1834985845,stoxx europe 600 industry consumer staples 30 15 | APERTO,2024-06-24,2026-11-02,580,20,0
+TR,LU1834986900,stoxx europe 600 health care | APERTO,2024-04-25,2026-11-02,639,2,0
+TR,LU1834987890,stoxx europe 600 industry industrials 30 15 | APERTO,2024-06-26,2026-11-02,534,64,0
+TR,LU1834987973,stoxx europe 600 insurance | APERTO,2024-04-15,2026-11-02,638,11,0
+TR,LU1834988278,stoxx europe 600 energy screened | APERTO,2024-04-25,2026-11-02,634,7,0
+TR,LU1834988518,stoxx europe 600 technology | APERTO,2024-04-25,2026-11-02,636,5,0
+TR,LU1834988609,stoxx europe 600 telecommunications | APERTO,2024-04-25,2026-11-02,574,67,0
+TR,LU1834988781,stoxx europe 600 industry consumer discretionary 30 15 | APERTO,2024-06-24,2026-11-02,585,15,0
+TR,LU1834988864,stoxx europe 600 utilities | APERTO,2024-04-26,2026-11-02,600,40,0
+TR,LU1841731745,msci china | APERTO,2019-04-01,2026-11-02,1894,36,0
+TR,LU1847674733,bloomberg pab eurozone dm large mid cap | APERTO,2022-12-05,2026-10-28,279,713,0
+TR,LU1852211215,solactive ubs global multilateral development bank bond usd 25 issuer capped | APERTO,2019-02-04,2026-11-02,1591,379,0
+TR,LU1852211991,solactive global multilateral development bank bond usd 25 issuer capped | EUR,2019-05-21,2026-11-02,1858,39,0
+TR,LU1852212965,solactive ubs global multilateral development bank bond usd 25 issuer capped | APERTO,2019-02-12,2026-11-02,1096,868,0
+TR,LU1859444769,bloomberg msci euro corporate sri sustainable select ex fossil fuel pab | APERTO,2019-02-27,2026-11-02,1651,302,0
+TR,LU1861132840,msci acwi imi robotics ai filtered | APERTO,2019-02-01,2026-11-02,1965,6,0
+TR,LU1861137484,msci europe sri filtered pab | APERTO,2019-02-01,2026-11-02,1868,103,0
+TR,LU1900065811,msci indonesia | APERTO,2019-03-15,2026-11-02,1692,249,0
+TR,LU1900066033,msci acwi semiconductors semiconductor equipment filtered | APERTO,2024-01-29,2026-11-02,701,1,0
+TR,LU1900066207,msci brazil | APERTO,2019-03-15,2026-11-02,1920,21,0
+TR,LU1900066462,msci emerging markets eastern europe ex russia | APERTO,2019-03-15,2026-11-02,1847,94,0
+TR,LU1900066975,msci korea 20 35 | APERTO,2019-02-26,2026-11-02,1767,187,0
+TR,LU1900067601,msci turkey | APERTO,2019-03-15,2026-11-02,1919,22,0
+TR,LU1900067940,msci china select esg rating and trend leaders | APERTO,2023-07-11,2026-11-02,839,4,0
+TR,LU1900068161,msci ac asia ex japan | APERTO,2019-02-22,2026-11-02,1935,21,0
+TR,LU1900068328,msci ac asia pacific ex japan | APERTO,2019-02-25,2026-11-02,1940,15,0
+TR,LU1900068914,msci china select esg rating and trend leaders | APERTO,2019-02-25,2026-11-02,1924,31,0
+TR,LU1910940268,bloomberg global inflation linked 1 10 | EUR,2022-11-14,2026-11-02,919,91,0
+TR,LU1920015366,msci emu | APERTO,2025-05-22,2026-11-02,263,107,0
+TR,LU1920015440,jp morgan emerging markets bond index global diversified 1bn country | APERTO,2020-05-26,2026-11-02,942,700,0
+TR,LU1931974262,solactive gbs developed markets europe large mid cap | APERTO,2019-03-25,2026-11-02,1825,110,0
+TR,LU1931974429,solactive gbs developed markets eurozone large mid cap | APERTO,2019-03-29,2026-11-02,1746,185,0
+TR,LU1931974775,solactive gbs japan large mid cap | APERTO,2019-03-14,2026-11-02,1792,150,0
+TR,LU1931975079,bloomberg euro aggregate corporate bond | APERTO,2019-03-15,2026-11-02,1892,49,0
+TR,LU1931975152,solactive eurozone government bond | APERTO,2019-03-20,2026-11-02,1876,62,0
+TR,LU1931975236,solactive global developed government bond | APERTO,2019-03-20,2026-11-02,1506,432,0
+TR,LU1940199711,msci europe esg selection p series 5 issuer capped | APERTO,2020-12-18,2026-11-02,1428,67,0
+TR,LU1953136287,bloomberg msci euro corporate sri sustainable select ex fossil fuel pab | APERTO,2022-04-21,2026-11-02,790,367,0
+TR,LU1953136527,ecpi circular economy leaders equity | APERTO,2019-06-05,2026-11-02,1753,133,0
+TR,LU1953137681,msci emu sri s series pab 5 capped | APERTO,2020-01-27,2026-11-02,1246,479,0
+TR,LU1953188833,msci china universal low carbon select 5 issuer capped | APERTO,2019-08-21,2026-11-02,1623,209,0
+TR,LU1971906802,euro stoxx 50 esg | APERTO,2019-08-23,2026-11-02,1571,259,0
+TR,LU1974693662,j p morgan global government esg liquid bond | APERTO,2019-10-17,2026-11-02,1059,733,0
+TR,LU1974695790,jp morgan usd emerging markets ig esg diversified bond | APERTO,2019-09-09,2026-10-28,1021,795,0
+TR,LU1974696418,jp morgan usd emerging markets ig esg diversified bond | EUR,2019-08-20,2026-11-02,1563,270,0
+TR,LU1981859819,bloomberg msci global green bond 1 10 year | APERTO,2019-10-07,2026-11-02,1584,216,0
+TR,LU2008760592,bloomberg msci 1 3y euro corporate sri sustainable select ex fossil fuel pab | APERTO,2019-11-27,2026-11-02,1419,344,0
+TR,LU2008761053,bloomberg msci 3 5y euro corporate sri sustainable select ex fossil fuel pab | APERTO,2019-11-19,2026-11-02,1639,130,0
+TR,LU2008763935,ftse epra nareit developed europe green eu ctb | APERTO,2019-11-18,2026-11-02,1670,100,0
+TR,LU2009147591,iboxx eur sovereigns eurozone | USD,2020-05-22,2026-10-30,581,1062,0
+TR,LU2009147757,s p 500 | APERTO,2022-06-16,2026-11-02,969,148,0
+TR,LU2009202107,msci emerging markets ex china | APERTO,2019-07-12,2026-11-02,1744,116,0
+TR,LU2023678282,solactive global memory chips | APERTO,2024-06-17,2026-11-02,602,3,0
+TR,LU2023678449,msci acwi imi millennials filtered | APERTO,2024-06-17,2026-11-02,576,29,0
+TR,LU2023678878,msci acwi imi digital economy metaverse filtered | APERTO,2024-06-17,2026-11-02,603,2,0
+TR,LU2023679090,msci acwi imi future mobility filtered | APERTO,2024-06-17,2026-11-02,602,3,0
+TR,LU2037748345,msci acwi imi smart cities filtered | APERTO,2019-12-04,2026-11-02,1515,243,0
+TR,LU2037748774,bloomberg msci euro corporate esg bb sustainability sri 0 3 year | APERTO,2019-12-27,2026-11-02,1591,153,0
+TR,LU2037749152,bloomberg us corporate liquid issuer | APERTO,2019-09-26,2026-11-02,1389,417,0
+TR,LU2059756598,msci europe sri filtered pab | APERTO,2021-11-09,2026-11-02,1114,156,0
+TR,LU2059756754,msci emerging markets sri filtered pab | APERTO,2021-11-09,2026-11-02,1172,98,0
+TR,LU2069380306,ice 3 5 year euro government carbon reduction | APERTO,2020-07-16,2026-11-02,1265,341,0
+TR,LU2089238039,solactive gbs developed markets europe large mid cap | APERTO,2020-02-19,2026-11-02,1419,289,0
+TR,LU2089238112,solactive gbs developed markets eurozone large mid cap | APERTO,2020-02-19,2026-11-02,1449,259,0
+TR,LU2089238385,solactive gbs japan large mid cap | APERTO,2020-03-03,2026-11-02,1458,241,0
+TR,LU2089238625,bloomberg euro aggregate corporate bond | APERTO,2020-02-11,2026-11-02,1407,307,0
+TR,LU2089238898,solactive eurozone government bond | APERTO,2020-03-11,2026-11-02,1427,266,0
+TR,LU2089238971,solactive global developed government bond | APERTO,2020-02-14,2026-11-02,1242,469,0
+TR,LU2089239193,bloomberg us treasury | APERTO,2020-02-05,2026-11-02,1113,605,0
+TR,LU2089239276,bloomberg us corporate liquid issuer | APERTO,2020-02-11,2026-11-02,1200,514,0
+TR,LU2098179695,bloomberg global japan treasury 1 3 year | APERTO,2024-08-07,2026-11-02,514,54,0
+TR,LU2099991536,bloomberg msci global liquid corporates sustainable bond | APERTO,2020-06-30,2026-11-02,383,1235,0
+TR,LU2099992260,bloomberg msci global liquid corporates sustainable bond | EUR,2020-09-28,2026-11-02,851,703,0
+TR,LU2109787049,msci emerging markets esg broad ctb select | APERTO,2020-10-01,2026-11-02,658,893,0
+TR,LU2109787551,msci em esg selection p series 5 issuer capped | APERTO,2020-06-30,2026-11-02,1576,42,0
+TR,LU2109787635,msci emu sri filtered pab | APERTO,2020-06-08,2026-11-02,1512,122,0
+TR,LU2130768844,msci europe climate paris aligned filtered | APERTO,2024-02-19,2026-11-02,635,52,0
+TR,LU2133056387,msci japan | EUR,2020-09-22,2026-11-02,1098,460,0
+TR,LU2158769930,jp morgan government bond emerging markets global div 10 cap 0 25 floor | APERTO,2023-04-28,2026-10-30,406,487,0
+TR,LU2178481649,bloomberg msci euro corporate sri 0 5 year pab | APERTO,2020-08-04,2026-10-22,1505,81,0
+TR,LU2182388236,bloomberg msci euro aggregate sustainable sri sector neutral | APERTO,2022-03-22,2026-11-02,1148,29,0
+TR,LU2182388665,bloomberg us short treasury | APERTO,2020-08-11,2026-11-02,1410,178,0
+TR,LU2182388749,bloomberg us short treasury | EUR,2020-08-17,2026-11-02,1156,428,0
+TR,LU2194447293,ecpi global esg blue economy | APERTO,2020-10-07,2026-11-02,1528,19,0
+TR,LU2194449075,low carbon 300 world pab | APERTO,2021-06-30,2026-11-02,1139,225,0
+TR,LU2195226068,s p eurozone largemidcap net zero 2050 paris aligned esg | APERTO,2020-12-11,2026-11-02,1472,28,0
+TR,LU2196472984,s p 500 | EUR,2021-09-30,2026-11-02,1135,163,0
+TR,LU2206597804,msci europe sri low carbon select 5 issuer capped | APERTO,2021-03-22,2026-11-02,1102,331,0
+TR,LU2206598109,msci europe sri low carbon select 5 issuer capped | EUR,2021-04-29,2026-10-30,617,789,0
+TR,LU2233156582,solactive eurozone government bond 0 1 year | APERTO,2020-10-29,2026-11-02,1387,144,0
+TR,LU2233156749,msci japan sri filtered pab | APERTO,2020-11-27,2026-11-02,1459,51,0
+TR,LU2240851688,msci emu screened | APERTO,2020-12-10,2026-11-02,1461,40,0
+TR,LU2244386053,bloomberg msci euro high yield sri sustainable ex fossil fuel | APERTO,2021-04-06,2026-11-02,1246,178,0
+TR,LU2244386137,bloomberg msci euro high yield sri sustainable ex fossil fuel | APERTO,2021-03-29,2026-11-02,868,560,0
+TR,LU2244387457,j p morgan esg emu government bond ig 3 5 year | APERTO,2021-04-08,2026-11-02,1216,206,0
+TR,LU2250132763,msci switzerland imi extended sri low carbon select 5 issuer capped | APERTO,2025-09-15,2026-11-02,275,13,0
+TR,LU2265794276,solactive china technology | APERTO,2021-03-22,2026-11-02,1311,122,0
+TR,LU2265794946,solactive china technology | EUR,2021-03-22,2026-11-02,1201,232,0
+TR,LU2297533809,bloomberg msci us corporate sri | EUR,2021-03-31,2026-11-02,1395,31,0
+TR,LU2300294316,iboxx msci esg eur corporates 0 1 | APERTO,2021-04-08,2026-11-02,1352,70,0
+TR,LU2300294589,msci emerging markets asia sri filtered pab | APERTO,2021-08-26,2026-11-02,1288,35,0
+TR,LU2300294746,msci japan esg broad ctb select | APERTO,2023-01-30,2026-11-02,934,22,0
+TR,LU2300295123,solactive gbs emerging markets large mid cap | APERTO,2021-09-28,2026-11-02,1241,59,0
+TR,LU2314312849,msci china select filtered min te | APERTO,2021-07-27,2026-11-02,1303,42,0
+TR,LU2345046655,msci em ex china esg selection p series 5 issuer capped | APERTO,2023-11-02,2026-11-02,686,75,0
+TR,LU2356220926,solactive euro government green bond | APERTO,2021-07-15,2026-11-02,1202,151,0
+TR,LU2361257269,jp morgan emerging markets bond index global diversified 1bn country | EUR,2021-10-25,2026-10-30,671,609,0
+TR,LU2365458145,ecpi global esg hydrogen economy | APERTO,2022-03-17,2026-11-02,1114,66,0
+TR,LU2365458731,j p morgan esg green social sustainability ig eur bond | APERTO,2022-04-11,2026-11-02,466,697,0
+TR,LU2365458814,j p morgan esg green social sustainability ig eur bond | APERTO,2024-07-29,2026-11-02,533,42,0
+TR,LU2368674631,msci uk imi sri filtered pab | APERTO,2021-10-04,2026-11-02,1002,294,0
+TR,LU2376679564,msci china all shares tech select screened 100 | APERTO,2022-04-14,2026-11-02,1025,135,0
+TR,LU2385068163,ftse esg select world government bond developed markets | APERTO,2021-12-16,2026-10-29,550,691,0
+TR,LU2385068593,ftse esg select world government bond developed markets | EUR,2021-12-17,2026-11-02,552,690,0
+TR,LU2402389261,msci pacific ex japan sri filtered pab | APERTO,2022-01-18,2026-11-02,1214,8,0
+TR,LU2408468291,bloomberg msci us liquid corporates 1 5 year sustainable | EUR,2022-04-08,2026-10-26,539,620,0
+TR,LU2439113387,bloomberg msci euro aggregate sustainable sri sector neutral | APERTO,2022-04-22,2026-11-02,909,247,0
+TR,LU2439119236,msci emerging markets screened select ex thermal coal | APERTO,2022-06-02,2026-11-02,563,564,0
+TR,LU2439733507,bloomberg msci global aggregate 500mm ex securitized sustainable sri sector neutral | EUR,2022-07-27,2026-11-02,1055,33,0
+TR,LU2439734141,bloomberg msci global aggregate 500mm ex securitized sustainable sri sector neutral | APERTO,2024-05-29,2026-11-02,274,344,0
+TR,LU2439735890,bloomberg china treasury policy bank | APERTO,2022-12-28,2026-11-02,292,687,0
+TR,LU2446383338,bloomberg msci 3 5y euro corporate sri sustainable select ex fossil fuel pab | APERTO,2023-01-02,2026-11-02,451,525,0
+TR,LU2456436083,msci china | APERTO,2022-05-06,2026-11-02,1019,127,0
+TR,LU2462217071,ftse esg select world government bond developed markets | APERTO,2022-07-04,2026-11-02,424,681,0
+TR,LU2468423459,ftse esg select emu government bond | APERTO,2022-07-08,2026-11-02,853,248,0
+TR,LU2469465822,msci china a inclusion select screened | APERTO,2022-07-01,2026-11-02,588,518,0
+TR,LU2470620761,bloomberg msci global aggregate 500mm ex securitized sustainable sri 1 5 year sector neutral | APERTO,2022-08-16,2026-11-02,477,597,0
+TR,LU2470620845,bloomberg msci global aggregate 500mm ex securitized sustainable sri 1 5 year sector neutral | EUR,2022-10-17,2026-11-02,880,150,0
+TR,LU2490201840,msci japan esg broad ctb select | EUR,2024-06-12,2026-11-02,455,153,0
+TR,LU2491210618,bloomberg pab apac dm ex japan large mid cap | APERTO,2022-10-21,2026-11-02,458,568,0
+TR,LU2504532131,iboxx tips inflation linked | APERTO,2022-10-24,2026-10-30,384,640,0
+TR,LU2504532487,iboxx eur eurozone sovereigns green bonds capped | APERTO,2022-10-19,2026-11-02,720,308,0
+TR,LU2504537445,iboxx eur sovereigns esg tilted | APERTO,2022-10-20,2026-11-02,878,149,0
+TR,LU2533810862,j p morgan esg emu government bond ig 1 3 year | APERTO,2023-05-02,2026-11-02,424,469,0
+TR,LU2533811910,bloomberg msci euro corporate ultrashort fixed and floating rate sri | APERTO,2023-10-17,2026-11-02,385,388,0
+TR,LU2533812058,bloomberg msci euro corporate ultrashort fixed and floating rate sri | APERTO,2023-10-17,2026-11-02,483,290,0
+TR,LU2533812728,bloomberg msci euro aggregate ex fossil fuel sri select | APERTO,2023-05-02,2026-10-21,364,521,0
+TR,LU2552296563,iboxx eur sovereigns eurozone yield plus 1 3 | APERTO,2023-02-03,2026-11-02,875,77,0
+TR,LU2555926455,shiller barclays cape global sector | APERTO,2023-02-02,2026-11-02,465,488,0
+TR,LU2572256746,msci china a | APERTO,2023-03-13,2026-11-02,911,15,0
+TR,LU2572257124,msci world | APERTO,2023-04-21,2026-11-02,894,5,0
+TR,LU2572257397,msci pacific esg broad ctb select | APERTO,2023-03-10,2026-11-02,913,14,0
+TR,LU2573966905,msci emerging markets | APERTO,2023-03-24,2026-11-02,911,6,0
+TR,LU2581375073,msci usa | APERTO,2023-03-20,2026-11-02,822,99,0
+TR,LU2581375156,stoxx europe 600 | APERTO,2023-03-21,2026-11-02,870,50,0
+TR,LU2581375230,msci japan | APERTO,2023-03-22,2026-11-02,689,230,0
+TR,LU2608817958,msci europe climate action | APERTO,2023-06-19,2026-11-02,555,304,0
+TR,LU2611731667,mdax esg | APERTO,2023-12-11,2026-11-02,731,3,0
+TR,LU2611731741,divdax | APERTO,2023-12-11,2026-11-02,719,15,0
+TR,LU2611731824,solactive developed markets pure gold miners | APERTO,2023-12-18,2026-11-02,696,33,0
+TR,LU2611732129,f a z | APERTO,2023-12-13,2026-11-02,714,18,0
+TR,LU2611732475,sdax | APERTO,2023-12-11,2026-11-02,730,4,0
+TR,LU2611732558,euro stoxx select dividend 30 | APERTO,2024-04-17,2026-11-02,622,25,0
+TR,LU2611732632,dow jones switzerland titans 30 | APERTO,2024-01-15,2026-11-02,710,2,0
+TR,LU2641054551,iboxx eur germany 0 1 | APERTO,2024-07-26,2026-11-02,573,3,0
+TR,LU2662649412,bloomberg us long treasury | APERTO,2023-12-12,2026-11-02,457,276,0
+TR,LU2662649503,bloomberg us 3 7 year treasury bond | APERTO,2023-12-20,2026-10-28,273,451,0
+TR,LU2662649685,bloomberg us 7 10 year treasury bond | APERTO,2023-12-12,2026-11-02,268,465,0
+TR,LU2673522830,bloomberg msci euro corporate september 2027 sri | APERTO,2024-10-21,2026-10-30,267,247,0
+TR,LU2673522913,bloomberg msci euro corporate september 2029 sri | APERTO,2024-10-22,2026-11-02,317,197,0
+TR,LU2673523051,bloomberg msci euro corporate september 2033 sri | APERTO,2024-10-22,2026-11-02,327,187,0
+TR,LU2673523135,bloomberg msci euro corporate september 2031 sri | APERTO,2024-10-22,2026-11-02,365,149,0
+TR,LU2673523218,bloomberg msci euro corporate september 2027 sri | APERTO,2023-11-24,2026-11-02,738,7,0
+TR,LU2673523309,bloomberg msci euro corporate september 2029 sri | APERTO,2023-11-24,2026-11-02,735,10,0
+TR,LU2673523481,bloomberg msci euro corporate september 2031 sri | APERTO,2023-11-24,2026-11-02,740,5,0
+TR,LU2673523564,bloomberg msci euro corporate september 2033 sri | APERTO,2023-11-24,2026-11-02,737,8,0
+TR,LU2678230652,msci europe esg broad ctb select | APERTO,2023-12-28,2026-11-02,467,256,0
+TR,LU2780871401,ftse euro broad government 2028 maturity | APERTO,2024-05-23,2026-11-02,558,64,0
+TR,LU2780871666,ftse euro yield government 2028 maturity | APERTO,2024-05-24,2026-11-02,420,201,0
+TR,LU2780871823,ftse german government 2027 maturity | APERTO,2024-05-22,2026-11-02,427,196,0
+TR,LU2788421340,csi smallcap 500 | APERTO,2024-08-16,2026-11-02,460,101,0
+TR,LU2807512947,msci world ex usa | APERTO,2025-03-05,2026-11-02,346,77,0
+TR,LU2809864296,bloomberg msci euro corporate september 2030 sri | APERTO,2024-10-18,2026-10-30,363,152,0
+TR,LU2809864452,bloomberg msci euro corporate september 2032 sri | APERTO,2024-10-18,2026-10-30,315,200,0
+TR,LU2809864619,bloomberg msci euro corporate september 2034 sri | APERTO,2024-10-18,2026-11-02,392,124,0
+TR,LU2810185665,bloomberg msci euro corporate september 2028 sri | APERTO,2024-10-18,2026-11-02,312,204,0
+TR,LU2859297330,xtrackers world small cap green tech innovators | APERTO,2025-01-06,2026-11-02,384,81,0
+TR,LU2859392081,xtrackers world green tech innovators | APERTO,2024-12-06,2026-11-02,321,160,0
+TR,LU2872292243,ftse lifecycle 2039 screened select | APERTO,2025-02-19,2026-11-02,335,98,0
+TR,LU2873560481,msci europe esg broad ctb select | EUR,2024-12-03,2026-11-02,466,18,0
+TR,LU2898088419,solactive str 8 5 daily | APERTO,2025-02-06,2026-11-02,344,98,0
+TR,LU2914558916,ftse epra nareit developed europe green eu ctb | APERTO,2025-02-05,2026-10-30,309,133,0
+TR,LU2991918421,s p 500 equal weight | APERTO,2025-04-15,2026-11-02,270,124,0
+TR,LU3025345516,solactive str overnight | APERTO,2025-08-08,2026-11-02,305,9,0
+TR,LU3038520774,stoxx europe total market defense capped | APERTO,2025-05-28,2026-11-02,364,2,0
+TR,LU3047998896,bloomberg europe defense select | APERTO,2025-06-16,2026-11-02,350,3,0
+TR,LU3047998979,bloomberg europe defense select | APERTO,2025-07-29,2026-11-02,320,2,0
+TR,LU3061478973,stoxx europe total market defence space and cybersecurity innovation | APERTO,2025-08-28,2026-11-02,299,1,0
+TR,NL0009690239,gpr global 100 | APERTO,2019-02-01,2026-11-02,1949,22,0
+TR,NL0009690247,iboxx sd kpi eur liquid corporates | APERTO,2019-02-01,2026-11-02,1107,864,0
+TR,NL0009690254,iboxx eur liquid sovereigns diversified 1 10 | APERTO,2019-02-25,2026-11-02,1328,627,0
+TR,NL0010273801,iboxx eur liquid sovereigns capped 1 5 | APERTO,2019-02-25,2026-11-02,1119,836,0
+TR,NL0010408704,solactive world equal weight screened | APERTO,2019-02-08,2026-11-02,1875,91,0
+TR,NL0010731816,solactive european equal weight screened | APERTO,2019-02-08,2026-11-02,1475,491,0
+TR,NL0011683594,morningstar developed markets large cap dividend leaders screened select | APERTO,2019-02-06,2026-11-02,1818,150,0
