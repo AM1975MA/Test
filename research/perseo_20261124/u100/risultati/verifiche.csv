@@ -1,0 +1,19 @@
+mercato,controllo,righe
+EU,impronte.csv,66
+EU,esposizione.csv,66
+EU,scelte.csv.gz,7136
+EU,rischio.csv.gz,282
+EU,U99 per data,144
+EU,NAV giornaliero preterminale,22080
+USA,impronte.csv,66
+USA,esposizione.csv,66
+USA,scelte.csv.gz,6624
+USA,rischio.csv.gz,282
+USA,U99 per data,144
+USA,NAV giornaliero preterminale,21760
+TR,impronte.csv,66
+TR,esposizione.csv,66
+TR,scelte.csv.gz,39792
+TR,rischio.csv.gz,282
+TR,U99 per data,144
+TR,NAV giornaliero preterminale,22064
