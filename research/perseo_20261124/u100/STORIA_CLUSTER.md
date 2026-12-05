@@ -1,0 +1,5 @@
+# Verifica aggiuntiva · Storia propria del cluster
+
+Questa specifica è stata fissata dopo aver osservato il primo confronto U100. È esplorativa e va giudicata separatamente.
+
+Per ogni cluster corrente con almeno tre famiglie, cercare in ciascuno degli ultimi 36 mesi maturi il gruppo con maggiore sovrapposizione delle famiglie (Jaccard almeno 0,50, identità dei ticker indipendente dal codice numerico del cluster). Richiedere almeno 12 mesi compatibili. Stimare, per quel solo gruppo, la correzione residua al punteggio U100 completo sulle due coordinate di momentum relativo a 21 e 63 sedute. Ogni mese pesa uno, le famiglie pesano uguale dentro il mese. Ridge 0,10, attenuazione della correzione verso zero con 24 mesi equivalenti. Se manca la storia compatibile si mantiene il punteggio precedente. Gli altri gruppi e gli altri modelli restano controlli. Riportare copertura, IC interno e rendimento mensile netto a gruppi fissi e liberi, sulle stesse date e con gli stessi costi. Nessuna nuova ricerca di parametri.
