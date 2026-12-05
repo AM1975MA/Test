@@ -1,0 +1,19 @@
+mercato,controllo,righe
+EU,prefisso segnali.csv.gz,689
+EU,prefisso scelte.csv.gz,6201
+EU,prefisso nav.csv.gz,12420
+EU,prefisso aperture.csv.gz,585
+EU,prefisso esiti.csv.gz,677
+EU,decile individuale ricostruito senza colonne di cluster,884
+USA,prefisso segnali.csv.gz,528
+USA,prefisso scelte.csv.gz,4752
+USA,prefisso nav.csv.gz,12240
+USA,prefisso aperture.csv.gz,585
+USA,prefisso esiti.csv.gz,520
+USA,decile individuale ricostruito senza colonne di cluster,664
+TR,prefisso segnali.csv.gz,4426
+TR,prefisso scelte.csv.gz,39834
+TR,prefisso nav.csv.gz,12411
+TR,prefisso aperture.csv.gz,585
+TR,prefisso esiti.csv.gz,4328
+TR,decile individuale ricostruito senza colonne di cluster,6210

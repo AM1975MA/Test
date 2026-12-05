@@ -1,0 +1,19 @@
+mercato,controllo,righe
+EU,prefisso segnali.csv.gz,446
+EU,prefisso scelte.csv.gz,4014
+EU,prefisso nav.csv.gz,12420
+EU,prefisso aperture.csv.gz,585
+EU,prefisso esiti.csv.gz,439
+EU,NAV individuale identico a U100,1742
+USA,prefisso segnali.csv.gz,414
+USA,prefisso scelte.csv.gz,3726
+USA,prefisso nav.csv.gz,12240
+USA,prefisso aperture.csv.gz,585
+USA,prefisso esiti.csv.gz,408
+USA,NAV individuale identico a U100,1718
+TR,prefisso segnali.csv.gz,2487
+TR,prefisso scelte.csv.gz,22383
+TR,prefisso nav.csv.gz,12411
+TR,prefisso aperture.csv.gz,585
+TR,prefisso esiti.csv.gz,2443
+TR,NAV individuale identico a U100,1742
