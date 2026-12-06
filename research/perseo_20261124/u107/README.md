@@ -1,5 +1,7 @@
 # Perseo U107 · Ottimizzazione del CAGR netto
 
+**Rettifica del confronto, 6 dicembre 2026.** La «migliore base attiva» di questo test si riferisce ai soli portafogli del primo decile. Sul medesimo periodo il controllo nativo Perseo sui panieri geografici raggiunge 20,39% negli USA, 8,04% in Europa e 18,43% su Trade Republic. La candidata europea U94 arriva al 14,33%. Per valutare il CAGR del progetto si confrontano anche questi conti e le curve storiche U90 e ETF Trader V2. [Confronto ricostruito sulle stesse date](../confronto_storico_20261206/README.md)
+
 Negli USA U107 con una soglia di sostituzione legata alle commissioni raggiunge l’11,87% annuo contro il 10,74% di U100. Il drawdown massimo passa dal −33,77% al −32,58%. In Europa e su Trade Republic i riferimenti attivi precedenti rimangono superiori. Sui tre panieri il riferimento passivo supera il miglior risultato attivo qui confrontato.
 
 ## Stesso periodo, stesso capitale

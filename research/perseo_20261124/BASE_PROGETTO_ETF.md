@@ -4,6 +4,8 @@
 
 ## Da dove riprendere
 
+**Raccordo CAGR del 6 dicembre 2026.** Sulle 82 rotazioni dal 2 gennaio 2020 al 2 novembre 2026, i controlli nativi con selezioni U91 e gestione di riferimento rendono 20,39% negli USA, 8,04% in Europa e 18,43% su TR. Il 14,33% di U94 è un ulteriore confronto per la candidata europea. Le prove U100–U107 sul primo decile equiponderato misurano il ranking con un portafoglio differente. Per la prossima prova sul CAGR si parte dal conto nativo e si cambia un solo elemento. [NAV riconciliate con U90 storico, U107 e ETF Trader V2](confronto_storico_20261206/README.md)
+
 **Per i prossimi test usare le regole U90 con i panieri geografici U91** (USA76, EU159 e TR1848). Filtrare i candidati prima del ranking, applicare il veto di cluster e controllare ogni nuovo acquisto. La riserva europea usa EXSA.DE. Le curve storiche `MOMENTUM_2020` delle tabelle sottostanti appartengono ai precedenti universi. Il ricalcolo U91 qui pubblicato riguarda le selezioni mensili sulle graduatorie disponibili. [Panieri, correzioni e copertura del test](u91/README.md)
 
 **Ricerca U92 del 4 dicembre.** Sui panieri U91 sono stati riaddestrati da zero i ranking di tutte le famiglie eleggibili. ATR 14/63, jerk e pendenza a 63 sedute hanno migliorato la presenza nel decile superiore rispetto al controllo riaddestrato. Nella verifica 2024–2026 il vantaggio netto sulle coppie U91 è stato positivo soltanto in Europa e il suo intervallo include zero. U91 resta il riferimento per la selezione. [Metodo, ablazioni, conti e copertura U92](u92/README.md)
