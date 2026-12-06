@@ -4,6 +4,8 @@
 
 ## Da dove riprendere
 
+**Condizioni di sostituzione del 7 dicembre 2026.** Il combinato supera U109 solo su TR. Ricalcolando gli ordini senza tre sostituzioni già indicate anche da DIREZIONE, il CAGR TR scende dal 29,26% al 24,76%, contro 25,57% di U109. Né la forza relativa a 63 sedute né l’accordo dei due modelli sullo stesso ETF supera i criteri sui tre conti. Tutti i 15 intervalli simultanei includono zero. [Attribuzione per ETF, controfattuali e verifica delle condizioni](condizioni_combinato/README.md)
+
 **Capacità predittiva, 6 dicembre 2026.** Su 180 piani dal 2022, la nuova rosa di tre sfidanti contiene almeno un ETF del miglior decile in 29/56 casi USA, 28/54 EU e 46/70 TR. La rosa multiscala, sulle stesse date, ne intercetta 17, 14 e 28. Il Brier sul decile migliora rispetto alla sola volatilità in Europa e TR. I test su quale sfidante supererà il titolare, compresi quattro fattori di mercato, non giustificano una sostituzione in U109. [Rapporto, probabilità, conti e protocolli](previsione_sfida/README.md)
 
 **Costo delle sostituzioni e rosa multiscala, 6 dicembre 2026.** Il titolare U109 chiude nel miglior decile in 29 dei 125 cambi comparabili, il candidato settoriale in 13. Il filtro del vantaggio netto non discrimina gli esiti e la conferma a cinque sedute riduce il CAGR nei tre mercati. Su TR una rosa multiscala di tre alternative intercetta almeno un ETF nel decile in 37 piani su 90 (41,11%), contro il 27,24% casuale. Il replay con un solo ordine raggiunge il 19,04% su TR. U109 resta il riferimento. [Rapporto, protocolli e conti](selezione_perdite/README.md)
