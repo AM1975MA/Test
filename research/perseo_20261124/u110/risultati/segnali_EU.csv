@@ -1,0 +1,17 @@
+mercato,regola,pb,ritardo,senza_chip,sedute_segnale,gambe_seduta
+EU,U109,15,0,False,0,0
+EU,RANGE,15,0,False,65,75
+EU,SUPERSTITE,15,0,False,6,6
+EU,RIPRESA_UTILI,15,0,False,0,0
+EU,U109,30,0,False,0,0
+EU,RANGE,30,0,False,65,75
+EU,SUPERSTITE,30,0,False,6,6
+EU,RIPRESA_UTILI,30,0,False,0,0
+EU,U109,15,1,False,0,0
+EU,RANGE,15,1,False,62,74
+EU,SUPERSTITE,15,1,False,9,9
+EU,RIPRESA_UTILI,15,1,False,0,0
+EU,U109,15,0,True,0,0
+EU,RANGE,15,0,True,65,75
+EU,SUPERSTITE,15,0,True,6,6
+EU,RIPRESA_UTILI,15,0,True,0,0
