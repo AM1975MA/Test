@@ -4,6 +4,8 @@
 
 ## Da dove riprendere
 
+**Nuove feature OHLCV del 7 dicembre 2026.** Su 50.756 esiti, tre feature su pressione prezzo-volume, continuità intraday–gap e tenuta nei ribassi non superano la soglia predittiva sui tre panieri. La pressione migliora l’ordinamento di meno di 0,0004 in ogni mercato. In Europa il suo filtro porta il CAGR al 20,13% contro il 19,85% di U109, ma il vantaggio scompare senza il 2025. Nella verifica aggiuntiva del segno a rischio di estremo congelato tutti i 60 intervalli congiunti includono zero. [Definizioni, ablazioni, previsioni ed esecuzioni](informazione_barre/README.md)
+
 **Valore marginale netto del 7 dicembre 2026.** Su 97 proposte con previsione ed esito valutabili, la regressione sul vantaggio netto di una sostituzione migliora il CAGR europeo di 0,27 punti e perde 4,23 punti negli USA e 2,78 su TR rispetto a U109. La media storica semplice guadagna meno di un punto nei tre mercati con otto cambi concentrati in tre mesi. Il vantaggio USA si inverte con un’apertura di ritardo. Il caso VB–PALL dimostra che gli effetti degli stop possono sopravvivere al ripristino del piano. [Etichette, previsioni, replay e incertezza](valore_marginale/README.md)
 
 **Condizioni di sostituzione del 7 dicembre 2026.** Il combinato supera U109 solo su TR. Ricalcolando gli ordini senza tre sostituzioni già indicate anche da DIREZIONE, il CAGR TR scende dal 29,26% al 24,76%, contro 25,57% di U109. Né la forza relativa a 63 sedute né l’accordo dei due modelli sullo stesso ETF supera i criteri sui tre conti. Tutti i 15 intervalli simultanei includono zero. [Attribuzione per ETF, controfattuali e verifica delle condizioni](condizioni_combinato/README.md)
