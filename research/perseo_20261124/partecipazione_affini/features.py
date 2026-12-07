@@ -28,7 +28,7 @@ def features(closes,tickers):
         out["breadth5"][j]=np.nanmean(b[-5:])
         out["breadth_acc"][j]=np.nanmean(b[-5:])-np.nanmean(b[-21:-5])
         if np.isfinite(g[-21:]).sum()>=17: out["residual21"][j]=np.nanmean(g[-21:])
-        out["coherence5"][j]=np.nanmean(np.abs(2*b[-5:]-1)*np.sign(b[-5:]-.5))
+        out["coherence5"][j]=np.nanmean(np.abs(2*b[-5:]-1))
         if np.isfinite(z[-5:,j]).sum()>=4: out["divergence5"][j]=np.nanmean(z[-5:,j])-np.nanmean(g[-5:])
     return out
 
