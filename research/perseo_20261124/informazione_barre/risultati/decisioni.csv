@@ -1,0 +1,13 @@
+market,method,pass_prediction,pass_economic
+USA,PRESSIONE,False,False
+USA,CONTINUITA,False,False
+USA,TENUTA,False,False
+USA,INSIEME,False,False
+EU,PRESSIONE,False,False
+EU,CONTINUITA,False,False
+EU,TENUTA,False,False
+EU,INSIEME,False,False
+TR,PRESSIONE,False,False
+TR,CONTINUITA,False,False
+TR,TENUTA,False,False
+TR,INSIEME,False,False
