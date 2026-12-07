@@ -10,7 +10,7 @@ MODELS=("STIMA","PRUDENTE")
 TR_DATES=pd.to_datetime(["2023-02-09","2024-10-02","2024-11-04"])
 
 
-def joint(groups):
+def joint(groups, expected=24):
     keys=list(groups)
     periods=[s.index.to_period("M") for s in groups.values()]
     months=pd.period_range(min(x.min() for x in periods),max(x.max() for x in periods),freq="M")
@@ -29,7 +29,7 @@ def joint(groups):
         zs.append(z)
         rows.append(dict(zip(("tipo","market","method","base"),key),n=len(d),delta=d.mean(),se=se))
     good=np.isfinite(zs).all(axis=0)
-    assert good.mean()>.99 and len(rows)==24
+    assert good.mean()>.99 and len(rows)==expected
     crit=np.quantile(np.abs(zs)[:,good].max(axis=0),.95)
     out=pd.DataFrame(rows)
     out["low"]=out.delta-crit*out.se
@@ -94,6 +94,13 @@ def evaluate():
                                orders=same.at[rule,"orders"],stops=same.at[rule,"stops"])
                     records.append(row)
     ci=joint(groups)
+    extended=groups.copy()
+    monthly=pd.concat(diagnostics)
+    for m in MARKETS:
+        frame=monthly[(monthly.market==m)&(monthly.bps==15)&(monthly.lag==0)].set_index("date")
+        extended["log_mensile",m,"MEDIA","U109"]=frame.MEDIA-frame.U109
+    posterior=joint(extended,27)
+    save(posterior[posterior.method.eq("MEDIA")],OUT/"intervalli_media_esplorativi.csv")
     stats=pd.DataFrame(records)
     selected=[]
     for m in MARKETS:

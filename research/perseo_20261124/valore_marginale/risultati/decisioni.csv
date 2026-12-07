@@ -1,0 +1,7 @@
+market,method,growth,dd,ci_favorable,dal2024,senza2025,costo30,ritardo,supera
+USA,STIMA,False,False,False,False,False,False,False,False
+USA,PRUDENTE,False,True,False,False,False,False,False,False
+EU,STIMA,False,True,False,True,True,True,True,False
+EU,PRUDENTE,False,True,False,False,False,False,False,False
+TR,STIMA,False,True,False,False,False,False,False,False
+TR,PRUDENTE,False,True,False,False,False,False,False,False
