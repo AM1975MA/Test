@@ -1,0 +1,2 @@
+# Controllo diagnostico del calendario
+Definito durante la generazione delle etichette, prima di stimare i modelli o calcolare i nuovi conti. SEMPRE_MATURO accetta tutti gli sfidanti COMBINATO dal primo mese in cui il modello ha training sufficiente. Fino a quel momento segue U109. Permette di isolare quanto del confronto con COMBINATO dipenda dal successivo inizio delle scelte. È una diagnostica descrittiva aggiuntiva. Non entra nei 24 confronti preregistrati e non cambia i criteri di adozione.
