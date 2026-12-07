@@ -4,6 +4,8 @@
 
 ## Da dove riprendere
 
+**Valore marginale netto del 7 dicembre 2026.** Su 97 proposte con previsione ed esito valutabili, la regressione sul vantaggio netto di una sostituzione migliora il CAGR europeo di 0,27 punti e perde 4,23 punti negli USA e 2,78 su TR rispetto a U109. La media storica semplice guadagna meno di un punto nei tre mercati con otto cambi concentrati in tre mesi. Il vantaggio USA si inverte con un’apertura di ritardo. Il caso VB–PALL dimostra che gli effetti degli stop possono sopravvivere al ripristino del piano. [Etichette, previsioni, replay e incertezza](valore_marginale/README.md)
+
 **Condizioni di sostituzione del 7 dicembre 2026.** Il combinato supera U109 solo su TR. Ricalcolando gli ordini senza tre sostituzioni già indicate anche da DIREZIONE, il CAGR TR scende dal 29,26% al 24,76%, contro 25,57% di U109. Né la forza relativa a 63 sedute né l’accordo dei due modelli sullo stesso ETF supera i criteri sui tre conti. Tutti i 15 intervalli simultanei includono zero. [Attribuzione per ETF, controfattuali e verifica delle condizioni](condizioni_combinato/README.md)
 
 **Capacità predittiva, 6 dicembre 2026.** Su 180 piani dal 2022, la nuova rosa di tre sfidanti contiene almeno un ETF del miglior decile in 29/56 casi USA, 28/54 EU e 46/70 TR. La rosa multiscala, sulle stesse date, ne intercetta 17, 14 e 28. Il Brier sul decile migliora rispetto alla sola volatilità in Europa e TR. I test su quale sfidante supererà il titolare, compresi quattro fattori di mercato, non giustificano una sostituzione in U109. [Rapporto, probabilità, conti e protocolli](previsione_sfida/README.md)
