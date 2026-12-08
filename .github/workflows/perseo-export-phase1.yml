@@ -1,0 +1,36 @@
+name: Perseo phase1 export
+on:
+  push:
+    branches: [research/perseo-partecipazione-affini-20261207]
+    paths: ['.github/workflows/perseo-export-phase1.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Bundle only tracked phase-1 inputs and source code
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd research/perseo_20261124
+          mkdir -p /tmp/perseo-export
+          git ls-files '*.py' '*.json' '*.md' '*requirements*.txt' '*.sha256' '*.toml' > /tmp/perseo-filelist
+          for p in u91/risultati/panieri_attivi.csv.gz u64/results/CATALOGO_TR.csv u69/FAMIGLIE.csv u91/fonti/nuovi_usa_ohlc.csv u91/risultati/selezione_regionale.csv u109/risultati/barre_usa_verificate.csv.gz informazione_barre/risultati/variabili_full.csv.gz informazione_barre/risultati/variabili_prefix.csv.gz direzione_affini/risultati/variabili_full.csv.gz direzione_affini/risultati/variabili_prefix.csv.gz direzione_affini/risultati/previsioni_full.csv.gz direzione_affini/risultati/previsioni_prefix.csv.gz previsione_sfida/probabilita_decili.zip; do
+            test -f "$p"
+            printf '%s\n' "$p" >> /tmp/perseo-filelist
+          done
+          sort -u /tmp/perseo-filelist -o /tmp/perseo-filelist
+          tar -czf /tmp/perseo-phase1.tar.gz -T /tmp/perseo-filelist
+          sha256sum /tmp/perseo-phase1.tar.gz | cut -d' ' -f1 > /tmp/perseo-export/archive.sha256
+          split -b 24M -d /tmp/perseo-phase1.tar.gz /tmp/perseo-export/part-
+          ls -lh /tmp/perseo-export
+          test "$(du -b /tmp/perseo-phase1.tar.gz | cut -f1)" -lt 60000000
+      - uses: actions/upload-artifact@v4
+        with:
+          name: perseo-phase1-frozen-inputs
+          path: /tmp/perseo-export/
+          retention-days: 7
+          compression-level: 0
