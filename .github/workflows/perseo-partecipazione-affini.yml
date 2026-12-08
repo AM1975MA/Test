@@ -40,7 +40,7 @@ jobs:
           echo "PERSEO_WORK=$RUNNER_TEMP/perseo/work" >> "$GITHUB_ENV"
           echo "PERSEO_PROJECT=$GITHUB_WORKSPACE/research/perseo_20261124" >> "$GITHUB_ENV"
           python - <<'PY'
-          import hashlib, io, json, os, re, shutil, tempfile, zipfile
+          import hashlib, io, json, os, re, shutil, subprocess, tempfile, zipfile
           from pathlib import Path
           import requests
           root = Path(os.environ["GITHUB_WORKSPACE"])
@@ -133,6 +133,38 @@ jobs:
                       scan_zip(p,"artifact:"+str(a["id"]))
               except (requests.RequestException, OSError, zipfile.BadZipFile) as exc:
                   checked[-1]["error"]=str(exc).split("?")[0][:400]
+          history_hits=[]
+          if not ready():
+              print("Searching all tracked paths across Git history",flush=True)
+              command=["git","-C",str(root),"fetch","--filter=blob:none","--no-tags","--unshallow","origin","+refs/heads/*:refs/remotes/origin/*"]
+              try:
+                  subprocess.run(command,check=True,timeout=420)
+                  history=subprocess.check_output(["git","-C",str(root),"rev-list","--objects","--all"],text=True,timeout=180)
+                  for row in history.splitlines():
+                      sha,sep,tracked=row.partition(" ")
+                      if not sep or Path(tracked).name not in expected: continue
+                      name=Path(tracked).name
+                      history_hits.append(dict(object=sha,path=tracked))
+                      print("History candidate",sha,tracked,flush=True)
+                      with tempfile.TemporaryDirectory() as d:
+                          p=Path(d)/name
+                          with p.open("wb") as out:
+                              subprocess.run(["git","-C",str(root),"cat-file","blob",sha],stdout=out,check=True,timeout=120)
+                          if p.stat().st_size<1024:
+                              pointer=p.read_text(errors="replace")
+                              match=re.search(r"oid sha256:([a-f0-9]{64})",pointer)
+                              if match and match.group(1)==expected[name][1]:
+                                  oid=match.group(1)
+                                  subprocess.run(["git","-C",str(root),"lfs","fetch","--object-id","origin",oid],check=True,timeout=240)
+                                  p=root/".git"/"lfs"/"objects"/oid[:2]/oid[2:4]/oid
+                          if p.is_file(): accept(name,p,"git:"+sha+":"+tracked)
+                      if ready(): break
+              except (subprocess.SubprocessError,OSError) as exc:
+                  print("History scan incomplete:",str(exc)[:300],flush=True)
+          (report/"git_history_hits.json").write_text(json.dumps(history_hits,indent=2))
+          print("Git history candidate paths:",len(history_hits),flush=True)
+          raw_matches=[{k:a.get(k) for k in ("id","name","size_in_bytes","expired")} for a in all_artifacts if re.search(r"yfinance.repeatability.*raw|v3.forward.frozen.149|all.384.policy",a["name"],re.I)]
+          print("Previously identified archives:",json.dumps(raw_matches),flush=True)
           status=dict(total_artifacts=len(all_artifacts),candidate_count=len(candidates),checked=checked,verified=records,missing_corrected_arrays=missing(npz_names),missing_source_archives=missing(source_names),missing_native_replay_archives=missing(set(expected)-npz_names))
           (report/"recovery.json").write_text(json.dumps(status,indent=2))
           print(json.dumps({k:v for k,v in status.items() if k not in ("checked","verified")}),flush=True)
