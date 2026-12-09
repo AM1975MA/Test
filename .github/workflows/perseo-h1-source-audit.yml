@@ -1,0 +1,105 @@
+name: Perseo H1 - historical holdings source audit
+on:
+  push:
+    branches: [research/perseo-constituents-h1-20261209]
+    paths: ['.github/workflows/perseo-h1-source-audit.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install audit dependencies
+        run: python -m pip install pandas requests
+      - name: Test issuer and official SEC historical data
+        shell: bash
+        run: |
+          mkdir -p /tmp/h1
+          python - <<'PY'
+          import csv, io, json, os, re, time, hashlib, zipfile
+          from pathlib import Path
+          import pandas as pd
+          import requests
+          root=Path('/tmp/h1')
+          d=pd.read_csv('research/perseo_20261124/u91/risultati/panieri_attivi.csv.gz')
+          catalog=d[d.ticker.isin(['IHI','IVV','EXSA.DE','EXV1.DE','EXV3.DE']) | d['isin'].isin(['DE0002635307','DE000A0F5UJ7','DE000A0H08Q4','IE00B4K48X80'])]
+          catalog.to_csv(root/'catalog_match.csv',index=False)
+          # Known product IDs and slugs from public issuer product pages.
+          funds=[
+            ('IHI','us/products/239516/ishares-u-s-medical-devices-etf-ihi','IHI'),
+            ('IVV','us/products/239726/ishares-core-sp-500-etf','IVV'),
+            ('EXSA','uk/individual/en/products/251931/ishares-stoxx-europe-600-ucits-etf-de-fund','EXSA'),
+            ('EXV1','uk/individual/en/products/251934/ishares-stoxx-europe-600-banks-ucits-etf-de-fund','EXV1'),
+            ('EXV3','uk/individual/en/products/251961/ishares-stoxx-europe-600-technology-ucits-etf-de-fund','EXV3'),
+            ('SMEA','uk/individual/en/products/251861/ishares-msci-europe-ucits-etf-acc-fund','SMEA'),
+          ]
+          dates=['2019-12-31','2020-03-31','2023-12-29','2025-12-31','2026-09-30']
+          s=requests.Session()
+          s.headers.update({'User-Agent':'Mozilla/5.0 (compatible; ETF historical holdings research; limited audit)','Accept':'text/csv,application/json,text/html;q=0.8,*/*;q=0.5'})
+          out=[]
+          for fund,path,filetag in funds:
+              for date in dates:
+                  row={'fund':fund,'requested':date,'source':'issuer','status':'FAIL','verified_publication':False}
+                  try:
+                      u='https://www.ishares.com/'+path+'/1467271812596.ajax'
+                      p={'fileType':'csv','fileName':filetag+'_holdings','dataType':'fund','asOfDate':date.replace('-','')}
+                      response=s.get(u,params=p,timeout=(8,15))
+                      raw=response.content
+                      row.update(http=response.status_code,content_type=response.headers.get('Content-Type'),bytes=len(raw),sha256=hashlib.sha256(raw).hexdigest(),final_url=response.url)
+                      txt=raw.decode('utf-8-sig',errors='replace')
+                      reader=list(csv.reader(io.StringIO(txt)))
+                      actual=None; idx=None
+                      for i,line in enumerate(reader[:30]):
+                          if len(line)>1 and ('as of' in line[0].lower() or 'as-of' in line[0].lower()):
+                              ts=pd.to_datetime(line[1],errors='coerce')
+                              if pd.notna(ts): actual=str(ts.date())
+                          if 'Ticker' in line and 'Name' in line and any('Weight' in v for v in line):
+                              idx=i
+                      row['actual']=actual
+                      if response.status_code!=200: row['reason']='HTTP error'
+                      elif idx is None: row['reason']='not holdings CSV (including possible HTML)'
+                      elif actual!=date: row['reason']='header date mismatch or missing'
+                      else:
+                          table=pd.read_csv(io.StringIO(txt),skiprows=idx)
+                          wc=next(c for c in table if 'Weight' in c)
+                          w=pd.to_numeric(table[wc].astype(str).str.replace(',',''),errors='coerce')
+                          eq=table['Asset Class'].astype(str).str.lower().eq('equity') & w.gt(0)
+                          stable=table['ISIN'].astype(str) if 'ISIN' in table else table['CUSIP'].astype(str) if 'CUSIP' in table else pd.Series('',index=table.index)
+                          good=stable.str.match(r'^[A-Z0-9]{9,12}$')&eq
+                          row.update(equity_count=int(eq.sum()),equity_weight=float(w[eq].sum()),weight_total=float(w.sum()),identifier_weight=float(w[good].sum()),duplicate_ids=int(stable[good].duplicated().sum()),reported_fund=' '.join(reader[0])[:150])
+                          if eq.sum()<10 or w[eq].sum()<80 or w.sum()<95 or w.sum()>105 or stable[good].duplicated().any(): row['reason']='weight/identifier QC failed'
+                          else: row['status']='HISTORICAL_ONLY';row['reason']='publication timestamp not independently verified'
+                          # store computed QA and header only, not redistribute complete provider files.
+                      if row['status']=='FAIL':row['body_prefix']=txt[:160].replace('\n',' ')
+                  except Exception as e:row['reason']=str(e)[:250]
+                  out.append(row)
+                  print(json.dumps(row,ensure_ascii=True),flush=True)
+                  time.sleep(0.7)
+          pd.DataFrame(out).to_csv(root/'issuer_audit.csv',index=False)
+          # Probe SEC source and inspect real headers if download is allowed, no bypass.
+          sec={'url':'https://www.sec.gov/files/dera/data/form-n-port-data-sets/2020q1_nport.zip'}
+          try:
+              with requests.get(sec['url'],headers={'User-Agent':'Perseo ETF research (public source audit)','Range':'bytes=0-4095'},stream=True,timeout=(10,20)) as r:
+                  sec.update(http=r.status_code,content_type=r.headers.get('Content-Type'),length=r.headers.get('Content-Length'),content_range=r.headers.get('Content-Range'))
+                  block=next(r.iter_content(4096),b'')
+                  sec['zip_magic']=block.startswith(b'PK')
+                  if not sec['zip_magic']: sec['body_prefix']=block[:160].decode('utf-8','replace')
+          except Exception as e:sec['error']=str(e)
+          sec['verified_filing_level_publication']=False
+          print('SEC',json.dumps(sec),flush=True)
+          (root/'sec_audit.json').write_text(json.dumps(sec,indent=2))
+          print('CATALOG MATCH',catalog[['market','ticker','isin']].to_string(index=False),flush=True)
+          print('SUMMARY',pd.DataFrame(out).groupby(['fund','status']).size().to_string(),flush=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: perseo-h1-source-audit
+          path: /tmp/h1/
+          retention-days: 30
