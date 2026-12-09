@@ -1,0 +1,133 @@
+name: Perseo H1 - JSON audit and secondary data
+on:
+  push:
+    branches: [research/perseo-constituents-h1-20261209]
+    paths: ['.github/workflows/perseo-h1-json-audit.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install pandas requests
+      - name: Audit secondary historical series (no trading conclusions)
+        shell: bash
+        run: |
+          mkdir -p /tmp/h1json
+          python - <<'PY'
+          import json,hashlib,time,io
+          import pandas as pd
+          import requests
+          from pathlib import Path
+          o=Path('/tmp/h1json')
+          ref='a6969bd1a924e33644cc339473b9e2213e528a0d'
+          base='https://raw.githubusercontent.com/phuazz/breadth-thrust-etf/'+ref+'/data/'
+          catalog=pd.read_csv('research/perseo_20261124/u91/risultati/panieri_attivi.csv.gz')
+          funds=sorted(set(catalog.loc[(catalog.market=='EU') & catalog.symbol.str.match(r'^EX(?:V[1-9]|H[12356789]|I5)\.DE$',na=False),'symbol'].str.replace('.DE','',regex=False)))
+          forecasts=pd.read_csv('research/perseo_20261124/direzione_affini/risultati/previsioni_full.csv.gz',parse_dates=['date','known','end'])
+          stats=[]; selected=[]
+          ses=requests.Session()
+          for f in funds:
+              row={'fund':f,'commit':ref,'status':'FAIL'}
+              try:
+                  docs=[]
+                  for kind in ['breadth','constituents']:
+                      url=base+kind+'_'+f.lower()+'.json'
+                      res=ses.get(url,timeout=20);res.raise_for_status()
+                      row[kind+'_sha256']=hashlib.sha256(res.content).hexdigest()
+                      docs.append(res.json())
+                  b,c=docs
+                  assert b['etf']==c['etf']==f
+                  x=pd.DataFrame(b['series']).rename(columns={'dates':'source_date'})
+                  x['source_date']=pd.to_datetime(x.source_date)
+                  assert x.source_date.is_unique and x.source_date.is_monotonic_increasing
+                  snaps=pd.DataFrame([{'target':k,'actual':v['actual_date'],'n':v['n_tickers'],'unique':len(set(v['tickers']))} for k,v in c['snapshots'].items()])
+                  snaps['target']=pd.to_datetime(snaps.target);snaps['actual']=pd.to_datetime(snaps.actual)
+                  snaps=snaps.sort_values('target')
+                  assert snaps.target.is_unique and (snaps.actual<=snaps.target).all() and (snaps['n']==snaps.unique).all()
+                  x=pd.merge_asof(x,snaps,left_on='source_date',right_on='target',direction='backward')
+                  x['roster_age']=(x.source_date-x.actual).dt.days
+                  x['count_match']=x.n_constituents.eq(x['n'])
+                  x['cover']=x[['n_with_price','n_with_ma50','n_with_high63']].min(axis=1)/x.n_constituents
+                  x['valid']=(x.cover>=.90)&(x.n_constituents>=10)&x.count_match&(x.roster_age<=14)&x.ma_breadth.notna()&x.highs_breadth.notna()
+                  # One week delayed: still not proof of actual historical publication.
+                  # No future/backward-fill: require most recent source <= known minus 7 calendar days, at most 5 days stale relative to cutoff.
+                  keys=catalog.loc[catalog.symbol.eq(f+'.DE'),['market','ticker','isin']]
+                  pairs=forecasts.merge(keys,on=['market','ticker'])
+                  pairs=pairs.sort_values('known')
+                  for lag in (7,63):
+                      p=pairs[['market','ticker','isin','date','known']].copy()
+                      p['cutoff']=p.known-pd.Timedelta(days=lag)
+                      p=pd.merge_asof(p.sort_values('cutoff'),x[['source_date','actual','roster_age','count_match','cover','valid','n_constituents','n_with_price','n_with_ma50','n_with_high63','ma_breadth','highs_breadth']],left_on='cutoff',right_on='source_date',direction='backward',tolerance=pd.Timedelta(days=5))
+                      p['fund']=f;p['lag_calendar_days']=lag
+                      selected.append(p)
+                  w=x[x.source_date.between('2020-01-01','2026-11-02')]
+                  row.update(status='HISTORICAL_ONLY',n_snapshots=len(snaps),n_days=len(w),good_days=int(w.valid.sum()),mean_count_coverage=float(w.cover.mean()),first_date=str(w.source_date.min()),last_date=str(w.source_date.max()),verified_publication=False,weighted_coverage=False)
+              except Exception as e:row['error']=repr(e)[:250]
+              print(json.dumps(row),flush=True);stats.append(row)
+          pd.DataFrame(stats).to_csv(o/'secondary_audit.csv',index=False)
+          if selected:pd.concat(selected,ignore_index=True).to_csv(o/'secondary_plan_features.csv.gz',index=False)
+          PY
+      - name: Audit new public issuer endpoint (same fixed sample)
+        shell: bash
+        run: |
+          python - <<'PY'
+          import json,hashlib,time
+          import pandas as pd
+          import requests
+          from pathlib import Path
+          o=Path('/tmp/h1json')
+          url='https://www.blackrock.com/varnish-api/uk-retail01-product-data/product-data/api/v2/get-product-data'
+          funds=[('IHI','239516','us'),('IVV','239726','us'),('EXSA','251931','uk'),('EXV1','251934','uk'),('EXV3','251961','uk'),('SMEA','251861','uk')]
+          dates=['2019-12-31','2020-03-31','2023-12-29','2025-12-31','2026-09-30']
+          rows=[]
+          session=requests.Session();session.headers.update({'User-Agent':'Mozilla/5.0 (compatible; ETF source audit)','Accept':'application/json, text/plain, */*'})
+          for f,id,region in funds:
+              for date in dates:
+                  row={'fund':f,'portfolio_id':id,'requested':date,'status':'FAIL','verified_publication':False}
+                  try:
+                      p=dict(portfolioId=id,portfolioType='ISHARES_FUND_DATA',appType='PRODUCT_PAGE',appSubType='ISHARES',targetSite='ishares-'+region,locale='en_US' if region=='us' else 'en_GB',userType='individual',component='holdings',asOfDate=date.replace('-',''))
+                      r=session.get(url,params=p,timeout=(8,15))
+                      row.update(http=r.status_code,bytes=len(r.content),sha256=hashlib.sha256(r.content).hexdigest(),content_type=r.headers.get('Content-Type'))
+                      r.raise_for_status()
+                      data=r.json()['componentsByNameMap']['holdings']['containersByNameMap']['all']['dataPointsByNameMap']
+                      row['keys']='|'.join(sorted(data))
+                      v={k:d.get('value') for k,d in data.items() if isinstance(d,dict)}
+                      row['actual']=str(v.get('asOfDate'))
+                      assert row['actual']==date.replace('-',''), 'date mismatch'
+                      t=v.get('ticker');a=v.get('assetClass')
+                      assert isinstance(t,list) and isinstance(a,list) and len(t)==len(a)>0,'missing roster'
+                      row['n']=len(t)
+                      eq=pd.Series(a).astype(str).str.lower().eq('equity')
+                      row['equity_count']=int(eq.sum())
+                      row['equity_unique_tickers']=int(pd.Series(t)[eq].nunique())
+                      assert eq.sum()>=10
+                      wk=next((k for k in ('weight','weightPercent','weightPercentage','portfolioWeight','percentOfNetAssets','percentWeight') if isinstance(v.get(k),list)),None)
+                      ik=next((k for k in ('isin','cusip','sedol') if isinstance(v.get(k),list)),None)
+                      row['weight_key']=wk;row['identifier_key']=ik
+                      if wk:
+                          w=pd.to_numeric(pd.Series(v[wk]).astype(str).str.replace(',','').str.replace('%',''),errors='coerce')
+                          assert len(w)==len(t)
+                          row['weight_total']=float(w.sum());row['equity_weight']=float(w[eq & w.gt(0)].sum())
+                          if ik:
+                              ids=pd.Series(v[ik]).astype(str)
+                              valid=ids.str.fullmatch(r'[A-Z0-9]{7,12}')&eq&w.gt(0)
+                              row['identifier_weight']=float(w[valid].sum());row['duplicate_ids']=int(ids[valid].duplicated().sum())
+                      row['status']='HISTORICAL_ONLY';row['reason']='publication timestamp not independently verified'
+                  except Exception as e:row['reason']=repr(e)[:200]
+                  rows.append(row);print(json.dumps(row),flush=True)
+                  time.sleep(1.2)
+          pd.DataFrame(rows).to_csv(o/'issuer_json_audit.csv',index=False)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: perseo-h1-json-evidence
+          path: /tmp/h1json/
+          retention-days: 30
