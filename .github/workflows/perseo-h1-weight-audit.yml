@@ -1,0 +1,59 @@
+name: Perseo H1 - weight schema audit
+on:
+  push:
+    branches: [research/perseo-constituents-h1-20261209]
+    paths: ['.github/workflows/perseo-h1-weight-audit.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - run: |
+          mkdir -p /tmp/h1
+          python - <<'PY'
+          import requests,csv,math,time,re,hashlib
+          url='https://www.blackrock.com/varnish-api/uk-retail01-product-data/product-data/api/v2/get-product-data'
+          funds=[('IHI','239516','us'),('IVV','239726','us'),('EXV1','251934','uk'),('EXV3','251961','uk'),('SMEA','251861','uk')]
+          dates=['2019-12-31','2020-03-31','2023-12-29','2025-12-31','2026-09-30']
+          def number(v):
+              if isinstance(v,dict): v=v.get('value')
+              try: return float(str(v).replace(',','').replace('%','').strip())
+              except: return float('nan')
+          def normid(s): return str(s or '').strip().upper()
+          s=requests.Session(); s.headers.update({'User-Agent':'Mozilla/5.0 (compatible; ETF source audit)','Accept':'application/json, text/plain, */*'})
+          rows=[]
+          for f,id,region in funds:
+              for date in dates:
+                  row={'fund':f,'requested':date,'status':'FAIL','verified_publication':False}
+                  try:
+                      p=dict(portfolioId=id,portfolioType='ISHARES_FUND_DATA',appType='PRODUCT_PAGE',appSubType='ISHARES',targetSite='ishares-'+region,locale='en_US' if region=='us' else 'en_GB',userType='individual',component='holdings',asOfDate=date.replace('-',''))
+                      r=s.get(url,params=p,timeout=(8,15));r.raise_for_status()
+                      row['sha256']=hashlib.sha256(r.content).hexdigest()
+                      data=r.json()['componentsByNameMap']['holdings']['containersByNameMap']['all']['dataPointsByNameMap']
+                      v={k:d.get('value') for k,d in data.items() if isinstance(d,dict)}
+                      row['actual']=str(v.get('asOfDate'));assert row['actual']==date.replace('-','')
+                      key=next(k for k in ('holdingPercent','marketWeight') if isinstance(v.get(k),list))
+                      row['weight_key']=key
+                      w=[number(x) for x in v[key]];a=v['assetClass'];ids=v['isin'];assert len(w)==len(a)==len(ids)
+                      ix=[i for i in range(len(a)) if str(a[i]).lower()=='equity' and math.isfinite(w[i]) and w[i]>0]
+                      good=[i for i in ix if re.fullmatch(r'[A-Z]{2}[A-Z0-9]{9}[0-9]',normid(ids[i]))]
+                      total=sum(x for x in w if math.isfinite(x));eq=sum(w[i] for i in ix)
+                      row.update(n=len(w),n_numeric=sum(math.isfinite(x) for x in w),n_positive_equity=len(ix),weight_sum=total,equity_weight=eq,equity_isin_weight=sum(w[i] for i in good),equity_isin_coverage=sum(w[i] for i in good)/eq if eq else 0,duplicate_isin=len(good)-len(set(normid(ids[i]) for i in good)))
+                      row['status']='SCHEMA_OK_HISTORICAL_ONLY' if len(ix)>=10 and (0.95<=total<=1.05 or 95<=total<=105) and row['equity_isin_coverage']>=.8 else 'WEIGHT_CHECK_FAIL'
+                  except Exception as e: row['error']=repr(e)[:200]
+                  rows.append(row);print(row,flush=True);time.sleep(1.2)
+          fields=sorted({k for r in rows for k in r})
+          with open('/tmp/h1/weight_audit.csv','w') as fp:
+              writer=csv.DictWriter(fp,fieldnames=fields);writer.writeheader();writer.writerows(rows)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: perseo-h1-weight-audit
+          path: /tmp/h1/
+          retention-days: 30
