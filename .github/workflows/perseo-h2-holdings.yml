@@ -1,0 +1,39 @@
+name: Perseo H1.1 - weighted constituent acquisition
+on:
+  push:
+    branches: [research/perseo-constituents-h2-20261210]
+    paths: ['.github/workflows/perseo-h2-holdings.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: perseo-h2-acquire
+  cancel-in-progress: false
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install research environment
+        run: pip install numpy==2.3.5 pandas==2.2.3 requests yfinance exchange-calendars
+      - name: Historical holdings and price coverage
+        shell: bash
+        run: |
+          mkdir -p /tmp/perseo-h2/report
+          export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+          python -m pip freeze > /tmp/perseo-h2/report/environment.txt
+          python research/perseo_20261124/constituents_h2/acquire.py /tmp/perseo-h2/report
+      - name: Archive derived QA and features only
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: perseo-h2-constituent-coverage
+          path: /tmp/perseo-h2/report/
+          if-no-files-found: warn
+          retention-days: 30
