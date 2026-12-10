@@ -1,0 +1,53 @@
+name: Perseo M2 - frozen native replay inputs
+on:
+  push:
+    branches: [research/perseo-memoria-adattiva-m2-20261211]
+    paths: ['.github/workflows/perseo-m2-native-input.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: |
+          cd research/perseo_20261124
+          mkdir -p /tmp/m2export
+          python - <<'PY'
+          import pathlib,gzip,csv,shutil,hashlib
+          p=pathlib.Path('.')
+          o=pathlib.Path('/tmp/m2export')
+          # Original archived decision/transaction inputs; keep exact bytes.
+          files=[p/'u91/risultati/piani_rotazioni.csv',p/'u94/results/decisioni.csv.gz']
+          for m in ['USA','EU','TR']:
+              files.extend([p/f'u90/risultati/ORDINI_{m}.csv.gz',p/f'u87_esecuzione/NASTRO_CODA_{m}.csv.gz',p/f'u109/risultati/scambi_{m}.csv.gz',p/f'u109/risultati/nav_{m}.csv.gz',p/f'u109/risultati/ordini_{m}.csv.gz',p/f'u108/risultati/pos_decisioni_{m}.csv.gz',p/f'u108/risultati/decisioni_{m}.csv.gz'])
+          files.append(p/'u87_esecuzione/NASTRO_STORIA.csv.gz')
+          for f in files:
+              if not f.exists():
+                  print('MISSING',f);continue
+              d=o/f;d.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(f,d)
+              print(f,f.stat().st_size)
+          # Only columns consumed by reserve_confirm. Same rows, no resampling.
+          for f in sorted((p/'u76/results').glob('*/CANDIDATI_[0-9][0-9][0-9][0-9].csv.gz')):
+              d=o/f;d.parent.mkdir(parents=True,exist_ok=True)
+              with gzip.open(f,'rt') as fi,gzip.open(d,'wt') as fo:
+                  rd=csv.DictReader(fi);w=csv.DictWriter(fo,fieldnames=['date','ticker','eligible','rank','known','score_date']);w.writeheader()
+                  for row in rd:w.writerow({k:row[k] for k in w.fieldnames})
+              print('RESERVE',f,d.stat().st_size)
+          PY
+          cd /tmp/m2export
+          find . -type f -print0 | sort -z | xargs -0 sha256sum > /tmp/m2manifest
+          cp /tmp/m2manifest MANIFEST.sha256
+          tar czf /tmp/native-m2.tar.gz .
+          mkdir -p /tmp/m2parts
+          split -b 24M /tmp/native-m2.tar.gz /tmp/m2parts/part-
+          sha256sum /tmp/native-m2.tar.gz > /tmp/m2parts/archive.sha256
+          ls -lh /tmp/m2parts
+      - uses: actions/upload-artifact@v4
+        with:
+          name: perseo-m2-native-replay-inputs
+          path: /tmp/m2parts/
+          retention-days: 30
