@@ -1,0 +1,31 @@
+name: Perseo H5 - issuer share-count history
+on:
+  push:
+    branches: [research/perseo-flussi-h5-nav-20261210]
+    paths: ['.github/workflows/perseo-h5-nav-flows.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install numpy==2.3.5 pandas==2.2.3 requests openpyxl
+      - name: Acquire public issuer history and derive flow changes
+        run: |
+          mkdir -p /tmp/h5/report
+          python -m pip freeze > /tmp/h5/report/environment.txt
+          python research/perseo_20261124/flussi_h5/acquire_flows.py /tmp/h5/report
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: perseo-h5-issuer-flow-audit
+          path: /tmp/h5/report/
+          retention-days: 30
