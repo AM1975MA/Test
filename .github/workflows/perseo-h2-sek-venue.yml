@@ -1,0 +1,57 @@
+name: Perseo H2 - Swedish venue audit
+on:
+  push:
+    branches: [research/perseo-constituents-h2-20261210]
+    paths: ['.github/workflows/perseo-h2-sek-venue.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install numpy==2.3.5 pandas==2.2.3 requests yfinance
+      - name: Probe Swedish currency rows and venue labels
+        run: |
+          cd research/perseo_20261124/constituents_h2
+          mkdir -p /tmp/sek
+          python - <<'PY'
+          import json, time, hashlib
+          import pandas as pd
+          import requests
+          import yfinance as yf
+          import acquire_reconciled as a
+          s=requests.Session()
+          s.headers.update({"User-Agent":"Mozilla/5.0 (compatible; ETF source research)","Accept":"application/json, text/plain, */*"})
+          rows=[]
+          for f in ["EXV3","EXH7","EXV6","EXV9"]:
+              for day in ["2023-12-29","2025-12-30"]:
+                  params=dict(portfolioId=a.FUNDS[f],portfolioType="ISHARES_FUND_DATA",appType="PRODUCT_PAGE",appSubType="ISHARES",targetSite="ishares-uk",locale="en_GB",userType="individual",component="holdings",asOfDate=day.replace("-",""))
+                  r=s.get(a.ENDPOINT,params=params,timeout=(8,15));r.raise_for_status()
+                  d=r.json()["componentsByNameMap"]["holdings"]["containersByNameMap"]["all"]["dataPointsByNameMap"]
+                  v={k:x.get("value") for k,x in d.items() if isinstance(x,dict)}
+                  assert str(v["asOfDate"])==day.replace("-","")
+                  cols=["ticker","exchange","isin","assetClass","holdingPercent","marketCurrencyCode","unitPrice","marketValue","unitsHeld"]
+                  z=pd.DataFrame({k:v[k] for k in cols})
+                  for q in z[z.marketCurrencyCode.astype(str).str.upper().eq("SEK")&z.assetClass.astype(str).str.casefold().eq("equity")].itertuples():
+                      rows.append(dict(fund=f,date=day,exchange=q.exchange,ticker=q.ticker,isin=q.isin,old_symbol=a.symbol(str(q.ticker),str(q.exchange)),weight=a.number(q.holdingPercent),base=a.number(q.marketValue)/a.number(q.unitsHeld),source_hash=hashlib.sha256(r.content).hexdigest()))
+                  time.sleep(1.2)
+          h=pd.DataFrame(rows)
+          assert len(h)
+          print("VENUE",h.groupby("exchange").agg(n=("ticker","size"),n_old=("old_symbol",lambda s:s.ne("").sum())).to_string(),flush=True)
+          print("EXAMPLES",h[["exchange","ticker","old_symbol"]].drop_duplicates().head(15).to_string(index=False),flush=True)
+          h.to_csv("/tmp/sek/venue_examples.csv",index=False)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: perseo-h2-sek-venue-audit
+          path: /tmp/sek/
+          retention-days: 30
