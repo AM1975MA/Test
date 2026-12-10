@@ -1,0 +1,27 @@
+name: Perseo H2 - price basis forensic probe
+on:
+  push:
+    branches: [research/perseo-constituents-h2-20261210]
+    paths: ['.github/workflows/perseo-h2-reconcile.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install numpy==2.3.5 pandas==2.2.3 requests yfinance
+      - run: python research/perseo_20261124/constituents_h2/reconcile_probe.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: perseo-h2-price-basis-forensic
+          path: /tmp/h2-reconcile/
+          retention-days: 30
