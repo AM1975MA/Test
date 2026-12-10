@@ -1,0 +1,105 @@
+name: Perseo H4 - point-in-time fundamentals source probe
+on:
+  push:
+    branches: [research/perseo-fondamentali-h4-20261210]
+    paths: ['.github/workflows/perseo-h4-source-probe.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: SEC and issuer source audit
+        shell: bash
+        run: |
+          mkdir -p /tmp/h4
+          python - <<'PY'
+          import requests,json,hashlib,time,csv,math
+          from pathlib import Path
+          o=Path('/tmp/h4'); audit=[]
+          sec=requests.Session();sec.headers.update({'User-Agent':'Perseo research (https://github.com/AM1975MA/Test)','Accept':'application/json'})
+          firms={'AAPL':320193,'MSFT':789019,'XOM':34088,'JPM':19617,'JNJ':200406,'CAT':18230,'AMT':1053507,'UNH':731766}
+          def get(url,s):
+              r=s.get(url,timeout=(8,15))
+              return r
+          sec_stop=False
+          for t,c in firms.items():
+              row=dict(ticker=t,cik=c,status='FAIL')
+              if sec_stop:
+                  row['reason']='skipped after HTTP access limitation';audit.append(row);continue
+              try:
+                  r=get(f'https://data.sec.gov/api/xbrl/companyfacts/CIK{c:010d}.json',sec)
+                  row.update(http=r.status_code,bytes=len(r.content),sha256=hashlib.sha256(r.content).hexdigest())
+                  if r.status_code in (403,429):sec_stop=True
+                  r.raise_for_status()
+                  d=r.json();assert int(d['cik'])==c
+                  g=d['facts']['us-gaap']
+                  rows=[]
+                  for tag in ('NetIncomeLoss','RevenueFromContractWithCustomerExcludingAssessedTax','Revenues','SalesRevenueNet'):
+                      for f in g.get(tag,{}).get('units',{}).get('USD',[]):
+                          if f.get('form') not in ('10-K','10-Q') or not all(k in f for k in ('start','end','filed','accn','val')):continue
+                          if '2017-01-01'<=f['end']<='2026-11-02' and f['filed']<='2026-11-02':
+                              rows.append(dict(ticker=t,cik=c,tag=tag,**{k:f[k] for k in ('start','end','filed','accn','val','form')}))
+                  row.update(status='PASS' if rows else 'NO_FACTS',n_facts=len(rows),entity=d.get('entityName'))
+                  if rows:
+                      fields=list(rows[0]);f=o/(t+'_facts.csv')
+                      with f.open('w') as fp:
+                          w=csv.DictWriter(fp,fieldnames=fields);w.writeheader();w.writerows(rows)
+              except Exception as e:row['reason']=repr(e)[:200]
+              print('SEC',json.dumps(row),flush=True);audit.append(row);time.sleep(.6)
+          (o/'sec_audit.json').write_text(json.dumps(audit,indent=2))
+          row={'status':'FAIL'}
+          if not sec_stop:
+              try:
+                  r=get('https://www.sec.gov/files/company_tickers.json',sec)
+                  row.update(http=r.status_code,bytes=len(r.content),sha256=hashlib.sha256(r.content).hexdigest())
+                  r.raise_for_status(); d=r.json()
+                  row.update(status='PASS',n=len(d),sample=[x for x in d.values() if x['ticker'] in firms])
+              except Exception as e:row['reason']=repr(e)[:200]
+          else:row['reason']='skipped after SEC HTTP access limitation'
+          print('MAP',json.dumps(row),flush=True);(o/'ticker_map_audit.json').write_text(json.dumps(row,indent=2))
+          funds={'IHI':239516,'ITA':239502,'IYR':239520,'QUAL':256101,'HDV':239563,'DGRO':264623}
+          dates=['2019-12-31','2022-12-30','2025-12-31']
+          s=requests.Session();s.headers.update({'User-Agent':'Mozilla/5.0 (compatible; ETF public data research)','Accept':'application/json, text/plain, */*'})
+          out=[];stop=False
+          def number(v):
+              if isinstance(v,dict):v=v.get('value')
+              try:return float(str(v).replace(',','').replace('%','').strip())
+              except:return float('nan')
+          for f,i in funds.items():
+              for dt in dates:
+                  row={'fund':f,'date':dt,'status':'FAIL'}
+                  if stop:row['reason']='skipped after access limitation';out.append(row);continue
+                  try:
+                      p=dict(portfolioId=i,portfolioType='ISHARES_FUND_DATA',appType='PRODUCT_PAGE',appSubType='ISHARES',targetSite='ishares-us',locale='en_US',userType='individual',component='holdings',asOfDate=dt.replace('-',''))
+                      r=s.get('https://www.blackrock.com/varnish-api/uk-retail01-product-data/product-data/api/v2/get-product-data',params=p,timeout=(8,15))
+                      row.update(http=r.status_code,bytes=len(r.content),sha256=hashlib.sha256(r.content).hexdigest())
+                      if r.status_code in (403,429):stop=True
+                      r.raise_for_status();d=r.json()['componentsByNameMap']['holdings']['containersByNameMap']['all']['dataPointsByNameMap'];v={k:x.get('value') for k,x in d.items() if isinstance(x,dict)}
+                      row.update(actual=str(v.get('asOfDate')),keys='|'.join(sorted(v)))
+                      assert row['actual']==dt.replace('-','')
+                      a=v['assetClass'];t=v['ticker'];ids=v.get('isin')
+                      row['n']=len(t);row['n_equity']=sum(str(x).casefold()=='equity' for x in a)
+                      row['weight_candidates']={}
+                      for k in ('holdingPercent','marketWeight'):
+                          if not isinstance(v.get(k),list):continue
+                          w=[number(x) for x in v[k]]
+                          row['weight_candidates'][k]={'n_numeric':sum(math.isfinite(x) for x in w),'sum':sum(x for x in w if math.isfinite(x)),'equity':sum(x for x,y in zip(w,a) if math.isfinite(x) and str(y).casefold()=='equity')}
+                      row['status']='HISTORICAL_ONLY'
+                      row['id_available']=isinstance(ids,list)
+                  except Exception as e:row['reason']=repr(e)[:200]
+                  out.append(row);print('HOLD',json.dumps(row),flush=True);time.sleep(1.2)
+          (o/'holdings_audit.json').write_text(json.dumps(out,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: perseo-h4-source-probe
+          path: /tmp/h4/
+          retention-days: 30
