@@ -1,0 +1,51 @@
+name: Perseo H6 - daily flow archive coverage
+on:
+  push:
+    branches: [research/perseo-flussi-giornalieri-h6-20261210]
+    paths: ['.github/workflows/perseo-h6-dated-csv.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - run: |
+          mkdir -p /tmp/h6
+          python - <<'PY'
+          import requests,csv,io,json,hashlib,time
+          from pathlib import Path
+          o=Path('/tmp/h6')
+          dates=['2019-10-02','2020-03-16','2021-06-15','2022-06-15','2023-06-15','2024-06-13','2025-05-07','2025-12-31','2026-03-02','2026-06-15','2026-09-01','2026-11-02','2026-12-08']
+          s=requests.Session();s.headers.update({'User-Agent':'Perseo personal research; ETFIQ open derived data','Accept':'text/csv'})
+          audit=[]
+          for date in dates:
+              a=dict(requested=date,status='FAIL')
+              try:
+                  url='https://etfiq.com/data/flows/daily/'+date+'.csv'
+                  r=s.get(url,timeout=(8,20))
+                  a.update(url=url,http=r.status_code,bytes=len(r.content),sha256=hashlib.sha256(r.content).hexdigest())
+                  if r.status_code in (403,429):
+                      audit.append(a);print(a,flush=True);break
+                  r.raise_for_status()
+                  assert '<html' not in r.text[:500].lower()
+                  d=csv.DictReader(io.StringIO(r.text.lstrip('\ufeff')))
+                  rows=list(d);a.update(fields=d.fieldnames,n=len(rows),first=rows[:1])
+                  assert 'ticker' in d.fieldnames and len(rows)>0
+                  a['status']='PASS_SCHEMA'
+                  (o/(date+'.csv')).write_bytes(r.content)
+              except Exception as e:a['reason']=repr(e)[:200]
+              audit.append(a);print(json.dumps(a)[:3500],flush=True);time.sleep(.8)
+          (o/'audit.json').write_text(json.dumps(audit,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: perseo-h6-dated-archive
+          path: /tmp/h6/
+          retention-days: 30
