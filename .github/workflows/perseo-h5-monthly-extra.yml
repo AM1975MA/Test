@@ -1,0 +1,48 @@
+name: Perseo H5-M - remaining monthly fund files
+on:
+  push:
+    branches: [research/perseo-flussi-h5-20261210]
+    paths: ['.github/workflows/perseo-h5-monthly-extra.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - run: |
+          mkdir -p /tmp/h5extra
+          python - <<'PY'
+          import json,requests,hashlib,time
+          from pathlib import Path
+          o=Path('/tmp/h5extra')
+          s=requests.Session(); s.headers.update({'User-Agent':'Perseo personal research; public ETFIQ open derived data','Accept':'application/json'})
+          tickers='RSP SCHX VGLT VTI VO VNQ EDV VUG SPLV SCHP VGIT VTV VB SCHB SCHD VGSH FDN'.split()
+          audit=[]
+          for t in tickers:
+              url='https://etfiq.com/data/flows/funds/'+t.lower()+'.json'
+              a=dict(ticker=t,url=url,status='FAIL')
+              try:
+                  r=s.get(url,timeout=(8,20))
+                  a.update(http=r.status_code,sha256=hashlib.sha256(r.content).hexdigest(),bytes=len(r.content))
+                  if r.status_code in (403,429):
+                      audit.append(a);print(a,flush=True);break
+                  r.raise_for_status(); d=r.json();assert d['ticker']==t
+                  a['asOf']=d.get('asOf');a['nport']=sum(x.get('src')=='nport' for x in d.get('monthly',[]))
+                  (o/(t+'.json')).write_bytes(r.content)
+                  a['status']='PASS'
+              except Exception as e:a['error']=repr(e)[:200]
+              audit.append(a);print(json.dumps(a),flush=True);time.sleep(.6)
+          (o/'series_audit.json').write_text(json.dumps(audit,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: perseo-h5-monthly-extra
+          path: /tmp/h5extra/
+          retention-days: 30
