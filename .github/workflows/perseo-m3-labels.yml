@@ -1,0 +1,28 @@
+name: Perseo M3 - frozen isolated outcome labels
+on:
+  push:
+    branches: [research/perseo-shrinkage-spread-m3-20261211]
+    paths: ['.github/workflows/perseo-m3-labels.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/perseo-valore-marginale-20261207
+          persist-credentials: false
+      - run: |
+          cd research/perseo_20261124/valore_marginale/risultati
+          mkdir -p /tmp/m3labels
+          cp episodi_*.csv previsioni_*.csv /tmp/m3labels/
+          git rev-parse HEAD >/tmp/m3labels/commit.txt
+          cd /tmp/m3labels
+          sha256sum * > MANIFEST.sha256
+      - uses: actions/upload-artifact@v4
+        with:
+          name: perseo-m3-native-labels
+          path: /tmp/m3labels/
+          retention-days: 30
