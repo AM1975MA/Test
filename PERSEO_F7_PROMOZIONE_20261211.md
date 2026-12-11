@@ -1,0 +1,13 @@
+# Perseo F7 — promozione di ricerca 2026-12-11
+
+Versione F7 `CAL_MEAN_DD0` promossa come riferimento retrospettivo su richiesta del titolare del progetto; U109 congelato come controllo. Nessun deployment o ordine reale. Il ramo principale non è modificato.
+
+## Release verificata
+- Library `/ETF/Perseo_F7_PROMOSSO_20261211.zip` (199590021 bytes), SHA-256 `e84910008a1e84d313059b89d49bf96b474d32edf9ed868fc19cf6f5e12ec3be`. Library ID `libfile_fde3_f-564dcd9aa090819194e3f2dbd4e057ca_549d1bce98388191a0aeb13709c4eff9`. 5759 file; project source tree, donor sources, corrected OHLCV, macro data, U30 reentry, frozen plans and forecasts, regeneration and replay scripts, reference ledger and manifest. `python regenerate_f7.py` matches all 3 plans, `python replay_release.py --verify` replays F7/U109 across 3 markets and 3 scenarios; all 18 NAVs reproduced max difference 2.92e-11. Full upstream training from raw PIT data not rerun; original large data/model archives retained and indexed in SOURCE_DEPENDENCIES.csv.
+- Library `/ETF/Perseo_F13_F15_Ricerca_20261211.zip` (92638789 bytes), SHA-256 `47cb89bb6d91b32d9803851481f0b11449c8f654e2dbbc4590ea8cffdacbc848`, Library ID `libfile_fde3_f-a9283227d4a481918e7fce41de46c4b8_549d1bce98388191a0aeb13709c4eff9`. Complete F13-F15 sources, protocols, outputs, audits, failed tests and prior F10-F12 archive.
+
+## Results
+F7 CAGR USA/EU/TR 44.5291/19.8468/28.2943%, MaxDD -27.7868/-27.1190/-25.9563%, U109 TR 25.5685%; only four substitutions TR, none USA/EU. Historical benefit not statistically established. F13 residual/cluster not admitted. F14 joint pair decision not admitted: corrected TR CAGR FIXED 14.7375%, UTILITY 23.3737%, RIDGE 28.0002%, RIDGE_EXT 24.0517%, TREE 22.5466%, TREE_EXT 20.2536%. Initial TR replay with inadmissible future label availability filter retained as audit only, corrected final results in archive. F15 AGREEMENT (deterministic parallel votes, pair fixed) 46.1776/19.7535/28.2736%, all simultaneous confidence intervals include zero, no promotion. Ridge/tree flat allocators underperform. 108 native metric checks, 8 F13-F15 temporal checks, 90 native simultaneous contrasts. These are exploratory retrospective tests, not independent prospective validation. F15 preserves hard operational safety; full joint end-to-end universe selection + allocation + stateful timing not yet verified.
+
+## Direction
+Research on a single economic state-aware decision over expert proposals, preserving ranking information and comparing marginal action vs F7. Explicit cost/uncertainty and risk constraints, real executable ledger and nested chronological validation. No parameter tuning on the test period.
