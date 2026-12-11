@@ -1,0 +1,9 @@
+# Perseo F16–F17 — research checkpoint
+
+F7 CAL_MEAN_DD0 remains the promoted historical research reference; U109 unchanged. No main-branch change, no live deployment.
+
+Library archive `/ETF/Perseo_F16_F17_Decisore_Stato_20261211.zip` (24,384,057 bytes, 389 files), SHA-256 `d69b7ddc1168a561351a6b7a34b3ca2add96b7fb37a772a852fbdb7b62f6bef7`, Library ID `libfile_fde3_f-7fd3da6de09881919fa31024285f1a30_549d1bce98388191a0aeb13709c4eff9`. Includes source, preregistered protocols, all corrected and rejected runs, NAV and order ledgers, prefix audits, exact references and reproduction script. Requires the frozen F7 release in `release/`, already preserved in Library.
+
+Ordinary CAGR USA/EU/TR: F7 44.52905/19.84676/28.29433%; F15 AGR 46.17762/19.75351/28.27364%; F16 Ridge stateful 48.55398/19.90358/24.35180%; F17 matched-state Ridge 47.55228/19.25655/25.18641%; F17 matched-state tree 40.11631/18.86596/28.90190%. No common gate pass. 90 native full curves, 72 simultaneous bootstrap intervals all contain zero; four successful truncated-history reruns across all three markets. F17 2,347 unique 21-session same-state branches; F7 path parity max 1.17e-10. F16 initial numerical tie failure preserved and corrected by fixed quantization and tie order, not by performance optimization. F17 material shadow/matched-label sign agreement 99–100%, so the primary bottleneck remains forecasting relative action utility, not a major sign defect in the labels. F17 trains on F7 states only, uses 21-session expert paths with weekly/formation reviews; candidate set is finite and precomputed. No out-of-sample independent validation on previously unexamined history, no new upstream retraining. No market-specific retrospective winner selection.
+
+Next research: separate forecast discrimination for marginal action from exposure consensus, account-state diverse counterfactuals, compare actions over next decision interval, no re-tuning to the historical outcome.
