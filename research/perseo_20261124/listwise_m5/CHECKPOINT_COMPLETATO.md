@@ -1,0 +1,20 @@
+# M5 completed — 2026-12-11
+Parent ecc2d3e9b43c54a9299586918b1f3af2ae5c06dc. Protocol 63c2e3fc90c1b7db5e1e3c51d7d52a495513950f. **No promotion. U109/AFFINI frozen; motor-only 50/50 replay, not native protected portfolio.**
+M4 archive and all original corrected NPZ hashes verified. Reproduced M4 daily features, family dedup and H21 sufficient statistics exactly on full/prefix. W21, H21, D/W, 6 fully mature origin months, normalized L2=1/12, equal month/market/date weight. 1,299,964 eligible ETF-date rows, 1,263,144 mature labels over 5016 training lists. Evaluation 75,476 rows; 49,548 common M4 grid. 384 monthly fits (all L-BFGS-B convergence criterion), 234 prefix fits. 44,947 prefix rows, six score columns exact parity at 2024-06-14. LIST exact pair likelihood, UTIL expected pair log gross utility (soft distribution over all distinct unordered pairs), COST approximate .0034 per changed leg and fixed retention bonus, RET same UTIL coefficient with retention only at choice. COST training prior scheduled U109 pair is a known proxy, not actual holdings; inference uses own previous scheduled pair. 16-node Gauss-Laguerre all 10,032 full kernels, measured max log approximation error 4.122e-11 on deterministic grid; synthetic exact pair loss error 1.45e-14/gradient 1.12e-14. Initial TR price rebuild interrupted, regenerated exact hash before use. Initial optimizer denominator cancellation fixed by separating max and second-max scores, same objective and protocol, original error log included.
+| Motor-only CAGR, % 15bps/side+1 | USA | EU | TR |
+|---|---:|---:|---:|
+| U109_50 |35.1474|19.3427|25.7968|
+| D_RIDGE |18.5833|11.5513|11.2316|
+| D_TOP |9.6168|7.2364|15.7356|
+| D_LIST |13.8931|2.1262|7.0562|
+| D_UTIL |10.1342|8.4211|2.7268|
+| D_RET |10.6043|8.7599|3.2713|
+| D_COST |11.7190|8.4689|2.5164|
+| W_RIDGE |15.8692|12.6760|6.5113|
+| W_TOP |11.4942|5.1513|16.0575|
+| W_LIST |11.7453|1.7879|7.4667|
+| W_UTIL |13.9463|10.8749|3.7998|
+| W_RET |13.2352|10.1786|4.1090|
+| W_COST |11.0230|8.6719|1.6555|
+2020-01-02–2026-11-02, same M4 activation 48/44/65 plans USA/EU/TR and U109 fallback. EU eight timestamp mismatches fallback, four pre-activation. 117 NAV (13 arms x3 markets x3 cost/lag scenarios). 21 M4 NAV checks max 7.276e-12; 39 prefix NAV exact; all CAGR/DD recomputed max 2.23e-16. 180 economic simultaneous 95% max-t CI, none favorable, six unfavorable (LIST EU vs U109 D/W in three scenarios). 60 H21 top2 log-gross contrasts, none favorable, two unfavorable (LIST EU); 48/43/62 paired dates. 12000 common six-calendar-month circular blocks, separate families. 30bps and lag1 stress archived. Diagnostic: D_LIST selected residual-vol percentile mean 94.2/95.1/98.6, D_UTIL 33.8/34.6/34.5. Soft distribution effective median security count at OOS origins UTIL 67.18/86.65/454.25 out of median 73/94/612; median hard-pair soft probability .00143/.00075/.00005. Soft training vs hard execution objective mismatch; not proof of cause. D_RET vs D_UTIL turnover 6.916->6.338/8.211->7.772/9.795->9.211, CAGR +.470/+.339/+.545 pp, no favorable simultaneous CI. Post-test descriptive only. No native replay, calendar TR path-dependent, reused historical sample, no fresh holdout. 
+Archive /ETF/Perseo_M5_Listwise_Top2_20261211.zip SHA256 8b60fa79e016fecd7cf75b087d1fe1a1caf833ed00b9401307a0c0856fb93ea3, backing file file_00000000c29c81f496ed05b0c919843d. ZIP verified, all code, full/prefix predictions, coefficients, stats, choices, NAV, orders, intervals, diagnostics, hashes and reproduction README. Large derived daily training pickle omitted, reproducible by build.py using frozen input archives. Next: isolate a decision-aligned local candidate set known before choice, learn marginal expected net improvement of hard selections relative to frozen strong selector, compare against simple retention and random matched candidates; keep old downstream layers unchanged until new engine independently beats benchmark. Do not select or promote retrospectively.
