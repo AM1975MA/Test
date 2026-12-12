@@ -1,0 +1,95 @@
+{
+  "Perseo_F29/frozen/corrette/EU.npz": {
+    "parts": [
+      "chunks/Perseo_F29/frozen/corrette/EU.npz/000.part",
+      "chunks/Perseo_F29/frozen/corrette/EU.npz/001.part",
+      "chunks/Perseo_F29/frozen/corrette/EU.npz/002.part",
+      "chunks/Perseo_F29/frozen/corrette/EU.npz/003.part",
+      "chunks/Perseo_F29/frozen/corrette/EU.npz/004.part"
+    ],
+    "sha256": "a9919a2209505154ca8d06ab91a7be02463bffac739823615d1296ffe6659f51",
+    "size": 12258563
+  },
+  "Perseo_F29/frozen/corrette/TR.npz": {
+    "parts": [
+      "chunks/Perseo_F29/frozen/corrette/TR.npz/000.part",
+      "chunks/Perseo_F29/frozen/corrette/TR.npz/001.part",
+      "chunks/Perseo_F29/frozen/corrette/TR.npz/002.part",
+      "chunks/Perseo_F29/frozen/corrette/TR.npz/003.part",
+      "chunks/Perseo_F29/frozen/corrette/TR.npz/004.part",
+      "chunks/Perseo_F29/frozen/corrette/TR.npz/005.part",
+      "chunks/Perseo_F29/frozen/corrette/TR.npz/006.part",
+      "chunks/Perseo_F29/frozen/corrette/TR.npz/007.part",
+      "chunks/Perseo_F29/frozen/corrette/TR.npz/008.part",
+      "chunks/Perseo_F29/frozen/corrette/TR.npz/009.part",
+      "chunks/Perseo_F29/frozen/corrette/TR.npz/010.part",
+      "chunks/Perseo_F29/frozen/corrette/TR.npz/011.part",
+      "chunks/Perseo_F29/frozen/corrette/TR.npz/012.part",
+      "chunks/Perseo_F29/frozen/corrette/TR.npz/013.part",
+      "chunks/Perseo_F29/frozen/corrette/TR.npz/014.part",
+      "chunks/Perseo_F29/frozen/corrette/TR.npz/015.part",
+      "chunks/Perseo_F29/frozen/corrette/TR.npz/016.part",
+      "chunks/Perseo_F29/frozen/corrette/TR.npz/017.part",
+      "chunks/Perseo_F29/frozen/corrette/TR.npz/018.part",
+      "chunks/Perseo_F29/frozen/corrette/TR.npz/019.part"
+    ],
+    "sha256": "efd915f3940f7031f71cbba37f79c54eacc35ddc37388d096f8465fce332c66c",
+    "size": 59047142
+  },
+  "Perseo_F29/frozen/corrette/USA.npz": {
+    "parts": [
+      "chunks/Perseo_F29/frozen/corrette/USA.npz/000.part",
+      "chunks/Perseo_F29/frozen/corrette/USA.npz/001.part",
+      "chunks/Perseo_F29/frozen/corrette/USA.npz/002.part",
+      "chunks/Perseo_F29/frozen/corrette/USA.npz/003.part"
+    ],
+    "sha256": "25690866890e0c40a1b3ee0c9b2f8c79bf6751a4d840be3ac3b6c451ebbd28e6",
+    "size": 10013847
+  },
+  "Perseo_F29/frozen/m6/results/pair_forecasts.csv.gz": {
+    "parts": [
+      "chunks/Perseo_F29/frozen/m6/results/pair_forecasts.csv.gz/000.part",
+      "chunks/Perseo_F29/frozen/m6/results/pair_forecasts.csv.gz/001.part"
+    ],
+    "sha256": "4513fb4d756a4bf11a86951c1cb0c25a7d4f8fb45b6b6e660787b03e6d5ce814",
+    "size": 3835551
+  },
+  "Perseo_F32/results/panel.csv.gz": {
+    "parts": [
+      "chunks/Perseo_F32/results/panel.csv.gz/000.part",
+      "chunks/Perseo_F32/results/panel.csv.gz/001.part",
+      "chunks/Perseo_F32/results/panel.csv.gz/002.part",
+      "chunks/Perseo_F32/results/panel.csv.gz/003.part"
+    ],
+    "sha256": "28d9af726cefa4dfe5dfafe1ee89ceaeb1b3cd19895fdf7f6288ef891368e40f",
+    "size": 11781891
+  },
+  "Perseo_F32/results/prefix_2025-06-30.csv.gz": {
+    "parts": [
+      "chunks/Perseo_F32/results/prefix_2025-06-30.csv.gz/000.part",
+      "chunks/Perseo_F32/results/prefix_2025-06-30.csv.gz/001.part"
+    ],
+    "sha256": "941d4f8e466c4993381062ac9829875ee153c87bc7b34ea79d01e8be8c8298d9",
+    "size": 4342650
+  },
+  "Perseo_F36/results/geometry.csv.gz": {
+    "parts": [
+      "chunks/Perseo_F36/results/geometry.csv.gz/000.part",
+      "chunks/Perseo_F36/results/geometry.csv.gz/001.part",
+      "chunks/Perseo_F36/results/geometry.csv.gz/002.part",
+      "chunks/Perseo_F36/results/geometry.csv.gz/003.part",
+      "chunks/Perseo_F36/results/geometry.csv.gz/004.part",
+      "chunks/Perseo_F36/results/geometry.csv.gz/005.part",
+      "chunks/Perseo_F36/results/geometry.csv.gz/006.part",
+      "chunks/Perseo_F36/results/geometry.csv.gz/007.part",
+      "chunks/Perseo_F36/results/geometry.csv.gz/008.part",
+      "chunks/Perseo_F36/results/geometry.csv.gz/009.part",
+      "chunks/Perseo_F36/results/geometry.csv.gz/010.part",
+      "chunks/Perseo_F36/results/geometry.csv.gz/011.part",
+      "chunks/Perseo_F36/results/geometry.csv.gz/012.part",
+      "chunks/Perseo_F36/results/geometry.csv.gz/013.part"
+    ],
+    "sha256": "5105cfeed15492dd2e6719375c6c53e92f52349d547621bc1a288c9792912688",
+    "size": 40167120
+  }
+}
