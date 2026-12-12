@@ -1,0 +1,60 @@
+# Registro esperimenti · Perseo
+
+[Indice](README.md) · [Protocollo](PROTOCOLLO.md) · [Agenti](AGENTI.md)
+
+**Versione documentale del 12 dicembre 2026.** La data di questo documento non è la data di registrazione di un futuro esperimento. Le righe di progetto non rappresentano test avviati.
+
+| ID | Stato ora | Prossima prova verificabile | Responsabile |
+|---|---|---|---|
+| F36-AUDIT | Ricalcolato, esplorativo | [Riscontro di 173 sezioni per modello](F36.md) | Rendimenti |
+| P00 | Parziale | Manifesti verificati, servono le repliche dai dati e la parità dei piani | Dati e conto |
+| P01 | Proposto | Cronologia, gennaio, disponibilità e confronti storici corretti | Dati |
+| P02 | Proposto | A−B, B−C, C−D e frequenza di interventi possibili | Ranking e conto |
+| R01 | Proposto | Rimpianto sul set di azioni contro mantenimento | Ranking |
+| E01 | Proposto | MSE dei primi dieci contro zero e media locale | Rendimenti |
+| C01 | Proposto | Intero percorso dei conti e stress dei due candidati | Conto |
+| E02 | Sospeso | Solo se l’errore dopo selezione è documentato e il nuovo protocollo è fissato | Rendimenti |
+| V01 | Futuro | Un candidato congelato, potenza e date di riesame | Revisore indipendente |
+
+## Scheda da copiare prima degli esiti
+
+Creare un nuovo Markdown in docs/perseo/esperimenti con data, ID e versione nel nome. Il coordinatore annota nel registro l'hash del commit che contiene la scheda appena pubblicata. Mai scrivere l'hash dello stesso commit all’interno del file che lo genera. Confrontare prima la tupla **universo, campione, informazione, bersaglio, orizzonte, controllo, azione, costi e metrica** con la storia. Se è identica si tratta di una replica.
+
+~~~text
+ID e versione =
+Data e ora UTC del blocco, autore, revisore indipendente =
+Genitore Git e scheda precedente =
+Ipotesi falsificabile e novità rispetto al precedente più vicino =
+Variabile modificata e componenti mantenute fisse =
+Dati, versione, diritti di utilizzo, hash, calendario, valuta, disponibilità =
+Universo storicamente negoziabile, famiglie, esclusioni e ripiego =
+Azione, orizzonte, etichetta, timestamp di maturazione =
+Training, purge temporale, maschere, origine, pesi e standardizzazione =
+Confronti primari, parametri fissati, tentativi totali e scartati =
+Metrica primaria, segno utile, unità e soglia per conto =
+Scenari, criterio di rischio e attrito già incluso =
+Inferenza, molteplicità, seme, potenza, data unica di riesame =
+Condizioni di stop, esiti mancanti e trattamento dei pareggi =
+Comando esatto, ambiente, versione del codice e destinazione output =
+~~~
+
+## Verbale successivo
+
+Appendere un verbale separato che rimanda alla scheda congelata. Se la scheda manca, la prova è esplorativa. Il numero di ETF non sostituisce il numero di decisioni indipendenti.
+
+| Conto | Mesi disponibili / valutati | Opportunità / cambi / ordini | Metrica contro controllo e intervallo | ΔCAGR / ΔMaxDD in punti | Stress peggiore | Senza miglior episodio | Esito |
+|---|---|---|---|---|---|---|---|
+| USA | | | | | | | |
+| EU | | | | | | | |
+| TR | | | | | | | |
+
+Conservare il collegamento a hash, fit, previsioni prima del risultato, controlli di prefisso, esiti maturi, ordini, NAV e riconciliazione. Indicare il primo caso che contraddice la conclusione e il costo di un errore. Dati con licenza o identificativi riservati restano nel perimetro autorizzato.
+
+- **BLOCCATO** se manca un input necessario o fallisce il controllo temporale o contabile. Identificare la prima divergenza.
+- **INCONCLUSIVO** se campione, supporto o intervalli non consentono il giudizio richiesto. Indicare la quantità di evidenza mancante.
+- **RESPINTO** se il criterio predefinito è violato con dati idonei. Registrare la prima soglia fallita e le altre misure disponibili. Il rigetto di una regola non prova che ogni uso del segnale sia inutile.
+- **CANDIDATO** se supera le condizioni della fase. Specificare la fase successiva e preservare il confronto. Non aggiornare automaticamente il portafoglio.
+
+## Esempio compilato in forma abbreviata
+
+F36-AUDIT confronta gm21 e LINEARE a 21 sedute, sui primi dieci ORIG dopo la stima storica. L’IC medio migliora di 0,02461 e il MSE peggiora dello 0,5626% su 57 mesi comuni. Controllo log zero migliore di entrambi. Diagnosi post hoc, nessuna nuova inferenza congiunta, nessuna decisione di conto testata in questa verifica. Esito **INCONCLUSIVO** sull’utilità economica. Vedere [calcolo e fonti](F36.md).

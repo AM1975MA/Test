@@ -1,5 +1,7 @@
 # Perseo · Base di lavoro del progetto ETF
 
+[Stato aggiornato della ricerca, piano e agenti](../../docs/perseo/README.md) · 12 dicembre 2026. Per i nuovi confronti usa F7 e UNICA nei ruoli indicati. Conserva i riferimenti storici per le singole repliche.
+
 **Versione del 3 dicembre 2026.** Mandato di ricerca per USA, Europa e Trade Republic (TR). L’obiettivo è scegliere due esposizioni ETF acquistabili e stabilire se modificare temporaneamente l’esposizione migliori il rendimento composto netto con un drawdown accettabile. In questo progetto **ML** significa *machine learning*. Ogni proposta deve indicare quale ordine cambierebbe, quando potrebbe essere eseguito e rispetto a quale alternativa genera valore.
 
 ## Da dove riprendere

@@ -1,0 +1,25 @@
+# ETF · Perseo | Guida alla prossima ricerca
+
+**12 dicembre 2026 · USA, Europa e Trade Republic (TR)**
+
+**Prima decisione.** Tenere F7 come riferimento storico e F29 UNICA come candidata parallela. Prima di addestrare un altro modello, ricostruire gli ordini e misurare quanto rendimento può recuperare una diversa scelta tra i primi dieci nomi a parità di pesi. Oggi nessuna delle 16 alternative dello schermo F36 supera tutte le condizioni.
+
+| Cosa vuoi fare | Leggi per primo | Poi |
+|---|---|---|
+| Riprendere il lavoro | [Stato, risultati e dipendenze](STATO.md) | [Registro delle prove](REGISTRO.md) |
+| Capire perché cambiare metodo | [Analisi numerica dei 56.622 esiti F36](F36.md) | [Decisioni e calibrazione F7–F27](DECISIONI.md) |
+| Pianificare i test | [Disegno e misura del margine recuperabile](../superpowers/specs/2026-12-12-perseo-design.md) | [Piano passo per passo](../superpowers/plans/2026-12-12-perseo.md) |
+| Migliorare i primi nomi | [Ranking R01](RANKING.md) | [Regressione E01](RENDIMENTI.md) |
+| Verificare la strategia | [Protocollo, costi e conferma](PROTOCOLLO.md) | [Agenti e prove di accettazione](AGENTI.md) |
+| Evitare di ripetere una prova | [Storia fino a OLC](STORIA.md) · [Modelli U e M](MODELLI.md) | [Dati e segnali, inclusi FFT, curvatura e Longbridge](SEGNALI.md) |
+| Ritrovare un rapporto | [Catalogo di rami e documenti](indice/README.md) | [Base storica](https://github.com/AM1975MA/Test/blob/74b4f3a4ecb0163cfce430b401d76ca930db5509/research/perseo_20261124/BASE_PROGETTO_ETF.md) |
+
+## Il risultato che cambia la priorità
+
+A 21 sedute, aggiungere la curvatura geometrica gm21 a LINEARE migliora la correlazione di rango dei primi dieci ETF nei tre conti. La riduzione dell’errore quadratico medio sull’intero universo è +0,59%, mentre nella rosa dei dieci è −0,56%. Entrambi i modelli perdono rispetto alla previsione logaritmica zero. Sono controlli retrospettivi sui coefficienti già stimati. Non autorizzano un cambio della strategia.
+
+## Prima consegna utile
+
+Completare P00 e P01 su una copia verificata dei dati. Consegnare la prima divergenza fra repliche o la tabella di parità e le eventuali differenze tra calendario storico e corretto. Per P02 consegnare quanto valore si perde escludendo i candidati oltre il ventesimo e il decimo posto, poi quanto si perde ordinando male la rosa. Tenere separati esiti calcolati sui dati congelati e test futuri ancora da eseguire.
+
+Nessun ordine reale. Le soglie dei nuovi esperimenti sono proposte di ricerca. Non costituiscono una previsione dei risultati futuri.

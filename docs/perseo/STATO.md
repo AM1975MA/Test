@@ -1,0 +1,46 @@
+# Da dove riparte Perseo
+
+[Indice](README.md) · 12 dicembre 2026 · [Revisione di partenza su Test](https://github.com/AM1975MA/Test/tree/74b4f3a4ecb0163cfce430b401d76ca930db5509)
+
+**Scelta di ricerca.** Conservare F7 come riferimento storico. Provare gli interventi sulla candidata F29 UNICA. Conservare ACCORDO a scopo diagnostico. La migliore crescita statunitense di ACCORDO dipende da una sola decisione. Nessuna autorizzazione operativa e nessuna modifica alle configurazioni esistenti.
+
+## Come leggere riferimenti di date diverse
+
+| Fonte | Uso corretto |
+|---|---|
+| [Base su main al 2 dicembre](https://github.com/AM1975MA/Test/blob/6bc36a4b8d0a18572fa4b56e48d6907b24a99d3b/research/perseo_20261124/BASE_PROGETTO_ETF.md) | Riferimenti U44 e U75 per le rispettive repliche |
+| [Base sul ramo di ricerca](https://github.com/AM1975MA/Test/blob/74b4f3a4ecb0163cfce430b401d76ca930db5509/research/perseo_20261124/BASE_PROGETTO_ETF.md) e [riferimento storico](https://github.com/AM1975MA/Test/blob/74b4f3a4ecb0163cfce430b401d76ca930db5509/research/perseo_20261124/riferimento_ricerca.json) | Regole dei tre conti, U90 e sviluppi successivi. Non sovrascrivere l’identità delle prove passate |
+| [U109](https://github.com/AM1975MA/Test/blob/74b4f3a4ecb0163cfce430b401d76ca930db5509/research/perseo_20261124/u109/README.md) e [decisione F7](https://github.com/AM1975MA/Test/blob/74b4f3a4ecb0163cfce430b401d76ca930db5509/PERSEO_F7_PROMOZIONE_20261211.md) | U109 controllo congelato. F7 CAL_MEAN_DD0 riferimento retrospettivo dopo esplicita decisione di ricerca |
+| [Archivio F29–F41](https://github.com/AM1975MA/Test/blob/74b4f3a4ecb0163cfce430b401d76ca930db5509/research/perseo_20261124/F29_F41/README.md) | F29 UNICA candidata sui pesi, a nomi F7. ACCORDO in confronto parallelo. Il nome della directory non certifica l’esistenza dei risultati fino a F41 |
+
+Un codice F può essere stato riusato. Identificare sempre versione, argomento, percorso, hash e data. Per esempio lo studio europeo [F24–F27](https://github.com/AM1975MA/Test/blob/74b4f3a4ecb0163cfce430b401d76ca930db5509/PERSEO_F24_F27_EU_20261212.md) e le estensioni locali sui pesi appartengono a percorsi distinti.
+
+## Risultati storici consolidati
+
+CAGR simulato, dopo costi modellati e prima delle imposte. Conti da 10.000 con due posizioni al massimo. USA in USD, EU e TR in EUR. Dati da [U109 e F7](DECISIONI.md) e dalla tabella metrics.csv di F36. Il MaxDD è misurato alle aperture.
+
+| Variante | Periodo | USA | EU | TR |
+|---|---|---:|---:|---:|
+| U109 | 02/01/2020–02/11/2026 | 44,53% | 19,85% | 25,57% |
+| F7 | Stessi 82 cicli | 44,53% | 19,85% | 28,29% |
+| UNICA | Stessi 82 cicli | 46,48% | 20,86% | 29,02% |
+| ACCORDO | Stessi 82 cicli | 48,61% | 20,53% | 28,62% |
+| F7 | Prima apertura 2022–02/11/2026 | 46,73% | 23,79% | 41,47% |
+| UNICA | Stessa finestra dal 2022 | 50,30% | 24,36% | 42,65% |
+| ACCORDO | Stessa finestra dal 2022 | 53,40% | 23,87% | 42,02% |
+
+Nella finestra dal 2022 si eredita lo stato del 2020. Su 82 cicli il MaxDD di F7 è −27,79%, −27,12%, −25,96%, quello di UNICA è −24,84%, −25,91%, −26,31%. La scelta retrospettiva di F7 modifica solo quattro piani TR rispetto a U109. Non interpretare la tabella come rendimento futuro.
+
+**Fragilità di ACCORDO.** Otto sostituzioni su 174 piani della finestra principale. Sette hanno un contributo marginale negativo confrontando il conto con la singola decisione omessa. Senza il cambio USA del 2 agosto 2022 il CAGR di ACCORDO scende al 48,24%, sotto UNICA. Le omissioni non sono additive. Nella tabella portfolio_screen.csv zero varianti su 16 passano tutti i criteri. UNICA e F7 sono controlli, escluse da quel denominatore.
+
+## Che cosa è verificato e cosa manca
+
+- [Catalogo](indice/README.md) di 501 rami prima di questa pubblicazione, con 494 revisioni finali distinte. Acquisiti i testi dei 367 Markdown nella cartella Perseo al commit di partenza e i sei rapporti F alla radice. Letture approfondite mirate con fonti puntuali nei fascicoli. L’inventario non equivale alla riesecuzione di tutti gli esperimenti.
+- [Manifesto dei file grandi](https://github.com/AM1975MA/Test/blob/74b4f3a4ecb0163cfce430b401d76ca930db5509/research/perseo_20261124/F29_F41/PARTS.json) di sette file e 51 segmenti. Al commit esaminato la directory contiene soltanto .gitignore, PARTS.json, README.md e restore.py. Mancano i segmenti e le tre cartelle collegate. La replica da quel solo ramo è incompleta. Le serie e i pacchetti non sono inclusi in questa consegna documentale.
+- Archivio ETF separato **Perseo_F36_Ricerca.zip**, SHA-256 `724018f6847379c8280a6e033eb179363cdb9e784709d9617707e507aa9670cb`. Verificate tutte le voci SHA-256 interne F29, F32 e F36, rispettivamente 350, 75 e 85. Le impronte verificano il contenuto, non l’origine economica di una barra né la causalità dell’intero generatore.
+- Dai risultati conservati, 48 controlli di replica di quattro politiche su tre conti e quattro scenari, scarto massimo riportato 2,91 × 10⁻¹¹. Le riconciliazioni storiche coprono 216 curve. Nuovo [ricalcolo puntuale di F36](F36.md) sui coefficienti, verifiche U103 e U109 riportate nei fascicoli. Nessuna rigenerazione integrale dei motori e nessuna nuova conferma prospettica.
+- [Ulteriori studi su curvatura e Longbridge](SEGNALI.md) verificati su pacchetti esterni al ramo. I test su alcune serie arrivano oltre il 2 novembre. Il calendario successivo a tale data non va dichiarato automaticamente incontaminato.
+
+## Criterio di ripartenza
+
+Avviare P00 su una copia integra con le versioni delle dipendenze del pacchetto. Se l’archivio non è disponibile fermare solo la replica dipendente e indicare esattamente il primo file mancante. Per correggere una versione creare due tracciati separati e quantificare il ponte. Seguire il [piano](../superpowers/plans/2026-12-12-perseo.md) e compilare il [registro](REGISTRO.md) prima di sperimentare.
