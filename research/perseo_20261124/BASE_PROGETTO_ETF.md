@@ -6,6 +6,8 @@
 
 ## Da dove riprendere
 
+**Pesi di UNICA, 13 dicembre 2026.** [HF07 e HF07B](hf07_unica/README.md) mantengono ORIG, F7 e UNICA. Preferire l’ETF meno volatile e più stabile cambia 50 piani su 194. Il CAGR varia di −3,41 punti negli USA, +0,41 in Europa e −0,17 su TR. Le difese del conto possono amplificare una piccola variazione dei pesi. In Europa seguire la stabilità da sola su nuove decisioni, senza modifiche operative. [Calcoli e 50 tabelle](https://github.com/AM1975MA/Test/tree/f5f9783272f5cd9db5293d620ee837e3906d0247/research/perseo_20261124/hf07_unica)
+
 **Qualità del percorso, 13 dicembre 2026.** [HF06 e HF06B](hf_percorso/README.md) mantengono ORIG, F7 e UNICA. La regolarità a 21 e 63 sedute non migliora in modo robusto la selezione dei vicini. Su TR la previsione dell’ordine fra vicini guadagna 5,66 punti di accuratezza sul controllo di prezzo, ma le due decisioni aggiuntive peggiorano il conto. Monitorare il rischio di flessione tramite la volatilità a 21 sedute. Solo cinque sostituzioni adiacenti su 202 hanno previsioni quasi pari. [Calcoli e 66 tabelle](https://github.com/AM1975MA/Test/commit/940fef5797255e145e2b22660ba84779a4bf2c73)
 
 **Valore del sovrappeso, 13 dicembre 2026.** [HF05 e verifiche successive](hf_valore/README.md) lasciano invariati ORIG, F7 e UNICA. Stimare separatamente probabilità e importi con Toto modifica sei scelte per conto. Solo negli USA il beneficio netto previsto batte anche zero. Su TR il risultato positivo sul conto dipende dal 2 novembre 2023, scelta condivisa con il controllo senza rete. [Calcoli e 61 tabelle](https://github.com/AM1975MA/Test/commit/3adc9a79b50af5eeac6b8af31e576e0f66a075a0)
