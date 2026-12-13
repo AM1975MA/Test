@@ -1,0 +1,6 @@
+tmp/
+__pycache__/
+*.pkl
+*.npy
+*.npz
+*.safetensors

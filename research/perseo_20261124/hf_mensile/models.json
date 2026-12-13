@@ -1,0 +1,38 @@
+[
+  {
+    "id": "LG-AI-Research/EXAONE-Forecast-for-Finance-1.0",
+    "sha": "2ff63dc948c52046767dc67658ceef1dabbfb5a2",
+    "name": "exa",
+    "files": {
+      "config.json": "e82a06240e5d146ffb555d9414f544ecbe4d0fd92f2872d1ec06d0c8a838e569",
+      "exaone-finance-1.0.safetensors": "b08305e586fff0c540293c22ba38651277cb331b142e760e819feccb8ad71572"
+    }
+  },
+  {
+    "id": "autogluon/chronos-2-synth",
+    "sha": "3607918a9fd027d5c465d8213e46b98e2c041cea",
+    "name": "chr",
+    "files": {
+      "config.json": "01fd2b164b1ea49588624d369c37fcd67acfc12735c1082d79f5ec14a4d7cf37",
+      "model.safetensors": "920a3344726a8026c9335d38ae1a2bfa9b7d659c1b8fe0b0af8d5f775863422e"
+    }
+  },
+  {
+    "id": "Datadog/Toto-2.0-313m",
+    "sha": "a7bab288f5e95f8606f8306f86659357e1c001ef",
+    "name": "toto",
+    "files": {
+      "config.json": "9cd42ebab5167752f4382f9304a26c05a44e20eb13b71eea8810f729fed0ffd7",
+      "model.safetensors": "5ee6066497963cb904bf1324ab850661c3201bbb3406052459f1f792386aa2f9"
+    }
+  },
+  {
+    "id": "Datadog/Toto-2.0-2.5B",
+    "sha": "51a2812bbe449437c01b79c0e425ed578f335f5b",
+    "name": "large",
+    "files": {
+      "config.json": "172904c65bb5af77a95e1a81cdd9214f4c9d983651d6dceef1375d3d09f47a36",
+      "model.safetensors": "dc08942b20751ac906167194d4ca4aa06b4367e80aabe5f1d5153b30b874bdb9"
+    }
+  }
+]
