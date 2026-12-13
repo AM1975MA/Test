@@ -21,3 +21,4 @@ WORKERS=${WORKERS:-5} python portfolio.py
 python evaluate.py
 python d2.py
 python publish.py
+python dashboard.py

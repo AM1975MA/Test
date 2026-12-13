@@ -53,7 +53,7 @@ def forecasts(arms):
  save(d,'origini')
  data[['last','n']]=audit[['last','n']]
  save(data,'previsioni');save(pd.DataFrame(fields),'inferenza',False)
- stock=pd.read_pickle('tmp/stock.pkl')
+ stock=pd.read_pickle('tmp/stock.pkl').sort_values(H).reset_index(drop=True)
  assert stock[H].reset_index(drop=True).equals(z.loc[z.date>=B,H].reset_index(drop=True))
  est=stock[K+['position','in10','incumbent','local','level','orig_score','dispersion']+arms].copy()
  est['row']=data.loc[data.date>=B,'row'].to_numpy()
