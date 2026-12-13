@@ -45,6 +45,7 @@ def panel():
         a['venue']=False
         if m=='EU':
             src=Path(os.environ['PERSEO_ARC'])/'studio/risultati/p01_recuperi.csv'
+            assert hashlib.sha256(src.read_bytes()).hexdigest()=='0a5692a4f7bebfde91beccf6a61e5cd2d1d5d8db41ac61c5470a9cbd171585e9'
             rec=pd.read_csv(src,parse_dates=['date','last_local_session'])
             rec=rec[rec.restored].rename(columns={'date':'rank_date','rank':'revised'})
             a=a.merge(rec[['rank_date','ticker','revised','last_local_session']],how='left',on=['rank_date','ticker'],validate='1:1')
