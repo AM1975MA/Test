@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perseo · Quanto è stabile la crescita?</title>
+<style>
+
+*{box-sizing:border-box}html{font:16px/1.5 system-ui,sans-serif;background:#edf2f4;color:#17364a;font-variant-numeric:tabular-nums}body{max-width:850px;margin:auto;padding:26px 18px}header{border-top:5px solid #007264;padding:16px 3px 4px}header strong{font-size:13px;color:#007264;letter-spacing:.08em;text-transform:uppercase}h1{font-size:clamp(29px,5.3vw,42px);line-height:1.13;letter-spacing:-.03em;margin:8px 0 16px}h2{font-size:25px;margin:0}h3{font-size:17px;margin:24px 0 8px}p{margin:8px 0 15px}small,.meta,footer{font-size:14px;color:#405d70}small{display:block}.note{font-size:15px;padding:12px 15px;background:#dceeea;border-radius:8px;margin:10px 0}nav{background:#edf2f4;position:sticky;top:0;padding:12px 0;display:flex;gap:7px;flex-wrap:wrap;z-index:1}nav a{font-size:14px;font-weight:650;text-decoration:none;padding:9px 13px;border-radius:8px;color:white;background:#193e51}section{border:1px solid #d5e0e6;background:white;padding:22px;border-radius:16px;margin:0 0 18px;scroll-margin-top:70px}a:focus-visible,summary:focus-visible{outline:3px solid #d99726}
+.bars{display:grid;grid-template-columns:1.3fr minmax(100px,2fr) 65px;align-items:center;gap:9px;margin:10px 0}.bars b{text-align:right}.bar{height:20px;position:relative;background:#edf2f4;border-radius:4px}.bar:after{content:'';position:absolute;left:50%;top:-3px;bottom:-3px;width:2px;background:#1a3b55}.bar i{display:block;height:100%;border-radius:4px}.rate{font-weight:bold;font-size:21px;color:#006e62}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:right;border-bottom:1px solid #d5e0e6;padding:8px 5px}th{background:#183c50;color:white}th:first-child,td:first-child{text-align:left}.bold{font-weight:700;color:#00645e;background:#e6f4f3}details{border-top:1px solid #d5e0e6}summary{cursor:pointer;display:flex;align-items:center;gap:12px;padding:12px 8px;font-weight:650}summary small{font-weight:400}summary strong{margin-left:auto}summary::-webkit-details-marker{display:none}summary:before{content:'+';font-size:23px;width:18px;color:#00645e}details[open] summary:before{content:'−'}summary:hover,details[open] summary{background:#f0f7f7}.inner{font-size:15px;padding:14px 12px}.pos{color:#00645e}.neg{color:#a53621}footer{padding:10px 0 25px}.line{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;border-top:1px solid #d5e0e6;padding:10px 0}.line>span{display:block;flex:1}
+@media(max-width:550px){body{padding:15px 9px}section{padding:13px}nav a{font-size:13px;padding:10px 9px}table{font-size:13px}td,th{padding:7px 3px}small,.meta{font-size:13px}summary{padding:10px 2px;gap:6px}.bars{font-size:14px;grid-template-columns:1.2fr 1fr 54px}.line{font-size:14px}}
+
+.demo{display:grid;grid-template-columns:55% 1fr;gap:15px;align-items:center}.demo svg{width:100%;height:auto}.demo label{display:block;font-size:14px}input{width:100%;accent-color:#006c5f}button{background:white;border:1px solid #568280;padding:7px;margin:4px 2px;border-radius:6px;font:inherit;color:#145850;cursor:pointer;font-size:13px;font-weight:600}.panel{background:#e6f4f3;padding:10px 12px;border-radius:8px;margin-bottom:8px}.panel strong{display:block;color:#005b53;font-size:26px}output{font-weight:bold}.over{overflow-x:auto}.line .rate{white-space:nowrap}h1{max-width:680px}svg text{font:14px system-ui;fill:#3e586c}svg polyline{stroke-linejoin:round;stroke-linecap:round;fill:none}small{line-height:1.4}
+@media(max-width:600px){.demo{grid-template-columns:1fr;gap:4px}.line .rate{font-size:17px}.demo label{margin:8px 0}.line{gap:4px}}
+</style></head>
+<body id="top"><header><strong>Perseo · HF09 · 13 dicembre 2026</strong><h1>Quanto conta la stabilità della crescita?</h1>
+<p>Gli ETF che salgono con regolarità tendono anche ad aver guadagnato di più. Confrontando ETF con rendimenti passati simili, il vantaggio della crescita regolare varia fra panieri. Aggiungerla alla selezione di UNICA riduce il CAGR in tutti e tre.</p></header>
+<nav aria-label="Sezioni"><a href="#demo">Esempio</a><a href="#USA">USA</a><a href="#EU">Europa</a><a href="#TR">TR</a></nav>
+<section id="demo"><h2>Stesso +9%, percorsi diversi</h2>
+<p>Parti da 100 e arrivi a 109 dopo 21 sedute. Cambia i due valori intermedi per vedere come reagisce il punteggio. La linea tratteggiata indica tre rendimenti uguali.</p>
+<div class="demo"><div>
+<svg viewBox="0 0 360 224" role="img" aria-label="Esempio illustrativo di una crescita da 100 a 109 in tre intervalli">
+<g stroke="#c3d0d5"><path d="M37 24H340M37 78H340M37 132H340M37 186H340"/></g>
+<g text-anchor="end"><text x="32" y="29">112</text><text x="32" y="83">106</text><text x="32" y="137">100</text><text x="32" y="191">94</text></g>
+<polyline stroke="#8397a7" stroke-width="2.5" stroke-dasharray="4 6" points="40,132 140,105.77 240,78.78 340,51"/>
+<polyline id="track" stroke="#006e61" stroke-width="4" points="40,132 140,51 240,51 340,51"/>
+<g fill="#006e61"><circle cx="40" cy="132" r="5"/><circle id="c1" cx="140" cy="51" r="5"/><circle id="c2" cx="240" cy="51" r="5"/><circle cx="340" cy="51" r="5"/></g>
+<g text-anchor="middle"><text x="40" y="211">Inizio</text><text x="140" y="211">7</text><text x="240" y="211">14</text><text x="340" y="211">21</text></g>
+</svg></div>
+<div><div class="panel" aria-live="polite">Crescita stabile a 21 sedute<strong id="score">11,1 / 100</strong><small id="freq">1 tratto positivo su 3</small></div>
+<label>Valore alla seduta 7 · <output id="v1">109</output><input id="p1" type="range" min="94" max="112" value="109" step="0.01"></label>
+<label>Valore alla seduta 14 · <output id="v2">109</output><input id="p2" type="range" min="94" max="112" value="109" step="0.01"></label>
+<button id="equal">Crescita regolare</button><button id="spike">Un solo balzo</button><button id="dip">Con flessione</button></div></div>
+<p class="meta">Esempio matematico. Nel test usiamo la media dei punteggi a 21 e 63 sedute. Una crescita netta nulla o negativa ottiene zero. Il punteggio misura come si è distribuito il rialzo passato e non rappresenta una probabilità.</p></section>
+<section id="USA"><h2>USA</h2><h3>Rendimento nelle 21 sedute successive</h3>
+        <p>Nei 40 mesi comuni, i tre ETF con crescita più regolare avevano già guadagnato in media 22,65 punti in più dei tre meno regolari nelle 63 sedute precedenti.</p>
+        <div class="line"><span><span class="rate">+2,22 pp</span><small>Tra i tre più e i tre meno regolari</small></span><span><span class="rate">−0,12 pp</span><small>Fra ETF con guadagni passati simili</small></span></div>
+        <p class="meta">Il secondo confronto considera 100 coppie distribuite su 29 mesi. Sono due campioni differenti. La regolarità ha una relazione incerta con il rendimento successivo.</p>
+        <h3>Quanto migliora la previsione</h3>
+        <p>Riduzione relativa dell’errore dopo aver aggiunto l’indicatore a classifica, rendimenti passati, volatilità e stabilità del percorso. Un valore negativo indica un peggioramento.</p>
+        <table><thead><tr><th>Obiettivo su 21 sedute</th><th>Riduzione</th></tr></thead><tbody><tr><td>Stabilità della crescita futura</td><td class="pos">+0,20%</td></tr><tr><td>Tre tratti positivi</td><td class="neg">−0,13%</td></tr><tr><td>Rendimento</td><td class="neg">−0,08%</td></tr></tbody></table><h3>Conto completo su 58 mesi</h3><div class="over"><table><thead><tr><th>Criterio</th><th>Cambi</th><th>CAGR</th><th>Calo max</th></tr></thead><tbody><tr class=""><td>UNICA</td><td>0</td><td>50,30%</td><td>24,84%</td></tr><tr class=""><td>Volatilità e percorso</td><td>2</td><td>50,61%</td><td>24,84%</td></tr><tr class="bold"><td>Con crescita stabile</td><td>5</td><td>48,37%</td><td>24,85%</td></tr><tr class=""><td>Solo crescita stabile</td><td>4</td><td>48,54%</td><td>24,85%</td></tr><tr class=""><td>Solo rendimento a 63</td><td>5</td><td>54,43%</td><td>24,85%</td></tr><tr class=""><td>Blocchi di 5 sedute</td><td>6</td><td>56,24%</td><td>24,84%</td></tr><tr class=""><td>Avviso sul vicino</td><td>2</td><td>50,61%</td><td>24,84%</td></tr><tr class=""><td>Avviso confermato</td><td>1</td><td>50,61%</td><td>24,84%</td></tr></tbody></table></div><p class="note">La variante a intervalli di cinque sedute guadagna 5,94 punti di CAGR. Quattro dei sei cambi coincidono con la scelta basata sul solo rendimento a 63 sedute. Escludendo i tre mesi più favorevoli, il vantaggio scompare.</p><p class="meta">Nella regola integrata i tre criteri hanno lo stesso peso. L’avviso riguarda solo il vicino subito dietro quando è meno volatile e più stabile. La conferma richiede anche una crescita più regolare.</p><h3>Regola integrata · 5 cambi</h3><p class="meta">Apri una data per confrontare i due ETF. A destra trovi il contributo al CAGR simulato di quel singolo cambio.</p><details><summary><span>03/05/2022<small>Dal 1° al 2° posto ORIG</small></span><strong class="pos">+0,37 pp</strong></summary>
+                <div class="inner"><p>Il conto cambia il piano senza comprare il sostituto quel giorno. Anche il rendimento a 63 sedute porta allo stesso cambio.</p><table><thead><tr><th>Prima del piano</th><th>Uscente</th><th>Entrante</th></tr></thead><tbody>
+                <tr><td>Rendimento a 63</td><td>22,68%</td><td>25,45%</td></tr>
+                <tr><td>Tratti positivi a 63</td><td>6/9</td><td>7/9</td></tr>
+                <tr><td>Stabilità della crescita su 100</td><td>10,8</td><td>11,6</td></tr>
+                </tbody></table><p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−1,93 pp</b>. Omettendo questo cambio <b>−2,30 pp</b>.</p></div></details><details><summary><span>04/03/2024<small>Dal 2° al 3° posto ORIG</small></span><strong class="pos">+0,30 pp</strong></summary>
+                <div class="inner"><p>Il conto compra il sostituto. Anche il rendimento a 63 sedute porta allo stesso cambio.</p><table><thead><tr><th>Prima del piano</th><th>Uscente</th><th>Entrante</th></tr></thead><tbody>
+                <tr><td>Rendimento a 63</td><td>−25,50%</td><td>15,22%</td></tr>
+                <tr><td>Tratti positivi a 63</td><td>2/9</td><td>6/9</td></tr>
+                <tr><td>Stabilità della crescita su 100</td><td>0,0</td><td>19,6</td></tr>
+                </tbody></table><p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−1,93 pp</b>. Omettendo questo cambio <b>−2,24 pp</b>.</p></div></details><details><summary><span>04/06/2024<small>Dal 8° al 5° posto ORIG</small></span><strong class="neg">−2,16 pp</strong></summary>
+                <div class="inner"><p>Il conto compra il sostituto.</p><table><thead><tr><th>Prima del piano</th><th>Uscente</th><th>Entrante</th></tr></thead><tbody>
+                <tr><td>Rendimento a 63</td><td>0,13%</td><td>13,10%</td></tr>
+                <tr><td>Tratti positivi a 63</td><td>3/9</td><td>6/9</td></tr>
+                <tr><td>Stabilità della crescita su 100</td><td>11,5</td><td>14,4</td></tr>
+                </tbody></table><p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−1,93 pp</b>. Omettendo questo cambio <b>+0,23 pp</b>.</p></div></details><details><summary><span>03/01/2025<small>Dal 2° al 3° posto ORIG</small></span><strong class="pos">+0,01 pp</strong></summary>
+                <div class="inner"><p>Il conto compra il sostituto.</p><table><thead><tr><th>Prima del piano</th><th>Uscente</th><th>Entrante</th></tr></thead><tbody>
+                <tr><td>Rendimento a 63</td><td>8,25%</td><td>8,17%</td></tr>
+                <tr><td>Tratti positivi a 63</td><td>5/9</td><td>5/9</td></tr>
+                <tr><td>Stabilità della crescita su 100</td><td>2,4</td><td>2,3</td></tr>
+                </tbody></table><p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−1,93 pp</b>. Omettendo questo cambio <b>−1,94 pp</b>.</p></div></details><details><summary><span>02/09/2026<small>Dal 1° al 2° posto ORIG</small></span><strong class="neg">−0,45 pp</strong></summary>
+                <div class="inner"><p>Il conto compra il sostituto.</p><table><thead><tr><th>Prima del piano</th><th>Uscente</th><th>Entrante</th></tr></thead><tbody>
+                <tr><td>Rendimento a 63</td><td>−9,87%</td><td>−14,81%</td></tr>
+                <tr><td>Tratti positivi a 63</td><td>4/9</td><td>3/9</td></tr>
+                <tr><td>Stabilità della crescita su 100</td><td>3,3</td><td>4,5</td></tr>
+                </tbody></table><p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−1,93 pp</b>. Omettendo questo cambio <b>−1,48 pp</b>.</p></div></details><h3>Blocchi di 5 sedute · 6 cambi</h3><p class="meta">Apri una data per confrontare i due ETF. A destra trovi il contributo al CAGR simulato di quel singolo cambio.</p><details><summary><span>04/03/2024<small>Dal 2° al 3° posto ORIG</small></span><strong class="pos">+0,32 pp</strong></summary>
+                <div class="inner"><p>Il conto compra il sostituto. Anche il rendimento a 63 sedute porta allo stesso cambio.</p><table><thead><tr><th>Prima del piano</th><th>Uscente</th><th>Entrante</th></tr></thead><tbody>
+                <tr><td>Rendimento a 63</td><td>−25,50%</td><td>15,22%</td></tr>
+                <tr><td>Tratti positivi a 63</td><td>2/9</td><td>6/9</td></tr>
+                <tr><td>Stabilità della crescita su 100</td><td>0,0</td><td>29,6</td></tr>
+                </tbody></table><p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>+5,94 pp</b>. Omettendo questo cambio <b>+5,62 pp</b>.</p></div></details><details><summary><span>04/06/2024<small>Dal 8° al 7° posto ORIG</small></span><strong class="neg">−2,08 pp</strong></summary>
+                <div class="inner"><p>Il conto compra il sostituto. Anche il rendimento a 63 sedute porta allo stesso cambio.</p><table><thead><tr><th>Prima del piano</th><th>Uscente</th><th>Entrante</th></tr></thead><tbody>
+                <tr><td>Rendimento a 63</td><td>0,13%</td><td>27,58%</td></tr>
+                <tr><td>Tratti positivi a 63</td><td>3/9</td><td>5/9</td></tr>
+                <tr><td>Stabilità della crescita su 100</td><td>0,0</td><td>9,0</td></tr>
+                </tbody></table><p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>+5,94 pp</b>. Omettendo questo cambio <b>+8,01 pp</b>.</p></div></details><details><summary><span>04/11/2024<small>Dal 4° al 5° posto ORIG</small></span><strong class="pos">+2,18 pp</strong></summary>
+                <div class="inner"><p>Il conto compra il sostituto.</p><table><thead><tr><th>Prima del piano</th><th>Uscente</th><th>Entrante</th></tr></thead><tbody>
+                <tr><td>Rendimento a 63</td><td>30,40%</td><td>18,83%</td></tr>
+                <tr><td>Tratti positivi a 63</td><td>6/9</td><td>5/9</td></tr>
+                <tr><td>Stabilità della crescita su 100</td><td>3,1</td><td>7,8</td></tr>
+                </tbody></table><p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>+5,94 pp</b>. Omettendo questo cambio <b>+3,76 pp</b>.</p></div></details><details><summary><span>03/01/2025<small>Dal 2° al 3° posto ORIG</small></span><strong class="pos">+0,01 pp</strong></summary>
+                <div class="inner"><p>Il conto compra il sostituto.</p><table><thead><tr><th>Prima del piano</th><th>Uscente</th><th>Entrante</th></tr></thead><tbody>
+                <tr><td>Rendimento a 63</td><td>8,25%</td><td>8,17%</td></tr>
+                <tr><td>Tratti positivi a 63</td><td>5/9</td><td>5/9</td></tr>
+                <tr><td>Stabilità della crescita su 100</td><td>3,5</td><td>3,6</td></tr>
+                </tbody></table><p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>+5,94 pp</b>. Omettendo questo cambio <b>+5,93 pp</b>.</p></div></details><details><summary><span>02/09/2026<small>Dal 7° al 6° posto ORIG</small></span><strong class="pos">+1,85 pp</strong></summary>
+                <div class="inner"><p>Il conto cambia il piano senza comprare il sostituto quel giorno. Anche il rendimento a 63 sedute porta allo stesso cambio.</p><table><thead><tr><th>Prima del piano</th><th>Uscente</th><th>Entrante</th></tr></thead><tbody>
+                <tr><td>Rendimento a 63</td><td>2,72%</td><td>5,05%</td></tr>
+                <tr><td>Tratti positivi a 63</td><td>5/9</td><td>5/9</td></tr>
+                <tr><td>Stabilità della crescita su 100</td><td>0,2</td><td>0,4</td></tr>
+                </tbody></table><p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>+5,94 pp</b>. Omettendo questo cambio <b>+4,09 pp</b>.</p></div></details><details><summary><span>02/10/2026<small>Dal 10° al 9° posto ORIG</small></span><strong class="pos">+3,69 pp</strong></summary>
+                <div class="inner"><p>Il conto compra il sostituto. Anche il rendimento a 63 sedute porta allo stesso cambio.</p><table><thead><tr><th>Prima del piano</th><th>Uscente</th><th>Entrante</th></tr></thead><tbody>
+                <tr><td>Rendimento a 63</td><td>1,58%</td><td>27,04%</td></tr>
+                <tr><td>Tratti positivi a 63</td><td>5/9</td><td>7/9</td></tr>
+                <tr><td>Stabilità della crescita su 100</td><td>0,1</td><td>9,7</td></tr>
+                </tbody></table><p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>+5,94 pp</b>. Omettendo questo cambio <b>+2,24 pp</b>.</p></div></details></section><section id="EU"><h2>Europa</h2><h3>Rendimento nelle 21 sedute successive</h3>
+        <p>Nei 40 mesi comuni, i tre ETF con crescita più regolare avevano già guadagnato in media 9,18 punti in più dei tre meno regolari nelle 63 sedute precedenti.</p>
+        <div class="line"><span><span class="rate">+0,81 pp</span><small>Tra i tre più e i tre meno regolari</small></span><span><span class="rate">+0,31 pp</span><small>Fra ETF con guadagni passati simili</small></span></div>
+        <p class="meta">Il secondo confronto considera 171 coppie distribuite su 40 mesi. Sono due campioni differenti. La regolarità ha una relazione incerta con il rendimento successivo.</p>
+        <h3>Quanto migliora la previsione</h3>
+        <p>Riduzione relativa dell’errore dopo aver aggiunto l’indicatore a classifica, rendimenti passati, volatilità e stabilità del percorso. Un valore negativo indica un peggioramento.</p>
+        <table><thead><tr><th>Obiettivo su 21 sedute</th><th>Riduzione</th></tr></thead><tbody><tr><td>Stabilità della crescita futura</td><td class="pos">+0,02%</td></tr><tr><td>Tre tratti positivi</td><td class="pos">+0,44%</td></tr><tr><td>Rendimento</td><td class="neg">−0,21%</td></tr></tbody></table><h3>Conto completo su 58 mesi</h3><div class="over"><table><thead><tr><th>Criterio</th><th>Cambi</th><th>CAGR</th><th>Calo max</th></tr></thead><tbody><tr class=""><td>UNICA</td><td>0</td><td>24,36%</td><td>18,83%</td></tr><tr class=""><td>Volatilità e percorso</td><td>16</td><td>21,99%</td><td>16,81%</td></tr><tr class="bold"><td>Con crescita stabile</td><td>15</td><td>19,20%</td><td>18,83%</td></tr><tr class=""><td>Solo crescita stabile</td><td>12</td><td>19,76%</td><td>18,83%</td></tr><tr class=""><td>Solo rendimento a 63</td><td>15</td><td>21,98%</td><td>18,83%</td></tr><tr class=""><td>Blocchi di 5 sedute</td><td>8</td><td>20,87%</td><td>20,40%</td></tr><tr class=""><td>Avviso sul vicino</td><td>3</td><td>23,96%</td><td>18,83%</td></tr><tr class=""><td>Avviso confermato</td><td>1</td><td>24,27%</td><td>18,83%</td></tr></tbody></table></div><p class="note">Con guadagni passati simili, il titolo con crescita più regolare ha un leggero vantaggio medio. Nella selezione effettiva l’aggiunta alla regola precedente costa 2,79 punti di CAGR.</p><p class="meta">Nella regola integrata i tre criteri hanno lo stesso peso. L’avviso riguarda solo il vicino subito dietro quando è meno volatile e più stabile. La conferma richiede anche una crescita più regolare.</p><h3>Regola integrata · 15 cambi</h3><p class="meta">Apri una data per confrontare i due ETF. A destra trovi il contributo al CAGR simulato di quel singolo cambio.</p><details><summary><span>01/09/2022<small>Dal 8° al 9° posto ORIG</small></span><strong class="neg">−0,34 pp</strong></summary>
+                <div class="inner"><p>Il conto compra il sostituto. Anche il rendimento a 63 sedute porta allo stesso cambio. Almeno una delle due serie ha chiusure mancanti nelle ultime 64 sedute.</p><table><thead><tr><th>Prima del piano</th><th>Uscente</th><th>Entrante</th></tr></thead><tbody>
+                <tr><td>Rendimento a 63</td><td>−12,44%</td><td>−6,15%</td></tr>
+                <tr><td>Tratti positivi a 63</td><td>4/9</td><td>6/9</td></tr>
+                <tr><td>Stabilità della crescita su 100</td><td>0,0</td><td>0,0</td></tr>
+                </tbody></table><p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−5,16 pp</b>. Omettendo questo cambio <b>−4,82 pp</b>.</p></div></details><details><summary><span>03/10/2022<small>Dal 7° al 8° posto ORIG</small></span><strong class="pos">+0,04 pp</strong></summary>
+                <div class="inner"><p>Il conto compra il sostituto. Anche il rendimento a 63 sedute porta allo stesso cambio. Almeno una delle due serie ha chiusure mancanti nelle ultime 64 sedute.</p><table><thead><tr><th>Prima del piano</th><th>Uscente</th><th>Entrante</th></tr></thead><tbody>
+                <tr><td>Rendimento a 63</td><td>−15,66%</td><td>−2,79%</td></tr>
+                <tr><td>Tratti positivi a 63</td><td>5/9</td><td>4/9</td></tr>
+                <tr><td>Stabilità della crescita su 100</td><td>0,0</td><td>0,0</td></tr>
+                </tbody></table><p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−5,16 pp</b>. Omettendo questo cambio <b>−5,20 pp</b>.</p></div></details><details><summary><span>01/12/2022<small>Dal 3° al 2° posto ORIG</small></span><strong class="neg">−0,48 pp</strong></summary>
+                <div class="inner"><p>Il conto compra il sostituto. Anche il rendimento a 63 sedute porta allo stesso cambio.</p><table><thead><tr><th>Prima del piano</th><th>Uscente</th><th>Entrante</th></tr></thead><tbody>
+                <tr><td>Rendimento a 63</td><td>−10,42%</td><td>−9,28%</td></tr>
+                <tr><td>Tratti positivi a 63</td><td>3/9</td><td>3/9</td></tr>
+                <tr><td>Stabilità della crescita su 100</td><td>0,0</td><td>0,2</td></tr>
+                </tbody></table><p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−5,16 pp</b>. Omettendo questo cambio <b>−4,68 pp</b>.</p></div></details><details><summary><span>02/05/2023<small>Dal 3° al 2° posto ORIG</small></span><strong class="neg">−0,10 pp</strong></summary>
+                <div class="inner"><p>Il conto compra il sostituto. Anche il rendimento a 63 sedute porta allo stesso cambio.</p><table><thead><tr><th>Prima del piano</th><th>Uscente</th><th>Entrante</th></tr></thead><tbody>
+                <tr><td>Rendimento a 63</td><td>−3,73%</td><td>−3,11%</td></tr>
+                <tr><td>Tratti positivi a 63</td><td>6/9</td><td>6/9</td></tr>
+                <tr><td>Stabilità della crescita su 100</td><td>5,4</td><td>5,9</td></tr>
+                </tbody></table><p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−5,16 pp</b>. Omettendo questo cambio <b>−5,07 pp</b>.</p></div></details><details><summary><span>01/06/2023<small>Dal 1° al 3° posto ORIG</small></span><strong class="neg">−0,08 pp</strong></summary>
+                <div class="inner"><p>Il conto compra il sostituto.</p><table><thead><tr><th>Prima del piano</th><th>Uscente</th><th>Entrante</th></tr></thead><tbody>
+                <tr><td>Rendimento a 63</td><td>−13,34%</td><td>−11,00%</td></tr>
+                <tr><td>Tratti positivi a 63</td><td>5/9</td><td>5/9</td></tr>
+                <tr><td>Stabilità della crescita su 100</td><td>0,0</td><td>0,0</td></tr>
+                </tbody></table><p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−5,16 pp</b>. Omettendo questo cambio <b>−5,08 pp</b>.</p></div></details><details><summary><span>03/07/2023<small>Dal 2° al 1° posto ORIG</small></span><strong class="pos">+0,34 pp</strong></summary>
+                <div class="inner"><p>Il conto compra il sostituto. Anche il rendimento a 63 sedute porta allo stesso cambio. Almeno una delle due serie ha chiusure mancanti nelle ultime 64 sedute.</p><table><thead><tr><th>Prima del piano</th><th>Uscente</th><th>Entrante</th></tr></thead><tbody>
+                <tr><td>Rendimento a 63</td><td>−7,38%</td><td>2,65%</td></tr>
+                <tr><td>Tratti positivi a 63</td><td>3/9</td><td>4/9</td></tr>
+                <tr><td>Stabilità della crescita su 100</td><td>0,1</td><td>0,6</td></tr>
+                </tbody></table><p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−5,16 pp</b>. Omettendo questo cambio <b>−5,50 pp</b>.</p></div></details><details><summary><span>01/09/2023<small>Dal 4° al 3° posto ORIG</small></span><strong class="neg">−0,17 pp</strong></summary>
+                <div class="inner"><p>Il conto compra il sostituto.</p><table><thead><tr><th>Prima del piano</th><th>Uscente</th><th>Entrante</th></tr></thead><tbody>
+                <tr><td>Rendimento a 63</td><td>9,86%</td><td>0,34%</td></tr>
+                <tr><td>Tratti positivi a 63</td><td>6/9</td><td>3/9</td></tr>
+                <tr><td>Stabilità della crescita su 100</td><td>11,3</td><td>10,7</td></tr>
+                </tbody></table><p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−5,16 pp</b>. Omettendo questo cambio <b>−4,99 pp</b>.</p></div></details><details><summary><span>01/10/2024<small>Dal 9° al 8° posto ORIG</small></span><strong class="pos">+0,05 pp</strong></summary>
+                <div class="inner"><p>Il conto compra il sostituto. Anche il rendimento a 63 sedute porta allo stesso cambio.</p><table><thead><tr><th>Prima del piano</th><th>Uscente</th><th>Entrante</th></tr></thead><tbody>
+                <tr><td>Rendimento a 63</td><td>−8,08%</td><td>12,33%</td></tr>
+                <tr><td>Tratti positivi a 63</td><td>4/9</td><td>6/9</td></tr>
+                <tr><td>Stabilità della crescita su 100</td><td>0,0</td><td>16,2</td></tr>
+                </tbody></table><p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−5,16 pp</b>. Omettendo questo cambio <b>−5,21 pp</b>.</p></div></details><details><summary><span>02/05/2025<small>Dal 7° al 8° posto ORIG</small></span><strong class="pos">+0,16 pp</strong></summary>
+                <div class="inner"><p>Il conto compra il sostituto. Anche il rendimento a 63 sedute porta allo stesso cambio.</p><table><thead><tr><th>Prima del piano</th><th>Uscente</th><th>Entrante</th></tr></thead><tbody>
+                <tr><td>Rendimento a 63</td><td>−7,89%</td><td>8,07%</td></tr>
+                <tr><td>Tratti positivi a 63</td><td>5/9</td><td>7/9</td></tr>
+                <tr><td>Stabilità della crescita su 100</td><td>0,0</td><td>3,0</td></tr>
+                </tbody></table><p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−5,16 pp</b>. Omettendo questo cambio <b>−5,32 pp</b>.</p></div></details><details><summary><span>02/06/2025<small>Dal 4° al 3° posto ORIG</small></span><strong class="pos">+0,25 pp</strong></summary>
+                <div class="inner"><p>Il conto compra il sostituto. Anche il rendimento a 63 sedute porta allo stesso cambio.</p><table><thead><tr><th>Prima del piano</th><th>Uscente</th><th>Entrante</th></tr></thead><tbody>
+                <tr><td>Rendimento a 63</td><td>−3,18%</td><td>6,88%</td></tr>
+                <tr><td>Tratti positivi a 63</td><td>5/9</td><td>6/9</td></tr>
+                <tr><td>Stabilità della crescita su 100</td><td>9,2</td><td>7,1</td></tr>
+                </tbody></table><p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−5,16 pp</b>. Omettendo questo cambio <b>−5,41 pp</b>.</p></div></details><details><summary><span>01/07/2025<small>Dal 9° al 6° posto ORIG</small></span><strong class="neg">−1,72 pp</strong></summary>
+                <div class="inner"><p>Il conto compra il sostituto. Anche il rendimento a 63 sedute porta allo stesso cambio.</p><table><thead><tr><th>Prima del piano</th><th>Uscente</th><th>Entrante</th></tr></thead><tbody>
+                <tr><td>Rendimento a 63</td><td>8,94%</td><td>9,29%</td></tr>
+                <tr><td>Tratti positivi a 63</td><td>5/9</td><td>5/9</td></tr>
+                <tr><td>Stabilità della crescita su 100</td><td>0,5</td><td>21,3</td></tr>
+                </tbody></table><p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−5,16 pp</b>. Omettendo questo cambio <b>−3,44 pp</b>.</p></div></details><details><summary><span>01/12/2025<small>Dal 8° al 9° posto ORIG</small></span><strong class="neg">−1,60 pp</strong></summary>
+                <div class="inner"><p>Il conto compra il sostituto.</p><table><thead><tr><th>Prima del piano</th><th>Uscente</th><th>Entrante</th></tr></thead><tbody>
+                <tr><td>Rendimento a 63</td><td>18,75%</td><td>7,95%</td></tr>
+                <tr><td>Tratti positivi a 63</td><td>6/9</td><td>5/9</td></tr>
+                <tr><td>Stabilità della crescita su 100</td><td>11,9</td><td>36,3</td></tr>
+                </tbody></table><p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−5,16 pp</b>. Omettendo questo cambio <b>−3,56 pp</b>.</p></div></details><details><summary><span>02/02/2026<small>Dal 1° al 2° posto ORIG</small></span><strong class="pos">+0,22 pp</strong></summary>
+                <div class="inner"><p>Il conto compra il sostituto. Anche il rendimento a 63 sedute porta allo stesso cambio.</p><table><thead><tr><th>Prima del piano</th><th>Uscente</th><th>Entrante</th></tr></thead><tbody>
+                <tr><td>Rendimento a 63</td><td>0,45%</td><td>6,26%</td></tr>
+                <tr><td>Tratti positivi a 63</td><td>3/9</td><td>5/9</td></tr>
+                <tr><td>Stabilità della crescita su 100</td><td>1,9</td><td>8,2</td></tr>
+                </tbody></table><p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−5,16 pp</b>. Omettendo questo cambio <b>−5,38 pp</b>.</p></div></details><details><summary><span>04/05/2026<small>Dal 1° al 2° posto ORIG</small></span><strong class="neg">−0,01 pp</strong></summary>
+                <div class="inner"><p>Il conto compra il sostituto.</p><table><thead><tr><th>Prima del piano</th><th>Uscente</th><th>Entrante</th></tr></thead><tbody>
+                <tr><td>Rendimento a 63</td><td>−2,42%</td><td>−2,64%</td></tr>
+                <tr><td>Tratti positivi a 63</td><td>3/9</td><td>3/9</td></tr>
+                <tr><td>Stabilità della crescita su 100</td><td>10,0</td><td>10,1</td></tr>
+                </tbody></table><p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−5,16 pp</b>. Omettendo questo cambio <b>−5,15 pp</b>.</p></div></details><details><summary><span>01/07/2026<small>Dal 5° al 6° posto ORIG</small></span><strong class="neg">−1,21 pp</strong></summary>
+                <div class="inner"><p>Il conto compra il sostituto.</p><table><thead><tr><th>Prima del piano</th><th>Uscente</th><th>Entrante</th></tr></thead><tbody>
+                <tr><td>Rendimento a 63</td><td>27,19%</td><td>10,55%</td></tr>
+                <tr><td>Tratti positivi a 63</td><td>6/9</td><td>4/9</td></tr>
+                <tr><td>Stabilità della crescita su 100</td><td>11,5</td><td>2,8</td></tr>
+                </tbody></table><p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−5,16 pp</b>. Omettendo questo cambio <b>−3,95 pp</b>.</p></div></details><h3>Blocchi di 5 sedute · 8 cambi</h3><p class="meta">Apri una data per confrontare i due ETF. A destra trovi il contributo al CAGR simulato di quel singolo cambio.</p><details><summary><span>02/05/2022<small>Dal 6° al 8° posto ORIG</small></span><strong class="neg">−2,06 pp</strong></summary>
+                <div class="inner"><p>Il conto compra il sostituto.</p><table><thead><tr><th>Prima del piano</th><th>Uscente</th><th>Entrante</th></tr></thead><tbody>
+                <tr><td>Rendimento a 63</td><td>7,36%</td><td>12,94%</td></tr>
+                <tr><td>Tratti positivi a 63</td><td>6/9</td><td>7/9</td></tr>
+                <tr><td>Stabilità della crescita su 100</td><td>2,0</td><td>3,9</td></tr>
+                </tbody></table><p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−3,49 pp</b>. Omettendo questo cambio <b>−1,43 pp</b>.</p></div></details><details><summary><span>03/10/2022<small>Dal 7° al 8° posto ORIG</small></span><strong class="pos">+0,04 pp</strong></summary>
+                <div class="inner"><p>Il conto compra il sostituto. Anche il rendimento a 63 sedute porta allo stesso cambio. Almeno una delle due serie ha chiusure mancanti nelle ultime 64 sedute.</p><table><thead><tr><th>Prima del piano</th><th>Uscente</th><th>Entrante</th></tr></thead><tbody>
+                <tr><td>Rendimento a 63</td><td>−15,66%</td><td>−2,79%</td></tr>
+                <tr><td>Tratti positivi a 63</td><td>5/9</td><td>4/9</td></tr>
+                <tr><td>Stabilità della crescita su 100</td><td>0,0</td><td>0,0</td></tr>
+                </tbody></table><p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−3,49 pp</b>. Omettendo questo cambio <b>−3,53 pp</b>.</p></div></details><details><summary><span>03/01/2023<small>Dal 2° al 1° posto ORIG</small></span><strong class="pos">+0,13 pp</strong></summary>
+                <div class="inner"><p>Il conto compra il sostituto. Almeno una delle due serie ha chiusure mancanti nelle ultime 64 sedute.</p><table><thead><tr><th>Prima del piano</th><th>Uscente</th><th>Entrante</th></tr></thead><tbody>
+                <tr><td>Rendimento a 63</td><td>8,30%</td><td>6,12%</td></tr>
+                <tr><td>Tratti positivi a 63</td><td>5/9</td><td>5/9</td></tr>
+                <tr><td>Stabilità della crescita su 100</td><td>0,2</td><td>1,8</td></tr>
+                </tbody></table><p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−3,49 pp</b>. Omettendo questo cambio <b>−3,62 pp</b>.</p></div></details><details><summary><span>01/10/2024<small>Dal 9° al 8° posto ORIG</small></span><strong class="pos">+0,05 pp</strong></summary>
+                <div class="inner"><p>Il conto compra il sostituto. Anche il rendimento a 63 sedute porta allo stesso cambio.</p><table><thead><tr><th>Prima del piano</th><th>Uscente</th><th>Entrante</th></tr></thead><tbody>
+                <tr><td>Rendimento a 63</td><td>−8,08%</td><td>12,33%</td></tr>
+                <tr><td>Tratti positivi a 63</td><td>4/9</td><td>6/9</td></tr>
+                <tr><td>Stabilità della crescita su 100</td><td>0,0</td><td>14,1</td></tr>
+                </tbody></table><p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−3,49 pp</b>. Omettendo questo cambio <b>−3,55 pp</b>.</p></div></details><details><summary><span>02/05/2025<small>Dal 7° al 8° posto ORIG</small></span><strong class="neg">−0,11 pp</strong></summary>
+                <div class="inner"><p>Il conto compra il sostituto. Anche il rendimento a 63 sedute porta allo stesso cambio.</p><table><thead><tr><th>Prima del piano</th><th>Uscente</th><th>Entrante</th></tr></thead><tbody>
+                <tr><td>Rendimento a 63</td><td>−7,89%</td><td>8,07%</td></tr>
+                <tr><td>Tratti positivi a 63</td><td>5/9</td><td>7/9</td></tr>
+                <tr><td>Stabilità della crescita su 100</td><td>0,0</td><td>2,1</td></tr>
+                </tbody></table><p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−3,49 pp</b>. Omettendo questo cambio <b>−3,38 pp</b>.</p></div></details><details><summary><span>02/06/2025<small>Dal 4° al 3° posto ORIG</small></span><strong class="neg">−0,02 pp</strong></summary>
+                <div class="inner"><p>Il conto compra il sostituto. Anche il rendimento a 63 sedute porta allo stesso cambio.</p><table><thead><tr><th>Prima del piano</th><th>Uscente</th><th>Entrante</th></tr></thead><tbody>
+                <tr><td>Rendimento a 63</td><td>−3,18%</td><td>6,88%</td></tr>
+                <tr><td>Tratti positivi a 63</td><td>5/9</td><td>6/9</td></tr>
+                <tr><td>Stabilità della crescita su 100</td><td>0,0</td><td>1,9</td></tr>
+                </tbody></table><p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−3,49 pp</b>. Omettendo questo cambio <b>−3,47 pp</b>.</p></div></details><details><summary><span>01/07/2025<small>Dal 9° al 6° posto ORIG</small></span><strong class="neg">−1,74 pp</strong></summary>
+                <div class="inner"><p>Il conto compra il sostituto. Anche il rendimento a 63 sedute porta allo stesso cambio.</p><table><thead><tr><th>Prima del piano</th><th>Uscente</th><th>Entrante</th></tr></thead><tbody>
+                <tr><td>Rendimento a 63</td><td>8,94%</td><td>9,29%</td></tr>
+                <tr><td>Tratti positivi a 63</td><td>5/9</td><td>5/9</td></tr>
+                <tr><td>Stabilità della crescita su 100</td><td>0,9</td><td>2,0</td></tr>
+                </tbody></table><p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−3,49 pp</b>. Omettendo questo cambio <b>−1,75 pp</b>.</p></div></details><details><summary><span>02/02/2026<small>Dal 1° al 2° posto ORIG</small></span><strong class="pos">+0,22 pp</strong></summary>
+                <div class="inner"><p>Il conto compra il sostituto. Anche il rendimento a 63 sedute porta allo stesso cambio.</p><table><thead><tr><th>Prima del piano</th><th>Uscente</th><th>Entrante</th></tr></thead><tbody>
+                <tr><td>Rendimento a 63</td><td>0,45%</td><td>6,26%</td></tr>
+                <tr><td>Tratti positivi a 63</td><td>3/9</td><td>5/9</td></tr>
+                <tr><td>Stabilità della crescita su 100</td><td>0,0</td><td>1,6</td></tr>
+                </tbody></table><p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−3,49 pp</b>. Omettendo questo cambio <b>−3,72 pp</b>.</p></div></details></section><section id="TR"><h2>Trade Republic</h2><h3>Rendimento nelle 21 sedute successive</h3>
+        <p>Nei 40 mesi comuni, i tre ETF con crescita più regolare avevano già guadagnato in media 11,25 punti in più dei tre meno regolari nelle 63 sedute precedenti.</p>
+        <div class="line"><span><span class="rate">+1,28 pp</span><small>Tra i tre più e i tre meno regolari</small></span><span><span class="rate">+0,08 pp</span><small>Fra ETF con guadagni passati simili</small></span></div>
+        <p class="meta">Il secondo confronto considera 185 coppie distribuite su 31 mesi. Sono due campioni differenti. La regolarità ha una relazione incerta con il rendimento successivo.</p>
+        <h3>Quanto migliora la previsione</h3>
+        <p>Riduzione relativa dell’errore dopo aver aggiunto l’indicatore a classifica, rendimenti passati, volatilità e stabilità del percorso. Un valore negativo indica un peggioramento.</p>
+        <table><thead><tr><th>Obiettivo su 21 sedute</th><th>Riduzione</th></tr></thead><tbody><tr><td>Stabilità della crescita futura</td><td class="neg">−0,29%</td></tr><tr><td>Tre tratti positivi</td><td class="neg">−0,60%</td></tr><tr><td>Rendimento</td><td class="neg">−0,26%</td></tr></tbody></table><h3>Conto completo su 58 mesi</h3><div class="over"><table><thead><tr><th>Criterio</th><th>Cambi</th><th>CAGR</th><th>Calo max</th></tr></thead><tbody><tr class=""><td>UNICA</td><td>0</td><td>42,65%</td><td>26,31%</td></tr><tr class=""><td>Volatilità e percorso</td><td>7</td><td>41,43%</td><td>26,32%</td></tr><tr class="bold"><td>Con crescita stabile</td><td>6</td><td>41,41%</td><td>26,32%</td></tr><tr class=""><td>Solo crescita stabile</td><td>3</td><td>43,64%</td><td>26,31%</td></tr><tr class=""><td>Solo rendimento a 63</td><td>6</td><td>41,92%</td><td>26,31%</td></tr><tr class=""><td>Blocchi di 5 sedute</td><td>3</td><td>43,61%</td><td>26,31%</td></tr><tr class=""><td>Avviso sul vicino</td><td>2</td><td>43,74%</td><td>26,31%</td></tr><tr class=""><td>Avviso confermato</td><td>2</td><td>43,74%</td><td>26,31%</td></tr></tbody></table></div><p class="note">La crescita stabile da sola guadagna 0,99 punti di CAGR. Omettendo il 3 maggio 2022 lo scarto diventa −0,34 punti. Il filtro supplementare sull’avviso lascia invariati i due cambi.</p><p class="meta">Nella regola integrata i tre criteri hanno lo stesso peso. L’avviso riguarda solo il vicino subito dietro quando è meno volatile e più stabile. La conferma richiede anche una crescita più regolare.</p><h3>Regola integrata · 6 cambi</h3><p class="meta">Apri una data per confrontare i due ETF. A destra trovi il contributo al CAGR simulato di quel singolo cambio.</p><details><summary><span>04/04/2022<small>Dal 2° al 3° posto ORIG</small></span><strong class="neg">−0,25 pp</strong></summary>
+                <div class="inner"><p>Il conto compra il sostituto. Anche il rendimento a 63 sedute porta allo stesso cambio.</p><table><thead><tr><th>Prima del piano</th><th>Uscente</th><th>Entrante</th></tr></thead><tbody>
+                <tr><td>Rendimento a 63</td><td>−12,90%</td><td>−9,02%</td></tr>
+                <tr><td>Tratti positivi a 63</td><td>3/9</td><td>4/9</td></tr>
+                <tr><td>Stabilità della crescita su 100</td><td>9,3</td><td>44,4</td></tr>
+                </tbody></table><p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−1,23 pp</b>. Omettendo questo cambio <b>−0,99 pp</b>.</p></div></details><details><summary><span>03/05/2022<small>Dal 1° al 2° posto ORIG</small></span><strong class="pos">+1,32 pp</strong></summary>
+                <div class="inner"><p>Il conto compra il sostituto. Anche il rendimento a 63 sedute porta allo stesso cambio. Almeno una delle due serie ha chiusure mancanti nelle ultime 64 sedute.</p><table><thead><tr><th>Prima del piano</th><th>Uscente</th><th>Entrante</th></tr></thead><tbody>
+                <tr><td>Rendimento a 63</td><td>5,71%</td><td>17,22%</td></tr>
+                <tr><td>Tratti positivi a 63</td><td>5/9</td><td>9/9</td></tr>
+                <tr><td>Stabilità della crescita su 100</td><td>0,5</td><td>77,3</td></tr>
+                </tbody></table><p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−1,23 pp</b>. Omettendo questo cambio <b>−2,55 pp</b>.</p></div></details><details><summary><span>02/02/2023<small>Dal 1° al 2° posto ORIG</small></span><strong class="neg">−0,09 pp</strong></summary>
+                <div class="inner"><p>Il conto compra il sostituto. Anche il rendimento a 63 sedute porta allo stesso cambio.</p><table><thead><tr><th>Prima del piano</th><th>Uscente</th><th>Entrante</th></tr></thead><tbody>
+                <tr><td>Rendimento a 63</td><td>27,42%</td><td>28,53%</td></tr>
+                <tr><td>Tratti positivi a 63</td><td>5/9</td><td>5/9</td></tr>
+                <tr><td>Stabilità della crescita su 100</td><td>9,8</td><td>10,1</td></tr>
+                </tbody></table><p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−1,23 pp</b>. Omettendo questo cambio <b>−1,14 pp</b>.</p></div></details><details><summary><span>02/04/2025<small>Dal 2° al 3° posto ORIG</small></span><strong class="neg">−0,79 pp</strong></summary>
+                <div class="inner"><p>Il conto compra il sostituto. Anche il rendimento a 63 sedute porta allo stesso cambio.</p><table><thead><tr><th>Prima del piano</th><th>Uscente</th><th>Entrante</th></tr></thead><tbody>
+                <tr><td>Rendimento a 63</td><td>−31,86%</td><td>−6,67%</td></tr>
+                <tr><td>Tratti positivi a 63</td><td>1/9</td><td>4/9</td></tr>
+                <tr><td>Stabilità della crescita su 100</td><td>0,0</td><td>0,0</td></tr>
+                </tbody></table><p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−1,23 pp</b>. Omettendo questo cambio <b>−0,44 pp</b>.</p></div></details><details><summary><span>02/07/2025<small>Dal 2° al 3° posto ORIG</small></span><strong class="neg">−0,40 pp</strong></summary>
+                <div class="inner"><p>Il conto compra il sostituto. Almeno una delle due serie ha chiusure mancanti nelle ultime 64 sedute.</p><table><thead><tr><th>Prima del piano</th><th>Uscente</th><th>Entrante</th></tr></thead><tbody>
+                <tr><td>Rendimento a 63</td><td>−5,50%</td><td>−5,82%</td></tr>
+                <tr><td>Tratti positivi a 63</td><td>4/9</td><td>3/9</td></tr>
+                <tr><td>Stabilità della crescita su 100</td><td>0,0</td><td>0,0</td></tr>
+                </tbody></table><p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−1,23 pp</b>. Omettendo questo cambio <b>−0,83 pp</b>.</p></div></details><details><summary><span>05/01/2026<small>Dal 1° al 2° posto ORIG</small></span><strong class="neg">−1,02 pp</strong></summary>
+                <div class="inner"><p>Il conto compra il sostituto. Almeno una delle due serie ha chiusure mancanti nelle ultime 64 sedute.</p><table><thead><tr><th>Prima del piano</th><th>Uscente</th><th>Entrante</th></tr></thead><tbody>
+                <tr><td>Rendimento a 63</td><td>14,30%</td><td>2,73%</td></tr>
+                <tr><td>Tratti positivi a 63</td><td>5/9</td><td>6/9</td></tr>
+                <tr><td>Stabilità della crescita su 100</td><td>16,0</td><td>6,6</td></tr>
+                </tbody></table><p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−1,23 pp</b>. Omettendo questo cambio <b>−0,21 pp</b>.</p></div></details><h3>Blocchi di 5 sedute · 3 cambi</h3><p class="meta">Apri una data per confrontare i due ETF. A destra trovi il contributo al CAGR simulato di quel singolo cambio.</p><details><summary><span>03/05/2022<small>Dal 1° al 2° posto ORIG</small></span><strong class="pos">+1,34 pp</strong></summary>
+                <div class="inner"><p>Il conto compra il sostituto. Anche il rendimento a 63 sedute porta allo stesso cambio. Almeno una delle due serie ha chiusure mancanti nelle ultime 64 sedute.</p><table><thead><tr><th>Prima del piano</th><th>Uscente</th><th>Entrante</th></tr></thead><tbody>
+                <tr><td>Rendimento a 63</td><td>5,71%</td><td>17,22%</td></tr>
+                <tr><td>Tratti positivi a 63</td><td>5/9</td><td>9/9</td></tr>
+                <tr><td>Stabilità della crescita su 100</td><td>1,0</td><td>53,9</td></tr>
+                </tbody></table><p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>+0,96 pp</b>. Omettendo questo cambio <b>−0,37 pp</b>.</p></div></details><details><summary><span>02/02/2023<small>Dal 1° al 2° posto ORIG</small></span><strong class="neg">−0,09 pp</strong></summary>
+                <div class="inner"><p>Il conto compra il sostituto. Anche il rendimento a 63 sedute porta allo stesso cambio.</p><table><thead><tr><th>Prima del piano</th><th>Uscente</th><th>Entrante</th></tr></thead><tbody>
+                <tr><td>Rendimento a 63</td><td>27,42%</td><td>28,53%</td></tr>
+                <tr><td>Tratti positivi a 63</td><td>5/9</td><td>5/9</td></tr>
+                <tr><td>Stabilità della crescita su 100</td><td>9,0</td><td>10,7</td></tr>
+                </tbody></table><p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>+0,96 pp</b>. Omettendo questo cambio <b>+1,06 pp</b>.</p></div></details><details><summary><span>05/01/2026<small>Dal 1° al 3° posto ORIG</small></span><strong class="neg">−0,28 pp</strong></summary>
+                <div class="inner"><p>Il conto compra il sostituto. Almeno una delle due serie ha chiusure mancanti nelle ultime 64 sedute.</p><table><thead><tr><th>Prima del piano</th><th>Uscente</th><th>Entrante</th></tr></thead><tbody>
+                <tr><td>Rendimento a 63</td><td>14,30%</td><td>12,17%</td></tr>
+                <tr><td>Tratti positivi a 63</td><td>5/9</td><td>5/9</td></tr>
+                <tr><td>Stabilità della crescita su 100</td><td>1,5</td><td>1,8</td></tr>
+                </tbody></table><p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>+0,96 pp</b>. Omettendo questo cambio <b>+1,24 pp</b>.</p></div></details></section>
+<footer><b>Metodo.</b> I confronti a crescita simile ammettono una differenza massima di due punti di rendimento a 21 e 63 sedute e richiedono un saldo a 63 sedute positivo per entrambi. Ogni data conta una volta. I titoli possono ricorrere in più coppie. I conti simulati includono i costi e le difese automatiche, prima delle imposte, dal 3 gennaio 2022 al 2 novembre 2026. Gli scarti del CAGR sono in punti percentuali (pp). Le omissioni non sono additive. I risultati restano esplorativi.<p><a href="#top">Torna all’inizio</a></p></footer>
+<script>
+const el=id=>document.getElementById(id);
+function points(a,b){
+  const x=[100,a,b,109], r=x.slice(1).map((p,i)=>Math.log(p/x[i]));
+  const n=r.filter(t=>t>0).length, s=r.reduce((x,y)=>x+y,0);
+  return [100*n/3*Math.max(s,0)**2/(3*r.reduce((x,y)=>x+y*y,0)),n];
+}
+function draw(){
+  const a=Number(el('p1').value),b=Number(el('p2').value);
+  const [g,k]=points(a,b);
+  el('score').textContent=g.toFixed(1).replace('.',',')+' / 100';
+  el('freq').textContent=k+(k===1?' tratto positivo':' tratti positivi')+' su 3';
+  const y=p=>132-9*(p-100);
+  el('track').setAttribute('points','40,132 140,'+y(a)+' 240,'+y(b)+' 340,51');
+  [a,b].forEach((p,i)=>{el('v'+(1+i)).textContent=p.toFixed(2).replace('.',',');el('c'+(1+i)).setAttribute('cy',y(p));});
+}
+function preset(a,b){el('p1').value=a;el('p2').value=b;draw()}
+el('p1').oninput=el('p2').oninput=draw;
+el('equal').onclick=()=>preset(102.91,105.91);
+el('spike').onclick=()=>preset(109,109);
+el('dip').onclick=()=>preset(105,98);
+draw();
+</script></body></html>

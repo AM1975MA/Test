@@ -6,6 +6,8 @@
 
 ## Da dove riprendere
 
+**Stabilità della crescita, 13 dicembre 2026.** [HF09](hf09_crescita/README.md) mantiene UNICA. A guadagni passati simili, il rendimento successivo a 21 sedute cambia di −0,12 pp USA, +0,31 pp EU e +0,08 pp TR. Aggiungere la nuova misura alla regola HF08 peggiora la crescita dei tre conti. La variante a intervalli di cinque sedute negli USA resta esplorativa. [Calcoli e 67 tabelle](https://github.com/AM1975MA/Test/tree/bce2e9cefdf12f3ecd0f2a4a3cda5f52dae63c97/research/perseo_20261124/hf09_crescita)
+
 **Incertezza di classifica, 13 dicembre 2026.** [HF08 e HF08B](hf08_ranking/README.md) mantengono UNICA. Sui 51 mesi comuni il distacco ridotto da solo non segnala errori sistematici. Negli USA l’accordo dei due segnali contro la classifica distingue il 63,5% di sorpassi dal 39,2% negli altri casi ravvicinati. Solo due cambi effettivi negli USA e vantaggio perso con una seduta di ritardo. [Calcoli](https://github.com/AM1975MA/Test/tree/f2a9a43d99776e4770879a849de43558c4534faa/research/perseo_20261124/hf08_ranking)
 
 **Pesi di UNICA, 13 dicembre 2026.** [HF07 e HF07B](hf07_unica/README.md) mantengono ORIG, F7 e UNICA. Preferire l’ETF meno volatile e più stabile cambia 50 piani su 194. Il CAGR varia di −3,41 punti negli USA, +0,41 in Europa e −0,17 su TR. Le difese del conto possono amplificare una piccola variazione dei pesi. In Europa seguire la stabilità da sola su nuove decisioni, senza modifiche operative. [Calcoli e 50 tabelle](https://github.com/AM1975MA/Test/tree/f5f9783272f5cd9db5293d620ee837e3906d0247/research/perseo_20261124/hf07_unica)

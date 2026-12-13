@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perseo · Quanto è stabile la crescita?</title>
+<style>
+/*COMMON*/
+.demo{display:grid;grid-template-columns:55% 1fr;gap:15px;align-items:center}.demo svg{width:100%;height:auto}.demo label{display:block;font-size:14px}input{width:100%;accent-color:#006c5f}button{background:white;border:1px solid #568280;padding:7px;margin:4px 2px;border-radius:6px;font:inherit;color:#145850;cursor:pointer;font-size:13px;font-weight:600}.panel{background:#e6f4f3;padding:10px 12px;border-radius:8px;margin-bottom:8px}.panel strong{display:block;color:#005b53;font-size:26px}output{font-weight:bold}.over{overflow-x:auto}.line .rate{white-space:nowrap}h1{max-width:680px}svg text{font:14px system-ui;fill:#3e586c}svg polyline{stroke-linejoin:round;stroke-linecap:round;fill:none}small{line-height:1.4}
+@media(max-width:600px){.demo{grid-template-columns:1fr;gap:4px}.line .rate{font-size:17px}.demo label{margin:8px 0}.line{gap:4px}}
+</style></head>
+<body id="top"><header><strong>Perseo · HF09 · 13 dicembre 2026</strong><h1>Quanto conta la stabilità della crescita?</h1>
+<p>Gli ETF che salgono con regolarità tendono anche ad aver guadagnato di più. Confrontando ETF con rendimenti passati simili, il vantaggio della crescita regolare varia fra panieri. Aggiungerla alla selezione di UNICA riduce il CAGR in tutti e tre.</p></header>
+<nav aria-label="Sezioni"><a href="#demo">Esempio</a><a href="#USA">USA</a><a href="#EU">Europa</a><a href="#TR">TR</a></nav>
+<section id="demo"><h2>Stesso +9%, percorsi diversi</h2>
+<p>Parti da 100 e arrivi a 109 dopo 21 sedute. Cambia i due valori intermedi per vedere come reagisce il punteggio. La linea tratteggiata indica tre rendimenti uguali.</p>
+<div class="demo"><div>
+<svg viewBox="0 0 360 224" role="img" aria-label="Esempio illustrativo di una crescita da 100 a 109 in tre intervalli">
+<g stroke="#c3d0d5"><path d="M37 24H340M37 78H340M37 132H340M37 186H340"/></g>
+<g text-anchor="end"><text x="32" y="29">112</text><text x="32" y="83">106</text><text x="32" y="137">100</text><text x="32" y="191">94</text></g>
+<polyline stroke="#8397a7" stroke-width="2.5" stroke-dasharray="4 6" points="40,132 140,105.77 240,78.78 340,51"/>
+<polyline id="track" stroke="#006e61" stroke-width="4" points="40,132 140,51 240,51 340,51"/>
+<g fill="#006e61"><circle cx="40" cy="132" r="5"/><circle id="c1" cx="140" cy="51" r="5"/><circle id="c2" cx="240" cy="51" r="5"/><circle cx="340" cy="51" r="5"/></g>
+<g text-anchor="middle"><text x="40" y="211">Inizio</text><text x="140" y="211">7</text><text x="240" y="211">14</text><text x="340" y="211">21</text></g>
+</svg></div>
+<div><div class="panel" aria-live="polite">Crescita stabile a 21 sedute<strong id="score">11,1 / 100</strong><small id="freq">1 tratto positivo su 3</small></div>
+<label>Valore alla seduta 7 · <output id="v1">109</output><input id="p1" type="range" min="94" max="112" value="109" step="0.01"></label>
+<label>Valore alla seduta 14 · <output id="v2">109</output><input id="p2" type="range" min="94" max="112" value="109" step="0.01"></label>
+<button id="equal">Crescita regolare</button><button id="spike">Un solo balzo</button><button id="dip">Con flessione</button></div></div>
+<p class="meta">Esempio matematico. Nel test usiamo la media dei punteggi a 21 e 63 sedute. Una crescita netta nulla o negativa ottiene zero. Il punteggio misura come si è distribuito il rialzo passato e non rappresenta una probabilità.</p></section>
+<!--PANELS-->
+<footer><b>Metodo.</b> I confronti a crescita simile ammettono una differenza massima di due punti di rendimento a 21 e 63 sedute e richiedono un saldo a 63 sedute positivo per entrambi. Ogni data conta una volta. I titoli possono ricorrere in più coppie. I conti simulati includono i costi e le difese automatiche, prima delle imposte, dal 3 gennaio 2022 al 2 novembre 2026. Gli scarti del CAGR sono in punti percentuali (pp). Le omissioni non sono additive. I risultati restano esplorativi.<p><a href="#top">Torna all’inizio</a></p></footer>
+<script>
+const el=id=>document.getElementById(id);
+function points(a,b){
+  const x=[100,a,b,109], r=x.slice(1).map((p,i)=>Math.log(p/x[i]));
+  const n=r.filter(t=>t>0).length, s=r.reduce((x,y)=>x+y,0);
+  return [100*n/3*Math.max(s,0)**2/(3*r.reduce((x,y)=>x+y*y,0)),n];
+}
+function draw(){
+  const a=Number(el('p1').value),b=Number(el('p2').value);
+  const [g,k]=points(a,b);
+  el('score').textContent=g.toFixed(1).replace('.',',')+' / 100';
+  el('freq').textContent=k+(k===1?' tratto positivo':' tratti positivi')+' su 3';
+  const y=p=>132-9*(p-100);
+  el('track').setAttribute('points','40,132 140,'+y(a)+' 240,'+y(b)+' 340,51');
+  [a,b].forEach((p,i)=>{el('v'+(1+i)).textContent=p.toFixed(2).replace('.',',');el('c'+(1+i)).setAttribute('cy',y(p));});
+}
+function preset(a,b){el('p1').value=a;el('p2').value=b;draw()}
+el('p1').oninput=el('p2').oninput=draw;
+el('equal').onclick=()=>preset(102.91,105.91);
+el('spike').onclick=()=>preset(109,109);
+el('dip').onclick=()=>preset(105,98);
+draw();
+</script></body></html>
