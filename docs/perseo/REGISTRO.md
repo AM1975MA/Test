@@ -96,3 +96,9 @@ HF01 · [Protocollo mensile sui modelli preaddestrati](esperimenti/HF01_20261213
 [Protocollo](https://github.com/AM1975MA/Test/blob/4d66b9f445db93dfe10291cfc8d619ddc251c224/docs/perseo/esperimenti/HF07_20261213.md) · [Verifica successiva per direzione](https://github.com/AM1975MA/Test/blob/60b48507fce006955d1e4416832be415a42e0285/docs/perseo/esperimenti/HF07B_20261213.md) · [Calcoli congelati](https://github.com/AM1975MA/Test/tree/f5f9783272f5cd9db5293d620ee837e3906d0247/research/perseo_20261124/hf07_unica) · [Rapporto](../../research/perseo_20261124/hf07_unica/README.md) · [50 modifiche ai pesi](../../research/perseo_20261124/hf07_unica/Perseo_HF07.html)
 
 Su 194 piani i due segnali concordano in 93 casi con due posizioni e cambiano 50 pesi di coppia. Scarti di CAGR di −3,41 pp USA, +0,41 pp Europa e −0,17 pp TR. Il calo massimo peggiora di 2,55 pp negli USA, migliora di 0,55 pp in Europa e resta quasi invariato su TR. La sola stabilità in Europa guadagna 1,00 pp con calo peggiore di 0,27 pp. Tutti gli intervalli simultanei economici comprendono zero. Nessuna modifica operativa.
+
+## 13 dicembre 2026 · HF08 e HF08B · Quando il ranking è incerto
+
+[Protocollo](https://github.com/AM1975MA/Test/blob/a65077ba587dbec855fe408ac69bb6d080eb45df/docs/perseo/esperimenti/HF08_20261213.md) · [Avvisi](https://github.com/AM1975MA/Test/blob/0966021a50114a736c811f8c66d513f7782b11db/docs/perseo/esperimenti/HF08B_20261213.md) · [Calcoli](https://github.com/AM1975MA/Test/tree/f2a9a43d99776e4770879a849de43558c4534faa/research/perseo_20261124/hf08_ranking) · [Rapporto](../../research/perseo_20261124/hf08_ranking/README.md)
+
+La qualità media entro fasce dei punteggi ORIG cambia 2, 16 e 7 piani e sposta il CAGR di +0,31 pp USA, −2,37 pp EU e −1,22 pp TR. Negli USA se il secondo è meno volatile e più stabile vince 47/74 confronti ravvicinati contro 71/181 negli altri casi. Verifica successiva esplorativa, solo due acquisti USA. Nessuna sostituzione automatica.

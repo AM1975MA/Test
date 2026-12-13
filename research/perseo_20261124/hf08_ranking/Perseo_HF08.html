@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perseo · Quando fidarsi della classifica</title>
+<style>
+*{box-sizing:border-box}html{font:16px/1.5 system-ui,sans-serif;background:#edf2f4;color:#17364a;font-variant-numeric:tabular-nums}body{max-width:850px;margin:auto;padding:26px 18px}header{border-top:5px solid #007264;padding:16px 3px 4px}header strong{font-size:13px;color:#007264;letter-spacing:.08em;text-transform:uppercase}h1{font-size:clamp(29px,5.3vw,42px);line-height:1.13;letter-spacing:-.03em;margin:8px 0 16px}h2{font-size:25px;margin:0}h3{font-size:17px;margin:24px 0 8px}p{margin:8px 0 15px}small,.meta,footer{font-size:14px;color:#405d70}small{display:block}.note{font-size:15px;padding:12px 15px;background:#dceeea;border-radius:8px;margin:10px 0}nav{background:#edf2f4;position:sticky;top:0;padding:12px 0;display:flex;gap:7px;flex-wrap:wrap;z-index:1}nav a{font-size:14px;font-weight:650;text-decoration:none;padding:9px 13px;border-radius:8px;color:white;background:#193e51}section{border:1px solid #d5e0e6;background:white;padding:22px;border-radius:16px;margin:0 0 18px;scroll-margin-top:70px}a:focus-visible,summary:focus-visible{outline:3px solid #d99726}
+.bars{display:grid;grid-template-columns:1.3fr minmax(100px,2fr) 65px;align-items:center;gap:9px;margin:10px 0}.bars b{text-align:right}.bar{height:20px;position:relative;background:#edf2f4;border-radius:4px}.bar:after{content:'';position:absolute;left:50%;top:-3px;bottom:-3px;width:2px;background:#1a3b55}.bar i{display:block;height:100%;border-radius:4px}.rate{font-weight:bold;font-size:21px;color:#006e62}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:right;border-bottom:1px solid #d5e0e6;padding:8px 5px}th{background:#183c50;color:white}th:first-child,td:first-child{text-align:left}.bold{font-weight:700;color:#00645e;background:#e6f4f3}details{border-top:1px solid #d5e0e6}summary{cursor:pointer;display:flex;align-items:center;gap:12px;padding:12px 8px;font-weight:650}summary small{font-weight:400}summary strong{margin-left:auto}summary::-webkit-details-marker{display:none}summary:before{content:'+';font-size:23px;width:18px;color:#00645e}details[open] summary:before{content:'−'}summary:hover,details[open] summary{background:#f0f7f7}.inner{font-size:15px;padding:14px 12px}.pos{color:#00645e}.neg{color:#a53621}footer{padding:10px 0 25px}.line{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;border-top:1px solid #d5e0e6;padding:10px 0}.line>span{display:block;flex:1}
+@media(max-width:550px){body{padding:15px 9px}section{padding:13px}nav a{font-size:13px;padding:10px 9px}table{font-size:13px}td,th{padding:7px 3px}small,.meta{font-size:13px}summary{padding:10px 2px;gap:6px}.bars{font-size:14px;grid-template-columns:1.2fr 1fr 54px}.line{font-size:14px}}
+</style></head>
+<body id="top"><header><strong>Perseo · HF08 · 13 dicembre 2026</strong><h1>Quando può sbagliare la classifica?</h1>
+<p>Negli USA il sorpasso è più frequente quando due ETF hanno punteggi ravvicinati e quello subito dietro è meno volatile e più stabile. In Europa e su Trade Republic la differenza è incerta. In nessun mercato emerge un vantaggio economico robusto.</p>
+<div class="note"><b>Due verifiche diverse.</b> La prova principale riordina gli ETF quasi pari con la media di volatilità favorevole e stabilità. La prova successiva considera solo il vicino subito dietro e richiede che vinca su entrambi i criteri. I pesi di UNICA rimangono invariati.</div></header>
+<nav aria-label="Panieri"><a href="#USA">USA</a><a href="#EU">Europa</a><a href="#TR">Trade Republic</a></nav>
+<section id="USA"><h2>USA</h2><h3>Quante volte l’ETF subito dietro supera il precedente?</h3>
+        <p>Nei 51 mesi comuni, l’ordine si inverte nel 46,3% dei confronti ravvicinati e nel 53,4% di quelli più distanti.</p>
+        <div class="bars"><span>Vicini con avviso<small>47 su 74</small></span><div class="bar"><i style="background:#007366;width:63.514%"></i></div><b>63,5%</b></div>
+        <div class="bars"><span>Altri vicini<small>71 su 181</small></span><div class="bar"><i style="background:#7591a4;width:39.227%"></i></div><b>39,2%</b></div>
+        <p class="meta">La tacca segna il 50%. Nei casi con avviso, il secondo è meno volatile e più stabile. Differenza fra i due gruppi <b>+24,29 pp</b>. Intervallo simultaneo esplorativo al 95% da +4,14 pp a +44,43 pp.</p>
+        <div class="line"><span><span class="rate">74</span><small>Avvisi</small></span><span><span class="rate">7</span><small>Su titolari</small></span><span><span class="rate">3</span><small>Ammissibili</small></span><span><span class="rate">2</span><small>Acquisti</small></span></div>
+        <h3>Conto completo su 58 mesi</h3><p class="meta">In questa tabella compaiono anche i mesi esclusi dal confronto dei tre panieri. I cambi sono sostituzioni di un ETF del piano UNICA.</p>
+        <table><thead><tr><th>Scelta</th><th>Cambi</th><th>CAGR</th><th>Calo max</th></tr></thead><tbody><tr class=""><td>UNICA</td><td>0</td><td>50,30%</td><td>24,84%</td></tr><tr class="bold"><td>Qualità media</td><td>2</td><td>50,61%</td><td>24,84%</td></tr><tr class=""><td>Solo volatilità</td><td>3</td><td>42,16%</td><td>24,85%</td></tr><tr class=""><td>Solo stabilità</td><td>6</td><td>53,19%</td><td>24,85%</td></tr><tr class=""><td>Qualità senza fasce</td><td>36</td><td>34,18%</td><td>29,23%</td></tr><tr class=""><td>Avviso sul vicino</td><td>2</td><td>50,61%</td><td>24,84%</td></tr></tbody></table><p class="note">Il vantaggio di 0,31 punti di CAGR si trasforma in una perdita di 0,07 punti con una seduta di ritardo. Le due regole comprano gli stessi due ETF nelle stesse date.</p><h3>Qualità media nelle fasce · 2 cambi</h3><p class="meta">Apri una data per vedere i punteggi. A destra trovi il contributo al CAGR simulato di quel singolo cambio.</p><details><summary><span>04/03/2024<small>Dal 2° al 3° posto ORIG</small></span><strong class="pos">+0,31 pp</strong></summary>
+                <div class="inner"><b>Entrambi i criteri favoriscono il sostituto.</b><p>Il distacco corrisponde al 100,0% di quello tipico del mese.</p>
+                <table><thead><tr><th>Caratteristica</th><th>Uscente</th><th>Entrante</th></tr></thead>
+                <tbody><tr><td>Volatilità giornaliera</td><td>4,20%</td><td>1,11%</td></tr>
+                <tr><td>Stabilità su 100</td><td>14,6</td><td>53,5</td></tr>
+                <tr><td>Qualità media su 100</td><td>7,3</td><td>65,6</td></tr></tbody></table>
+                <p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>+0,31 pp</b>. Omettendo soltanto questo cambio <b>+0,01 pp</b>.</p></div></details><details><summary><span>03/01/2025<small>Dal 2° al 3° posto ORIG</small></span><strong class="pos">+0,01 pp</strong></summary>
+                <div class="inner"><b>Entrambi i criteri favoriscono il sostituto.</b><p>Il distacco corrisponde al 14,8% di quello tipico del mese.</p>
+                <table><thead><tr><th>Caratteristica</th><th>Uscente</th><th>Entrante</th></tr></thead>
+                <tbody><tr><td>Volatilità giornaliera</td><td>1,18%</td><td>1,17%</td></tr>
+                <tr><td>Stabilità su 100</td><td>57,6</td><td>61,1</td></tr>
+                <tr><td>Qualità media su 100</td><td>62,2</td><td>69,4</td></tr></tbody></table>
+                <p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>+0,31 pp</b>. Omettendo soltanto questo cambio <b>+0,31 pp</b>.</p></div></details><h3>Avviso sul vicino · 2 cambi</h3><p class="meta">Apri una data per vedere i punteggi. A destra trovi il contributo al CAGR simulato di quel singolo cambio.</p><details><summary><span>04/03/2024<small>Dal 2° al 3° posto ORIG</small></span><strong class="pos">+0,31 pp</strong></summary>
+                <div class="inner"><b>Entrambi i criteri favoriscono il sostituto.</b><p>Il distacco corrisponde al 100,0% di quello tipico del mese.</p>
+                <table><thead><tr><th>Caratteristica</th><th>Uscente</th><th>Entrante</th></tr></thead>
+                <tbody><tr><td>Volatilità giornaliera</td><td>4,20%</td><td>1,11%</td></tr>
+                <tr><td>Stabilità su 100</td><td>14,6</td><td>53,5</td></tr>
+                <tr><td>Qualità media su 100</td><td>7,3</td><td>65,6</td></tr></tbody></table>
+                <p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>+0,31 pp</b>. Omettendo soltanto questo cambio <b>+0,01 pp</b>.</p></div></details><details><summary><span>03/01/2025<small>Dal 2° al 3° posto ORIG</small></span><strong class="pos">+0,01 pp</strong></summary>
+                <div class="inner"><b>Entrambi i criteri favoriscono il sostituto.</b><p>Il distacco corrisponde al 14,8% di quello tipico del mese.</p>
+                <table><thead><tr><th>Caratteristica</th><th>Uscente</th><th>Entrante</th></tr></thead>
+                <tbody><tr><td>Volatilità giornaliera</td><td>1,18%</td><td>1,17%</td></tr>
+                <tr><td>Stabilità su 100</td><td>57,6</td><td>61,1</td></tr>
+                <tr><td>Qualità media su 100</td><td>62,2</td><td>69,4</td></tr></tbody></table>
+                <p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>+0,31 pp</b>. Omettendo soltanto questo cambio <b>+0,31 pp</b>.</p></div></details></section><section id="EU"><h2>Europa</h2><h3>Quante volte l’ETF subito dietro supera il precedente?</h3>
+        <p>Nei 51 mesi comuni, l’ordine si inverte nel 51,4% dei confronti ravvicinati e nel 45,6% di quelli più distanti.</p>
+        <div class="bars"><span>Vicini con avviso<small>32 su 63</small></span><div class="bar"><i style="background:#007366;width:50.794%"></i></div><b>50,8%</b></div>
+        <div class="bars"><span>Altri vicini<small>99 su 192</small></span><div class="bar"><i style="background:#7591a4;width:51.562%"></i></div><b>51,6%</b></div>
+        <p class="meta">La tacca segna il 50%. Nei casi con avviso, il secondo è meno volatile e più stabile. Differenza fra i due gruppi <b>−0,77 pp</b>. Intervallo simultaneo esplorativo al 95% da −18,12 pp a +16,59 pp.</p>
+        <div class="line"><span><span class="rate">63</span><small>Avvisi</small></span><span><span class="rate">4</span><small>Su titolari</small></span><span><span class="rate">4</span><small>Ammissibili</small></span><span><span class="rate">2</span><small>Acquisti</small></span></div>
+        <h3>Conto completo su 58 mesi</h3><p class="meta">In questa tabella compaiono anche i mesi esclusi dal confronto dei tre panieri. I cambi sono sostituzioni di un ETF del piano UNICA.</p>
+        <table><thead><tr><th>Scelta</th><th>Cambi</th><th>CAGR</th><th>Calo max</th></tr></thead><tbody><tr class=""><td>UNICA</td><td>0</td><td>24,36%</td><td>18,83%</td></tr><tr class="bold"><td>Qualità media</td><td>16</td><td>21,99%</td><td>16,81%</td></tr><tr class=""><td>Solo volatilità</td><td>22</td><td>17,47%</td><td>20,91%</td></tr><tr class=""><td>Solo stabilità</td><td>7</td><td>22,49%</td><td>18,83%</td></tr><tr class=""><td>Qualità senza fasce</td><td>45</td><td>4,02%</td><td>30,80%</td></tr><tr class=""><td>Avviso sul vicino</td><td>3</td><td>23,96%</td><td>18,83%</td></tr></tbody></table><p class="note">La regola principale contiene il calo massimo di 2,02 punti ma rinuncia a 2,37 punti di CAGR. Anche il criterio più restrittivo perde terreno.</p><h3>Qualità media nelle fasce · 16 cambi</h3><p class="meta">Apri una data per vedere i punteggi. A destra trovi il contributo al CAGR simulato di quel singolo cambio.</p><details><summary><span>01/04/2022<small>Dal 2° al 3° posto ORIG</small></span><strong class="pos">+0,18 pp</strong></summary>
+                <div class="inner"><b>Il sostituto è favorito dalla media dei due criteri.</b><p>Il distacco corrisponde al 95,7% di quello tipico del mese.</p>
+                <table><thead><tr><th>Caratteristica</th><th>Uscente</th><th>Entrante</th></tr></thead>
+                <tbody><tr><td>Volatilità giornaliera</td><td>3,47%</td><td>3,23%</td></tr>
+                <tr><td>Stabilità su 100</td><td>47,9</td><td>43,1</td></tr>
+                <tr><td>Qualità media su 100</td><td>35,1</td><td>38,2</td></tr></tbody></table>
+                <p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−2,37 pp</b>. Omettendo soltanto questo cambio <b>−2,55 pp</b>.</p></div></details><details><summary><span>01/09/2022<small>Dal 8° al 9° posto ORIG</small></span><strong class="neg">−0,34 pp</strong></summary>
+                <div class="inner"><b>Entrambi i criteri favoriscono il sostituto.</b><p>Il distacco corrisponde al 68,6% di quello tipico del mese. Almeno una delle due serie ha chiusure mancanti nelle ultime 64 sedute.</p>
+                <table><thead><tr><th>Caratteristica</th><th>Uscente</th><th>Entrante</th></tr></thead>
+                <tbody><tr><td>Volatilità giornaliera</td><td>1,78%</td><td>1,78%</td></tr>
+                <tr><td>Stabilità su 100</td><td>54,9</td><td>72,9</td></tr>
+                <tr><td>Qualità media su 100</td><td>33,0</td><td>47,6</td></tr></tbody></table>
+                <p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−2,37 pp</b>. Omettendo soltanto questo cambio <b>−2,03 pp</b>.</p></div></details><details><summary><span>03/10/2022<small>Dal 7° al 8° posto ORIG</small></span><strong class="pos">+0,04 pp</strong></summary>
+                <div class="inner"><b>Entrambi i criteri favoriscono il sostituto.</b><p>Il distacco corrisponde al 4,9% di quello tipico del mese. Almeno una delle due serie ha chiusure mancanti nelle ultime 64 sedute.</p>
+                <table><thead><tr><th>Caratteristica</th><th>Uscente</th><th>Entrante</th></tr></thead>
+                <tbody><tr><td>Volatilità giornaliera</td><td>2,66%</td><td>1,89%</td></tr>
+                <tr><td>Stabilità su 100</td><td>41,0</td><td>59,7</td></tr>
+                <tr><td>Qualità media su 100</td><td>20,5</td><td>63,2</td></tr></tbody></table>
+                <p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−2,37 pp</b>. Omettendo soltanto questo cambio <b>−2,41 pp</b>.</p></div></details><details><summary><span>03/01/2023<small>Dal 2° al 1° posto ORIG</small></span><strong class="pos">+0,13 pp</strong></summary>
+                <div class="inner"><b>Il sostituto è favorito dalla media dei due criteri.</b><p>Il distacco corrisponde al 18,3% di quello tipico del mese. Almeno una delle due serie ha chiusure mancanti nelle ultime 64 sedute.</p>
+                <table><thead><tr><th>Caratteristica</th><th>Uscente</th><th>Entrante</th></tr></thead>
+                <tbody><tr><td>Volatilità giornaliera</td><td>1,72%</td><td>1,72%</td></tr>
+                <tr><td>Stabilità su 100</td><td>38,9</td><td>36,1</td></tr>
+                <tr><td>Qualità media su 100</td><td>47,2</td><td>51,4</td></tr></tbody></table>
+                <p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−2,37 pp</b>. Omettendo soltanto questo cambio <b>−2,50 pp</b>.</p></div></details><details><summary><span>02/05/2023<small>Dal 3° al 2° posto ORIG</small></span><strong class="neg">−0,10 pp</strong></summary>
+                <div class="inner"><b>Il sostituto è favorito dalla media dei due criteri.</b><p>Il distacco corrisponde al 100,0% di quello tipico del mese.</p>
+                <table><thead><tr><th>Caratteristica</th><th>Uscente</th><th>Entrante</th></tr></thead>
+                <tbody><tr><td>Volatilità giornaliera</td><td>1,54%</td><td>1,51%</td></tr>
+                <tr><td>Stabilità su 100</td><td>53,5</td><td>49,3</td></tr>
+                <tr><td>Qualità media su 100</td><td>32,3</td><td>35,8</td></tr></tbody></table>
+                <p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−2,37 pp</b>. Omettendo soltanto questo cambio <b>−2,27 pp</b>.</p></div></details><details><summary><span>01/06/2023<small>Dal 1° al 3° posto ORIG</small></span><strong class="neg">−0,08 pp</strong></summary>
+                <div class="inner"><b>Entrambi i criteri favoriscono il sostituto.</b><p>Il distacco corrisponde al 93,1% di quello tipico del mese.</p>
+                <table><thead><tr><th>Caratteristica</th><th>Uscente</th><th>Entrante</th></tr></thead>
+                <tbody><tr><td>Volatilità giornaliera</td><td>1,24%</td><td>1,16%</td></tr>
+                <tr><td>Stabilità su 100</td><td>43,8</td><td>46,5</td></tr>
+                <tr><td>Qualità media su 100</td><td>49,7</td><td>56,6</td></tr></tbody></table>
+                <p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−2,37 pp</b>. Omettendo soltanto questo cambio <b>−2,29 pp</b>.</p></div></details><details><summary><span>03/07/2023<small>Dal 2° al 1° posto ORIG</small></span><strong class="pos">+0,35 pp</strong></summary>
+                <div class="inner"><b>Il sostituto è favorito dalla media dei due criteri.</b><p>Il distacco corrisponde al 100,0% di quello tipico del mese. Almeno una delle due serie ha chiusure mancanti nelle ultime 64 sedute.</p>
+                <table><thead><tr><th>Caratteristica</th><th>Uscente</th><th>Entrante</th></tr></thead>
+                <tbody><tr><td>Volatilità giornaliera</td><td>1,62%</td><td>1,51%</td></tr>
+                <tr><td>Stabilità su 100</td><td>19,4</td><td>19,4</td></tr>
+                <tr><td>Qualità media su 100</td><td>15,3</td><td>20,8</td></tr></tbody></table>
+                <p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−2,37 pp</b>. Omettendo soltanto questo cambio <b>−2,72 pp</b>.</p></div></details><details><summary><span>01/09/2023<small>Dal 4° al 3° posto ORIG</small></span><strong class="neg">−0,17 pp</strong></summary>
+                <div class="inner"><b>Il sostituto è favorito dalla media dei due criteri.</b><p>Il distacco corrisponde al 12,8% di quello tipico del mese.</p>
+                <table><thead><tr><th>Caratteristica</th><th>Uscente</th><th>Entrante</th></tr></thead>
+                <tbody><tr><td>Volatilità giornaliera</td><td>1,20%</td><td>1,08%</td></tr>
+                <tr><td>Stabilità su 100</td><td>66,0</td><td>40,3</td></tr>
+                <tr><td>Qualità media su 100</td><td>38,5</td><td>47,9</td></tr></tbody></table>
+                <p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−2,37 pp</b>. Omettendo soltanto questo cambio <b>−2,20 pp</b>.</p></div></details><details><summary><span>01/08/2024<small>Dal 1° al 2° posto ORIG</small></span><strong class="pos">+1,39 pp</strong></summary>
+                <div class="inner"><b>Il sostituto è favorito dalla media dei due criteri.</b><p>Il distacco corrisponde al 53,0% di quello tipico del mese. Almeno una delle due serie ha chiusure mancanti nelle ultime 64 sedute.</p>
+                <table><thead><tr><th>Caratteristica</th><th>Uscente</th><th>Entrante</th></tr></thead>
+                <tbody><tr><td>Volatilità giornaliera</td><td>0,95%</td><td>0,86%</td></tr>
+                <tr><td>Stabilità su 100</td><td>66,7</td><td>30,6</td></tr>
+                <tr><td>Qualità media su 100</td><td>38,9</td><td>59,7</td></tr></tbody></table>
+                <p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−2,37 pp</b>. Omettendo soltanto questo cambio <b>−3,77 pp</b>.</p></div></details><details><summary><span>01/10/2024<small>Dal 9° al 8° posto ORIG</small></span><strong class="pos">+0,05 pp</strong></summary>
+                <div class="inner"><b>Entrambi i criteri favoriscono il sostituto.</b><p>Il distacco corrisponde al 37,6% di quello tipico del mese.</p>
+                <table><thead><tr><th>Caratteristica</th><th>Uscente</th><th>Entrante</th></tr></thead>
+                <tbody><tr><td>Volatilità giornaliera</td><td>1,81%</td><td>0,93%</td></tr>
+                <tr><td>Stabilità su 100</td><td>9,7</td><td>59,7</td></tr>
+                <tr><td>Qualità media su 100</td><td>4,9</td><td>74,3</td></tr></tbody></table>
+                <p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−2,37 pp</b>. Omettendo soltanto questo cambio <b>−2,43 pp</b>.</p></div></details><details><summary><span>02/05/2025<small>Dal 7° al 8° posto ORIG</small></span><strong class="pos">+0,17 pp</strong></summary>
+                <div class="inner"><b>Entrambi i criteri favoriscono il sostituto.</b><p>Il distacco corrisponde al 77,7% di quello tipico del mese.</p>
+                <table><thead><tr><th>Caratteristica</th><th>Uscente</th><th>Entrante</th></tr></thead>
+                <tbody><tr><td>Volatilità giornaliera</td><td>2,65%</td><td>1,86%</td></tr>
+                <tr><td>Stabilità su 100</td><td>55,6</td><td>69,4</td></tr>
+                <tr><td>Qualità media su 100</td><td>44,4</td><td>84,7</td></tr></tbody></table>
+                <p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−2,37 pp</b>. Omettendo soltanto questo cambio <b>−2,54 pp</b>.</p></div></details><details><summary><span>02/06/2025<small>Dal 4° al 3° posto ORIG</small></span><strong class="pos">+0,26 pp</strong></summary>
+                <div class="inner"><b>Il sostituto è favorito dalla media dei due criteri.</b><p>Il distacco corrisponde al 100,0% di quello tipico del mese.</p>
+                <table><thead><tr><th>Caratteristica</th><th>Uscente</th><th>Entrante</th></tr></thead>
+                <tbody><tr><td>Volatilità giornaliera</td><td>1,39%</td><td>0,88%</td></tr>
+                <tr><td>Stabilità su 100</td><td>48,6</td><td>47,9</td></tr>
+                <tr><td>Qualità media su 100</td><td>41,0</td><td>68,4</td></tr></tbody></table>
+                <p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−2,37 pp</b>. Omettendo soltanto questo cambio <b>−2,63 pp</b>.</p></div></details><details><summary><span>01/07/2025<small>Dal 9° al 6° posto ORIG</small></span><strong class="neg">−1,76 pp</strong></summary>
+                <div class="inner"><b>Entrambi i criteri favoriscono il sostituto.</b><p>Il distacco corrisponde al 36,8% di quello tipico del mese.</p>
+                <table><thead><tr><th>Caratteristica</th><th>Uscente</th><th>Entrante</th></tr></thead>
+                <tbody><tr><td>Volatilità giornaliera</td><td>1,37%</td><td>0,51%</td></tr>
+                <tr><td>Stabilità su 100</td><td>59,0</td><td>70,8</td></tr>
+                <tr><td>Qualità media su 100</td><td>35,1</td><td>85,4</td></tr></tbody></table>
+                <p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−2,37 pp</b>. Omettendo soltanto questo cambio <b>−0,61 pp</b>.</p></div></details><details><summary><span>01/12/2025<small>Dal 8° al 10° posto ORIG</small></span><strong class="neg">−1,03 pp</strong></summary>
+                <div class="inner"><b>Il sostituto è favorito dalla media dei due criteri.</b><p>Il distacco corrisponde al 92,2% di quello tipico del mese.</p>
+                <table><thead><tr><th>Caratteristica</th><th>Uscente</th><th>Entrante</th></tr></thead>
+                <tbody><tr><td>Volatilità giornaliera</td><td>1,23%</td><td>0,75%</td></tr>
+                <tr><td>Stabilità su 100</td><td>66,7</td><td>41,7</td></tr>
+                <tr><td>Qualità media su 100</td><td>38,9</td><td>70,8</td></tr></tbody></table>
+                <p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−2,37 pp</b>. Omettendo soltanto questo cambio <b>−1,34 pp</b>.</p></div></details><details><summary><span>02/02/2026<small>Dal 1° al 2° posto ORIG</small></span><strong class="pos">+0,23 pp</strong></summary>
+                <div class="inner"><b>Il sostituto è favorito dalla media dei due criteri.</b><p>Il distacco corrisponde al 51,7% di quello tipico del mese.</p>
+                <table><thead><tr><th>Caratteristica</th><th>Uscente</th><th>Entrante</th></tr></thead>
+                <tbody><tr><td>Volatilità giornaliera</td><td>1,88%</td><td>1,56%</td></tr>
+                <tr><td>Stabilità su 100</td><td>37,5</td><td>29,2</td></tr>
+                <tr><td>Qualità media su 100</td><td>24,3</td><td>31,2</td></tr></tbody></table>
+                <p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−2,37 pp</b>. Omettendo soltanto questo cambio <b>−2,60 pp</b>.</p></div></details><details><summary><span>01/07/2026<small>Dal 5° al 6° posto ORIG</small></span><strong class="neg">−1,24 pp</strong></summary>
+                <div class="inner"><b>Il sostituto è favorito dalla media dei due criteri.</b><p>Il distacco corrisponde al 5,8% di quello tipico del mese.</p>
+                <table><thead><tr><th>Caratteristica</th><th>Uscente</th><th>Entrante</th></tr></thead>
+                <tbody><tr><td>Volatilità giornaliera</td><td>1,42%</td><td>1,22%</td></tr>
+                <tr><td>Stabilità su 100</td><td>50,0</td><td>41,7</td></tr>
+                <tr><td>Qualità media su 100</td><td>41,7</td><td>70,8</td></tr></tbody></table>
+                <p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−2,37 pp</b>. Omettendo soltanto questo cambio <b>−1,13 pp</b>.</p></div></details><h3>Avviso sul vicino · 3 cambi</h3><p class="meta">Apri una data per vedere i punteggi. A destra trovi il contributo al CAGR simulato di quel singolo cambio.</p><details><summary><span>01/09/2022<small>Dal 8° al 9° posto ORIG</small></span><strong class="neg">−0,35 pp</strong></summary>
+                <div class="inner"><b>Entrambi i criteri favoriscono il sostituto.</b><p>Il distacco corrisponde al 68,6% di quello tipico del mese. Almeno una delle due serie ha chiusure mancanti nelle ultime 64 sedute.</p>
+                <table><thead><tr><th>Caratteristica</th><th>Uscente</th><th>Entrante</th></tr></thead>
+                <tbody><tr><td>Volatilità giornaliera</td><td>1,78%</td><td>1,78%</td></tr>
+                <tr><td>Stabilità su 100</td><td>54,9</td><td>72,9</td></tr>
+                <tr><td>Qualità media su 100</td><td>33,0</td><td>47,6</td></tr></tbody></table>
+                <p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−0,40 pp</b>. Omettendo soltanto questo cambio <b>−0,05 pp</b>.</p></div></details><details><summary><span>03/10/2022<small>Dal 7° al 8° posto ORIG</small></span><strong class="pos">+0,04 pp</strong></summary>
+                <div class="inner"><b>Entrambi i criteri favoriscono il sostituto.</b><p>Il distacco corrisponde al 4,9% di quello tipico del mese. Almeno una delle due serie ha chiusure mancanti nelle ultime 64 sedute.</p>
+                <table><thead><tr><th>Caratteristica</th><th>Uscente</th><th>Entrante</th></tr></thead>
+                <tbody><tr><td>Volatilità giornaliera</td><td>2,66%</td><td>1,89%</td></tr>
+                <tr><td>Stabilità su 100</td><td>41,0</td><td>59,7</td></tr>
+                <tr><td>Qualità media su 100</td><td>20,5</td><td>63,2</td></tr></tbody></table>
+                <p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−0,40 pp</b>. Omettendo soltanto questo cambio <b>−0,44 pp</b>.</p></div></details><details><summary><span>02/05/2025<small>Dal 7° al 8° posto ORIG</small></span><strong class="neg">−0,09 pp</strong></summary>
+                <div class="inner"><b>Entrambi i criteri favoriscono il sostituto.</b><p>Il distacco corrisponde al 77,7% di quello tipico del mese.</p>
+                <table><thead><tr><th>Caratteristica</th><th>Uscente</th><th>Entrante</th></tr></thead>
+                <tbody><tr><td>Volatilità giornaliera</td><td>2,65%</td><td>1,86%</td></tr>
+                <tr><td>Stabilità su 100</td><td>55,6</td><td>69,4</td></tr>
+                <tr><td>Qualità media su 100</td><td>44,4</td><td>84,7</td></tr></tbody></table>
+                <p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−0,40 pp</b>. Omettendo soltanto questo cambio <b>−0,31 pp</b>.</p></div></details></section><section id="TR"><h2>Trade Republic</h2><h3>Quante volte l’ETF subito dietro supera il precedente?</h3>
+        <p>Nei 51 mesi comuni, l’ordine si inverte nel 49,4% dei confronti ravvicinati e nel 54,9% di quelli più distanti.</p>
+        <div class="bars"><span>Vicini con avviso<small>39 su 73</small></span><div class="bar"><i style="background:#007366;width:53.425%"></i></div><b>53,4%</b></div>
+        <div class="bars"><span>Altri vicini<small>87 su 182</small></span><div class="bar"><i style="background:#7591a4;width:47.802%"></i></div><b>47,8%</b></div>
+        <p class="meta">La tacca segna il 50%. Nei casi con avviso, il secondo è meno volatile e più stabile. Differenza fra i due gruppi <b>+5,62 pp</b>. Intervallo simultaneo esplorativo al 95% da −10,62 pp a +21,86 pp.</p>
+        <div class="line"><span><span class="rate">73</span><small>Avvisi</small></span><span><span class="rate">4</span><small>Su titolari</small></span><span><span class="rate">3</span><small>Ammissibili</small></span><span><span class="rate">2</span><small>Acquisti</small></span></div>
+        <h3>Conto completo su 58 mesi</h3><p class="meta">In questa tabella compaiono anche i mesi esclusi dal confronto dei tre panieri. I cambi sono sostituzioni di un ETF del piano UNICA.</p>
+        <table><thead><tr><th>Scelta</th><th>Cambi</th><th>CAGR</th><th>Calo max</th></tr></thead><tbody><tr class=""><td>UNICA</td><td>0</td><td>42,65%</td><td>26,31%</td></tr><tr class="bold"><td>Qualità media</td><td>7</td><td>41,43%</td><td>26,32%</td></tr><tr class=""><td>Solo volatilità</td><td>7</td><td>41,43%</td><td>26,32%</td></tr><tr class=""><td>Solo stabilità</td><td>6</td><td>42,94%</td><td>26,31%</td></tr><tr class=""><td>Qualità senza fasce</td><td>34</td><td>29,95%</td><td>27,06%</td></tr><tr class=""><td>Avviso sul vicino</td><td>2</td><td>43,74%</td><td>26,31%</td></tr></tbody></table><p class="note">La variante con avviso guadagna 1,09 punti di CAGR. Basta omettere il 3 maggio 2022 per scendere a −0,25 punti. In quella data ci sono lacune nelle chiusure precedenti.</p><h3>Qualità media nelle fasce · 7 cambi</h3><p class="meta">Apri una data per vedere i punteggi. A destra trovi il contributo al CAGR simulato di quel singolo cambio.</p><details><summary><span>04/04/2022<small>Dal 2° al 3° posto ORIG</small></span><strong class="neg">−0,25 pp</strong></summary>
+                <div class="inner"><b>Entrambi i criteri favoriscono il sostituto.</b><p>Il distacco corrisponde al 56,7% di quello tipico del mese.</p>
+                <table><thead><tr><th>Caratteristica</th><th>Uscente</th><th>Entrante</th></tr></thead>
+                <tbody><tr><td>Volatilità giornaliera</td><td>2,77%</td><td>2,35%</td></tr>
+                <tr><td>Stabilità su 100</td><td>59,0</td><td>60,4</td></tr>
+                <tr><td>Qualità media su 100</td><td>40,6</td><td>52,4</td></tr></tbody></table>
+                <p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−1,22 pp</b>. Omettendo soltanto questo cambio <b>−0,97 pp</b>.</p></div></details><details><summary><span>03/05/2022<small>Dal 1° al 2° posto ORIG</small></span><strong class="pos">+1,32 pp</strong></summary>
+                <div class="inner"><b>Entrambi i criteri favoriscono il sostituto.</b><p>Il distacco corrisponde al 97,6% di quello tipico del mese. Almeno una delle due serie ha chiusure mancanti nelle ultime 64 sedute.</p>
+                <table><thead><tr><th>Caratteristica</th><th>Uscente</th><th>Entrante</th></tr></thead>
+                <tbody><tr><td>Volatilità giornaliera</td><td>1,15%</td><td>1,10%</td></tr>
+                <tr><td>Stabilità su 100</td><td>54,9</td><td>91,0</td></tr>
+                <tr><td>Qualità media su 100</td><td>71,9</td><td>95,5</td></tr></tbody></table>
+                <p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−1,22 pp</b>. Omettendo soltanto questo cambio <b>−2,53 pp</b>.</p></div></details><details><summary><span>02/02/2023<small>Dal 1° al 2° posto ORIG</small></span><strong class="neg">−0,09 pp</strong></summary>
+                <div class="inner"><b>Il sostituto è favorito dalla media dei due criteri.</b><p>Il distacco corrisponde al 65,9% di quello tipico del mese.</p>
+                <table><thead><tr><th>Caratteristica</th><th>Uscente</th><th>Entrante</th></tr></thead>
+                <tbody><tr><td>Volatilità giornaliera</td><td>1,48%</td><td>1,43%</td></tr>
+                <tr><td>Stabilità su 100</td><td>50,7</td><td>42,4</td></tr>
+                <tr><td>Qualità media su 100</td><td>42,0</td><td>43,4</td></tr></tbody></table>
+                <p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−1,22 pp</b>. Omettendo soltanto questo cambio <b>−1,12 pp</b>.</p></div></details><details><summary><span>02/03/2023<small>Dal 1° al 2° posto ORIG</small></span><strong class="pos">+0,02 pp</strong></summary>
+                <div class="inner"><b>Il sostituto è favorito dalla media dei due criteri.</b><p>Il distacco corrisponde al 51,0% di quello tipico del mese. Almeno una delle due serie ha chiusure mancanti nelle ultime 64 sedute.</p>
+                <table><thead><tr><th>Caratteristica</th><th>Uscente</th><th>Entrante</th></tr></thead>
+                <tbody><tr><td>Volatilità giornaliera</td><td>1,65%</td><td>0,83%</td></tr>
+                <tr><td>Stabilità su 100</td><td>54,2</td><td>29,9</td></tr>
+                <tr><td>Qualità media su 100</td><td>49,3</td><td>64,9</td></tr></tbody></table>
+                <p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−1,22 pp</b>. Omettendo soltanto questo cambio <b>−1,23 pp</b>.</p></div></details><details><summary><span>02/04/2025<small>Dal 2° al 3° posto ORIG</small></span><strong class="neg">−0,79 pp</strong></summary>
+                <div class="inner"><b>Il sostituto è favorito dalla media dei due criteri.</b><p>Il distacco corrisponde al 6,2% di quello tipico del mese.</p>
+                <table><thead><tr><th>Caratteristica</th><th>Uscente</th><th>Entrante</th></tr></thead>
+                <tbody><tr><td>Volatilità giornaliera</td><td>3,82%</td><td>1,28%</td></tr>
+                <tr><td>Stabilità su 100</td><td>50,7</td><td>40,3</td></tr>
+                <tr><td>Qualità media su 100</td><td>30,9</td><td>64,6</td></tr></tbody></table>
+                <p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−1,22 pp</b>. Omettendo soltanto questo cambio <b>−0,42 pp</b>.</p></div></details><details><summary><span>02/07/2025<small>Dal 2° al 3° posto ORIG</small></span><strong class="neg">−0,40 pp</strong></summary>
+                <div class="inner"><b>Il sostituto è favorito dalla media dei due criteri.</b><p>Il distacco corrisponde al 23,3% di quello tipico del mese. Almeno una delle due serie ha chiusure mancanti nelle ultime 64 sedute.</p>
+                <table><thead><tr><th>Caratteristica</th><th>Uscente</th><th>Entrante</th></tr></thead>
+                <tbody><tr><td>Volatilità giornaliera</td><td>0,56%</td><td>0,49%</td></tr>
+                <tr><td>Stabilità su 100</td><td>46,5</td><td>46,5</td></tr>
+                <tr><td>Qualità media su 100</td><td>67,7</td><td>73,3</td></tr></tbody></table>
+                <p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−1,22 pp</b>. Omettendo soltanto questo cambio <b>−0,82 pp</b>.</p></div></details><details><summary><span>05/01/2026<small>Dal 1° al 2° posto ORIG</small></span><strong class="neg">−1,02 pp</strong></summary>
+                <div class="inner"><b>Il sostituto è favorito dalla media dei due criteri.</b><p>Il distacco corrisponde al 52,2% di quello tipico del mese. Almeno una delle due serie ha chiusure mancanti nelle ultime 64 sedute.</p>
+                <table><thead><tr><th>Caratteristica</th><th>Uscente</th><th>Entrante</th></tr></thead>
+                <tbody><tr><td>Volatilità giornaliera</td><td>2,70%</td><td>0,98%</td></tr>
+                <tr><td>Stabilità su 100</td><td>41,0</td><td>13,9</td></tr>
+                <tr><td>Qualità media su 100</td><td>20,5</td><td>45,8</td></tr></tbody></table>
+                <p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>−1,22 pp</b>. Omettendo soltanto questo cambio <b>−0,19 pp</b>.</p></div></details><h3>Avviso sul vicino · 2 cambi</h3><p class="meta">Apri una data per vedere i punteggi. A destra trovi il contributo al CAGR simulato di quel singolo cambio.</p><details><summary><span>04/04/2022<small>Dal 2° al 3° posto ORIG</small></span><strong class="neg">−0,25 pp</strong></summary>
+                <div class="inner"><b>Entrambi i criteri favoriscono il sostituto.</b><p>Il distacco corrisponde al 56,7% di quello tipico del mese.</p>
+                <table><thead><tr><th>Caratteristica</th><th>Uscente</th><th>Entrante</th></tr></thead>
+                <tbody><tr><td>Volatilità giornaliera</td><td>2,77%</td><td>2,35%</td></tr>
+                <tr><td>Stabilità su 100</td><td>59,0</td><td>60,4</td></tr>
+                <tr><td>Qualità media su 100</td><td>40,6</td><td>52,4</td></tr></tbody></table>
+                <p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>+1,09 pp</b>. Omettendo soltanto questo cambio <b>+1,34 pp</b>.</p></div></details><details><summary><span>03/05/2022<small>Dal 1° al 2° posto ORIG</small></span><strong class="pos">+1,34 pp</strong></summary>
+                <div class="inner"><b>Entrambi i criteri favoriscono il sostituto.</b><p>Il distacco corrisponde al 97,6% di quello tipico del mese. Almeno una delle due serie ha chiusure mancanti nelle ultime 64 sedute.</p>
+                <table><thead><tr><th>Caratteristica</th><th>Uscente</th><th>Entrante</th></tr></thead>
+                <tbody><tr><td>Volatilità giornaliera</td><td>1,15%</td><td>1,10%</td></tr>
+                <tr><td>Stabilità su 100</td><td>54,9</td><td>91,0</td></tr>
+                <tr><td>Qualità media su 100</td><td>71,9</td><td>95,5</td></tr></tbody></table>
+                <p>Scarto del CAGR rispetto a UNICA con tutti i cambi <b>+1,09 pp</b>. Omettendo soltanto questo cambio <b>−0,25 pp</b>.</p></div></details></section>
+<footer><b>Guida alla lettura.</b> La distanza tipica è la mediana dei nove distacchi consecutivi del mese. Le fasce per riordinare gli ETF partono dalla testa di ciascun gruppo e non si estendono oltre una distanza tipica. L’avviso considera direttamente due vicini entro questa distanza. Il risultato del conto include tutti i mesi, con 15 punti base per lato più 1 per ordine, prima delle imposte. I cali sono misurati alle aperture. Il contributo di una scelta comprende gli effetti sulle decisioni e sulle difese successive, quindi i contributi non si sommano. Simulazioni dal 3 gennaio 2022 al 2 novembre 2026 su dati storici già studiati.<p><a href="#top">Torna all’inizio</a></p></footer>
+</body></html>

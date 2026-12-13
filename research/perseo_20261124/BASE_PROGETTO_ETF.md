@@ -6,6 +6,8 @@
 
 ## Da dove riprendere
 
+**Incertezza di classifica, 13 dicembre 2026.** [HF08 e HF08B](hf08_ranking/README.md) mantengono UNICA. Sui 51 mesi comuni il distacco ridotto da solo non segnala errori sistematici. Negli USA l’accordo dei due segnali contro la classifica distingue il 63,5% di sorpassi dal 39,2% negli altri casi ravvicinati. Solo due cambi effettivi negli USA e vantaggio perso con una seduta di ritardo. [Calcoli](https://github.com/AM1975MA/Test/tree/f2a9a43d99776e4770879a849de43558c4534faa/research/perseo_20261124/hf08_ranking)
+
 **Pesi di UNICA, 13 dicembre 2026.** [HF07 e HF07B](hf07_unica/README.md) mantengono ORIG, F7 e UNICA. Preferire l’ETF meno volatile e più stabile cambia 50 piani su 194. Il CAGR varia di −3,41 punti negli USA, +0,41 in Europa e −0,17 su TR. Le difese del conto possono amplificare una piccola variazione dei pesi. In Europa seguire la stabilità da sola su nuove decisioni, senza modifiche operative. [Calcoli e 50 tabelle](https://github.com/AM1975MA/Test/tree/f5f9783272f5cd9db5293d620ee837e3906d0247/research/perseo_20261124/hf07_unica)
 
 **Qualità del percorso, 13 dicembre 2026.** [HF06 e HF06B](hf_percorso/README.md) mantengono ORIG, F7 e UNICA. La regolarità a 21 e 63 sedute non migliora in modo robusto la selezione dei vicini. Su TR la previsione dell’ordine fra vicini guadagna 5,66 punti di accuratezza sul controllo di prezzo, ma le due decisioni aggiuntive peggiorano il conto. Monitorare il rischio di flessione tramite la volatilità a 21 sedute. Solo cinque sostituzioni adiacenti su 202 hanno previsioni quasi pari. [Calcoli e 66 tabelle](https://github.com/AM1975MA/Test/commit/940fef5797255e145e2b22660ba84779a4bf2c73)
