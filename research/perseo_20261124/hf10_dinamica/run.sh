@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+: "${PERSEO_Q:?Path to extracted Q research archive}"
+export PERSEO_ARC=${PERSEO_ARC:-.} PERSEO_WEIGHTS=${PERSEO_WEIGHTS:-.}
+export OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 OMP_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1
+mkdir -p tmp results
+python -c 'assert __debug__; import sys; assert sys.version_info[:2]==(3,12)'
+python piani10.py
+python ../hf_mensile/controls.py
+python -u -c 'from piani10 import accounts; accounts()'
+python previsioni10.py
+python avviso10.py
+python conto10.py
+python -m unittest -v test_dinamica
+(cd results && sha256sum --quiet -c SHA256SUMS)
