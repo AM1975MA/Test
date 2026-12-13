@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="it"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perseo · Quanto è precisa la previsione?</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#142e40;background:#f2f5f6;font:15px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}main{max-width:1220px;margin:auto;padding:28px 24px}header{border-top:4px solid #046961;padding:18px 0 10px}p{margin:6px 0 12px}h1{font-size:clamp(25px,4vw,36px);line-height:1.16;letter-spacing:-.03em;margin:10px 0 8px}h2{font-size:21px;margin:0}h3,summary{font-size:15px;font-weight:700;margin:14px 0 4px}small,.quiet{font-size:13px;color:#516675}.tag{font-weight:750;color:#00665f;font-size:12px;letter-spacing:.11em;text-transform:uppercase}nav,.row,.pair,section{display:flex;align-items:center;gap:8px}nav{flex-wrap:wrap;margin:0 0 16px}.row{justify-content:space-between}button,select{cursor:pointer;min-height:44px;background:white;border:1px solid #abbcc3;border-radius:7px;padding:8px 12px;color:inherit;font:inherit;font-weight:600}button:disabled{opacity:.45}#reveal{margin-left:auto;background:#14384e;color:white;border:0}summary{cursor:pointer}#grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}article,details{padding:18px;background:white;border:1px solid #dae2e5;border-radius:12px}section{align-items:flex-start;justify-content:space-between;border-top:1px solid #e6eced;padding:7px 0;font-size:14px}section b:last-child{color:#006860}section>span:first-child{margin-right:auto}section b{min-width:55px;text-align:right}section .quiet{font-weight:500}section span:first-child{flex:1}
+.pair{font-size:13px;justify-content:space-between;margin-top:12px}.bar{height:27px;position:relative;background:linear-gradient(to right,#fff 49.8%,#b0c1c8 49.8%,#b0c1c8 50.2%,#fff 50.2%);margin:2px 0 4px;border-bottom:1px solid #e5ebee}.bar i{position:absolute;height:6px;border-radius:4px;background:#a1b0bd;top:5px}.bar i:nth-child(2){background:#007e73;top:15px}.bar em{position:absolute;top:2px;height:22px;border-left:2px solid #0e233a}
+.limits{display:flex;font-size:12px;align-items:center;justify-content:space-between;gap:5px;color:#526373}.strong{color:#00665f;font-weight:700}.signal{padding:9px 10px;background:#edf5f5;font-weight:600;font-size:13px;border-radius:6px;margin:6px 0}.changed{background:#fff0d6;color:#7f4706}.out{padding-top:2px;margin-top:14px;border-top:2px solid #c2d2db}.out section b:last-child{color:inherit}.out h3{margin-top:9px}.legend{margin:14px 0 18px;font-size:14px;color:#3d5665}.key{display:inline-block;width:14px;height:6px;background:#a1b0bd;border-radius:3px;vertical-align:middle}.green{background:#007e73}details{margin-top:16px}summary{margin:0}details p{max-width:900px}footer{margin-top:18px;font-size:13px;color:#586b78}
+@media(max-width:980px){#grid{grid-template-columns:1fr}#reveal{margin-left:0}main{max-width:660px;padding:18px 14px}article{padding:14px}h3{margin-top:12px}}@media(max-width:440px){nav{gap:6px}#reveal{width:100%}select{flex:1;min-width:0}section{font-size:13px;gap:6px}section b{min-width:48px}.limits{font-size:11px}}
+</style>
+<main>
+<header><div class="tag">Perseo &nbsp; / &nbsp; HF03 &nbsp; · &nbsp; Archivio di ricerca</div>
+<h1>Quanto è precisa la previsione?</h1>
+<p>Confronta le stime registrate nella simulazione. Poi scopri come sono andati la classifica e il conto UNICA.</p></header>
+<nav><button id="prev" aria-label="Mese precedente">←</button><select aria-label="Mese di decisione" id="month"></select><button id="next" aria-label="Mese successivo">→</button><button id="reveal" aria-pressed="false">Mostra gli esiti</button></nav>
+<div class="legend"><span class="key"></span> Sette misure di volatilità storica &nbsp; <span class="key green"></span> Volatilità con Toto 2,5B · Il tratto verticale scuro indica la previsione di rendimento T2. La scala è comune ai tre panieri in ciascun mese.</div>
+<div id="grid" aria-live="polite"></div>
+<details><summary>Come leggere le stime</summary>
+<p>Ogni fascia punta a contenere l’80% dei rendimenti futuri del singolo ETF. Il centro resta la previsione T2. La prima scala riassume sette misure di volatilità. La seconda ne combina la media quadratica con l’ampiezza tra i quantili 90 e 10 di Toto. Entrambe sono calibrate sugli errori già osservabili a inizio trimestre. I numeri di riga identificano le previsioni anonime di quel mese. La copertura futura può variare.</p>
+<p>L’errore atteso è la media degli scarti assoluti sui dieci candidati. La soglia è il 75° percentile dei precedenti errori mensili del paniere. Le probabilità riguardano una correlazione di rango ORIG nulla o negativa e il rischio che il titolo sovrappesato renda meno dell’altro. Il modello di controllo include prezzi, volatilità, previsioni e dati del piano. Con Toto si aggiunge la parte dell’ampiezza residua dopo la proiezione sui controlli.</p>
+<p>Il conto base comprende costi e protezioni. L’esito termina alla decisione F7 successiva. Le finestre con informazioni incomplete restano consultabili per le sole stime. Sono disponibili 52 mesi da luglio 2022 a ottobre 2026, 45 con esiti validi per tutti.</p></details>
+<footer>Ricerca retrospettiva al 13 dicembre 2026 · HF03B · Nessun ordine generato. Le fasce sono sperimentali. UNICA rimane invariata.</footer>
+</main><script>
+const data=__ARCHIVE__;
+const months=Object.keys(data).sort(), $=id=>document.getElementById(id), select=$('month');
+const pct=(x,n=2)=>(x*100).toLocaleString('it-IT',{minimumFractionDigits:n,maximumFractionDigits:n})+'%';
+const date=d=>d.split('-').reverse().join('/');
+const entry=(label,a,b)=>'<section><span>'+label+'</span><b>'+a+'</b>'+(b==null?'':'<b>'+b+'</b>')+'</section>';
+for(const iso of months)select.add(new Option(new Date(iso+'-15T12:00Z').toLocaleDateString('it-IT',{month:'long',year:'numeric'}),iso));
+select.value='2023-07';
+function draw(show=false){
+ $('reveal').textContent=show?'Nascondi gli esiti':'Mostra gli esiti';
+ $('reveal').setAttribute('aria-pressed',String(show));
+ $('prev').disabled=select.selectedIndex===0;$('next').disabled=select.selectedIndex===months.length-1;
+ const all=data[select.value],bound=Math.ceil(Math.max(...Object.values(all).flatMap(a=>a.lines.map(([r,p,v,u])=>Math.abs(p)+Math.max(v,u))))*20)/20;
+ const pos=n=>50+50*n/bound;
+ const limits=(p,h)=>pct(p-h)+' / '+pct(p+h);
+ function line([r,p,v,u]){
+  return '<div class="pair"><span>ETF · riga '+r+'</span><b>T2 '+pct(p)+'</b></div><div class="bar">'+[v,u].map(h=>'<i style="left:'+pos(p-h)+'%;width:'+(100*h/bound)+'%"></i>').join('')+'<em style="left:'+pos(p)+'%"></em></div><div class="limits"><span>'+limits(p,v)+'</span><span class="strong">'+limits(p,u)+'</span></div>';
+ }
+ $('grid').innerHTML=['USA','EU','TR'].map(m=>{
+  const {d,lines,f,result:y}=all[m], [a,b,t,h,op,ot,wp,wt]=f;
+  const message=(a>t)===(b>t)?(b>t?'Entrambi segnalano un errore elevato':'Entrambi sotto la soglia d’allarme'):(b>t?'Toto aggiunge un allarme':'Toto elimina un allarme');
+  const outcome=y?'<h3>Esiti al '+date(y[0])+'</h3>'+entry('Errore osservato',pct(y[1]))+entry('Correlazione ORIG',y[2].toFixed(3).replace('.',','))+entry('Rendimento UNICA',pct(y[3])):'<h3>Esiti non valutabili</h3><span class="quiet">Finestra incompleta nel campione.</span>';
+  return '<article><div class="row"><h2>'+({USA:'USA',EU:'Europa',TR:'Trade Republic'})[m]+'</h2><small>'+date(d)+'</small></div><h3>Fasce all’80% sui due titolari</h3>'+lines.map(line).join('')+
+   '<h3>Affidabilità stimata</h3>'+entry('Modello','Prezzi','+ Toto')+entry('Errore sui dieci',pct(a),pct(b))+entry('Soglia d’allarme',pct(t))+
+   '<div class="signal '+((a>t)!==(b>t)?'changed':'')+'">'+message+'</div>'+entry('Rischio classifica ORIG inefficace',pct(op,1),pct(ot,1))+'<div class="quiet">Frequenza storica locale '+pct(h,1)+'</div>'+entry('Rischio di sbagliare il sovrappeso',pct(wp,1),pct(wt,1))+
+   (show?'<div class="out">'+outcome+'</div>':'')+'</article>';
+ }).join('');
+}
+select.onchange=()=>draw();
+$('prev').onclick=()=>{select.selectedIndex--;draw()};
+$('next').onclick=()=>{select.selectedIndex++;draw()};
+$('reveal').onclick=()=>draw($('reveal').getAttribute('aria-pressed')!=='true');
+draw();
+</script></html>
