@@ -1,0 +1,13 @@
+market,arm,ref,scenario,signal_changes,nav_rows,nav_equal,max_nav_delta,eseguiti_rows,eseguiti_equal,posizioni_rows,posizioni_equal,mesi_rows,mesi_equal
+USA,pari_mix,pari_vol,base,6,1718,False,17180.027831000014,575,False,3084,True,58,False
+USA,pari_mix,pari_vol,cost,6,1718,False,12762.161686000007,575,False,3084,True,58,False
+USA,pari_mix,pari_vol,lag,6,1718,False,16433.114235000015,572,False,3068,True,58,False
+USA,pari_mix,pari_vol,joint,6,1718,False,11794.629937000005,572,False,3068,True,58,False
+EU,pari_mix,pari_vol,base,6,1742,False,573.3567059999987,396,False,3353,True,58,False
+EU,pari_mix,pari_vol,cost,6,1742,False,500.82502699999895,396,False,3353,True,58,False
+EU,pari_mix,pari_vol,lag,6,1742,False,495.33544800000163,390,False,3348,True,58,False
+EU,pari_mix,pari_vol,joint,6,1742,False,453.18225600000005,390,False,3348,True,58,False
+TR,pari_mix,pari_vol,base,6,1742,False,4066.0809080000035,553,False,3292,True,58,False
+TR,pari_mix,pari_vol,cost,6,1742,False,2946.147984000003,553,False,3292,True,58,False
+TR,pari_mix,pari_vol,lag,6,1742,False,4936.531054000006,547,False,3283,True,58,False
+TR,pari_mix,pari_vol,joint,6,1742,False,3503.9054969999997,547,False,3283,True,58,False

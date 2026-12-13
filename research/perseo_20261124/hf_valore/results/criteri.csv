@@ -1,0 +1,15 @@
+metric,arm,ref,positive,stable,omit1,interval,passes
+down,mix,vol,False,False,False,False,False
+ev,direct_mix,direct,False,False,False,False,False
+ev,mix,base,False,False,False,False,False
+ev,mix,direct,False,False,False,False,False
+ev,mix,direct_mix,False,False,False,False,False
+ev,mix,hist,False,False,False,False,False
+ev,mix,t2,False,False,False,False,False
+ev,mix,vol,True,False,False,False,False
+ev,mix,zero,False,False,False,False,False
+ev,prob_only,vol,True,False,False,False,False
+ev,size_only,vol,False,False,False,False,False
+ev,vol,base,False,False,False,False,False
+ev,vol,direct,False,False,False,False,False
+up,mix,vol,True,True,False,False,False
