@@ -77,8 +77,10 @@ def train(all_data,until=D,only=None):
   fixed['quarter']=str(q)
   assert fixed.latest.max()<cut
   # Both arms use the same train-only scale for the new inputs.
-  mu=w@t[allcols].to_numpy()
-  scales=pd.Series(np.sqrt(w@((t[allcols].to_numpy()-mu)**2)),index=allcols).replace(0,1.)
+  def scale(c):
+   values=np.ascontiguousarray(t[c],dtype=float)
+   return np.sqrt(w@((values-w@values)**2))
+  scales=pd.Series({c:scale(c) for c in allcols}).replace(0,1.)
   tr[allcols]=train[allcols]/scales
   dy=(t.y-t.groupby(K).y.transform('mean')).to_numpy()
   tx=(t[allcols]-t.groupby(K)[allcols].transform('mean'))/scales
