@@ -1,0 +1,7 @@
+arm,metric,positive,stable,omit1,supported,passes,both
+Percorso,mse,False,False,False,False,False,False
+Percorso,hit,False,False,False,False,False,False
+Toto,mse,True,False,False,False,False,False
+Toto,hit,False,False,False,False,False,False
+Stabile,mse,False,False,False,False,False,False
+Stabile,hit,False,False,False,False,False,False
