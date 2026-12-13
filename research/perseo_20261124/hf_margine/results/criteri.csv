@@ -1,0 +1,13 @@
+metric,arm,ref,positive,stable,omit1,interval,passes
+brier,emp_mix,emp_vol,False,False,False,False,False
+brier,emp_mix,hist,True,True,True,False,False
+brier,mix,hf03,True,True,False,False,False
+brier,mix,hist,False,False,False,False,False
+brier,mix,old,True,True,True,False,False
+brier,mix,raw,True,True,True,False,False
+brier,mix,vol,True,False,False,False,False
+brier,raw,old,False,False,False,False,False
+brier,vol,raw,True,True,False,False,False
+int,mix,fixed,True,True,False,False,False
+int,mix,vol,False,False,False,False,False
+int,vol,fixed,True,True,False,False,False
