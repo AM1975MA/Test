@@ -1,0 +1,10 @@
+market,arm,crescita,storico,stress,calo,residuo,dal_2023,omissione,inference,incremental,passes,all_markets
+USA,Vol,False,False,False,False,False,False,False,False,True,False,False
+EU,Vol,False,False,False,True,False,False,False,False,True,False,False
+TR,Vol,False,False,False,True,False,False,False,False,True,False,False
+USA,Stabilita,False,True,False,False,False,False,False,False,True,False,False
+EU,Stabilita,True,True,True,True,True,True,True,False,True,False,False
+TR,Stabilita,False,True,False,True,False,True,False,False,True,False,False
+USA,Insieme,False,True,False,False,False,False,False,False,False,False,False
+EU,Insieme,False,True,True,True,False,True,True,False,False,False,False
+TR,Insieme,False,True,False,True,False,False,False,False,False,False,False

@@ -1,0 +1,9 @@
+arm,ref,metric,positive,stable,support,omit1,passes
+Insieme,Neutro,dd,True,False,False,False,False
+Insieme,Neutro,r,False,False,False,False,False
+Insieme,UNICA,dd,True,True,False,False,False
+Insieme,UNICA,r,False,False,False,False,False
+Stabilita,UNICA,dd,False,False,False,False,False
+Stabilita,UNICA,r,False,False,False,False,False
+Vol,UNICA,dd,True,True,True,True,True
+Vol,UNICA,r,False,False,False,False,False
