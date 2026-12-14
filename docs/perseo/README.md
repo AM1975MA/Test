@@ -1,5 +1,7 @@
 # ETF · Perseo | Guida alla prossima ricerca
 
+**14 dicembre 2026 · [ET25 e ET25B](../../research/perseo_20261124/et/et25/README.md).** La traiettoria tridimensionale non supera il controllo sugli stessi tre punti. Nessuna serie supera tutti i criteri. [Indice](../../research/perseo_20261124/et/et25/risultati/indice21.csv). UNICA invariata e [phase1](phase1.md) sospesa. Per replicare usare il ricalcolo a precisione estesa.
+
 **14 dicembre 2026 · [ET24, singoli ETF](../../research/perseo_20261124/et/et24/README.md).** [phase1](phase1.md) sospesa a ET23D. Nessun filtro di UNICA su dati e fit. Su 1.134 serie con almeno 36 mesi, 271 migliorano nel Brier e 240 nell'errore sul rendimento. Nessun vantaggio robusto a 21 sedute dopo la correzione congiunta. Nessuna integrazione nella strategia. [Indice dei 2.083 strumenti](../../research/perseo_20261124/et/et24/risultati/indice21.csv).
 
 **14 dicembre 2026 · [ET23, ottanti](../../research/perseo_20261124/et/et23/README.md).** UNICA invariata. L'ottante 8 da solo non supera il controllo a parità di data. Approfondimento esplorativo su 87 casi tra piani. Dopo 7→8 il rendimento medio rispetto al compagno è positivo al rinnovo del piano nei tre mercati, negativo dopo 21 sedute, con bande che comprendono zero. Nessuna modifica di Q2, Q3, E14, D e V01. [Ricerca e replica](https://github.com/AM1975MA/Test/tree/5e74ffbcacd9241291948c922f2abd76fb1f7fef/research/perseo_20261124/et/et23).

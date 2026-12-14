@@ -14,6 +14,7 @@ I pacchetti originali di ricerca contengono prezzi e altre serie con diritti di 
 
 | ID | Rapporto | Stato sintetico |
 |---|---|---|
+| ET25 e B | [Traiettoria continua V, R, A](et25/README.md) · [2.083 serie](et25/risultati/indice21.csv) | Nessun guadagno robusto. Verificare sempre la scala sui primi cambi di segno |
 | ET24 e B | [Anticipo dei prezzi sul singolo ETF](et24/README.md) · [2.083 serie](et24/risultati/indice21.csv) | Nessun guadagno individuale robusto a 21 sedute, 1.134 serie con almeno 36 mesi |
 | ET23–ET23D | [Ottanti e traiettoria](et23/README.md) · [87 confronti](et23/risultati/D_comuni.csv) | Regola generale respinta. 7→8 da verificare su nuovi dati |
 | ET22 ed ET22B | [Affidabilità delle previsioni](et22/README.md) · [Tabella interattiva](et22/Perseo_ET22_Affidabilita.html) | Candidatura respinta. Replica eseguibile con gli input derivati inclusi |

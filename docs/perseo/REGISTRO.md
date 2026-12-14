@@ -6,6 +6,7 @@
 
 | ID | Stato ora | Prossima prova verificabile | Responsabile |
 |---|---|---|---|
+| ET25 e B | Conclusi | Nessun vantaggio robusto di velocità, distanze, accelerazione o curvatura sui singoli strumenti | Previsioni per ETF |
 | ET24 e B | Conclusi | Nessun anticipo incrementale robusto a 21 sedute | Previsioni per ETF |
 | [phase1](phase1.md) | Sospesa | Ripresa dai segnali di coppia ET20 e ET23D su dati nuovi | Coppia |
 | ET23 | Concluso | O8 non supera la verifica esterna. 7→8 tra i titolari inconclusivo | Direzione e coppia |
@@ -154,3 +155,16 @@ Per le prossime prove usare sempre AM1975MA/Test, con un commit di protocollo e 
 | [Codice ed esiti](../../research/perseo_20261124/et/et24/risultati) | [e614766 · 22.22.49](https://github.com/AM1975MA/Test/commit/e6147662c49721736aa152abeaa98482f93ac882) | 1.403.522 esiti individuali sovrapposti su 58 mesi. Con il modello completo Brier peggiore di 0,47%, 0,76%, 1,97% e MSE peggiore di 0,64%, 2,11%, 4,83% in USA, EU e TR. |
 
 Due ricostruzioni identiche. 27 risultati e 18 archivi intermedi. Le previsioni alle prime aperture sono in dieci file semestrali, quelle giornaliere nei due archivi privati. Il calcolo richiede le tre matrici D2 di ET20, con composizione e rettifiche non certificate. Nessun ordine, modifica dei modelli, avvio di V01 o automazione.
+
+## ET25 e verifica ET25B · 14 dicembre 2026
+
+[Traiettoria 3D per singolo ETF](../../research/perseo_20261124/et/et25/README.md) · [Indice](../../research/perseo_20261124/et/et25/risultati/indice21.csv) · [Bande](../../research/perseo_20261124/et/et25/risultati/bande.csv)
+
+| Passaggio | Commit e ora UTC | Esito |
+|---|---|---|
+| [ET25](esperimenti/ET25_20261214_v1.md) | [1cbaa6a · 22.34.46](https://github.com/AM1975MA/Test/commit/1cbaa6ab88ba5978230ada46ef64e680f3430fd3) | Protocollo prima delle stime, genitore 9976f36. Confronto di G con L che vede già i tre punti |
+| [ET25B](esperimenti/ET25B_20261214_v1.md) | [9a55170 · 22.38.23](https://github.com/AM1975MA/Test/commit/9a5517007d5d0c50cfc30bd0c210fd1f7b486135) | Dopo la prima lettura di ET25. [Impronte](esperimenti/ET25_preB.sha256). Limitando le nuove variabili, MSE del rendimento ancora superiore nei tre mercati. Nessun vantaggio robusto sul modulo contro i controlli di volatilità |
+| [Nota numerica](esperimenti/ET25_numerica_20261214.md) | [5bb9936](https://github.com/AM1975MA/Test/commit/5bb99360931566e033134225d1c48d07edaefbc4) | Correzione del calcolo quasi collineare. Confermate le estrapolazioni anomale con verifica indipendente a 48 cifre |
+| [Codice e risultati](../../research/perseo_20261124/et/et25/risultati) | [dac0e91 · 22.51.12](https://github.com/AM1975MA/Test/commit/dac0e91933a326c9d7d7614efa4f5c714e5ef59c) | 19 archivi intermedi e 29 file di risultati identici fra le repliche. 1.403.522 esiti sovrapposti su 58 mesi |
+
+Il criterio iniziale fallisce nei tre mercati. L'errore di G rispetto a L cresce nel Brier dello 0,024%, 0,042% e 0,028% e sul rendimento dello 0,036%, 0,160% e 1,158%. Nessun limite simultaneo favorevole su 42 confronti di mercato. Su 15.876 individuali uno solo supera il limite, ma ha tre mesi utili nella prima epoca e perde contro T, H e zero. Nessuna integrazione in UNICA, Q2, Q3, E14 o D. V01 fermo. Nessuna operazione o automazione. [phase1](phase1.md) sospesa a ET23D.
