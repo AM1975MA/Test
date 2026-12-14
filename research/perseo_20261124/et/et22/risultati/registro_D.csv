@@ -1,0 +1,4 @@
+market,total,observed,unknown,unknown_signals,eligible,abstained,no_data,issued,correct,always_up,recent_correct,down_calls,false_down,correct_down,down_total,missed_up,missed_abstain,missed_no_data,missed_total,down_amount,missed_amount
+EU,83,80,3,0,76,61,4,15,12,9,6,5,1,4,28,2,18,4,24,-0.0022991294666439344,-0.052175814370091604
+TR,82,81,1,0,75,57,6,18,15,11,9,4,0,4,34,3,24,3,30,-0.034675935943717984,-0.048534001914160685
+USA,82,81,1,1,81,66,0,15,9,9,7,4,2,2,26,4,20,0,24,-0.003957758683936691,-0.07336209945878369
