@@ -1,0 +1,3 @@
+Mon Dec 14 20:06:49 UTC 2026
+190db163efbabf4e0832f6a3d90c132ecf3caff31316c35099e6b1b187681cce  Estensione_C.md
+816dd34bae27f0e3f72c0ef98a482737e28697331e4c3003ea944d67a20a81c4  risultati/controllo_sfera.csv

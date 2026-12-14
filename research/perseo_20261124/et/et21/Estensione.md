@@ -1,0 +1,5 @@
+## ET21-C · Diagnosi successiva alla lettura dei risultati
+
+Con seme 20261213 aggiungere il solo R1 aumenta di 3, 10 e 13 il numero dei segni mensili corretti negli Stati Uniti, in Europa e in TR. Lo scarto Brier mensile americano cambia segno con 11 e 37. Verificare la dipendenza dalla casualità con 12 nuovi semi consecutivi da 21001 a 21012, su M, medesimo Q2. A ogni seme affiancare un R1 permutato entro data e paniere solo fra valori disponibili, con identica maschera dei dati mancanti. Valutare medie dei risultati e probabilità medie dei modelli, senza scegliere il seme. Non sono repliche indipendenti né mesi nuovi.
+
+Diagnostica ulteriore, senza nuovi parametri di classificazione. Misurare se la metà più stabile della rosa, separata alla mediana nota prima della scelta, riconosce a priori le situazioni dove il modello storico o quello arricchito prevedono meglio. Confrontare anche il modello che usa l'estensione solo in tale metà e Q2 altrove. Confrontare con il medesimo controllo basato sulla sola qualità armonica. Non attribuire valore di conferma.

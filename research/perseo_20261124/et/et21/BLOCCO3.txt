@@ -1,0 +1,3 @@
+61db0e3a09944ba39741a897d3d4b17cb0d3b582fec679f4bf7acf40dec58c26  Estensione.md
+c1176cbf2796e52744b2980f6aaae2dec2e6eda521e0c27389d5db25b7b6db10  risultati/bande.csv
+5e1f0f2708d17c9505e0e184ee0d5a226b1b49f2769ccd3c97c3c93f5512ff45  risultati/metriche.csv

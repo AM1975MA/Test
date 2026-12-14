@@ -1,0 +1,3 @@
+Mon Dec 14 20:51:25 UTC 2026
+bb89e6d13710e2e9fd9c8ec9a8489a831bed5448f22b26f8a378f6af284a6a3a  Estensione_H.md
+0c5017ec3d8cb254dc8604f49fbf21d30fed2ff779423c0f990f24e21272cdb8  risultati/previsioni_comuni.csv

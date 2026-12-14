@@ -1,0 +1,4 @@
+Mon Dec 14 20:49:56 UTC 2026
+e7384b94b1ce06cb77a4f08c379f1e765b6985efbdb75d80f3e131430de0938c  Estensione_G.md
+9a2ef6a87c7fc680fb65e956f012e860e916d55ee571a6c7bd4a5273ea08511d  risultati/coppia.csv
+616e12a3c1e8d7521f7d4655ca853dbc58eb559d2dda1da11b9633a99b5a400f  risultati/attribuzione.csv

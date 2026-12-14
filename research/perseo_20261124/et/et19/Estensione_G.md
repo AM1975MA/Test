@@ -1,0 +1,7 @@
+# ET19-G · Riferimento di fase e frenata
+
+Controllo descrittivo successivo ai risultati F e alla lettura dei conteggi di rallentamento. Fissare il canale esponenziale a emivita 7, proiezione esatta, frequenza 1/21 e metodo di F. Su finestre complete confrontare la fase fra i due canali filtrati con la fase rispetto al moto dopo compensazione del ritardo del solo filtro lineare V sul tono di prova. Il residuo non lineare non ha un ritardo lineare universale. Nessuna scansione di angoli e nessuna ottimizzazione. Verificare su sinusoide e controllare sulla stessa popolazione la misura F originaria.
+
+Definire frenata stretta se il rendimento log medio futuro, orientato secondo la direzione iniziale, è positivo e minore del modulo del ritmo iniziale. Il denominatore comprende tutti i casi del gruppo. Separare le inversioni e distinguere gli altri casi di persistenza. Riportare la frequenza di frenata con D negativo meno quella con D positivo. Famiglia esplorativa su orizzonti, mercati ed eventi, per ciascuna popolazione.
+
+Ottanti descrittivi con segno della media, eccesso di concordanza D, modo lineare e poi modo quadratico della QR, valutati sulle ultime 21 letture. I due ultimi modi sono proiezioni ortogonali, distinti dalle derivate all'estremo. D misura la dinamica di due segnali e non è a sua volta un asse ortogonale nel tempo. Contare stati e dimensione delle celle senza assegnare un segno previsto in base alle frequenze viste. Controllo dell'effetto di un fattore di scala costante positivo per canale. Nessuna scelta di regole.

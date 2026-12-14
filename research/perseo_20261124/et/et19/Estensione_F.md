@@ -1,0 +1,3 @@
+# ET19-F · Controllo finale sulla media esponenziale
+
+Il filtro esponenziale di ET19-E mostra frequenze coerenti sulla coppia selezionata. Dopo aver visto questi risultati, sullo stesso campione isolare la parte di fase, il contributo del modulo di affidabilità e l'effetto della proiezione esatta prima di concludere. Mantiene 21 sedute e pesi con emivita di 7. Sensibilità a 5 e 10. Riportare l'accuratezza a segno stretto rispetto alla persistenza e all'ipotesi di rialzo incondizionato. Non scegliere il filtro, il mercato o l'orizzonte con rendimento massimo. Questo è un controllo di fragilità, non una conferma.

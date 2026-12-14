@@ -1,0 +1,3 @@
+d94700489db10250b7db298af82b49bde08d7afdb864404b737aae76ccfcf739  Estensione_D.md
+a3cac3ae28db000af037d5069f42b504dd6c7cc0661418ed07619eb8953cef71  risultati/filtro.csv
+40cb0c2c84999ddb80928d28902c3f456cd85d10b9037e0905fae41c12c99034  risultati/stabilita.csv

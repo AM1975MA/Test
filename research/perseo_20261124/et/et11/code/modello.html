@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perseo · Il contributo di ogni regola | ET11</title>
+<style>
+:root{--ink:#122f38;--a:#006654;--mint:#cbf5df;--line:#d5dfda;--soft:#ecf3f0;--rust:#9e451d;--grey:#48636a}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);font:16px/1.53 system-ui,sans-serif;background:#f7f8f5}
+main,header>div,footer>div{max-width:1120px;padding:0 28px;margin:auto}header{background:#102e36;color:white;padding:25px 0 34px;border-top:5px solid #68d4ad}
+header p{max-width:770px;color:#d6e8e7;margin:12px 0 0;font-size:17px}
+.tag{letter-spacing:.13em;text-transform:uppercase;font-size:12px;font-weight:730;color:var(--a)}
+header .tag{color:#99edcb}h1,h2,h3{line-height:1.13;letter-spacing:-.03em}h1{font-size:clamp(32px,5vw,57px);font-weight:620;max-width:850px;margin:26px 0 14px}h2{font-size:clamp(25px,3vw,34px);margin:7px 0 16px}h3{font-size:20px;margin:20px 0 8px}p{margin:10px 0 16px}a{color:var(--a);text-underline-offset:3px}
+nav{display:flex;flex-wrap:wrap;gap:12px 22px;padding:16px 0;font-size:14px;font-weight:630;border-bottom:1px solid var(--line)}nav a{text-decoration:none}nav a:hover{text-decoration:underline}
+section{padding:32px 0;border-bottom:1px solid var(--line)}section>p{max-width:910px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin-top:18px}
+.box{padding:18px;background:white;border:1px solid var(--line);border-radius:11px}
+.big{font-size:clamp(27px,3.8vw,40px);font-weight:655;letter-spacing:-.04em;line-height:1.25;color:var(--a);margin:4px 0}
+.note,small{font-size:14px;color:var(--grey);line-height:1.48}
+.alert{padding:15px 20px;background:#fff0dd;border-left:4px solid #c2732d;color:#64391a;margin-top:18px}
+.controls{display:flex;flex-wrap:wrap;gap:10px 18px;margin:18px 0;align-items:end}
+label{font-weight:620;font-size:13px;display:grid;gap:4px}select,button{background:#fff;font:inherit;color:var(--ink);padding:10px 12px;border:1px solid #aebfba;border-radius:7px;cursor:pointer}select{font-size:15px;max-width:100%}button{font-weight:600;font-size:14px}button.on{color:white;background:var(--a);border-color:var(--a)}
+.scroll{overflow:auto;border:1px solid var(--line);border-radius:9px;background:white;margin:14px 0}table{border-collapse:collapse;font-size:14px;width:100%;font-variant-numeric:tabular-nums}th,td{text-align:right;white-space:nowrap;border-bottom:1px solid #e1e9e5;padding:11px 12px}th{font-size:13px;color:var(--grey);font-weight:630;background:#edf3f0}
+tr:last-child td{border-bottom:0}td:first-child,th:first-child{text-align:left;position:sticky;left:0;background:#fff;font-weight:620;white-space:normal;min-width:102px;box-shadow:1px 0 var(--line)}th:first-child{background:#edf3f0}
+tr.focus td{background:#e2f5ea}tr:hover td{background:#f1f6ef}.pos{color:#076b4c}.neg{color:var(--rust)}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;font-weight:650}.legend i{display:inline-block;width:18px;height:4px;border-radius:3px;margin:0 6px 3px 0}
+#svg{display:block;width:100%;height:auto;touch-action:pan-y}#trace{font-size:14px;font-variant-numeric:tabular-nums;min-height:23px;margin-top:3px}
+#date{width:100%;accent-color:var(--a)}.how{display:grid;gap:0;grid-template-columns:1fr 1fr}.how div{border-top:1px solid var(--line);padding:16px 22px 10px 0}.how p{font-size:15px;margin:7px 0}.how b{color:var(--a)}
+details{background:white;border:1px solid var(--line);border-radius:9px;padding:15px 17px;margin:12px 0}summary{cursor:pointer;font-weight:650}
+footer{padding:23px 0 38px;color:var(--grey);font-size:14px}li{margin:9px 0}ol{padding-left:22px}
+@media(max-width:680px){main,header>div,footer>div{padding:0 15px}.grid,.how{grid-template-columns:1fr}.grid{gap:9px}.box{padding:13px}.big{font-size:28px}.controls{gap:8px}section{padding:25px 0}h3{font-size:18px}.how div{padding:13px 0}th,td{font-size:13px;padding:9px 8px}.note,small{font-size:13px}}
+@media print{body{background:white}header{color:var(--ink);background:white}header p,header .tag{color:var(--ink)}nav,#date{display:none}.box,table,.how div{break-inside:avoid}.scroll{overflow:visible}td,th{font-size:9px;padding:5px}section{padding:13px 0}details>*{display:block!important}}
+</style></head>
+<body><header><div><div class="tag">Perseo &nbsp; / &nbsp; Ricerca ETF &nbsp; / &nbsp; ET11 &nbsp; · &nbsp; 14 dicembre 2026</div>
+<h1>Come ridurre le uscite premature senza perdere protezione</h1>
+<p>Il margine maggiore è nella distanza dello stop. Il beneficio storico è maggiore su Trade Republic. I dati europei dicono ancora poco sulla capacità di scegliere quando stringerlo.</p></div></header>
+<main><noscript><p class="alert">Vista statica con scenario base. Per cambiare conto e scenario, aprire il file in un browser con JavaScript.</p></noscript><nav><a href="#esito">Sintesi</a><a href="#conti">Conti e anni</a><a href="#passi">Singole regole</a><a href="#eventi">Episodi</a><a href="#verifica">Robustezza</a><a href="#seguito">Priorità</a></nav>
+<section id="esito"><div class="tag">01 · Decisione</div><h2>Conservare UNICA e verificare Freno ET08 su nuovi dati</h2>
+<p>Dal 3 gennaio 2022 all’apertura del 2 novembre 2026. Per ciascun conto, le tre colonne della crescita annua composta separano l’effetto della distanza variabile con allerta (ET07) dal contributo aggiuntivo del modello che prevede la prosecuzione del ribasso (Freno ET08).</p>
+<div class="scroll"><table><thead><tr><th>Conto</th><th>UNICA</th><th>ET07</th><th>Freno ET08</th><th>Δ totale</th><th>Δ solo Freno</th><th>Budget</th></tr></thead><tbody id="intro"></tbody></table></div>
+<div class="grid"><div class="box"><div class="tag">Ordini simulati</div><div class="big">1.078 → 935</div><div class="note">143 ordini in meno con Freno ET08, sommando i conteggi dei conti separati.</div></div>
+<div class="box"><div class="tag">Stop del conto</div><div class="big">103 → 60</div><div class="note">Il minor numero di uscite dipende soprattutto da una soglia più adatta alla volatilità.</div></div>
+<div class="box"><div class="tag">Inversioni persistenti</div><div class="big">3 su 4</div><div class="note">Casi intercettati da Freno rispetto a ET07 nelle stesse posizioni modificabili. Tutti e tre nel 2024.</div></div></div>
+<div class="alert"><b>Il rischio cambia forma.</b> Negli USA il calo massimo migliora da −24,84% a −20,98%, ma la peggior seduta peggiora da −6,87% a −7,78%. In Europa il guadagno annuo di 0,25 punti è sotto la soglia di progetto di 0,50. Gli intervalli simultanei del vantaggio sui tre conti comprendono zero.</div>
+<p class="note">Le tabelle di sintesi si riferiscono alla griglia D2, costi base. Tutti i risultati sono simulazioni retrospettive sui prezzi di archivio, al netto dei costi modellati, prima delle imposte. Le differenze sono calcolate prima dell’arrotondamento.</p>
+</section>
+<section id="conti"><div class="tag">02 · Confronto interattivo</div><h2>Il percorso di ciascun conto</h2>
+<div class="controls"><label>Conto<select id="market"><option value="TR">Trade Republic · EUR</option><option value="USA">USA · USD</option><option value="EU">Europa · EUR</option></select></label>
+<label>Scenario<select id="scenario"><option value="base">Base · 15 pb per lato</option><option value="cost">30 pb per lato</option><option value="lag">Ritardo di una seduta</option><option value="joint">Stress combinato</option><option value="slip50">50 pb sugli stop</option></select></label>
+<div><button id="nav" class="on">Patrimonio</button> <button id="dd">Calo dal massimo</button></div></div>
+<p id="info" class="note"></p>
+<div class="box"><div class="legend" id="legend"></div>
+<svg id="svg" role="img" aria-label="Percorsi giornalieri del patrimonio o del calo dal massimo"></svg>
+<input type="range" min="0" id="date" aria-label="Apertura da esaminare"><div id="trace" aria-live="polite"></div></div>
+<div id="table"></div>
+<p class="note">Il patrimonio parte da 100 all’apertura di gennaio 2022. Il calo dal massimo misura la perdita rispetto al picco progressivo. La coda è la media del peggior 5% dei rendimenti giornalieri. Gli ordini includono gli stop. I giorni di recupero indicano il massimo numero di sedute consecutive sotto il precedente picco.</p>
+<h3>Rendimenti per anno</h3><div id="year"></div>
+<p class="note">Dalla prima apertura dell’anno alla prima dell’anno seguente. Il 2026 arriva all’apertura del 2 novembre, senza annualizzazione. Il confronto su base 100 eredita le posizioni e il patrimonio del 2020–21. Il selettore sopra agisce solo su questa sezione.</p>
+</section>
+<section id="passi"><div class="tag">03 · Analisi per fase</div><h2>Dove conviene intervenire</h2>
+<div class="how">
+<div><b>01 &nbsp; Dati e calendario</b><p>Le integrazioni Xetra spostano il CAGR di UNICA su TR dal 42,65% al 43,69%. Registrare sede, orario, versione, distribuzioni e operabilità prima di generare i segnali. Mantenere il confronto parallelo sulle barre contestate.</p></div>
+<div><b>02 &nbsp; Universo e ranking</b><p>Conservare ORIG e le due posizioni F7. Ripristinare le identità precedenti nei quattro cambi TR sottrae 4,61 punti annui nella ricostruzione. Sono troppo pochi per stimare con precisione il vantaggio futuro. RR1, D23 e i nuovi ordinamenti non hanno dato un vantaggio comune.</p></div>
+<div><b>03 &nbsp; Frequenza</b><p>Mantenere il ciclo mensile e gli aggiornamenti intermedi nativi di TR. Ignorarli dal 2022 risparmia 44 ordini, ma il CAGR scende da 43,69% a 33,65% e il calo massimo peggiora di 3,64 punti. Evitare di estendere questa frequenza a tutti i mercati senza prova.</p></div>
+<div><b>04 &nbsp; Allocazione</b><p>Il 50/50 riduce il CAGR di 8,70 punti negli USA, 3,25 in Europa e 4,66 su TR. Conservare il favorito a due terzi e il passaggio a tre quarti quando confermato. La verifica futura più utile riguarda la dimensione del vantaggio tra i due strumenti.</p></div>
+<div><b>05 &nbsp; Riserva e concentrazione</b><p>In Europa, eliminare la riserva alza il CAGR di 0,49 punti in base e lo riduce di 0,67 nello stress combinato. Verificare insieme correlazione, famiglia e liquidità. La riserva non si attiva negli altri due panieri in questa prova.</p></div>
+<div><b>06 &nbsp; Protezione dei profitti</b><p>Senza TRAIL_PROFIT il CAGR sale di 1,17 punti negli USA e 1,28 in Europa, ma perde 0,52 su TR. Controllare i casi di sospensione e il costo del rientro tardivo separatamente. La rimozione generalizzata non supera il confronto comune.</p></div>
+<div><b>07 &nbsp; Crisi e shock</b><p>Eliminare il tetto del 66% aumenta la crescita di base ma peggiora la media delle sedute estreme in ogni conto. Senza la riduzione per shock da gap, il calo massimo USA passa da −24,84% a −28,50%. Tenere distinte le due difese.</p></div>
+<div><b>08 &nbsp; Uscite</b><p>Senza stop la giornata peggiore scende a −11,02% negli USA, −11,12% in Europa e −12,74% su TR. ET07 allarga la distanza fuori allerta. Freno la riporta al 5,5% se la probabilità di prosecuzione supera quella di recupero di almeno dieci punti.</p></div>
+<div><b>09 &nbsp; Rientri</b><p>Un rientro consentito sempre al quarto giorno, a parità di altre condizioni, perde 4,66 punti annui negli USA. Conservare SHOCK_DEPTH. Distinguere il rientro anticipato confermato dallo sblocco automatico a scadenza.</p></div>
+<div><b>10 &nbsp; Esecuzione</b><p>Ignorare le piccole variazioni tra gli stessi due titoli evita appena tre ordini complessivi. La leva maggiore è evitare uscite e riacquisti superflui. Verificare con prezzi eseguibili gli ordini in apertura, la disponibilità di frazioni e gli scostamenti rispetto alla barriera.</p></div>
+</div>
+<h3>Quanto cambia il CAGR modificando una regola</h3>
+<p class="note">Scarto in punti percentuali rispetto a UNICA nello stesso scenario. Segno positivo se la variante rende di più. Ogni riga è un conto autonomo. Le differenze non si sommano.</p>
+<label style="max-width:315px">Scenario per le singole regole<select id="diagsc"><option value="base">Base</option><option value="cost">Costi doppi per lato</option><option value="lag">Ritardo</option><option value="joint">Stress combinato</option></select></label><div id="ablation"></div>
+</section>
+<section id="eventi"><div class="tag">04 · Quanto vale una protezione rara</div><h2>Otto scelte con esito a cinque sedute</h2>
+<p>Su 108 passaggi della soglia del −5,5%, 39 erano già protetti e 3 aperture avrebbero dato lo stesso eseguito. Restano 66 occasioni modificabili. Di queste, 64 hanno cinque aperture successive e 61 sono osservabili anche a 21 sedute. In quattro casi il prezzo è rimasto sotto il prezzo simulato di uscita di almeno una volatilità giornaliera sia a 5 sia a 21 sedute.</p>
+<p>Per ciascuna occasione si modifica lo stop di un solo ETF sul conto ET07. Si conservano i successivi ordini e rientri generati dalle regole. La <b>protezione</b> misura quanto migliora il livello minimo del patrimonio dalla partenza alla quinta apertura. Il <b>saldo</b> misura il vantaggio alla sola quinta apertura. Entrambi sono in punti percentuali del patrimonio iniziale.</p>
+<div id="events"></div>
+<p class="note">Le due scelte del 30 ottobre 2026 restano visibili e sono escluse dalle medie a cinque sedute. Le finestre possono sovrapporsi. La loro somma non rappresenta il rendimento del conto.</p>
+<div class="grid"><div class="box"><div class="tag">Protezione media</div><div class="big">+1,15 pp</div><small>Cinque miglioramenti e tre peggioramenti. A parità di numero di interventi per mercato, la selezione casuale vale +0,04 pp.</small></div>
+<div class="box"><div class="tag">Saldo dopo 5 sedute</div><div class="big">+1,20 pp</div><small>Con ritardo di una seduta il saldo medio scende a +0,26 pp. Nello stress congiunto rimane +0,07 pp. Il ritardo cambia le occasioni.</small></div>
+<div class="box"><div class="tag">Beneficio netto</div><div class="big">18,61%</div><small>Quota del beneficio teorico su tutte le 64 occasioni, detratti gli aggravamenti. Il dato dell’88,7% riguarda solo le quattro inversioni persistenti.</small></div></div>
+<p>Il 5,08% delle 20.000 selezioni casuali ha protetto almeno altrettanto. La simulazione è descrittiva. Con il limite Budget gli interventi salgono a 35, le inversioni intercettate rimangono tre e il saldo medio scende a −0,85 pp. La quarta inversione, UNG il 30 giugno 2025, sfugge a entrambe le regole.</p>
+<details><summary>Perché cambiano i conteggi rispetto a ET10</summary><p>ET10 aveva 63 occasioni mature e dieci scelte. D2 aggiunge un’occasione TR. La nuova stima riduce le scelte USA da otto a cinque e cambia il totale TR da due a tre. A parità di prezzi USA, lo scarto fra probabilità di discesa e di recupero passa da 10,37 a 9,63 punti per UNG il 24 aprile 2024 e da 11,35 a 9,58 per PPLT il 24 dicembre 2025. Anche UNG il 24 febbraio 2025 passa da 10,45 a 9,99 punti. La soglia è 10. Gli eseguiti dei conti autonomi dipendono anche dallo stato ereditato. Un intervento sul percorso comune non corrisponde necessariamente a un ordine aggiuntivo sul conto autonomo.</p></details>
+</section>
+<section id="verifica"><div class="tag">05 · Robustezza</div><h2>Quanto dipende dall’ultimo periodo</h2>
+<p>La tabella interrompe la simulazione a fine 2024, a fine 2025 e alla data finale. Ogni colonna riporta il CAGR dall’inizio del 2022 alla prima apertura successiva al termine indicato, oppure al 2 novembre 2026 per l’ultima colonna.</p>
+<div id="limits"></div>
+<p>Negli USA, fino al 2025 il vantaggio di Freno su UNICA è ancora negativo. In Europa il distacco nasce nel 2026. Su TR esisteva già al termine del 2024. Il vantaggio di TR scende da 10,76 a 4,10 punti annui con una seduta di ritardo.</p>
+<h3>Da dove viene il vantaggio</h3><div id="origin"></div>
+<p class="note">Punti di log rendimento annualizzato, su giorni effettivi. Il vantaggio di prezzo è calcolato prima dei costi addebitati, sulle stesse quantità. Il risparmio è la differenza di costo tra i due percorsi. Le due componenti sommate danno il vantaggio netto in scala logaritmica. La differenza fra due CAGR usa un’altra scala.</p>
+<h3>Incertezza sul vantaggio rispetto a UNICA</h3><div id="ci"></div>
+<p class="note">Differenze logaritmiche espresse in punti annui, su 58 mesi a 12 mesi per anno. Intervalli simultanei al 95% da 12.000 ricampionamenti a blocchi circolari di 6 mesi, comuni ai tre conti e ai 15 confronti primari. Le prove a 3 e 12 mesi sono nell’archivio. I test svolti prima di ET11 sulla stessa storia non sono coperti dalla correzione.</p>
+<details open><summary>Che cosa aggiunge il limite per posizione</summary>
+<p>Budget limita la distanza dello stop di Freno al 4,125% diviso per il peso obiettivo. Con un peso del 75% la soglia è al massimo 5,5%, con il 50% è 8,25%, con il 25% resta possibile arrivare al 12%. Il limite nasce dal contributo teorico massimo del favorito di UNICA.</p>
+<p>Negli USA riporta la peggior seduta a −6,87%, ma il calo massimo passa da −20,98% a −24,40% rispetto a Freno. Su TR il calo massimo migliora da −26,25% a −25,23%, con un costo di circa 7,96 punti annui di crescita. Il peso effettivo alla riapertura può discostarsi dal piano e lo stop può scattare oltre la barriera. Il limite non garantisce il risultato.</p></details>
+<details><summary>Soglie, aggiornamento mensile e correzioni dei prezzi</summary><div id="variants"></div>
+<p>Valori di CAGR alla stessa data finale. Le soglie 5 e 15 sono controlli di sensibilità. Quelle a 9 e 11 punti e le due varianti di stima sono verifiche aggiunte dopo i primi risultati. La stima fissa usa i parametri del gennaio 2025 da quel momento in poi. La stima precedente usa i punteggi calcolati prima delle correzioni D2, mantenendo D2 nel conto. Non è stato scelto il parametro con il massimo rendimento.</p>
+<p>La soglia del 9% negli USA ripristina la giornata peggiore di −6,87%, a fronte di −7,78% al 10%. Su TR la soglia del 15% porta la giornata peggiore a −10,34%. Un punto di soglia può cambiare la protezione effettiva.</p></details>
+<details><summary>Controlli sui dati e sull’esecuzione</summary>
+<p>Gli archivi S, Q ed ET10 hanno superato la verifica dei manifesti. Sono stati ricostruiti 60 percorsi di controllo e confrontati 29.644 ordini dal 2020, senza scarti. Su 30 simulazioni con dati troncati e sulle previsioni prima del 14 giugno 2024 e del 30 giugno 2025 i prefissi coincidono. I controlli partono dai piani ereditati e non verificano le versioni storiche delle fonti a monte.</p>
+<p>Le 21 integrazioni EU e 91 TR provengono dal controllo Xetra D2. Restano le due aperture di EXH8.DE del 19 e 21 settembre 2022 prive di volume e minimo verificabili. Il controllo prudente di Q, con 13 sostituzioni di aperture e 3 esclusioni, porta il CAGR europeo di Freno al 24,68% e quello di UNICA al 24,43%. Nello scenario base Freno ha una seduta in Europa e nove su TR con almeno una valorizzazione riportata.</p>
+<p>In sette occasioni UNICA simula acquisto o incremento e stop al medesimo prezzo di apertura, contro quattro con Freno. I costi sono mantenuti. Servono orari e prezzi realmente eseguibili per valutare l’eventuale risparmio. Verificare anche la scala di UBUD.DE e XY7D.DE, i proventi distribuiti e le date di effettiva disponibilità dei punteggi.</p></details>
+</section>
+<section id="seguito"><div class="tag">06 · Piano di lavoro</div><h2>Ordine delle prossime verifiche</h2>
+<ol><li><b>Certificare le decisioni.</b> Archiviare a ogni formazione le informazioni realmente disponibili prima dell’apertura, sede per sede. Se manca un dato necessario, registrare la sospensione e misurarne l’impatto nel conto parallelo. Nessuna correzione a ritroso nella serie originale.</li>
+<li><b>Congelare tre confronti.</b> Mantenere UNICA, ET07 e Freno ET08 distinti per separare l’effetto dell’allargamento da quello del modello. Registrare anche le occasioni mancate, il saldo dopo il rientro e le perdite più severe. Non cambiare la soglia per adattarla al prossimo episodio.</li>
+<li><b>Studiare TRAIL_PROFIT prima di un nuovo ranking.</b> A ogni sospensione seguire in parallelo la posizione invariata e la posizione sospesa. Attribuire al segnale e al ritardo di rientro il relativo contributo a 5 sedute e al successivo piano, includendo i costi e verificando la coda delle perdite.</li>
+<li><b>Tenere separata la decisione operativa.</b> Per il conto servono almeno +0,50 pp di CAGR base in ciascun paniere, nessuna perdita nei tre stress e rispetto a F7 in base, peggioramento del calo massimo entro 1 pp, robustezza a omissioni e conferma statistica secondo il protocollo. Le prove falliscono già in Europa. Per una protezione rara, la frequenza riguarda la precisione della stima e non costituisce un criterio di esclusione.</li></ol>
+<p><b>Stato finale.</b> UNICA rimane il riferimento, Freno ET08 è la priorità di ricerca e Budget è un confronto sul rischio. ORIG, F7 e Q2 restano invariati. V01 non avviato. Nessun ordine reale.</p></section>
+</main><footer><div>Perseo · ET11 &nbsp; / &nbsp; 368 simulazioni di conto, 274 confronti isolati e 12 verifiche esplorative supplementari. USD per USA, EUR per EU e TR. Quantità frazionarie, liquidità infruttifera e ticket di 1 unità per ordine. La storia è stata usata per lo sviluppo. Nessuna stima garantisce risultati futuri.
+<p>Riferimenti metodologici &nbsp; <a href="https://escholarship.org/uc/item/4w1110bb">Bailey e altri, The Probability of Backtest Overfitting</a> · <a href="https://www.investor.gov/introduction-investing/investing-basics/glossary/stop-order">Investor.gov, Stop Order</a>. Dati e calcoli provengono dagli archivi Perseo.</p></div></footer>
+<script>
+const data=##JSON##;
+const el=id=>document.getElementById(id), ms=['USA','EU','TR'],mnames={USA:'USA',EU:'Europa',TR:'Trade Republic'};
+const names={UNICA:'UNICA',F7:'F7',F8:'Freno ET08',Budget:'Budget',ET07:'ET07',Vol:'Solo volatilità',Pari:'Pesi 50/50',PesoF7:'Pesi F7',NoRiserva:'Senza riserva',NoTrail:'Senza TRAIL_PROFIT',NoCrisi:'Senza tetto del 66%',NoShock:'Senza difesa sui gap',NoStop:'Senza stop',Fisso4:'Rientro al quarto giorno',Banda:'Tolleranza sui pesi',BandaF8:'Tolleranza e Freno',Fisso4F8:'Quarto giorno e Freno',F8_05:'Freno a 5 punti',F8_15:'Freno a 15 punti',mensile:'Solo mensile',origini:'Prima dei cambi F7'};
+const fmt=(x,n=2)=>Number(x).toLocaleString('it-IT',{minimumFractionDigits:n,maximumFractionDigits:n}).replace('-','−'),pc=x=>fmt(100*x)+'%',pp=x=>x==null?'—':'<span class="'+(x>.00005?'pos':x<-.00005?'neg':'')+'">'+(x>.00005?'+':'')+fmt(Math.abs(x)<.00005?0:x*100)+'</span>';
+const row=(ar,focus=false)=>'<tr'+(focus?' class="focus"':'')+'>'+ar.map(s=>'<td>'+s+'</td>').join('')+'</tr>';
+const table=(id,head,rows)=>el(id).innerHTML='<div class="scroll"><table><thead><tr>'+head.map(s=>'<th>'+s+'</th>').join('')+'</tr></thead><tbody>'+rows.join('')+'</tbody></table></div>';
+const val=(m,r,sc='base')=>data.c.find(s=>s.version==='D2'&&s.market===m&&s.rule===r&&s.scenario===sc);
+el('intro').innerHTML=ms.map(m=>{const [u,e,f,b]=['UNICA','ET07','F8','Budget'].map(r=>val(m,r).cagr);return row([mnames[m],pc(u),pc(e),'<b>'+pc(f)+'</b>',pp(f-u)+' pp',pp(f-e)+' pp',pc(b)])}).join('');
+const palette={UNICA:'#193947',F8:'#008362',Budget:'#b75b15',ET07:'#7450a0'};
+let drawdown=false,series={},market,scn;
+function trace(index){const d=data.h[market].dates;index=Math.max(0,Math.min(index,d.length-1));el('date').value=index;el('trace').textContent=d[index].split('-').reverse().join('/')+'   ·   '+Object.keys(series).map(k=>names[k]+' '+fmt(series[k][index])+(drawdown?'%':'')).join('   ·   ');let v=el('pointer');const at=+v.dataset.start + (+v.dataset.length)*index/(d.length-1);v.setAttribute('x1',at);v.setAttribute('x2',at)}
+function plot(){
+ const svg=el('svg'),width=Math.max(275,svg.clientWidth),height=width<570?228:286,margin=47,last=width-10,dx=last-margin;
+ const q=data.h[market],d=q.dates;series={};let paths='';
+ for(const k in palette){let hi=0;series[k]=q[scn][k].map(x=>{hi=Math.max(hi,x);return drawdown?100*(x/hi-1):x})}
+ const all=Object.values(series).flat(),mx=drawdown?0:Math.ceil(Math.max(...all)/100)*100,mn=drawdown?Math.floor(Math.min(...all)/5)*5:0;
+ const xpos=i=>margin+i*dx/(d.length-1),yp=y=>12+(mx-y)*(height-42)/(mx-mn);
+ svg.setAttribute('viewBox','0 0 '+width+' '+height);
+ for(let j=0;j<=4;j++){let v=mn+(mx-mn)*j/4;paths+='<path stroke="#dbe6e1" d="M'+margin+' '+yp(v)+'H'+last+'"/><text x="'+(margin-6)+'" y="'+(yp(v)+4)+'" text-anchor="end" font-size="11" fill="#46636b">'+fmt(v,drawdown&&v%1?1:0)+(drawdown?'%':'')+'</text>'}
+ for(let i=0;i<d.length;i++)if(!i||d[i].slice(0,4)!=d[i-1].slice(0,4))paths+='<text x="'+xpos(i)+'" y="'+(height-8)+'" font-size="11" fill="#46636b">'+d[i].slice(0,4)+'</text>';
+ for(const k of ['ET07','Budget','UNICA','F8'])paths+='<path fill="none" stroke="'+palette[k]+'" stroke-width="'+(k==='F8'?2:1.55)+'" '+(k==='ET07'?'stroke-dasharray="4 3"':'')+' d="M'+series[k].map((v,i)=>xpos(i).toFixed(2)+','+yp(v).toFixed(2)).join('L')+'"/>';
+ svg.innerHTML=paths+'<line id="pointer" stroke="#647981" y1="8" y2="'+(height-30)+'" data-start="'+margin+'" data-length="'+dx+'"/>';
+ svg.onpointermove=e=>{if(e.pointerType==='mouse')trace(Math.round((e.clientX-svg.getBoundingClientRect().left-margin)/dx*(d.length-1)))};
+ el('date').max=d.length-1;trace(d.length-1)
+}
+el('legend').innerHTML=Object.entries(palette).map(([k,c])=>'<span><i style="background:'+c+'"></i>'+names[k]+'</span>').join('');
+function render(){
+ market=el('market').value;scn=el('scenario').value;
+ const rules=['UNICA','F7','ET07','F8','Budget'].filter(r=>!!val(market,r,scn));
+ el('info').textContent=({base:'Costo di 1 unità per ordine più lo 0,15% del controvalore su acquisti e vendite.',cost:'Costo proporzionale dello 0,30% per lato. Ticket invariato.',lag:'Segnali ritardati di una seduta, costi base. Gli stop restano riferiti alla chiusura precedente.',joint:'Ritardo di una seduta, costi dello 0,30% per lato e 0,10% aggiuntivo di slittamento sugli stop.',slip50:'Prova aggiuntiva con slittamento dello 0,50% sugli stop e costi base. F7 non simulato in questo scenario.'})[scn];
+ table('table',['Regola','CAGR','Calo max','Peggior giorno','Peggior finestra 5 gg','Coda 5%','Ordini','Stop','Giorni di recupero'],rules.map(r=>{let v=val(market,r,scn);return row([names[r],pc(v.cagr),pc(v.mdd),pc(v.worst1),pc(v.worst5),pc(v.es5),v.orders,v.stops,v.underwater],r==='F8')}));
+ table('year',['Regola',2022,2023,2024,2025,'2026 parz.'],rules.map(r=>row([names[r],...data.year.filter(v=>v.market===market&&v.scenario===scn&&v.rule===r&&v.version==='D2').sort((a,b)=>a.year-b.year).map(v=>pc(v.return))],r==='F8')));
+ el('dd').className=drawdown?'on':'';el('nav').className=drawdown?'':'on';plot()
+}
+function diagnostic(){table('ablation',['Variante','USA · pp','EU · pp','TR · pp'],['F7','origini','mensile','Pari','PesoF7','NoRiserva','NoTrail','NoCrisi','NoShock','NoStop','Vol','ET07','F8','Budget','Fisso4','Fisso4F8','Banda','BandaF8'].map(r=>row([names[r],...ms.map(m=>pp(val(m,r,el('diagsc').value)?.cagr_diff))],r==='F8')))}
+table('events',['Data','Conto','ETF','Protezione · pp','Saldo · pp','Persistente'],data.dec.map(v=>row([v.date.split('-').reverse().join('/'),v.market,v.ticker,pp(v.saved5),pp(v.delta5),v.persistence===null?'Aperto':v.persistence?'Sì':'No'])));
+table('limits',['Conto','Regola','Fine 2024','Fine 2025','Nov. 2026'],ms.flatMap(m=>['UNICA','F8'].map(r=>row([mnames[m],names[r],...data.impact.filter(x=>x.market===m&&x.rule===r).map(v=>pc(v.cagr))],r==='F8'))));
+table('origin',['Freno contro UNICA','Effetto dei prezzi','Risparmio sui costi','Totale netto'],ms.map(m=>{const [u,f]=['UNICA','F8'].map(r=>data.impact.find(x=>x.market===m&&x.rule===r&&x.until==='2026-11-02'));return row([mnames[m],pp(f.gross_annual_log-u.gross_annual_log),pp(u.fee_log-f.fee_log),pp(f.net_annual_log-u.net_annual_log)])}));
+table('ci',['Conto','Regola','Stima','Limite inferiore','Limite superiore'],ms.flatMap(m=>data.ci.filter(x=>x.market===m).map(x=>row([mnames[m],names[x.rule],pp(x.annual_log),pp(x.lo),pp(x.hi)],x.rule==='F8'))));
+table('variants',['Conto','5 punti','9 punti','10 punti','11 punti','15 punti','Stima fissa','Stima precedente'],ms.map(m=>row([mnames[m],...['F8_05','F8_09','F8','F8_11','F8_15','congelato_2025','stima_storica'].map(r=>pc((val(m,r)||data.extra.find(x=>x.market===m&&x.rule===r)).cagr))])));
+el('market').onchange=el('scenario').onchange=render;el('diagsc').onchange=diagnostic;el('date').oninput=e=>trace(+e.target.value);el('dd').onclick=()=>{drawdown=true;render()};el('nav').onclick=()=>{drawdown=false;render()};window.onresize=plot;render();diagnostic()
+</script></body></html>

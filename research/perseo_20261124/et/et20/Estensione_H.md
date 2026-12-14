@@ -1,0 +1,3 @@
+# ET20-H · Margine angolare della decisione
+
+Diagnostica finale dopo l'analisi di trasferibilità. Su tutte le indicazioni comuni identificate da D a piani T00, mantenere le date originali e misurare la perturbazione angolare minima per perdere uno dei due segni della parte reale. Per un vettore d diverso da zero è arcsin(|Re d|/|d|) in [0°,90°]. Per la coppia conta il minimo. Mostrare 15°, 30° e 63,258° senza scegliere una soglia in base all'esito. La tolleranza è geometrica, non una probabilità. La rotazione effettiva di −63,258° è un controllo puramente matematico sulle date con lacune. Il guadagno del filtro completo non vale quando i pesi sono rinormalizzati. Nessuna promozione o indicazione di acquisto.

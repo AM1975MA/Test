@@ -1,0 +1,3 @@
+Mon Dec 14 20:10:54 UTC 2026
+41fed5df55a549842367e3cf6fdeae7afc1ede43c923864e41fa19de04da8071  Estensione_E.md
+5013967537798aee66be7c1fff309509c4d1832dd0c955c38c1286436ab0d821  risultati/bande_D.csv

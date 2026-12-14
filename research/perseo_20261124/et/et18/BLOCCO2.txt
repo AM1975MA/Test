@@ -1,0 +1,4 @@
+Mon Dec 14 19:53:56 UTC 2026
+a62a1f184950765dda1c4b75b21b0239affc6a11da19a737debaaa4f9bfc76f2  Controlli_successivi.md
+a38bb3618fed9eada8966393c039da0dd32050c2f1c5a31751f12d6bae2476a8  risultati/intervalli.csv
+6a9de7b1b646daaef7c4851246c3b0c69062b5701b331b362e9d37a601008840  risultati/eventi.csv
