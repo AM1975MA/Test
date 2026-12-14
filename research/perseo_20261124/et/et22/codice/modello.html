@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="it">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perseo ET22 · Affidabilità delle previsioni</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#132e41;background:#f3f5f7;font:16px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+header{background:#102e41;color:#fafcfe}
+main,header>div{max-width:1080px;padding:26px 28px;margin:auto}
+h1,h2,p{margin:0 0 12px}
+h1{font-size:clamp(28px,4vw,41px);line-height:1.13;font-weight:650;letter-spacing:-.03em}
+h2{font-size:21px;line-height:1.3}
+.tag{font-size:12px;letter-spacing:.11em;font-weight:700;color:#9be0d9;margin-bottom:15px}
+header p{max-width:830px;color:#dce7ed;margin-bottom:0}
+section{margin:16px 0;background:white;border-radius:12px;border:1px solid #dfe5e9;padding:22px}
+.toolbar,.split,.legend,.grid{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.toolbar{justify-content:space-between}
+label{font-weight:550;font-size:14px}
+select{font:inherit;margin-left:6px;border:1px solid #b7c8ce;background:#fff;border-radius:6px;padding:9px;color:#102e41}
+.grid{gap:0;align-items:stretch}
+.grid>div{flex:1;min-width:215px;padding:6px 12px}
+.grid>div:first-child{padding-left:0}
+.grid b{display:block;font-size:29px;font-weight:620}
+.note,small,footer{font-size:14px;color:#475f6f}
+.note{margin:8px 0 0}
+.legend{gap:15px;font-size:14px;margin:10px 0}
+.pos{color:#08776c}.neg{color:#b24c2e}
+table{width:100%;border-spacing:0;border-collapse:collapse;font-size:15px}
+th,td{border-bottom:1px solid #e0e6ea;text-align:right;padding:8px}
+th{background:#f3f6f8;font-size:13px;font-weight:600}
+td:first-child,th:first-child{text-align:left}
+tr:last-child td{border-bottom:none}
+.holder{overflow-x:auto}
+#plot{display:flex;align-items:stretch;height:162px;position:relative;background:linear-gradient(to bottom,transparent 49.6%,#b4c6cf 49.6%,#b4c6cf 50.4%,transparent 50.4%);margin-top:7px}
+button{border:none;cursor:pointer}
+#plot button{position:relative;flex:1;background:transparent;padding:0}
+#plot button span{position:absolute;left:11%;width:78%;min-height:1px;border-radius:2px}
+#plot button[aria-pressed=true]{outline:2px solid #143951;background:#1a3e560c;border-radius:4px}
+#plot button:hover{background:#e8eef38a}
+.axis{display:flex;justify-content:space-between;font-size:12px;color:#516d7c}
+mark{background:#dcecf9;border-radius:4px;padding:2px 6px;font-weight:650;color:#0b4a75}
+#case{background:#edf4f6;padding:12px 15px;border-radius:7px;margin:12px 0}
+#detail td:nth-child(2),#detail th:nth-child(2){text-align:left}
+#detail td{white-space:nowrap}
+#detail tbody tr.hi{background:#fcf1ec}
+#detail tr.hi td:last-child{color:#9e3c18;font-weight:600}
+#month{max-width:180px}
+footer{padding:10px 0 30px}
+@media(max-width:650px){main,header>div{padding:18px 12px}section{padding:14px}th,td{font-size:12px;padding:7px 5px}label,select{font-size:14px}.grid>div{padding:4px 0;min-width:135px}.grid b{font-size:23px}.tag{font-size:10px}.toolbar{gap:8px}#plot{height:115px}h2{font-size:18px}.note,footer{font-size:13px}#detail{min-width:470px}}
+</style>
+<header><div><div class="tag">PERSEO &nbsp; / &nbsp; ET22 &nbsp; · &nbsp; RICERCA ETF &nbsp; · &nbsp; 14 DIC 2026</div>
+<h1>Quali previsioni rischiano di sbagliare?</h1>
+<p>Nei 31 mesi comuni, i due avvisi basati sull’incertezza di Q2 individuano più errori mensili del modello completo in tutti e tre i panieri. UNICA resta invariata.</p>
+</div></header>
+<main>
+<div class="toolbar">
+<label>Paniere <select id="market"><option value="USA">USA</option><option value="EU">Europa</option><option value="TR" selected>Trade Republic</option></select></label>
+<label>Orizzonte <select id="horizon"><option value="M">Piano successivo</option><option value="21">21 sedute</option></select></label>
+</div>
+<noscript>Per esplorare i piani abilita JavaScript nel browser. Il rapporto scritto è disponibile in README.md.</noscript>
+<section>
+<h2>Due avvisi fra dieci ETF a ogni piano</h2>
+<div class="grid" id="score"></div>
+<div class="holder"><table><thead><tr><th>Metodo</th><th>Errori intercettati</th><th>Falsi allarmi</th><th>Brier ↓</th></tr></thead><tbody id="results"></tbody></table></div>
+<p class="note">Ogni metodo emette 62 avvisi. Un errore si verifica quando Q2 sbaglia il segno del rendimento. Il Brier misura quanto è precisa la probabilità di errore sulle 310 previsioni. Più è basso, meglio è.</p>
+</section>
+<section>
+<h2>Quanto aggiungono fase e residuo?</h2>
+<p id="interval"></p>
+<div class="legend"><b class="pos">Sopra lo zero · migliora</b><b class="neg">Sotto lo zero · peggiora</b></div>
+<div id="plot" aria-label="Variazione mensile del Brier in millesimi"></div>
+<div class="axis"><span>giu 2023</span><span>31 mesi comuni in ordine cronologico</span><span>set 2026</span></div>
+<p class="note">Ogni barra confronta il modello di base B con il completo C. Seleziona un mese per vedere i dieci ETF. La scala verticale si adatta al paniere.</p>
+</section>
+<section>
+<div class="toolbar"><h2>Gli avvisi del piano</h2><label>Data <select id="month"></select></label></div>
+<p id="case" aria-live="polite"></p>
+<p class="note">La colonna Q2 mostra la probabilità di rialzo. Le tre colonne successive stimano il rischio di errore. I <mark>valori azzurri</mark> indicano i due avvisi di ogni metodo. Le righe arancioni segnalano dove Q2 ha sbagliato.</p>
+<div class="holder" style="margin-top:14px"><table id="detail"><thead><tr><th>N.</th><th>ETF</th><th>Q2</th><th>Incertezza</th><th>Base B</th><th>Completo C</th><th>Q2 sbaglia</th></tr></thead><tbody id="lines"></tbody></table></div>
+</section>
+<footer>Studio storico sui dieci ETF della graduatoria ORIG. Q2 è il modello previsionale di ricerca. Il rischio implicito è il minore fra la probabilità di rialzo e il suo complemento. B usa previsione e posizione nella rosa. C aggiunge residuo e dinamica della fase. Intervalli simultanei al 95% su 18 confronti, con 12.000 ricampionamenti a blocchi di sei mesi. Dati rettificati fino al 2 novembre 2026, disponibilità storica non certificata. Nessun ordine o rendimento del conto simulato in questa prova.</footer>
+</main>
+<script>
+const data=%%DATA%%;
+const el=id=>document.getElementById(id);
+const fmt=(x,n=2)=>x.toLocaleString('it-IT',{minimumFractionDigits:n,maximumFractionDigits:n}).replace('-','−');
+const sign=x=>(x>0?'+':'')+fmt(x);
+const date=d=>d.split('-').reverse().join('/');
+const names=['Incertezza di Q2','Base B','Completo C'];
+let current;
+function draw(){
+ const a=current=data[el('market').value+el('horizon').value];
+ el('score').innerHTML='<div>Errori di Q2<b>'+a.errors+' / 310</b></div><div>Intercettati con Q2<b>'+a.stats[0][0]+' / 62</b></div><div>Intercettati con C<b>'+a.stats[2][0]+' / 62</b></div>';
+ el('results').innerHTML=a.stats.map(([n,v],i)=>'<tr><td>'+names[i]+'</td><td>'+n+'</td><td>'+(62-n)+'</td><td>'+fmt(v,4)+'</td></tr>').join('');
+ el('interval').innerHTML='Riduzione media del Brier (B meno C) in millesimi &nbsp; <b class="'+(a.gain>0?'pos':'neg')+'">'+sign(a.gain)+'</b>. Intervallo da '+sign(a.low)+' a '+sign(a.high)+'. Togliendo il mese migliore rimane <b>'+sign(a.trimmed)+'</b>.';
+ const plot=el('plot'),sel=el('month'); plot.replaceChildren();sel.replaceChildren();
+ const max=Math.max(...a.rows.map(r=>Math.abs(r[1])));
+ a.rows.forEach(([d,v],i)=>{
+    const b=document.createElement('button');const bar=document.createElement('span');
+    bar.style.cssText=(v>0?'bottom:50%;background:#148577':'top:50%;background:#c55a36')+';height:'+Math.abs(v)/max*46+'%';
+    b.title=date(d)+' · '+sign(v);b.setAttribute('aria-label',b.title);b.onclick=()=>show(i);
+    b.append(bar);plot.append(b);sel.add(new Option(date(d),i));
+ });
+ show(a.rows.findIndex(r=>r[0].startsWith('2024-02')));
+}
+function show(idx){
+ const [d,score,wrong,detail]=current.rows[idx];
+ el('month').value=idx;
+ [...el('plot').children].forEach((btn,i)=>btn.setAttribute('aria-pressed',String(i===idx)));
+ el('case').textContent='Q2 sbaglia '+wrong+' previsioni su 10. Variazione del Brier in millesimi '+sign(score)+'.';
+ const risk=(v,flag)=>'<td>'+(flag?'<mark>':'')+fmt(v,1)+'%'+(flag?'</mark>':'')+'</td>';
+ const lines=el('lines');lines.replaceChildren();
+ for(const [rank,ticker,err,p,q,b,c,fq,fb,fc] of detail){
+   const tr=document.createElement('tr');if(err)tr.className='hi';
+   tr.innerHTML='<td>'+rank+'</td><td></td>'+risk(p,false)+risk(q,fq)+risk(b,fb)+risk(c,fc)+'<td>'+(err?'Sì':'No')+'</td>';
+   tr.children[1].textContent=ticker;lines.append(tr);
+ }
+}
+el('month').onchange=e=>show(Number(e.target.value));
+el('market').onchange=draw;el('horizon').onchange=draw;draw();
+</script>
+</html>

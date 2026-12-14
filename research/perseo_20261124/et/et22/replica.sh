@@ -14,3 +14,5 @@ sha256sum --quiet -c DERIVATI.sha256
 for step in stima22 valuta22 controllo22b registro22 verifica22; do
     python3 -B "codice/$step.py"
 done
+python3 -B codice/rapporto22.py
+if command -v node >/dev/null 2>&1; then node codice/verifica_html.js; fi
