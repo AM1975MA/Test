@@ -1,0 +1,247 @@
+market,date,common,A,B
+USA,2020-01-03,nessuna indicazione comune secondo la regola,USL,UNG
+USA,2020-02-04,nessuna indicazione comune secondo la regola,XSD,XLE
+USA,2020-03-03,nessuna indicazione comune secondo la regola,XLE,KBE
+USA,2020-04-02,nessuna indicazione comune secondo la regola,XLE,ITA
+USA,2020-05-04,nessuna indicazione comune secondo la regola,USL,XSD
+USA,2020-06-02,nessuna indicazione comune secondo la regola,XBI,USL
+USA,2020-07-02,nessuna indicazione comune secondo la regola,XLE,UNG
+USA,2020-08-04,nessuna indicazione comune secondo la regola,ITA,XLE
+USA,2020-09-02,nessuna indicazione comune secondo la regola,KRE,ITA
+USA,2020-10-02,nessuna indicazione comune secondo la regola,XLE,DIA
+USA,2020-11-03,nessuna indicazione comune secondo la regola,XRT,XLE
+USA,2020-12-02,calo,UNG,SLV
+USA,2021-01-05,nessuna indicazione comune secondo la regola,XBI,FDN
+USA,2021-02-02,nessuna indicazione comune secondo la regola,UNG,XLE
+USA,2021-03-02,rialzo,SCHX,XBI
+USA,2021-04-05,nessuna indicazione comune secondo la regola,BNO,XBI
+USA,2021-05-04,rialzo,XSD,IWM
+USA,2021-06-02,nessuna indicazione comune secondo la regola,XSD,IWM
+USA,2021-07-02,nessuna indicazione comune secondo la regola,IWN,SCHB
+USA,2021-08-03,nessuna indicazione comune secondo la regola,XSD,MTUM
+USA,2021-09-02,nessuna indicazione comune secondo la regola,XSD,MTUM
+USA,2021-10-04,nessuna indicazione comune secondo la regola,XSD,XLK
+USA,2021-11-02,nessuna indicazione comune secondo la regola,KRE,MTUM
+USA,2021-12-02,nessuna indicazione comune secondo la regola,PALL,KRE
+USA,2022-01-04,rialzo,UNG,HDV
+USA,2022-02-02,nessuna indicazione comune secondo la regola,USL,IWM
+USA,2022-03-02,nessuna indicazione comune secondo la regola,IWD,CORN
+USA,2022-04-04,nessuna indicazione comune secondo la regola,USO,XRT
+USA,2022-05-03,nessuna indicazione comune secondo la regola,USL,IWM
+USA,2022-06-02,nessuna indicazione comune secondo la regola,UNG,USL
+USA,2022-07-05,nessuna indicazione comune secondo la regola,BNO,UNG
+USA,2022-08-02,nessuna indicazione comune secondo la regola,XRT,SLV
+USA,2022-09-02,nessuna indicazione comune secondo la regola,FDN,SLV
+USA,2022-10-04,nessuna indicazione comune secondo la regola,FDN,XRT
+USA,2022-11-02,nessuna indicazione comune secondo la regola,XSD,HDV
+USA,2022-12-02,nessuna indicazione comune secondo la regola,PALL,XLB
+USA,2023-01-04,nessuna indicazione comune secondo la regola,PALL,XRT
+USA,2023-02-02,nessuna indicazione comune secondo la regola,XLB,PALL
+USA,2023-03-02,rialzo,XSD,PALL
+USA,2023-04-04,nessuna indicazione comune secondo la regola,XBI,PALL
+USA,2023-05-02,nessuna indicazione comune secondo la regola,VB,PALL
+USA,2023-06-02,rialzo,XRT,XBI
+USA,2023-07-05,nessuna indicazione comune secondo la regola,XRT,XLB
+USA,2023-08-02,nessuna indicazione comune secondo la regola,PALL,MUB
+USA,2023-09-05,nessuna indicazione comune secondo la regola,CORN,PALL
+USA,2023-10-03,rialzo,CORN,EDV
+USA,2023-11-02,nessuna indicazione comune secondo la regola,EDV,VO
+USA,2023-12-04,calo,XSD,UNG
+USA,2024-01-03,nessuna indicazione comune secondo la regola,XSD,FDN
+USA,2024-02-02,rialzo,XSD,XLK
+USA,2024-03-04,calo,FDN,UNG
+USA,2024-04-02,calo,UNG,VTI
+USA,2024-05-02,nessuna indicazione comune secondo la regola,UNG,VTI
+USA,2024-06-04,rialzo,PALL,XLK
+USA,2024-07-02,nessuna indicazione comune secondo la regola,XSD,FDN
+USA,2024-08-02,nessuna indicazione comune secondo la regola,MTUM,XLK
+USA,2024-09-04,nessuna indicazione comune secondo la regola,SCHB,UNG
+USA,2024-10-02,nessuna indicazione comune secondo la regola,PALL,XLK
+USA,2024-11-04,nessuna indicazione comune secondo la regola,XLK,PALL
+USA,2024-12-03,rialzo,XSD,PALL
+USA,2025-01-03,nessuna indicazione comune secondo la regola,IWF,FDN
+USA,2025-02-04,nessuna indicazione comune secondo la regola,XLK,UNG
+USA,2025-03-04,nessuna indicazione comune secondo la regola,RSP,XLK
+USA,2025-04-02,nessuna indicazione comune secondo la regola,XLK,XBI
+USA,2025-05-02,rialzo,XLK,SLV
+USA,2025-06-03,nessuna indicazione comune secondo la regola,XSD,UNG
+USA,2025-07-02,nessuna indicazione comune secondo la regola,DBO,XSD
+USA,2025-08-04,nessuna indicazione comune secondo la regola,UNG,GLD
+USA,2025-09-03,nessuna indicazione comune secondo la regola,GLD,VTI
+USA,2025-10-02,nessuna indicazione comune secondo la regola,GLD,QUAL
+USA,2025-11-04,nessuna indicazione comune secondo la regola,XLB,PPLT
+USA,2025-12-02,nessuna indicazione comune secondo la regola,PPLT,IWM
+USA,2026-01-05,nessuna indicazione comune secondo la regola,GLD,VB
+USA,2026-02-03,nessuna indicazione comune secondo la regola,PALL,XLK
+USA,2026-03-03,nessuna indicazione comune secondo la regola,KRE,PALL
+USA,2026-04-02,nessuna indicazione comune secondo la regola,KBE,XSD
+USA,2026-05-04,nessuna indicazione comune secondo la regola,XSD,XLK
+USA,2026-06-02,rialzo,DBO,XSD
+USA,2026-07-02,nessuna indicazione comune secondo la regola,PALL,DBO
+USA,2026-08-04,nessuna indicazione comune secondo la regola,BNO,PALL
+USA,2026-09-02,nessuna indicazione comune secondo la regola,USO,PPLT
+USA,2026-10-02,calo,MTUM,IWM
+EU,2020-01-02,nessuna indicazione comune secondo la regola,BEL.BR,CAC.PA
+EU,2020-02-03,nessuna indicazione comune secondo la regola,EXV6.DE,EXV3.DE
+EU,2020-03-02,nessuna indicazione comune secondo la regola,EXV6.DE,EXX1.DE
+EU,2020-04-01,nessuna indicazione comune secondo la regola,S7XE.DE,EXV6.DE
+EU,2020-05-04,nessuna indicazione comune secondo la regola,S7XE.DE,EXV3.DE
+EU,2020-06-01,nessuna indicazione comune secondo la regola,EXS2.DE,DXSE.DE
+EU,2020-07-01,nessuna indicazione comune secondo la regola,EXV9.DE,EXXX.DE
+EU,2020-08-03,calo,EXV6.DE,EXH1.DE
+EU,2020-09-01,nessuna indicazione comune secondo la regola,EXH4.DE,S7XE.DE
+EU,2020-10-01,nessuna indicazione comune secondo la regola,EXH1.DE,LYXIB.MC
+EU,2020-11-02,nessuna indicazione comune secondo la regola,EXV5.DE,EXH1.DE
+EU,2020-12-01,nessuna indicazione comune secondo la regola,DXSC.DE,EXH1.DE
+EU,2021-01-04,nessuna indicazione comune secondo la regola,LYXIB.MC,IAEX.AS
+EU,2021-02-01,nessuna indicazione comune secondo la regola,EXX1.DE,DXSC.DE
+EU,2021-03-01,rialzo,EL4X.DE,EXS3.DE
+EU,2021-04-01,nessuna indicazione comune secondo la regola,EXV9.DE,DXSC.DE
+EU,2021-05-03,nessuna indicazione comune secondo la regola,EXV3.DE,DXSC.DE
+EU,2021-06-01,rialzo,EXV9.DE,EXX1.DE
+EU,2021-07-01,nessuna indicazione comune secondo la regola,EXV5.DE,XXSC.DE
+EU,2021-08-02,calo,EXV5.DE,EXS3.DE
+EU,2021-09-01,nessuna indicazione comune secondo la regola,EXS3.DE,SXRJ.DE
+EU,2021-10-01,nessuna indicazione comune secondo la regola,EXV3.DE,SXRJ.DE
+EU,2021-11-01,dato insufficiente,EM1015.MI,EXH1.DE
+EU,2021-12-01,nessuna indicazione comune secondo la regola,EXV1.DE,EXV9.DE
+EU,2022-01-03,nessuna indicazione comune secondo la regola,BEL.BR,GC40.DE
+EU,2022-02-01,nessuna indicazione comune secondo la regola,EXV6.DE,EXV5.DE
+EU,2022-03-01,nessuna indicazione comune secondo la regola,S7XE.DE,IBCJ.DE
+EU,2022-04-01,nessuna indicazione comune secondo la regola,SC0U.DE,XXSC.DE
+EU,2022-05-02,rialzo,IBCJ.DE,EXH1.DE
+EU,2022-06-01,nessuna indicazione comune secondo la regola,IBCJ.DE,EXH1.DE
+EU,2022-07-01,nessuna indicazione comune secondo la regola,EXV9.DE,EXV1.DE
+EU,2022-08-01,nessuna indicazione comune secondo la regola,EXV9.DE,EXSA.DE
+EU,2022-09-01,nessuna indicazione comune secondo la regola,EXH8.DE,EXSA.DE
+EU,2022-10-03,nessuna indicazione comune secondo la regola,EXI5.DE,XXSC.DE
+EU,2022-11-01,nessuna indicazione comune secondo la regola,EXV6.DE,XS8R.DE
+EU,2022-12-01,dato insufficiente,EXH8.DE,D5BK.DE
+EU,2023-01-03,nessuna indicazione comune secondo la regola,ZPRX.DE,XS8R.DE
+EU,2023-02-01,nessuna indicazione comune secondo la regola,EXV3.DE,EXV9.DE
+EU,2023-03-01,rialzo,EXV3.DE,EXV9.DE
+EU,2023-04-03,nessuna indicazione comune secondo la regola,EEPG.DE,EL4C.DE
+EU,2023-05-02,dato insufficiente,EEPG.DE,S7XE.DE
+EU,2023-06-01,nessuna indicazione comune secondo la regola,S7XE.DE,IBCJ.DE
+EU,2023-07-03,nessuna indicazione comune secondo la regola,EXV6.DE,EHF1.DE
+EU,2023-08-01,rialzo,EXH1.DE,EXV2.DE
+EU,2023-09-01,nessuna indicazione comune secondo la regola,EXH1.DE,S7XE.DE
+EU,2023-10-02,dato insufficiente,IM2A.DE,EXV5.DE
+EU,2023-11-01,nessuna indicazione comune secondo la regola,IBCL.DE,EXV3.DE
+EU,2023-12-01,nessuna indicazione comune secondo la regola,EXV9.DE,EXV3.DE
+EU,2024-01-02,nessuna indicazione comune secondo la regola,EXV9.DE,EXV3.DE
+EU,2024-02-01,nessuna indicazione comune secondo la regola,EXSA.DE,EXV3.DE
+EU,2024-03-01,nessuna indicazione comune secondo la regola,IBCJ.DE,EXV3.DE
+EU,2024-04-02,nessuna indicazione comune secondo la regola,EXV9.DE,IBCJ.DE
+EU,2024-05-02,nessuna indicazione comune secondo la regola,EXV5.DE,IBCJ.DE
+EU,2024-06-03,nessuna indicazione comune secondo la regola,EXV3.DE,IBCJ.DE
+EU,2024-07-01,calo,EXSA.DE,EXV3.DE
+EU,2024-08-01,rialzo,EXV3.DE,S7XE.DE
+EU,2024-09-03,rialzo,IBCL.DE,IAEX.AS
+EU,2024-10-01,nessuna indicazione comune secondo la regola,EXV3.DE,IBCJ.DE
+EU,2024-11-01,nessuna indicazione comune secondo la regola,EXV3.DE,IBCJ.DE
+EU,2024-12-02,rialzo,EXV1.DE,EXV6.DE
+EU,2025-01-02,nessuna indicazione comune secondo la regola,LYXIB.MC,EXV2.DE
+EU,2025-02-03,nessuna indicazione comune secondo la regola,LOGS.DE,EXV1.DE
+EU,2025-03-03,calo,XS8R.DE,IBCJ.DE
+EU,2025-04-01,calo,XS8R.DE,IBCJ.DE
+EU,2025-05-02,nessuna indicazione comune secondo la regola,EXV3.DE,EXH4.DE
+EU,2025-06-02,nessuna indicazione comune secondo la regola,EXV3.DE,SC0S.DE
+EU,2025-07-01,nessuna indicazione comune secondo la regola,IBCJ.DE,EXX1.DE
+EU,2025-08-01,nessuna indicazione comune secondo la regola,IBCJ.DE,EXS3.DE
+EU,2025-09-02,rialzo,IBCJ.DE,EXX1.DE
+EU,2025-10-01,nessuna indicazione comune secondo la regola,DXSE.DE,IBCJ.DE
+EU,2025-11-03,nessuna indicazione comune secondo la regola,IBCJ.DE,EUNK.DE
+EU,2025-12-01,nessuna indicazione comune secondo la regola,EXV5.DE,EXV6.DE
+EU,2026-01-02,nessuna indicazione comune secondo la regola,GC40.DE,LYXIB.MC
+EU,2026-02-02,nessuna indicazione comune secondo la regola,EXV3.DE,LOGS.DE
+EU,2026-03-02,nessuna indicazione comune secondo la regola,XXSC.DE,EXV3.DE
+EU,2026-04-01,nessuna indicazione comune secondo la regola,EXV3.DE,EL4C.DE
+EU,2026-05-04,nessuna indicazione comune secondo la regola,EXX1.DE,EXV6.DE
+EU,2026-06-01,nessuna indicazione comune secondo la regola,EXV9.DE,EXV3.DE
+EU,2026-07-01,rialzo,EXV6.DE,EXX1.DE
+EU,2026-08-03,nessuna indicazione comune secondo la regola,IBCJ.DE,EXV3.DE
+EU,2026-09-01,nessuna indicazione comune secondo la regola,EXV3.DE,DXSL.DE
+EU,2026-10-01,nessuna indicazione comune secondo la regola,EXV3.DE,IQQG.DE
+TR,2020-01-03,calo,DE000A0Q4R28,IE00B3Q19T94
+TR,2020-02-04,dato insufficiente,IE00BYZK4552,LU0592215403
+TR,2020-03-03,nessuna indicazione comune secondo la regola,IE00B52XQP83,IE00B42NKQ00
+TR,2020-04-02,nessuna indicazione comune secondo la regola,IE00B8CJW150,IE00B3Q19T94
+TR,2020-05-05,rialzo,IE00B0M63516,LU0592215403
+TR,2020-06-03,nessuna indicazione comune secondo la regola,IE00B6R52036,IE00BYZK4776
+TR,2020-07-02,calo,IE00B6R51Z18,IE00B0M63516
+TR,2020-08-04,nessuna indicazione comune secondo la regola,IE00BCHWNS19,IE00B8CJW150
+TR,2020-09-02,nessuna indicazione comune secondo la regola,IE00BCHWNS19,IE00BD3V0B10
+TR,2020-10-02,nessuna indicazione comune secondo la regola,LU0292109344,IE00BWBXM492
+TR,2020-11-03,rialzo,IE00B3VWM098,LU0292109344
+TR,2020-12-02,rialzo,IE00B6R51Z18,IE00BQQP9G91
+TR,2021-01-05,nessuna indicazione comune secondo la regola,IE00BYZK4776,IE00BJ5JNY98
+TR,2021-02-02,nessuna indicazione comune secondo la regola,LU0476289623,IE00B6R52036
+TR,2021-03-02,rialzo,LU0592217524,IE00B0M63516
+TR,2021-04-06,nessuna indicazione comune secondo la regola,IE00BF0M2Z96,DE000A0H08Q4
+TR,2021-05-04,nessuna indicazione comune secondo la regola,IE00B1XNHC34,IE00BF4RFH31
+TR,2021-06-02,rialzo,IE00B1XNHC34,LU1681048630
+TR,2021-07-02,nessuna indicazione comune secondo la regola,IE00B2QWCY14,LU1900067601
+TR,2021-08-03,nessuna indicazione comune secondo la regola,IE00B1XNHC34,LU0514695690
+TR,2021-09-02,nessuna indicazione comune secondo la regola,IE00BYZK4552,IE00BGBN6P67
+TR,2021-10-04,nessuna indicazione comune secondo la regola,IE00BYZK4552,IE00B2QWCY14
+TR,2021-11-02,nessuna indicazione comune secondo la regola,IE00BD3V0B10,LU0292108619
+TR,2021-12-02,nessuna indicazione comune secondo la regola,DE000A0F5UK5,IE00BGL86Z12
+TR,2022-01-04,nessuna indicazione comune secondo la regola,LU0292109344,LU1900067601
+TR,2022-02-02,nessuna indicazione comune secondo la regola,LU0629460089,IE00BG0J4C88
+TR,2022-03-02,nessuna indicazione comune secondo la regola,LU1900067601,IE00B4M7GH52
+TR,2022-04-04,nessuna indicazione comune secondo la regola,IE00B3VWM098,IE00B0M62V02
+TR,2022-05-03,nessuna indicazione comune secondo la regola,IE00BKWQ0C77,IE00BJXRZJ40
+TR,2022-06-02,nessuna indicazione comune secondo la regola,IE00BKWQ0F09,IE00B6R51Z18
+TR,2022-07-04,nessuna indicazione comune secondo la regola,IE00BMW3QX54,IE00BYPLS672
+TR,2022-08-02,nessuna indicazione comune secondo la regola,IE00BWBXM278,IE00BQQP9F84
+TR,2022-09-02,rialzo,IE00B6R52036,IE0003Z9E2Y3
+TR,2022-10-04,calo,IE00BWBXM278,IE00BQQP9F84
+TR,2022-11-02,nessuna indicazione comune secondo la regola,IE00BMC38736,IE00B53L4350
+TR,2022-12-02,nessuna indicazione comune secondo la regola,IE00BMC38736,IE00BM67HP23
+TR,2023-01-04,dato insufficiente,IE00B4M7GH52,IE00B8X9NY41
+TR,2023-02-02,nessuna indicazione comune secondo la regola,IE00BQQP9F84,IE00BDFBTQ78
+TR,2023-03-02,rialzo,IE00BMC38736,LU1900068914
+TR,2023-04-04,dato insufficiente,IE00BMC38736,IE00B6YX5L24
+TR,2023-05-03,dato insufficiente,IE00BYZK4776,IE00B6YX5L24
+TR,2023-06-02,nessuna indicazione comune secondo la regola,IE00BM8QRZ79,IE00BMWXKN31
+TR,2023-07-04,dato insufficiente,IE00BD1F4K20,IE00BMWXKN31
+TR,2023-08-02,nessuna indicazione comune secondo la regola,LU1900067601,FR0010524777
+TR,2023-09-04,nessuna indicazione comune secondo la regola,IE00BM8QRZ79,DE000A0H08H3
+TR,2023-10-03,nessuna indicazione comune secondo la regola,DE000A0H08H3,IE00BMDKNW35
+TR,2023-11-02,nessuna indicazione comune secondo la regola,IE00BD8PGZ49,IE00BMDKNW35
+TR,2023-12-04,nessuna indicazione comune secondo la regola,IE000XAGSCY5,IE000I8KRLL9
+TR,2024-01-03,nessuna indicazione comune secondo la regola,LU1900067601,IE000XAGSCY5
+TR,2024-02-02,nessuna indicazione comune secondo la regola,IE00BMC38736,IE00BF16M727
+TR,2024-03-04,nessuna indicazione comune secondo la regola,IE00BGV5VN51,IE00BF16M727
+TR,2024-04-03,nessuna indicazione comune secondo la regola,IE00B4YBJ215,IE00BF16M727
+TR,2024-05-03,nessuna indicazione comune secondo la regola,IE00B53L3W79,IE00BF16M727
+TR,2024-06-04,nessuna indicazione comune secondo la regola,IE000NDWFGA5,IE00B53L3W79
+TR,2024-07-02,rialzo,IE00BGV5VN51,IE0005042456
+TR,2024-08-02,nessuna indicazione comune secondo la regola,IE000I8KRLL9,IE00BMWXKN31
+TR,2024-09-04,rialzo,IE00B0M62V02,IE000NFR7C63
+TR,2024-10-02,rialzo,IE00B1FZSF77,IE00BWBXM948
+TR,2024-11-04,nessuna indicazione comune secondo la regola,IE00BWBXM948,IE00BYMS5W68
+TR,2024-12-03,nessuna indicazione comune secondo la regola,IE00BMC38736,IE00BYWQWR46
+TR,2025-01-03,rialzo,IE00B53SZB19,IE00BM8QRZ79
+TR,2025-02-04,nessuna indicazione comune secondo la regola,IE00B77D4428,IE00B42NKQ00
+TR,2025-03-04,nessuna indicazione comune secondo la regola,IE000I8KRLL9,IE000Q0IU5T1
+TR,2025-04-02,nessuna indicazione comune secondo la regola,LU2023679090,IE000RDRMSD1
+TR,2025-05-05,nessuna indicazione comune secondo la regola,IE00BM8QRZ79,IE000I8KRLL9
+TR,2025-06-03,nessuna indicazione comune secondo la regola,LU0328476410,IE00BMC38736
+TR,2025-07-02,dato insufficiente,IE00B8CJW150,IE0002L5QB31
+TR,2025-08-04,nessuna indicazione comune secondo la regola,IE00BQQP9G91,IE00BMW42181
+TR,2025-09-03,nessuna indicazione comune secondo la regola,IE00B6R52036,IE00BQQP9F84
+TR,2025-10-02,rialzo,IE00B4M7GH52,LU0592215403
+TR,2025-11-04,nessuna indicazione comune secondo la regola,IE00B52XQP83,IE00BKWQ0N82
+TR,2025-12-02,nessuna indicazione comune secondo la regola,LU2611731824,IE00BM8QRZ79
+TR,2026-01-05,rialzo,IE00B5BMR087,IE00BQQP9G91
+TR,2026-02-03,nessuna indicazione comune secondo la regola,IE00BQQP9G91,IE0003Z9E2Y3
+TR,2026-03-03,calo,IE00BD3V0B10,LU1834983550
+TR,2026-04-02,nessuna indicazione comune secondo la regola,IE00BMC38736,IE00BJGWQN72
+TR,2026-05-05,nessuna indicazione comune secondo la regola,IE00BMC38736,IE00B0M63391
+TR,2026-06-02,nessuna indicazione comune secondo la regola,IE00BMC38736,DE000A0Q4R28
+TR,2026-07-02,rialzo,IE0005TF96I9,IE00BDFBTQ78
+TR,2026-08-04,nessuna indicazione comune secondo la regola,IE000KHX9DX6,IE00B6R52036
+TR,2026-09-02,nessuna indicazione comune secondo la regola,IE000UL6CLP7,IE0002RPS3K2
+TR,2026-10-02,nessuna indicazione comune secondo la regola,IE0002RPS3K2,IE000YU9K6K2
