@@ -114,3 +114,15 @@ La crescita stabile a 21 e 63 sedute non migliora in modo robusto la previsione 
 [Protocollo](https://github.com/AM1975MA/Test/blob/6c0c4beea5964e58c2bf1ce104a9c103f1ce1400/docs/perseo/esperimenti/HF10_20261213.md) · [Approfondimento HF10B dopo i conteggi](https://github.com/AM1975MA/Test/blob/bba090c778365254813798e1d4dec75d8539e14f/docs/perseo/esperimenti/HF10B_20261213.md) · [Calcoli congelati](https://github.com/AM1975MA/Test/tree/947fe929f71a125c0a92df44665a92b653d7d9d6/research/perseo_20261124/hf10_dinamica) · [Rapporto](../../research/perseo_20261124/hf10_dinamica/README.md)
 
 **Variazione e Dinamica respinte per la candidatura V01.** Il primo requisito violato è la riduzione degli errori predittivi fra titoli vicini. Aggiungendo variazione e accelerazione il Brier peggiora dello 0,79% USA, 2,34% Europa e 2,86% TR. Dinamica sposta il CAGR rispetto a UNICA di +0,04 / −4,38 / −1,34 pp. Variazione USA scende da +3,30 a −0,33 pp senza la decisione del 2 ottobre 2026. L’avviso binario di HF10B resta inconclusivo. Nessuna modifica operativa.
+
+## ET22 ed ET22B · 14 dicembre 2026
+
+**14 dicembre 2026 · [ET22 ed ET22B](../../research/perseo_20261124/et/et22/README.md).** UNICA resta il riferimento. Il secondo modello di affidabilità con fase e residuo intercetta 31, 26 e 26 errori mensili su 62 avvisi rispettivamente negli USA, in Europa e su Trade Republic. La sola incertezza di Q2 ne segnala 34, 29 e 32. Candidatura respinta. [Studi ET10–ET22, procedure e risultati](../../research/perseo_20261124/et/README.md) · [Calcoli congelati](https://github.com/AM1975MA/Test/tree/8624784daa7dd77f4fd0e07046b49f56bf1a9e0a/research/perseo_20261124/et/et22).
+
+[Protocollo](https://github.com/AM1975MA/Test/blob/54be0aa79ed750b663a7cf369b251661e061aa25/docs/perseo/esperimenti/ET22_20261214_v1.md) · [Previsioni](https://github.com/AM1975MA/Test/tree/10ef1f74273d19954267568535abc9c4ca865873/research/perseo_20261124/et/et22/risultati) · [Controllo supplementare](https://github.com/AM1975MA/Test/blob/2f5ad5e9da4fd543490335335dbad8dc59935af7/docs/perseo/esperimenti/ET22B_20261214_v1.md) · [Revisione separata](https://github.com/AM1975MA/Test/tree/2f5ad5e9da4fd543490335335dbad8dc59935af7/research/perseo_20261124/et/et22/revisione)
+
+Scheda ET22 chiusa alle 21:31:10 UTC. Genitore Git `ebe40cb7ff30fa13f512f88ab8c75e30d5b61c4f`, omesso nella riga finale della scheda e verificabile nella storia del commit `54be0aa79ed750b663a7cf369b251661e061aa25`. Le precedenti schede ET10–ET21 sono state importate a posteriori con le impronte degli otto pacchetti di ricerca.
+
+Il confronto C contro B migliora il Brier solo su TR a M. Nessuna delle sei bande simultanee esclude zero. Sul controllo ET22B a fiducia Q2 bloccata il segno è favorevole solo su TR a M. Nessun avvio di V01. Tenere D separato in osservazione per 24 piani futuri per mercato.
+
+Per le prossime prove usare sempre AM1975MA/Test, con un commit di protocollo e salvataggio dei metodi e dei risultati, compresi quelli sfavorevoli. Per gli input con diritti di diffusione non accertati conservare identificativi, impronte e procedure di replica.

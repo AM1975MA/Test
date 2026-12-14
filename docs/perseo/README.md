@@ -1,5 +1,7 @@
 # ETF · Perseo | Guida alla prossima ricerca
 
+**14 dicembre 2026 · [ET22 ed ET22B](../../research/perseo_20261124/et/et22/README.md).** UNICA resta il riferimento. Il secondo modello di affidabilità con fase e residuo intercetta 31, 26 e 26 errori mensili su 62 avvisi rispettivamente negli USA, in Europa e su Trade Republic. La sola incertezza di Q2 ne segnala 34, 29 e 32. Candidatura respinta. [Studi ET10–ET22, procedure e risultati](../../research/perseo_20261124/et/README.md) · [Calcoli congelati](https://github.com/AM1975MA/Test/tree/8624784daa7dd77f4fd0e07046b49f56bf1a9e0a/research/perseo_20261124/et/et22).
+
 **12 dicembre 2026 · USA, Europa e Trade Republic (TR)**
 
 **Prima decisione.** Tenere F7 come riferimento storico e F29 UNICA come candidata parallela. Prima di addestrare un altro modello, ricostruire gli ordini e misurare quanto rendimento può recuperare una diversa scelta tra i primi dieci nomi a parità di pesi. Oggi nessuna delle 16 alternative dello schermo F36 supera tutte le condizioni.

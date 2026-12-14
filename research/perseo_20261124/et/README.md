@@ -7,3 +7,19 @@
 Salvare ogni nuova prova in **AM1975MA/Test** sul ramo di ricerca. Prima dei calcoli, pubblicare la scheda datata in `docs/perseo/esperimenti`. Conservare anche gli esiti negativi, con codice, versioni, previsioni, metriche, verifiche e commit di riferimento. Aggiornare il registro e controllare che il commit sia leggibile su GitHub.
 
 I pacchetti originali di ricerca contengono prezzi e altre serie con diritti di redistribuzione non accertati. Conservare queste sorgenti in privato. [Impronte SHA-256 dei pacchetti](ARCHIVI.sha256). I manifesti SHA256SUMS di ciascun esperimento descrivono il pacchetto completo, incluse le parti private. Per ricalcolare un esperimento dal pacchetto, estrarlo in una directory separata, verificare gli hash e seguire LEGGIMI.md. La data di caricamento retrospettivo non certifica la preregistrazione storica.
+
+## Indice delle prove
+
+| ID | Rapporto | Stato sintetico |
+|---|---|---|
+| ET22 ed ET22B | [Affidabilità delle previsioni](et22/README.md) · [Tabella interattiva](et22/Perseo_ET22_Affidabilita.html) | Candidatura respinta. Replica eseguibile con gli input derivati inclusi |
+| ET21 | [Fase e residuo](et21/Perseo_ET21_Fase_e_residuo.pdf) · [Metodo](et21/LEGGIMI.md) | Nessun guadagno comune riaddestrando Q2 |
+| ET20 | [Segno della coppia](et20/Perseo_ET20_Fase.pdf) · [Metodo](et20/LEGGIMI.md) | D resta in osservazione sui futuri piani |
+| ET19 | [Fase relativa](et19/Perseo_ET19_Fase.pdf) · [Metodo](et19/LEGGIMI.md) | Dipendenza dal riferimento temporale |
+| ET18 | [Geometria e fase](et18/Perseo_ET18_Fase.html) · [Metodo](et18/LEGGIMI.md) | Nessuna promozione |
+| ET15–ET17 | [Stop, rientro e residui](et15/Perseo_ET15_ET17.md) | Conservare UNICA ed E14 nei rispettivi ruoli |
+| ET12–ET14 | [Sospensioni, pesi e combinazioni](et12/Perseo_ET12_ET14.md) | E14 resta sperimentale |
+| ET11 | [Strategia](et11/Perseo_ET11_Strategia.html) · [Metodo](et11/LEGGIMI.md) | Budget non promosso |
+| ET10 | [Protezione](et10/Perseo_ET10_Protezione.html) · [Metodo](et10/LEGGIMI.md) | Confermato il controllo ET08 per la ricerca |
+
+Il recupero da ET10 a ET21 include i sorgenti delle otto cartelle, le relative schede, i rapporti e le tabelle derivate selezionate. Gli input completi, i pannelli di quotazioni, gli eseguiti con prezzi e parte degli intermedi di grandi dimensioni restano nei pacchetti privati. Il registro precedente si consulta in [docs/perseo](../../../docs/perseo/REGISTRO.md).

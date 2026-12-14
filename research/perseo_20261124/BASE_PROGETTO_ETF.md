@@ -6,6 +6,8 @@
 
 ## Da dove riprendere
 
+**14 dicembre 2026 · [ET22 ed ET22B](et/et22/README.md).** UNICA resta il riferimento. Il secondo modello di affidabilità con fase e residuo intercetta 31, 26 e 26 errori mensili su 62 avvisi rispettivamente negli USA, in Europa e su Trade Republic. La sola incertezza di Q2 ne segnala 34, 29 e 32. Candidatura respinta. [Studi ET10–ET22, procedure e risultati](et/README.md) · [Calcoli congelati](https://github.com/AM1975MA/Test/tree/8624784daa7dd77f4fd0e07046b49f56bf1a9e0a/research/perseo_20261124/et/et22).
+
 **Cambiamenti nella stabilità della crescita, 13 dicembre 2026.** [HF10 e HF10B](hf10_dinamica/README.md) mantengono UNICA. Nessuna candidatura V01. Aggiungere la variazione e l’accelerazione del segnale a 20, 40 e 60 sedute peggiora la previsione dei sorpassi fra vicini nei tre panieri. I 17 sorpassi su 27 avvisi TR diventano solo tre possibili scelte, con due guadagni annullati dalla perdita. [Calcoli e 51 tabelle](https://github.com/AM1975MA/Test/tree/947fe929f71a125c0a92df44665a92b653d7d9d6/research/perseo_20261124/hf10_dinamica)
 
 **Stabilità della crescita, 13 dicembre 2026.** [HF09](hf09_crescita/README.md) mantiene UNICA. A guadagni passati simili, il rendimento successivo a 21 sedute cambia di −0,12 pp USA, +0,31 pp EU e +0,08 pp TR. Aggiungere la nuova misura alla regola HF08 peggiora la crescita dei tre conti. La variante a intervalli di cinque sedute negli USA resta esplorativa. [Calcoli e 67 tabelle](https://github.com/AM1975MA/Test/tree/bce2e9cefdf12f3ecd0f2a4a3cda5f52dae63c97/research/perseo_20261124/hf09_crescita)
