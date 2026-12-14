@@ -1,0 +1,106 @@
+<!doctype html><html lang="it"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perseo · Traiettorie degli ETF</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#142d40;background:#f2f5f6;font:15px/1.53 system-ui,sans-serif;font-variant-numeric:tabular-nums}main{max-width:1070px;margin:auto;padding:24px 24px 46px}header{background:#112e40;color:#eff8f7}header main{padding-block:30px}
+h1,h2,h3,p{margin:0 0 12px}h1{font-size:clamp(30px,5vw,47px);font-weight:550;letter-spacing:-.04em;line-height:1.12}h2{font-size:22px;letter-spacing:-.03em}h3{font-size:17px}
+p{max-width:77ch}header p{color:#d0dfe5;margin:0}small,.muted{color:#506877;font-size:13px}.eyebrow{letter-spacing:.13em;text-transform:uppercase;font:700 12px system-ui;margin-bottom:12px;color:#007771}header .eyebrow{color:#83e1cd}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}.block{padding:21px;background:white;border-radius:12px;border:1px solid #dce5e8;margin-bottom:18px;min-width:0}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:8px 4px;border-bottom:1px solid #e3eaed;text-align:right}th{font-size:12px;color:#506877;vertical-align:bottom}td:first-child,th:first-child{text-align:left}tr:last-child td{border:0}.pos{color:#007165}.neg{color:#a53625}
+input,select,button{background:white;border:1px solid #bbcdd2;font:inherit;color:inherit;min-width:0;border-radius:7px;padding:8px 10px;max-width:100%}button{cursor:pointer}button[aria-pressed=true]{background:#153b51;color:white;border-color:#153b51}select,input{width:100%}label{font-weight:600;font-size:13px}label input,label select{display:block;font-weight:400;font-size:16px;margin-top:5px}
+.controls{display:grid;grid-template-columns:1fr 1fr 1.4fr;gap:12px;margin:12px 0}
+#plot{width:100%;background:#102e40;border-radius:9px;display:block;margin:10px 0}input[type=range]{accent-color:#078376;padding:0}
+#result{color:#087069;font-weight:600;margin:0 0 6px}.note{border-left:3px solid #1b9189;padding-left:13px;margin:13px 0 0}
+#case{font-weight:600;font-size:14px}#summary{font-size:14px}
+@media(max-width:740px){main{padding:16px 10px 30px}.grid,.controls{grid-template-columns:1fr;gap:0}.controls{gap:9px}.block{padding:15px 11px;margin-bottom:12px}header main{padding:24px 16px}td,th{padding:7px 2px;font-size:12px}td{overflow-wrap:anywhere}button{font-size:14px}}
+</style>
+<header><main><div class="eyebrow">Perseo &nbsp; / &nbsp; ET25 &nbsp; · &nbsp; 14 dicembre 2026</div>
+<h1>La traiettoria anticipa il prezzo?</h1>
+<p>In media la geometria dei tre punti peggiora di poco la previsione del rialzo. Nessun ETF supera tutti i controlli. La strategia UNICA resta invariata.</p>
+</main></header><main>
+<div class="grid">
+<div class="block"><h3>Variazione dell’errore a 21 sedute</h3>
+<table><thead><tr><th>Paniere</th><th>Probabilità<br>di rialzo</th><th>Rendimento</th><th>Rendimento<br>con limite</th></tr></thead><tbody>
+<tr><td>USA</td><td>+0,024%</td><td>+0,036%</td><td>+0,036%</td></tr>
+<tr><td>Europa</td><td>+0,042%</td><td>+0,160%</td><td>+0,160%</td></tr>
+<tr><td>TR</td><td>+0,028%</td><td>+1,158%</td><td>+0,148%</td></tr></tbody></table>
+<p class="muted note">In tutte le tabelle un valore negativo indica un errore minore. L’ultima colonna limita a ±5 deviazioni standard le nuove variabili dopo la proiezione. È una verifica aggiunta dopo la prima lettura.</p></div>
+<div class="block"><h3>Che cosa misura il confronto</h3>
+<p>Entrambi i modelli vedono gli stessi tre punti a distanza di tre barre. Il modello completo aggiunge distanze dai piani, velocità, accelerazione e curvatura.</p>
+<p id="summary">Su 1.134 serie con almeno 36 mesi, 485 migliorano sulla probabilità, 316 sul rendimento e 214 su entrambi. Solo un intervallo individuale è interamente favorevole. La serie ha tre mesi utili nella prima epoca e perde contro controlli più semplici.</p>
+<button id="example">Esamina il caso IE00BMH5Y871</button></div></div>
+<section class="block"><div class="eyebrow">Esplora 2.083 serie</div>
+<div class="controls"><label>Paniere<select id="market"><option value="">Tutti</option><option>USA</option><option value="EU">Europa</option><option value="TR">Trade Republic</option></select></label>
+<label>Ticker o ISIN<input id="search" type="search" autocomplete="off" placeholder="Es. MTUM"></label>
+<label>Strumento<select id="pick"></select></label></div>
+<small id="count"></small><h2 id="single"></h2><p id="result"></p>
+<small id="coverage"></small></section>
+<div id="all"><div class="grid">
+<div>
+<section class="block" id="image"><h3>Il percorso nello spazio V, R, A</h3>
+<div id="case"></div><svg id="plot" viewBox="0 0 390 315" role="img" aria-label="Tre vettori storici normalizzati. Coordinate nella tabella sottostante."></svg>
+<label>Ruota la vista<input type="range" min="0" max="360" id="rot" value="35"></label>
+<table><thead><tr><th>Barre</th><th>Pendenza V</th><th>Residuo R</th><th>Accel. A</th></tr></thead><tbody id="coord"></tbody></table>
+<p class="muted note" id="episode"></p><p id="reality"></p>
+<small>La spezzata collega tre osservazioni e non rappresenta le barre intermedie. La scala si adatta alla serie. La velocità di A indica quanto varia l’asse dell’accelerazione per barra.</small></section>
+</div>
+<div><section class="block" id="effects"><h3>Contributi a 21 sedute</h3><button id="p">Probabilità</button> <button id="r">Rendimento</button>
+<table><thead><tr><th>Variabili aggiunte</th><th>Δ errore</th><th>Intervallo 95%<br>su Δ assoluto</th></tr></thead><tbody id="scores"></tbody></table>
+<p class="muted note" id="units"></p><p class="muted">Le prime cinque righe hanno lo stesso controllo a tre punti. Le ultime due confrontano il modello completo con la base a due punti e con gli ottanti di ET24. Gli effetti non si sommano.</p></section>
+<section class="block"><h3>Confronto per orizzonte</h3><table><thead><tr><th>Sedute</th><th>Esiti</th><th>Rialzo</th><th>Rendim.</th><th>Modulo</th></tr></thead><tbody id="horiz"></tbody></table>
+<small>Errore relativo del modello completo rispetto al controllo a tre punti. M va dalla prima apertura del mese alla prima del successivo, con previsione a 21 sedute. Il modulo è il valore assoluto del rendimento.</small></section></div></div></div>
+<section class="block"><h3>Come leggere i risultati</h3>
+<p>Le previsioni individuali usano almeno 252 esiti conclusi prima del trimestre. Il segnale impiega la chiusura precedente. I rendimenti sono lordi fra aperture. Le misure sono il Brier per il rialzo e l’errore quadratico medio per rendimento e modulo. Le percentuali nelle tabelle misurano cambiamenti di errore.</p>
+<p>Le origini giornaliere sono sovrapposte. Ogni ETF pesa allo stesso modo nel mese e ogni mese pesa allo stesso modo nel paniere. Le bande simultanee usano 12.000 ricampionamenti a blocchi di sei mesi. Per le singole serie si correggono 15.876 confronti.</p>
+<p class="muted">Gennaio 2022 – ottobre 2026, ultima apertura 2 novembre. Archivio D2 retrospettivo con composizione e rettifiche non certificate. I modelli lineari possono produrre stime di rendimento irrealistiche su serie con poca variabilità. Nessun ordine o simulazione di conto.</p></section>
+</main><script>
+const data=/*DATA*/;
+const el=id=>document.getElementById(id);
+let now=null,metric=0;
+function fmt(x,n=3){if(x===null)return '—';return (x>0?'+':'')+x.toLocaleString('it-IT',{minimumFractionDigits:n,maximumFractionDigits:n})}
+function value(x){return x===null?'—':fmt(x)+'%'}
+function td(x){return '<td class="'+(x>0?'neg':x<0?'pos':'')+'">'+value(x)+'</td>'}
+function view(){
+ if(!now||!now[5])return;
+ el('p').setAttribute('aria-pressed',metric===0);el('r').setAttribute('aria-pressed',metric===1);
+ const labs=['Tutte insieme','Distanze','Velocità','Accelerazione','Curvatura','Contro base ET24','Contro ottanti ET24'];
+ el('scores').innerHTML=now[5][metric].map(([v,l,h],i)=>'<tr><td>'+labs[i]+'</td>'+td(v===null?null:-v)+'<td>'+(l===null?'—':fmt(-h,3)+' / '+fmt(-l,3))+'</td></tr>').join('');
+ el('units').textContent='La banda simultanea è espressa in '+(metric?'punti percentuali al quadrato.':'millesimi di Brier.')+' È disponibile con almeno 36 mesi. Un intervallo che include zero è inconclusivo.';
+}
+function draw(){
+ if(!now||!now[4])return;
+ const arr=now[4][3],a=el('rot').value*Math.PI/180,scale=103/Math.max(.0001,...[0,3,6].map(k=>Math.hypot(...arr.slice(k,k+3))));
+ function pos([x,y,z]){return [195+x*Math.cos(a)-y*Math.sin(a),157+(x*Math.sin(a)+y*Math.cos(a))*.46-z*.888]}
+ const xyz=[[1,0,0],[0,1,0],[0,0,1]];
+ const axes=xyz.map((u,j)=>{
+ const [x,y]=pos(u.map(v=>v*133)),[w,h]=pos(u.map(v=>v*-133));
+ return '<path d="M'+w+' '+h+' L'+x+' '+y+'" stroke="#7392a1" stroke-dasharray="4 4"/><text x="'+x+'" y="'+(y-5)+'" text-anchor="middle" fill="#c6dce5" font-size="13">'+['V','R','A'][j]+'</text>'}).join('');
+ const pts=[6,3,0].map(k=>pos(arr.slice(k,k+3).map(v=>v*scale)));
+ const line='<polyline points="'+pts.map(x=>x.join(',')).join(' ')+'" fill="none" stroke="#73ddcd" stroke-width="3"/>';
+ el('plot').innerHTML=axes+line+pts.map(([x,y],j)=>'<circle cx="'+x+'" cy="'+y+'" r="5.5" stroke="#122e41" fill="'+['#9cb6c5','#6aebcf','#ffcb71'][j]+'"/><text x="'+(x+[-13,0,13][j])+'" y="'+(y+[19,-12,18][j])+'" fill="white" text-anchor="middle" stroke="#112e40" stroke-width="3" paint-order="stroke" font-size="13">'+['−6','−3','0'][j]+'</text>').join('');
+}
+function show(){
+ now=el('pick').value===''?null:data[+el('pick').value];
+ el('single').textContent=now?now[0]+' · '+now[1]:'Nessuna corrispondenza';
+ el('all').hidden=!now;el('result').textContent='';el('coverage').textContent='';if(!now)return;
+ const [name,m,n,months,snap,scores,hs]=now;
+ el('result').textContent=!n?'Nessun esito individuale a 21 sedute':months<36?'Copertura inferiore a 36 mesi':'Nessun vantaggio robusto';
+ el('coverage').textContent=n.toLocaleString('it-IT')+' esiti a 21 sedute su '+months+' mesi. '+(name==='IE00BMH5Y871'?'Il vantaggio sul rendimento rispetto al controllo a tre punti supera la soglia statistica, ma perde contro ottanti, media storica e rendimento zero.':'');
+ el('horiz').innerHTML=hs.map(([n,b,r,a],j)=>'<tr><td>'+['1','5','10','21','M'][j]+'</td><td>'+n+'</td>'+[b,r,a].map(v=>td(v===null?null:-v)).join('')+'</tr>').join('');
+ el('image').hidden=el('effects').hidden=!snap;if(!snap)return;
+ const [date,seq,count,v,past,l,g,actual]=snap;
+ el('case').textContent=date.split('-').reverse().join('/')+' · '+Math.floor(seq/10)+' → '+seq%10+' · '+(count?'ultimo di '+count+' casi 7→8':'ultimo caso valutabile');
+ el('coord').innerHTML=[6,3,0].map(k=>'<tr><td>'+(k?'−'+k:'0')+'</td>'+v.slice(k,k+3).map(x=>'<td>'+fmt(x,2)+'</td>').join('')+'</tr>').join('');
+ el('episode').textContent='Nelle tre barre precedenti il prezzo è variato del '+value(past)+'. Velocità di A pari a '+fmt((v[2]-v[5])/3)+' per barra.';
+ el('reality').textContent='A 21 sedute il controllo stimava '+value(l)+', il modello geometrico '+value(g)+'. Rendimento osservato '+value(actual)+'.';
+ view();draw();
+}
+function filter(){
+ const q=el('search').value.trim().toUpperCase(),m=el('market').value;
+ let options=[];data.forEach(([t,s],i)=>{if((!m||m===s)&&t.toUpperCase().includes(q))options.push(new Option(t+' · '+s,i))});
+ el('pick').replaceChildren(...options);el('count').textContent=options.length.toLocaleString('it-IT')+' risultati';show();
+}
+el('rot').oninput=draw;el('p').onclick=()=>{metric=0;view()};el('r').onclick=()=>{metric=1;view()};
+el('search').oninput=el('market').onchange=filter;el('pick').onchange=show;
+el('example').onclick=()=>{el('market').value='TR';el('search').value='IE00BMH5Y871';metric=1;filter();el('search').scrollIntoView({block:'center'})};
+filter();
+</script></html>
