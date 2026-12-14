@@ -6,6 +6,8 @@
 
 | ID | Stato ora | Prossima prova verificabile | Responsabile |
 |---|---|---|---|
+| ET24 e B | Conclusi | Nessun anticipo incrementale robusto a 21 sedute | Previsioni per ETF |
+| [phase1](phase1.md) | Sospesa | Ripresa dai segnali di coppia ET20 e ET23D su dati nuovi | Coppia |
 | ET23 | Concluso | O8 non supera la verifica esterna. 7→8 tra i titolari inconclusivo | Direzione e coppia |
 | F36-AUDIT | Ricalcolato, esplorativo | [Riscontro di 173 sezioni per modello](F36.md) | Rendimenti |
 | P00 | Parziale | Manifesti verificati, servono le repliche dai dati e la parità dei piani | Dati e conto |
@@ -140,3 +142,15 @@ Per le prossime prove usare sempre AM1975MA/Test, con un commit di protocollo e 
 | ET23D | [21.56.11](https://github.com/AM1975MA/Test/blob/e0dccbfdbdbef3e69599c145a08de82224a30314/docs/perseo/esperimenti/ET23D_20261214_v1.md) | cf27415e | Primi segnali 7→8 tra i piani. 50 vittorie su 87 al rinnovo, 41 su 87 a 21 sedute |
 
 [Calcoli ET23–C](https://github.com/AM1975MA/Test/tree/cf27415e1d21fb5358827f3517af265ef145a7d8/research/perseo_20261124/et/et23) · [Calcoli finali](https://github.com/AM1975MA/Test/tree/5e74ffbcacd9241291948c922f2abd76fb1f7fef/research/perseo_20261124/et/et23) · [Stabilità](../../research/perseo_20261124/et/et23/risultati/D_sensibilita.csv). Le estensioni B, C e D seguono la lettura delle fasi precedenti. Campione già esplorato. La verifica di TR a 21 sedute restituisce 10/17, correggendo il precedente 11/18. Riprodotti 41 file. Nessuna operazione o automazione.
+
+## ET24 e verifica aggiuntiva ET24B · 14 dicembre 2026
+
+**14 dicembre 2026 · [ET24, singoli ETF](../../research/perseo_20261124/et/et24/README.md).** [phase1](phase1.md) sospesa a ET23D. Nessun filtro di UNICA su dati e fit. Su 1.134 serie con almeno 36 mesi, 271 migliorano nel Brier e 240 nell'errore sul rendimento. Nessun vantaggio robusto a 21 sedute dopo la correzione congiunta. Nessuna integrazione nella strategia. [Indice dei 2.083 strumenti](../../research/perseo_20261124/et/et24/risultati/indice21.csv).
+
+| Passaggio | Commit e ora UTC | Risultato |
+|---|---|---|
+| Archivio phase1 e [protocollo ET24](esperimenti/ET24_20261214_v1.md) | [5d63e18 · 22.10.03](https://github.com/AM1975MA/Test/commit/5d63e18d6bfb06cd3313619b4c258aa43b66d69e) | Prima della stima, genitore a69d74e. Finestra storica già esplorata. |
+| [ET24B](esperimenti/ET24B_20261214_v1.md) | [37c4963 · 22.14.56](https://github.com/AM1975MA/Test/commit/37c49631502c5deea121f673b419c4c2fff98547) | Dopo ET24, [impronte congelate](esperimenti/ET24_preB.sha256). Nessun termine positivo robusto su 39 confronti di mercato e 6.804 individuali. |
+| [Codice ed esiti](../../research/perseo_20261124/et/et24/risultati) | [e614766 · 22.22.49](https://github.com/AM1975MA/Test/commit/e6147662c49721736aa152abeaa98482f93ac882) | 1.403.522 esiti individuali sovrapposti su 58 mesi. Con il modello completo Brier peggiore di 0,47%, 0,76%, 1,97% e MSE peggiore di 0,64%, 2,11%, 4,83% in USA, EU e TR. |
+
+Due ricostruzioni identiche. 27 risultati e 18 archivi intermedi. Le previsioni alle prime aperture sono in dieci file semestrali, quelle giornaliere nei due archivi privati. Il calcolo richiede le tre matrici D2 di ET20, con composizione e rettifiche non certificate. Nessun ordine, modifica dei modelli, avvio di V01 o automazione.
