@@ -6,6 +6,7 @@
 
 | ID | Stato ora | Prossima prova verificabile | Responsabile |
 |---|---|---|---|
+| ET26–27 | Registrati | Controllo degli assi con segni casuali e previsione tra strumenti | Previsioni per ETF |
 | ET25 e B | Conclusi | Nessun vantaggio robusto di velocità, distanze, accelerazione o curvatura sui singoli strumenti | Previsioni per ETF |
 | ET24 e B | Conclusi | Nessun anticipo incrementale robusto a 21 sedute | Previsioni per ETF |
 | [phase1](phase1.md) | Sospesa | Ripresa dai segnali di coppia ET20 e ET23D su dati nuovi | Coppia |
@@ -168,3 +169,7 @@ Due ricostruzioni identiche. 27 risultati e 18 archivi intermedi. Le previsioni 
 | [Codice e risultati](../../research/perseo_20261124/et/et25/risultati) | [dac0e91 · 22.51.12](https://github.com/AM1975MA/Test/commit/dac0e91933a326c9d7d7614efa4f5c714e5ef59c) | 19 archivi intermedi e 29 file di risultati identici fra le repliche. 1.403.522 esiti sovrapposti su 58 mesi |
 
 Il criterio iniziale fallisce nei tre mercati. L'errore di G rispetto a L cresce nel Brier dello 0,024%, 0,042% e 0,028% e sul rendimento dello 0,036%, 0,160% e 1,158%. Nessun limite simultaneo favorevole su 42 confronti di mercato. Su 15.876 individuali uno solo supera il limite, ma ha tre mesi utili nella prima epoca e perde contro T, H e zero. Nessuna integrazione in UNICA, Q2, Q3, E14 o D. V01 fermo. Nessuna operazione o automazione. [phase1](phase1.md) sospesa a ET23D.
+
+## ET26 ed ET27 · 15 dicembre 2026 in Italia
+
+[Registrazione delle due schede](https://github.com/AM1975MA/Test/commit/3f8bd8ca4530bf43a9a327139d49520eb3997acf) del 14 dicembre alle 23.54.11 UTC, prima dei calcoli, genitore 7d1b87b. [ET26](esperimenti/ET26_20261215_v1.md) confronta gli assi con 499 surrogati e con la previsione senza assi. [ET27](esperimenti/ET27_20261215_v1.md) verifica quattro differenziali oltre al movimento di SPY. Studio individuale, senza posizioni di UNICA.
