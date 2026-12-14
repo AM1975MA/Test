@@ -6,6 +6,7 @@
 
 | ID | Stato ora | Prossima prova verificabile | Responsabile |
 |---|---|---|---|
+| ET23 | Concluso | O8 non supera la verifica esterna. 7→8 tra i titolari inconclusivo | Direzione e coppia |
 | F36-AUDIT | Ricalcolato, esplorativo | [Riscontro di 173 sezioni per modello](F36.md) | Rendimenti |
 | P00 | Parziale | Manifesti verificati, servono le repliche dai dati e la parità dei piani | Dati e conto |
 | P01 | Proposto | Cronologia, gennaio, disponibilità e confronti storici corretti | Dati |
@@ -126,3 +127,16 @@ Scheda ET22 chiusa alle 21:31:10 UTC. Genitore Git `ebe40cb7ff30fa13f512f88ab8c7
 Il confronto C contro B migliora il Brier solo su TR a M. Nessuna delle sei bande simultanee esclude zero. Sul controllo ET22B a fiducia Q2 bloccata il segno è favorevole solo su TR a M. Nessun avvio di V01. Tenere D separato in osservazione per 24 piani futuri per mercato.
 
 Per le prossime prove usare sempre AM1975MA/Test, con un commit di protocollo e salvataggio dei metodi e dei risultati, compresi quelli sfavorevoli. Per gli input con diritti di diffusione non accertati conservare identificativi, impronte e procedure di replica.
+
+## ET23, B, C e D · 14 dicembre 2026
+
+**14 dicembre 2026 · [ET23, ottanti](../../research/perseo_20261124/et/et23/README.md).** UNICA invariata. L'ottante 8 da solo non supera il controllo a parità di data. Approfondimento esplorativo su 87 casi tra piani. Dopo 7→8 il rendimento medio rispetto al compagno è positivo al rinnovo del piano nei tre mercati, negativo dopo 21 sedute, con bande che comprendono zero. Nessuna modifica di Q2, Q3, E14, D e V01. [Ricerca e replica](https://github.com/AM1975MA/Test/tree/5e74ffbcacd9241291948c922f2abd76fb1f7fef/research/perseo_20261124/et/et23).
+
+| Fase | Scheda e orario UTC | Genitore | Esito |
+|---|---|---|---|
+| ET23 | [21.47.06](https://github.com/AM1975MA/Test/blob/c56cadafbc2d7101023ffac5f291352a837eb484/docs/perseo/esperimenti/ET23_20261214_v1.md) | fd234e72 | Δ rialzi a M su ETF esterni −4,29 / −2,88 / −7,73 punti. Nessuna banda simultanea primaria esclude zero |
+| ET23B | [21.50.51](https://github.com/AM1975MA/Test/blob/5a1a226b9b23ea2340f2ea30941df0ecf103ca9b/docs/perseo/esperimenti/ET23B_20261214_v1.md) | c56cadaf | Un solo O8 nella coppia batte il compagno in 9 piani su 22 a M |
+| ET23C | [21.52.22](https://github.com/AM1975MA/Test/blob/8394818f2cd83d8fd12c4f237f3e2498f9986e8c/docs/perseo/esperimenti/ET23C_20261214_v1.md) | 5a1a226b | Doppio O8 positivo in 6 piani su 7. Separare O8 dalla taratura dei negativi peggiora 4 Brier su 6 |
+| ET23D | [21.56.11](https://github.com/AM1975MA/Test/blob/e0dccbfdbdbef3e69599c145a08de82224a30314/docs/perseo/esperimenti/ET23D_20261214_v1.md) | cf27415e | Primi segnali 7→8 tra i piani. 50 vittorie su 87 al rinnovo, 41 su 87 a 21 sedute |
+
+[Calcoli ET23–C](https://github.com/AM1975MA/Test/tree/cf27415e1d21fb5358827f3517af265ef145a7d8/research/perseo_20261124/et/et23) · [Calcoli finali](https://github.com/AM1975MA/Test/tree/5e74ffbcacd9241291948c922f2abd76fb1f7fef/research/perseo_20261124/et/et23) · [Stabilità](../../research/perseo_20261124/et/et23/risultati/D_sensibilita.csv). Le estensioni B, C e D seguono la lettura delle fasi precedenti. Campione già esplorato. La verifica di TR a 21 sedute restituisce 10/17, correggendo il precedente 11/18. Riprodotti 41 file. Nessuna operazione o automazione.

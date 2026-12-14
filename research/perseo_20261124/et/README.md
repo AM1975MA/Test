@@ -12,6 +12,7 @@ I pacchetti originali di ricerca contengono prezzi e altre serie con diritti di 
 
 | ID | Rapporto | Stato sintetico |
 |---|---|---|
+| ET23–ET23D | [Ottanti e traiettoria](et23/README.md) · [87 confronti](et23/risultati/D_comuni.csv) | Regola generale respinta. 7→8 da verificare su nuovi dati |
 | ET22 ed ET22B | [Affidabilità delle previsioni](et22/README.md) · [Tabella interattiva](et22/Perseo_ET22_Affidabilita.html) | Candidatura respinta. Replica eseguibile con gli input derivati inclusi |
 | ET21 | [Fase e residuo](et21/Perseo_ET21_Fase_e_residuo.pdf) · [Metodo](et21/LEGGIMI.md) | Nessun guadagno comune riaddestrando Q2 |
 | ET20 | [Segno della coppia](et20/Perseo_ET20_Fase.pdf) · [Metodo](et20/LEGGIMI.md) | D resta in osservazione sui futuri piani |

@@ -1,5 +1,7 @@
 # Da dove riparte Perseo
 
+**14 dicembre 2026 · [ET23, ottanti](../../research/perseo_20261124/et/et23/README.md).** UNICA invariata. L'ottante 8 da solo non supera il controllo a parità di data. Approfondimento esplorativo su 87 casi tra piani. Dopo 7→8 il rendimento medio rispetto al compagno è positivo al rinnovo del piano nei tre mercati, negativo dopo 21 sedute, con bande che comprendono zero. Nessuna modifica di Q2, Q3, E14, D e V01. [Ricerca e replica](https://github.com/AM1975MA/Test/tree/5e74ffbcacd9241291948c922f2abd76fb1f7fef/research/perseo_20261124/et/et23).
+
 **14 dicembre 2026 · [ET22 ed ET22B](../../research/perseo_20261124/et/et22/README.md).** UNICA resta il riferimento. Il secondo modello di affidabilità con fase e residuo intercetta 31, 26 e 26 errori mensili su 62 avvisi rispettivamente negli USA, in Europa e su Trade Republic. La sola incertezza di Q2 ne segnala 34, 29 e 32. Candidatura respinta. [Studi ET10–ET22, procedure e risultati](../../research/perseo_20261124/et/README.md) · [Calcoli congelati](https://github.com/AM1975MA/Test/tree/8624784daa7dd77f4fd0e07046b49f56bf1a9e0a/research/perseo_20261124/et/et22).
 
 [Indice](README.md) · 12 dicembre 2026 · [Revisione di partenza su Test](https://github.com/AM1975MA/Test/tree/74b4f3a4ecb0163cfce430b401d76ca930db5509)
