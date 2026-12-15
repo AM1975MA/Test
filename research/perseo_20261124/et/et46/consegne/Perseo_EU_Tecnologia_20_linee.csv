@@ -1,0 +1,21 @@
+﻿symbol;isin;name;section;family;in_base;duplicate_base;first_listing;first_observed;eligible_months;fav;second;scelte_TECH;scelte_STYLE;scelte_EU8;scelte_PLUS
+2B76.DE;IE00BYZK4552;iShares Automation & Robotics UCITS ETF;GLOBAL;istoxx factset automation robotics | APERTO;False;False;2016-09-13;2020-01-02;58;0;0;0;0;0;0
+IS3R.DE;IE00BP3QZ825;iShares Edge MSCI World Momentum Factor UCITS ETF (Acc);GLOBAL;msci world momentum | APERTO;False;False;2015-09-21;2020-01-02;58;0;0;0;0;0;0
+QDVE.DE;IE00B3WJKG14;iShares S&P 500 Information Technology Sector UCITS ETF USD (Acc);GLOBAL;s p 500 capped 35 20 information technology | APERTO;False;False;2015-12-02;2020-01-02;58;0;0;0;0;0;9
+SXRV.DE;IE00B53SZB19;iShares Nasdaq 100 UCITS ETF (Acc);GLOBAL;nasdaq 100 | APERTO;False;False;2010-03-10;2020-01-02;58;0;0;0;0;0;0
+USPY.DE;IE00BYPLS672;L&G Cyber Security UCITS ETF;GLOBAL;ise cyber security ucits | APERTO;False;False;2020-04-20;2020-04-20;58;0;0;0;0;0;8
+VVSM.DE;IE00BMC38736;VanEck Semiconductor UCITS ETF;GLOBAL;marketvector us listed semiconductor 10 capped screened | APERTO;False;False;2020-12-03;2020-12-14;58;0;0;0;0;0;21
+XAIX.DE;IE00BGV5VN51;Xtrackers Artificial Intelligence & Big Data UCITS ETF 1C;GLOBAL;nasdaq global artificial intelligence and big data | APERTO;False;False;2019-02-05;2020-01-02;58;0;0;0;0;0;4
+XDWT.DE;IE00BM67HT60;Xtrackers MSCI World Information Technology UCITS ETF 1C;GLOBAL;msci world information technology 20 35 custom | APERTO;False;False;2016-03-22;2020-01-02;58;0;0;0;0;0;0
+AMEQ.DE;LU1681041890;Amundi MSCI Europe Quality Factor UCITS ETF EUR (C);STYLE;msci europe quality | APERTO;False;False;2018-03-22;2020-01-02;57;0;0;0;4;0;0
+CEMQ.DE;IE00BQN1K562;iShares Edge MSCI Europe Quality Factor UCITS ETF;STYLE;msci europe sector neutral quality | APERTO;False;False;2015-09-21;2020-01-02;58;0;0;0;3;2;0
+CEMR.DE;IE00BQN1K786;iShares Edge MSCI Europe Momentum Factor UCITS ETF;STYLE;msci europe momentum | APERTO;False;False;2015-09-21;2020-01-02;58;0;0;0;19;19;4
+LGWT.DE;LU1598688189;Amundi MSCI Europe Growth UCITS ETF Dist;STYLE;msci europe growth | APERTO;False;False;2017-09-08;2024-04-30;9;0;0;0;0;0;0
+MJMT.DE;LU1681041460;Amundi MSCI Europe Momentum Factor UCITS ETF EUR (C);STYLE;msci europe momentum | APERTO;False;False;2018-03-22;2020-01-02;58;0;0;0;2;2;0
+ESIT.DE;IE00BMW42413;iShares MSCI Europe Information Technology Sector UCITS ETF EUR (Acc);TECH;msci europe information technology 20 35 capped | APERTO;False;True;2020-11-20;2020-11-23;58;0;0;0;0;0;0
+SC0X.DE;IE00B5MTWZ80;Invesco European Technology Sector UCITS ETF;TECH;stoxx europe 600 optimised technology | APERTO;False;False;2009-07-27;2020-01-03;53;0;0;10;0;6;2
+SPYK.DE;IE00BKWQ0K51;State Street SPDR MSCI Europe Technology UCITS ETF EUR;TECH;msci europe information technology 20 35 capped | APERTO;False;True;2014-12-09;2020-01-02;51;0;0;0;0;0;0
+EXS2.DE;DE0005933972;tecdax;TECH159;tecdax | APERTO;True;False;;2020-01-02;58;0;0;0;0;0;0
+EXV3.DE;DE000A0H08Q4;stoxx europe 600 technology;TECH159;stoxx europe 600 technology | APERTO;True;False;;2020-01-02;58;9;12;0;0;0;0
+LTUG.DE;LU1834988518;stoxx europe 600 technology;TECH159;stoxx europe 600 technology | APERTO;True;False;;2024-04-25;24;0;0;0;0;0;0
+XS8R.DE;LU0292104469;msci europe information technology 20 35 capped;TECH159;msci europe information technology 20 35 capped | APERTO;True;False;;2020-01-02;55;0;4;0;0;0;0
