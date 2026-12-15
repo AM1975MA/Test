@@ -1,5 +1,7 @@
 # ETF · istruzioni per la ricerca Perseo
 
+**Regola permanente di Perseo · 16 dicembre 2026.** A ogni sessione di ricerca o modifica salvare sempre tutto il lavoro del progetto su [AM1975MA/Test](https://github.com/AM1975MA/Test), senza attendere promemoria. Ripartire dall'ultimo commit verificato del ramo di ricerca indicato nel registro. Prima di calcolare i nuovi esiti depositare la scheda della prova. Salvare progressivamente codice, configurazioni, ipotesi, input redistribuibili, previsioni, ordini simulati, risultati anche negativi o parziali, controlli, rapporti e istruzioni di replica. Aggiornare registro e stato di ripresa. Per dati riservati o con diritti di redistribuzione incerti salvare in Test fonte, versione, impronta SHA-256 e procedura di ripristino, mantenendo gli originali nell'archivio privato autorizzato. Verificare sul remoto ramo, commit e file prima di dichiarare concluso il lavoro. Comunicare il collegamento al commit e ogni eventuale elemento ancora da sincronizzare. Se il deposito fallisce, conservare un pacchetto recuperabile e riprendere la sincronizzazione alla prima occasione.
+
 Queste indicazioni riguardano il solo lavoro Perseo. Per gli altri filoni del repository seguire le istruzioni della relativa cartella.
 
 1. Leggi la [base del progetto ETF](research/perseo_20261124/BASE_PROGETTO_ETF.md), poi [stato e controlli aggiornati](docs/perseo/STATO.md) e [registro](docs/perseo/REGISTRO.md). Conserva i rapporti storici nel loro contesto. Per una replica usa il controllo originale.
