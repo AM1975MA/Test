@@ -6,6 +6,7 @@
 
 | ID | Stato ora | Prossima prova verificabile | Responsabile |
 |---|---|---|---|
+| [ET35–39](../../research/perseo_20261124/et/et35/README.md) | Conclusi, nessuna promozione | Verificare su dati nuovi il momento della diversificazione. Tenere tutti gli episodi estremi. UNICA invariata, E14 candidata e V01 ferma | Conto, rischio e verifica |
 | [ET32–34](../../research/perseo_20261124/et/et32/README.md) | Conclusi, nessuna promozione | Tenere uguale la storia dei due ETF anche a peso zero. Verificare su dati nuovi il contributo del 10% rispetto al favorito e alla cassa | Conto e rischio |
 | [D01-K ed ET28–31](../../research/perseo_20261124/et/et28/README.md) | Conclusi, nessuna promozione | K libero in ricerca. Un ETF rende di più ma aumenta le perdite. E14 resta candidata. V01 ferma | Conto e rischio |
 | ET26–27 e 27B | Conclusi | Archiviare le due configurazioni. Nessun vantaggio robusto a 21 sedute | Previsioni per ETF |
@@ -193,3 +194,9 @@ Il criterio iniziale fallisce nei tre mercati. L'errore di G rispetto a L cresce
 
 - [Protocollo](../../research/perseo_20261124/et/et32/Protocollo.md) depositato in 41b0560, dopo D01-K. [Esiti](../../research/perseo_20261124/et/et32/README.md). Stesso conto E14 per 174 decisioni e 11 azioni. Nei 34 mesi di valutazione cronologica la regola Margine sceglie 39 volte un ETF e 63 volte la coppia. Nessun terzo supera il filtro. Il Brier sulla vittoria del favorito peggiora sui tre panieri. Tutte le bande principali includono zero. Il conto europeo perde 0,21 punti annui rispetto a E14 e il massimo calo peggiora di 4,39 punti.
 - ET34-B/C esplorative. Il monitoraggio dei nomi anche senza esposizione cambia la sospensione di IBCJ.DE. Uniformando storia e tetti, il 90/10 attenua il massimo calo nei tre conti rispetto al 100/0 al prezzo di una minore crescita. Le 128 perturbazioni del 90/10 contro E14 portano sempre più crescita e cali più profondi. Due esecuzioni identiche su 29 CSV. Nessuna revisione esterna. UNICA invariata, E14 candidata, V01 ferma. Nessun ordine.
+
+## 15 dicembre 2026 · ET35–39, pesi continui e verifica europea
+
+[Protocollo ET35–38](https://github.com/AM1975MA/Test/commit/750a898da8b39bf3db76b8af1cfdf225008bfe68) · [ET39](https://github.com/AM1975MA/Test/commit/a09b7f15340cd4c36c466ec02351013fee3ef16c) · [ET39B](https://github.com/AM1975MA/Test/commit/22e9146cb467fa84a6ede5d4aa32ef5702848bcb) · [ET39C](https://github.com/AM1975MA/Test/commit/665555e121f7778d79f7eb7e77157f2dfc25c72b) · [Codice e 38 tabelle](https://github.com/AM1975MA/Test/commit/503334f63c7fc934a28ece771e347e84d6b4767e) · [Conclusioni](../../research/perseo_20261124/et/et35/README.md).
+
+Sono ricostruiti 82 cicli, di cui 58 con la nuova allocazione. Differenze di CAGR su E14 pari a +4,74 punti USA, −0,45 EU e +3,57 TR. Superate 48, 14 e 50 rotazioni su 57. Il calo massimo peggiora di 4,39, 2,69 e 0,70 punti. Tutte le 21 bande principali comprendono zero. Vantaggi USA e TR quasi annullati senza i contributori maggiori. EU risente del momento delle variazioni, di tre piani del 2024 e dell'influenza di gennaio 2022 USA nella stima. Diagnosi a posteriori con 240 esclusioni, senza tarature operative. Due esecuzioni identiche su 38 CSV. Riprodotti i sette riscontri disponibili da Best. Nessuna revisione esterna o modifica di UNICA.
