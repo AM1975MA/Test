@@ -14,7 +14,7 @@ f=$(realpath ../et24/PRIVATI.sha256)
 f=$(realpath ../et25/PRIVATI.sha256)
 (cd "$p25"; grep -E 'geo.npy|_(1|5|10|21).npz' "$f" | sha256sum --quiet -c -)
 g++ -std=c++17 -O3 -fopenmp -fPIC -shared codice/surrogati.cpp -o "$out/sim.so"
-for step in nullo previsioni valuta; do
+for step in nullo previsioni valuta diagnosi; do
     python3 -Bu "codice/$step.py" "$root" "$p24" "$p25" "$out"
 done
 test ! -f CALCOLI.sha256 || sha256sum --quiet -c CALCOLI.sha256
