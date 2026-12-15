@@ -2,10 +2,11 @@
 
 [Indice](README.md) · [Protocollo](PROTOCOLLO.md) · [Agenti](AGENTI.md)
 
-**Versione documentale del 15 dicembre 2026.** La data di questo documento non è la data di registrazione di un futuro esperimento. Le righe di progetto non rappresentano test avviati.
+**Versione documentale del 16 dicembre 2026.** La data di questo documento non è la data di registrazione di un futuro esperimento. Le righe di progetto non rappresentano test avviati.
 
 | ID | Stato ora | Prossima prova verificabile | Responsabile |
 |---|---|---|---|
+| [ET55–58](esperimenti/2026-12-16_ET55-58_v1.md) | [Protocollo depositato](https://github.com/AM1975MA/Test/commit/0721d14a30dd10ba9367f1e96d8650e5a86a765c) | Riaddestramento F7 e credito locale. [Estensione ET58B](esperimenti/2026-12-16_ET58B_v1.md) | Modelli e conto |
 | [ET46–54](../../research/perseo_20261124/et/et46/README.md) | Conclusi, nessuna promozione | Verificare su nuovi dati credito e limiti del peso. Tenere distinte l'Europa geografica e le esposizioni mondiali su Xetra | Segnali, panieri e conto |
 | [ET40–45](../../research/perseo_20261124/et/et40/README.md) | Conclusi, nessuna promozione | Verificare su mesi nuovi come cambia il peso del secondo ETF con gli indicatori di contesto. Conservare tutti i mercati e gli estremi | Apprendimento e verifica |
 | [ET35–39](../../research/perseo_20261124/et/et35/README.md) | Conclusi, nessuna promozione | Verificare su dati nuovi il momento della diversificazione. Tenere tutti gli episodi estremi. UNICA invariata, E14 candidata e V01 ferma | Conto, rischio e verifica |
