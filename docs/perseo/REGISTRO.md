@@ -6,6 +6,7 @@
 
 | ID | Stato ora | Prossima prova verificabile | Responsabile |
 |---|---|---|---|
+| [D01-K ed ET28–31](../../research/perseo_20261124/et/et28/README.md) | Conclusi, nessuna promozione | K libero in ricerca. Un ETF rende di più ma aumenta le perdite. E14 resta candidata. V01 ferma | Conto e rischio |
 | ET26–27 e 27B | Conclusi | Archiviare le due configurazioni. Nessun vantaggio robusto a 21 sedute | Previsioni per ETF |
 | ET25 e B | Conclusi | Nessun vantaggio robusto di velocità, distanze, accelerazione o curvatura sui singoli strumenti | Previsioni per ETF |
 | ET24 e B | Conclusi | Nessun anticipo incrementale robusto a 21 sedute | Previsioni per ETF |
@@ -179,3 +180,10 @@ Il criterio iniziale fallisce nei tre mercati. L'errore di G rispetto a L cresce
 - ET26. I massimi A verso V a cinque barre e R verso V a sette coincidono con quelli dei segni casuali. Nessuno dei 567 punti supera il confronto simultaneo. A 21 sedute L migliora P solo sul MSE USA, vantaggio perso senza febbraio 2026.
 - ET27. X peggiora il Brier e il MSE rispetto a M per 30 confronti su 30. A 21 sedute, 1.401.474 esiti sovrapposti su 58 mesi e correlazione di rango inferiore nei tre panieri.
 - ET27B. Diagnosi successiva alla lettura. Nessuna attenuazione positiva fissa recupera il vantaggio di X sui sei confronti a 21 sedute. Il solo credito perde dal 2024 in tutti e tre i panieri. Nessun cambio a UNICA, Q2, Q3, E14 o D. V01 fermo, phase1 sospesa. Nessuna operazione o automazione.
+
+## D01-K ed ET28–31 · 15 dicembre 2026
+
+[Protocollo](https://github.com/AM1975MA/Test/commit/d5ccf8d0cb6695a9791de696dec381a324343ddb) prima dei calcoli. Poi [rischio equivalente](https://github.com/AM1975MA/Test/commit/1c67670feb1826eb84b0e7ba8f7702e1fb87f40c), [pesi liberi](https://github.com/AM1975MA/Test/commit/09eda3b302b7d90e46ec7b70626343a8d85114f2) e [controllo di concentrazione](https://github.com/AM1975MA/Test/commit/6b92e19477f510b153ec2a01d4217fe02e7338a6) successivi alla lettura. [Codice e 34 tabelle](https://github.com/AM1975MA/Test/commit/d14c9535f1e04d0e8351cad894f76c15a60a7281) · [Sintesi e replica](../../research/perseo_20261124/et/et28/README.md).
+
+- L'utente ha chiesto di verificare il vincolo di due ETF. Per la ricerca ora sono ammessi da uno a dieci secondo questa scheda. Nessuna modifica operativa. Su 58 mesi K=1 migliora la crescita su E14 di 9,41, 4,41 e 3,68 punti ma peggiora il massimo calo di 6,94, 2,44 e 4,13 punti. Sui 34 mesi di verifica Ridge sceglie uno in 68 piani mensili, due in 33 e tre in uno. Nessun vantaggio simultaneo confermato. Limitando il rischio stimato alla coppia il vantaggio su TR si inverte.
+- ET28. Soltanto 47/128 configurazioni E14 superano +0,50 pp di CAGR su UNICA nei tre mercati insieme. ET29. Otto scenari per mercato, E14 superiore in crescita. Prezzi eseguibili ancora da certificare. ET30. Solo trasferimento parziale con graduatoria diversa. ET31. Potenza congiunta insufficiente fino a 120 mesi. Nessuna promozione, UNICA invariata. Due esecuzioni identiche su 34 CSV, nessun revisore esterno. Nessun ordine o automazione. Phase1 e D restano separati.
