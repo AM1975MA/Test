@@ -1,0 +1,3 @@
+# ET46B · Sovrapposizione con la base USA
+
+Prima delle stime, 15 dicembre 2026. Due controlli descrittivi per distinguere l'ampliamento dei dati dall'effetto di nuove combinazioni. OLD aggiunge a KX i cinque rapporti fra soli strumenti già compresi nella base USA D2, cioè TIP/IEF, DBB/GLD e i tre STY. NEW aggiunge a KX i soli otto segnali che richiedono almeno una delle sei serie aggiuntive rispetto a USA D2 o uno dei due cambi. Per entrambi si usano le medesime convenzioni di ET46. Confrontare anche J contro OLD e NEW. Gruppi di diversa dimensione ed esposizione, analisi descrittiva senza aggiungere candidati o modificare le bande primarie. La classificazione riguarda l'archivio USA, non l'indipendenza economica da EU o TR.
