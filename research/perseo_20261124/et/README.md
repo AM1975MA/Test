@@ -1,6 +1,6 @@
 # Perseo · Registro delle ricerche ET
 
-**14 dicembre 2026** · USA, Europa e Trade Republic (TR). UNICA è il riferimento. E14 resta sperimentale, V01 fermo. Nessun aggiornamento operativo.
+**15 dicembre 2026** · USA, Europa e Trade Republic (TR). UNICA è il riferimento. E14 resta sperimentale, V01 fermo. Nessun aggiornamento operativo.
 
 [phase1](../../../docs/perseo/phase1.md) è sospesa a ET23D. ET24 studia ogni strumento fuori dalla selezione di UNICA. Conservare separati i due filoni.
 
@@ -14,6 +14,7 @@ I pacchetti originali di ricerca contengono prezzi e altre serie con diritti di 
 
 | ID | Rapporto | Stato sintetico |
 |---|---|---|
+| ET26–27 e 27B | [Anticipo degli assi e segnali fra strumenti](et26/README.md) · [Bande](et26/risultati/bande.csv) | Picchi riprodotti dai segni casuali. I quattro differenziali insieme peggiorano i 30 confronti |
 | ET25 e B | [Traiettoria continua V, R, A](et25/README.md) · [2.083 serie](et25/risultati/indice21.csv) | Nessun guadagno robusto. Verificare sempre la scala sui primi cambi di segno |
 | ET24 e B | [Anticipo dei prezzi sul singolo ETF](et24/README.md) · [2.083 serie](et24/risultati/indice21.csv) | Nessun guadagno individuale robusto a 21 sedute, 1.134 serie con almeno 36 mesi |
 | ET23–ET23D | [Ottanti e traiettoria](et23/README.md) · [87 confronti](et23/risultati/D_comuni.csv) | Regola generale respinta. 7→8 da verificare su nuovi dati |

@@ -6,7 +6,7 @@
 
 | ID | Stato ora | Prossima prova verificabile | Responsabile |
 |---|---|---|---|
-| ET26–27 | Registrati | Controllo degli assi con segni casuali e previsione tra strumenti | Previsioni per ETF |
+| ET26–27 e 27B | Conclusi | Archiviare le due configurazioni. Nessun vantaggio robusto a 21 sedute | Previsioni per ETF |
 | ET25 e B | Conclusi | Nessun vantaggio robusto di velocità, distanze, accelerazione o curvatura sui singoli strumenti | Previsioni per ETF |
 | ET24 e B | Conclusi | Nessun anticipo incrementale robusto a 21 sedute | Previsioni per ETF |
 | [phase1](phase1.md) | Sospesa | Ripresa dai segnali di coppia ET20 e ET23D su dati nuovi | Coppia |
@@ -173,3 +173,9 @@ Il criterio iniziale fallisce nei tre mercati. L'errore di G rispetto a L cresce
 ## ET26 ed ET27 · 15 dicembre 2026 in Italia
 
 [Registrazione delle due schede](https://github.com/AM1975MA/Test/commit/3f8bd8ca4530bf43a9a327139d49520eb3997acf) del 14 dicembre alle 23.54.11 UTC, prima dei calcoli, genitore 7d1b87b. [ET26](esperimenti/ET26_20261215_v1.md) confronta gli assi con 499 surrogati e con la previsione senza assi. [ET27](esperimenti/ET27_20261215_v1.md) verifica quattro differenziali oltre al movimento di SPY. Studio individuale, senza posizioni di UNICA.
+
+[Rapporto](../../research/perseo_20261124/et/et26/README.md) · [Simulazioni](https://github.com/AM1975MA/Test/commit/0f7c018c4ce9cd57c309e77802093dfd17c60c80) · [Risultati e scheda successiva ET27B](https://github.com/AM1975MA/Test/commit/eba07c3eadcc452cb18c113a2d7df450c1460ebf) · [Diagnosi e previsioni](https://github.com/AM1975MA/Test/commit/f51b7002b9d598408c588c5983972f13b6214846).
+
+- ET26. I massimi A verso V a cinque barre e R verso V a sette coincidono con quelli dei segni casuali. Nessuno dei 567 punti supera il confronto simultaneo. A 21 sedute L migliora P solo sul MSE USA, vantaggio perso senza febbraio 2026.
+- ET27. X peggiora il Brier e il MSE rispetto a M per 30 confronti su 30. A 21 sedute, 1.401.474 esiti sovrapposti su 58 mesi e correlazione di rango inferiore nei tre panieri.
+- ET27B. Diagnosi successiva alla lettura. Nessuna attenuazione positiva fissa recupera il vantaggio di X sui sei confronti a 21 sedute. Il solo credito perde dal 2024 in tutti e tre i panieri. Nessun cambio a UNICA, Q2, Q3, E14 o D. V01 fermo, phase1 sospesa. Nessuna operazione o automazione.
