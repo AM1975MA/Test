@@ -2,10 +2,11 @@
 
 [Indice](README.md) · [Protocollo](PROTOCOLLO.md) · [Agenti](AGENTI.md)
 
-**Versione documentale del 12 dicembre 2026.** La data di questo documento non è la data di registrazione di un futuro esperimento. Le righe di progetto non rappresentano test avviati.
+**Versione documentale del 15 dicembre 2026.** La data di questo documento non è la data di registrazione di un futuro esperimento. Le righe di progetto non rappresentano test avviati.
 
 | ID | Stato ora | Prossima prova verificabile | Responsabile |
 |---|---|---|---|
+| [ET40–45](../../research/perseo_20261124/et/et40/README.md) | Conclusi, nessuna promozione | Verificare su mesi nuovi come cambia il peso del secondo ETF con gli indicatori di contesto. Conservare tutti i mercati e gli estremi | Apprendimento e verifica |
 | [ET35–39](../../research/perseo_20261124/et/et35/README.md) | Conclusi, nessuna promozione | Verificare su dati nuovi il momento della diversificazione. Tenere tutti gli episodi estremi. UNICA invariata, E14 candidata e V01 ferma | Conto, rischio e verifica |
 | [ET32–34](../../research/perseo_20261124/et/et32/README.md) | Conclusi, nessuna promozione | Tenere uguale la storia dei due ETF anche a peso zero. Verificare su dati nuovi il contributo del 10% rispetto al favorito e alla cassa | Conto e rischio |
 | [D01-K ed ET28–31](../../research/perseo_20261124/et/et28/README.md) | Conclusi, nessuna promozione | K libero in ricerca. Un ETF rende di più ma aumenta le perdite. E14 resta candidata. V01 ferma | Conto e rischio |
@@ -200,3 +201,9 @@ Il criterio iniziale fallisce nei tre mercati. L'errore di G rispetto a L cresce
 [Protocollo ET35–38](https://github.com/AM1975MA/Test/commit/750a898da8b39bf3db76b8af1cfdf225008bfe68) · [ET39](https://github.com/AM1975MA/Test/commit/a09b7f15340cd4c36c466ec02351013fee3ef16c) · [ET39B](https://github.com/AM1975MA/Test/commit/22e9146cb467fa84a6ede5d4aa32ef5702848bcb) · [ET39C](https://github.com/AM1975MA/Test/commit/665555e121f7778d79f7eb7e77157f2dfc25c72b) · [Codice e 38 tabelle](https://github.com/AM1975MA/Test/commit/503334f63c7fc934a28ece771e347e84d6b4767e) · [Conclusioni](../../research/perseo_20261124/et/et35/README.md).
 
 Sono ricostruiti 82 cicli, di cui 58 con la nuova allocazione. Differenze di CAGR su E14 pari a +4,74 punti USA, −0,45 EU e +3,57 TR. Superate 48, 14 e 50 rotazioni su 57. Il calo massimo peggiora di 4,39, 2,69 e 0,70 punti. Tutte le 21 bande principali comprendono zero. Vantaggi USA e TR quasi annullati senza i contributori maggiori. EU risente del momento delle variazioni, di tre piani del 2024 e dell'influenza di gennaio 2022 USA nella stima. Diagnosi a posteriori con 240 esclusioni, senza tarature operative. Due esecuzioni identiche su 38 CSV. Riprodotti i sette riscontri disponibili da Best. Nessuna revisione esterna o modifica di UNICA.
+
+## ET40–45 · 15 dicembre 2026 · Squilibrio nell'apprendimento e informazioni dagli ETF
+
+[Protocollo](https://github.com/AM1975MA/Test/commit/f6c6cdb28ccab579ebbaa28bc704e2badc9a8885) · [Test e diagnosi](../../research/perseo_20261124/et/et40/README.md) · [Risultati](../../research/perseo_20261124/et/et40/out).
+
+Le tre correzioni assieme a otto segnali da dodici strumenti (KX) riducono la perdita di allocazione rispetto al continuo del 28,56% in EU e 3,47% in USA. La aumentano del 34,65% su TR. I rispettivi scarti di CAGR da E14 sono +0,62, +5,01 e −2,92 punti. In EU la riduzione sulla base continua scende al 2,18% togliendo i tre piani che più vi contribuiscono. A parità di esempi aggiunti, le coppie meno correlate migliorano la perdita solo in EU. Tutte le 54 bande simultanee principali includono zero. Ripetizione identica di 20 tabelle e di una tabella diagnostica aggiuntiva. Nessun aggiornamento operativo. UNICA resta il riferimento, E14 candidata e V01 ferma.
