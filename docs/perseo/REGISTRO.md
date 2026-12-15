@@ -6,6 +6,7 @@
 
 | ID | Stato ora | Prossima prova verificabile | Responsabile |
 |---|---|---|---|
+| [ET32–34](../../research/perseo_20261124/et/et32/README.md) | Conclusi, nessuna promozione | Tenere uguale la storia dei due ETF anche a peso zero. Verificare su dati nuovi il contributo del 10% rispetto al favorito e alla cassa | Conto e rischio |
 | [D01-K ed ET28–31](../../research/perseo_20261124/et/et28/README.md) | Conclusi, nessuna promozione | K libero in ricerca. Un ETF rende di più ma aumenta le perdite. E14 resta candidata. V01 ferma | Conto e rischio |
 | ET26–27 e 27B | Conclusi | Archiviare le due configurazioni. Nessun vantaggio robusto a 21 sedute | Previsioni per ETF |
 | ET25 e B | Conclusi | Nessun vantaggio robusto di velocità, distanze, accelerazione o curvatura sui singoli strumenti | Previsioni per ETF |
@@ -187,3 +188,8 @@ Il criterio iniziale fallisce nei tre mercati. L'errore di G rispetto a L cresce
 
 - L'utente ha chiesto di verificare il vincolo di due ETF. Per la ricerca ora sono ammessi da uno a dieci secondo questa scheda. Nessuna modifica operativa. Su 58 mesi K=1 migliora la crescita su E14 di 9,41, 4,41 e 3,68 punti ma peggiora il massimo calo di 6,94, 2,44 e 4,13 punti. Sui 34 mesi di verifica Ridge sceglie uno in 68 piani mensili, due in 33 e tre in uno. Nessun vantaggio simultaneo confermato. Limitando il rischio stimato alla coppia il vantaggio su TR si inverte.
 - ET28. Soltanto 47/128 configurazioni E14 superano +0,50 pp di CAGR su UNICA nei tre mercati insieme. ET29. Otto scenari per mercato, E14 superiore in crescita. Prezzi eseguibili ancora da certificare. ET30. Solo trasferimento parziale con graduatoria diversa. ET31. Potenza congiunta insufficiente fino a 120 mesi. Nessuna promozione, UNICA invariata. Due esecuzioni identiche su 34 CSV, nessun revisore esterno. Nessun ordine o automazione. Phase1 e D restano separati.
+
+## ET32–34 · 15 dicembre 2026
+
+- [Protocollo](../../research/perseo_20261124/et/et32/Protocollo.md) depositato in 41b0560, dopo D01-K. [Esiti](../../research/perseo_20261124/et/et32/README.md). Stesso conto E14 per 174 decisioni e 11 azioni. Nei 34 mesi di valutazione cronologica la regola Margine sceglie 39 volte un ETF e 63 volte la coppia. Nessun terzo supera il filtro. Il Brier sulla vittoria del favorito peggiora sui tre panieri. Tutte le bande principali includono zero. Il conto europeo perde 0,21 punti annui rispetto a E14 e il massimo calo peggiora di 4,39 punti.
+- ET34-B/C esplorative. Il monitoraggio dei nomi anche senza esposizione cambia la sospensione di IBCJ.DE. Uniformando storia e tetti, il 90/10 attenua il massimo calo nei tre conti rispetto al 100/0 al prezzo di una minore crescita. Le 128 perturbazioni del 90/10 contro E14 portano sempre più crescita e cali più profondi. Due esecuzioni identiche su 29 CSV. Nessuna revisione esterna. UNICA invariata, E14 candidata, V01 ferma. Nessun ordine.
