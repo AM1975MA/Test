@@ -1,0 +1,176 @@
+symbol,isin,family,section,first_listing,name,in_base,duplicate_base,eligible_months,observed_opens,fav,second,first_observed
+18M2.DE,FR0010717090,msci emu high dividend yield | APERTO,EU159,,msci emu high dividend yield,True,False,58,1231,0,0,2020-01-02
+18MN.DE,LU1681044993,msci switzerland | APERTO,EU159,,msci switzerland,True,False,23,955,0,0,2023-01-27
+540J.DE,LU1681044720,msci switzerland | APERTO,EU159,,msci switzerland,True,False,58,1231,0,0,2020-01-02
+AME6.DE,LU1681040223,stoxx europe 600 esg | APERTO,EU159,,stoxx europe 600 esg,True,False,58,1231,0,0,2020-01-02
+AMES.DE,FR0010655746,ibex 35 | APERTO,EU159,,ibex 35,True,False,22,646,0,0,2024-04-16
+BEL.BR,FR0000021842,FR0000021842,EU159,,FR0000021842,True,False,58,1232,0,1,2020-01-02
+C001.DE,LU2611732046,dax | APERTO,EU159,,dax,True,False,19,604,0,0,2024-06-17
+C030.DE,LU2611732632,dow jones switzerland titans 30 | APERTO,EU159,,dow jones switzerland titans 30,True,False,27,733,0,0,2023-12-08
+CAC.PA,FR0007052782,cac 40 | APERTO,EU159,,cac 40,True,False,58,1232,0,0,2020-01-02
+CB3G.DE,LU1681046261,bloomberg euro treasury green bond tilted | APERTO,EU159,,bloomberg euro treasury green bond tilted,True,False,57,1231,0,0,2020-01-02
+CEMS.DE,IE00BQN1K901,msci europe enhanced value | APERTO,EU159,,msci europe enhanced value,True,False,58,1231,0,0,2020-01-02
+CEUG.DE,LU1681042609,msci europe esg broad ctb select | APERTO,EU159,,msci europe esg broad ctb select,True,False,58,1231,0,0,2020-01-02
+CG1G.DE,FR0010655712,dax | APERTO,EU159,,dax,True,False,58,1231,0,0,2020-01-02
+CSX5.AS,IE00B53L3W79,euro stoxx 50 | APERTO,EU159,,euro stoxx 50,True,False,58,1231,0,0,2020-01-02
+D5BK.DE,LU0489337690,ftse epra nareit developed europe | APERTO,EU159,,ftse epra nareit developed europe,True,False,58,1232,0,1,2020-01-02
+D5BL.DE,LU0486851024,msci europe enhanced value | APERTO,EU159,,msci europe enhanced value,True,False,58,1232,0,0,2020-01-02
+DBXD.DE,LU0274211480,dax | APERTO,EU159,,dax,True,False,58,1232,0,0,2020-01-02
+DBXP.DE,LU0290356871,iboxx eur eurozone 1 3 | APERTO,EU159,,iboxx eur eurozone 1 3,True,False,58,1232,0,0,2020-01-02
+DBXQ.DE,LU0290356954,markit iboxx eur eurozone 3 5 | APERTO,EU159,,markit iboxx eur eurozone 3 5,True,False,58,1232,0,0,2020-01-02
+DXSA.DE,LU0292095535,euro stoxx quality dividend 50 | APERTO,EU159,,euro stoxx quality dividend 50,True,False,58,1232,0,0,2020-01-02
+DXSC.DE,LU0292100806,msci europe materials 20 35 capped | APERTO,EU159,,msci europe materials 20 35 capped,True,False,47,1232,0,0,2020-01-02
+DXSE.DE,LU0292103222,msci europe health care 20 35 capped | APERTO,EU159,,msci europe health care 20 35 capped,True,False,58,1232,1,0,2020-01-02
+DXSK.DE,LU0292105359,msci europe consumer staples 20 35 capped | APERTO,EU159,,msci europe consumer staples 20 35 capped,True,False,58,1232,0,0,2020-01-02
+DXSL.DE,LU0292106084,msci europe industrials 20 35 capped | APERTO,EU159,,msci europe industrials 20 35 capped,True,False,25,1232,1,0,2020-01-02
+E40.PA,FR0010150458,cac 40 esg | APERTO,EU159,,cac 40 esg,True,False,58,1232,0,0,2020-01-02
+EEAA.DE,LU0950381748,ftse epra nareit eurozone capped | APERTO,EU159,,ftse epra nareit eurozone capped,True,False,3,1231,0,0,2020-01-02
+EEPG.DE,LU2008763935,ftse epra nareit developed europe green eu ctb | APERTO,EU159,,ftse epra nareit developed europe green eu ctb,True,False,51,1231,0,2,2020-01-02
+EHF1.DE,LU1681041973,msci europe high dividend yield | APERTO,EU159,,msci europe high dividend yield,True,False,55,1231,1,0,2020-01-02
+EL4A.DE,DE000ETFL011,dax | APERTO,EU159,,dax,True,False,58,1232,0,0,2020-01-02
+EL4C.DE,DE000ETFL037,stoxx europe strong growth 20 | APERTO,EU159,,stoxx europe strong growth 20,True,False,58,1232,2,0,2020-01-02
+EL4F.DE,DE000ETFL060,dax | APERTO,EU159,,dax,True,False,58,1232,0,0,2020-01-02
+EL4G.DE,DE000ETFL078,euro stoxx select dividend 30 | APERTO,EU159,,euro stoxx select dividend 30,True,False,58,1232,0,0,2020-01-02
+EL4X.DE,DE000ETFL235,daxplus maximum dividend | APERTO,EU159,,daxplus maximum dividend,True,False,58,1232,0,0,2020-01-02
+EM1015.MI,LU1650489385,bloomberg euro treasury 50bn 10 15 year bond | APERTO,EU159,,bloomberg euro treasury 50bn 10 15 year bond,True,False,57,1228,0,0,2020-01-02
+EM35.MI,LU1650488494,bloomberg euro treasury 50bn 3 5 year bond | APERTO,EU159,,bloomberg euro treasury 50bn 3 5 year bond,True,False,58,1228,0,0,2020-01-02
+EUN0.DE,IE00B86MWN23,msci europe minimum volatility | APERTO,EU159,,msci europe minimum volatility,True,False,58,1231,0,0,2020-01-02
+EUN2.DE,IE0008471009,euro stoxx 50 | APERTO,EU159,,euro stoxx 50,True,False,58,1231,0,0,2020-01-02
+EUN9.DE,IE00B4WXJG34,bloomberg euro government bond 5 7 | APERTO,EU159,,bloomberg euro government bond 5 7,True,False,50,1231,0,0,2020-01-02
+EUNH.DE,IE00B4WXJJ64,bloomberg euro treasury bond | APERTO,EU159,,bloomberg euro treasury bond,True,False,58,1232,0,0,2020-01-02
+EUNK.DE,IE00B4K48X80,msci europe | APERTO,EU159,,msci europe,True,False,58,1231,1,0,2020-01-02
+EXH1.DE,DE000A0H08M3,stoxx europe 600 oil gas | APERTO,EU159,,stoxx europe 600 oil gas,True,False,58,1232,3,1,2020-01-02
+EXH2.DE,DE000A0H08G5,stoxx europe 600 financial services | APERTO,EU159,,stoxx europe 600 financial services,True,False,53,1232,0,0,2020-01-02
+EXH3.DE,DE000A0H08H3,stoxx europe 600 food beverage | APERTO,EU159,,stoxx europe 600 food beverage,True,False,58,1232,0,0,2020-01-02
+EXH4.DE,DE000A0H08J9,stoxx europe 600 industrial goods services | APERTO,EU159,,stoxx europe 600 industrial goods services,True,False,58,1232,1,0,2020-01-02
+EXH5.DE,DE000A0H08K7,stoxx europe 600 insurance | APERTO,EU159,,stoxx europe 600 insurance,True,False,58,1232,0,0,2020-01-02
+EXH6.DE,DE000A0H08L5,stoxx europe 600 media | APERTO,EU159,,stoxx europe 600 media,True,False,52,1232,0,0,2020-01-02
+EXH7.DE,DE000A0H08N1,stoxx europe 600 personal household goods | APERTO,EU159,,stoxx europe 600 personal household goods,True,False,58,1232,0,0,2020-01-02
+EXH8.DE,DE000A0H08P6,stoxx europe 600 retail | APERTO,EU159,,stoxx europe 600 retail,True,False,55,1232,1,1,2020-01-02
+EXH9.DE,DE000A0Q4R02,stoxx europe 600 utilities | APERTO,EU159,,stoxx europe 600 utilities,True,False,58,1232,0,0,2020-01-02
+EXI1.DE,DE0005933964,sli | APERTO,EU159,,sli,True,False,58,1231,0,0,2020-01-02
+EXI5.DE,DE000A0Q4R44,stoxx europe 600 real estate | APERTO,EU159,,stoxx europe 600 real estate,True,False,58,1232,0,1,2020-01-02
+EXS1.DE,DE0005933931,dax | APERTO,EU159,,dax,True,False,58,1232,0,0,2020-01-02
+EXS3.DE,DE0005933923,mdax | APERTO,EU159,,mdax,True,False,58,1232,0,1,2020-01-02
+EXSA.DE,DE0002635307,stoxx europe 600 | APERTO,EU159,,stoxx europe 600,True,False,58,1232,2,2,2020-01-02
+EXSB.DE,DE0002635273,divdax | APERTO,EU159,,divdax,True,False,58,1232,0,0,2020-01-02
+EXSG.DE,DE0002635281,euro stoxx select dividend 30 | APERTO,EU159,,euro stoxx select dividend 30,True,False,58,1232,0,0,2020-01-02
+EXSH.DE,DE0002635299,stoxx europe select dividend 30 | APERTO,EU159,,stoxx europe select dividend 30,True,False,58,1232,0,0,2020-01-02
+EXSI.DE,DE000A0D8Q07,euro stoxx | APERTO,EU159,,euro stoxx,True,False,58,1232,0,0,2020-01-02
+EXV1.DE,DE000A0F5UJ7,stoxx europe 600 banks | APERTO,EU159,,stoxx europe 600 banks,True,False,58,1232,2,1,2020-01-02
+EXV2.DE,DE000A0H08R2,stoxx europe 600 telecommunications | APERTO,EU159,,stoxx europe 600 telecommunications,True,False,58,1232,1,1,2020-01-02
+EXV4.DE,DE000A0Q4R36,stoxx europe 600 health care | APERTO,EU159,,stoxx europe 600 health care,True,False,58,1232,0,0,2020-01-02
+EXV5.DE,DE000A0Q4R28,stoxx europe 600 automobiles parts | APERTO,EU159,,stoxx europe 600 automobiles parts,True,False,58,1232,0,4,2020-01-02
+EXV6.DE,DE000A0F5UK5,stoxx europe 600 basic resources | APERTO,EU159,,stoxx europe 600 basic resources,True,False,58,1232,5,2,2020-01-02
+EXV7.DE,DE000A0H08E0,stoxx europe 600 chemicals | APERTO,EU159,,stoxx europe 600 chemicals,True,False,57,1232,0,0,2020-01-02
+EXV8.DE,DE000A0H08F7,stoxx europe 600 construction materials | APERTO,EU159,,stoxx europe 600 construction materials,True,False,58,1232,0,0,2020-01-02
+EXV9.DE,DE000A0H08S0,stoxx europe 600 travel leisure | APERTO,EU159,,stoxx europe 600 travel leisure,True,False,58,1232,2,6,2020-01-02
+EXW1.DE,DE0005933956,euro stoxx 50 | APERTO,EU159,,euro stoxx 50,True,False,58,1232,0,0,2020-01-02
+EXX1.DE,DE0006289309,euro stoxx banks 30 15 | APERTO,EU159,,euro stoxx banks 30 15,True,False,58,1232,3,1,2020-01-02
+EXXX.DE,DE000A0D8Q23,atx | APERTO,EU159,,atx,True,False,58,1232,0,0,2020-01-02
+EXXY.DE,DE000A0H0728,bloomberg commodity | APERTO,EU159,,bloomberg commodity,True,False,58,1229,0,0,2020-01-02
+GC40.DE,LU1681046931,cac 40 esg | APERTO,EU159,,cac 40 esg,True,False,58,1231,1,1,2020-01-02
+H4ZA.DE,IE00B4K6B022,euro stoxx 50 | APERTO,EU159,,euro stoxx 50,True,False,58,1231,0,0,2020-03-23
+IAEX.AS,IE00B0M62Y33,aex | APERTO,EU159,,aex,True,False,58,1232,0,1,2020-01-02
+IBCA.DE,IE00B14X4Q57,bloomberg euro government bond 1 3 | APERTO,EU159,,bloomberg euro government bond 1 3,True,False,58,1231,0,0,2020-01-02
+IBCI.AS,IE00B0M62X26,bloomberg euro government inflation linked bond | APERTO,EU159,,bloomberg euro government inflation linked bond,True,False,58,1231,0,0,2020-01-02
+IBCJ.DE,IE00B4M7GH52,msci poland | APERTO,EU159,,msci poland,True,False,58,1231,8,10,2020-01-02
+IBCL.DE,IE00B1FZS913,bloomberg euro government bond 15 30 | APERTO,EU159,,bloomberg euro government bond 15 30,True,False,58,1230,2,0,2020-01-02
+IBCM.DE,IE00B1FZS806,bloomberg euro government bond 10 | APERTO,EU159,,bloomberg euro government bond 10,True,False,58,1231,0,0,2020-01-02
+IBCN.DE,IE00B1FZS681,bloomberg euro government bond 5 | APERTO,EU159,,bloomberg euro government bond 5,True,False,58,1231,0,0,2020-01-02
+IM2A.DE,LU0192223062,ftse epra nareit eurozone capped | APERTO,EU159,,ftse epra nareit eurozone capped,True,False,53,1231,1,0,2020-01-02
+IMEU.AS,IE00B1YZSC51,msci europe | APERTO,EU159,,msci europe,True,False,58,1231,0,0,2020-01-02
+IMIB.MI,IE00B1XNH568,ftse mib | APERTO,EU159,,ftse mib,True,False,44,1043,0,0,2020-01-02
+IPRE.DE,IE00BGDQ0L74,ftse epra nareit developed europe | APERTO,EU159,,ftse epra nareit developed europe,True,False,58,1232,0,0,2020-01-02
+IQQA.DE,IE00B0M62S72,euro stoxx select dividend 30 | APERTO,EU159,,euro stoxx select dividend 30,True,False,58,1231,0,0,2020-01-02
+IQQD.DE,IE00B0M63060,ftse uk dividend | APERTO,EU159,,ftse uk dividend,True,False,58,1231,0,0,2020-01-02
+IQQG.DE,IE00B0M62V02,euro stoxx total market tmi growth large | APERTO,EU159,,euro stoxx total market tmi growth large,True,False,58,1231,0,1,2020-01-02
+IQQP.DE,IE00B0M63284,ftse epra nareit developed europe ex uk dividend | APERTO,EU159,,ftse epra nareit developed europe ex uk dividend,True,False,58,1231,0,0,2020-01-02
+ISFA.AS,IE0005042456,ftse 100 | APERTO,EU159,,ftse 100,True,False,58,1231,0,0,2020-01-02
+IUSK.DE,IE00B52VJ196,msci europe sri select reduced fossil fuels | APERTO,EU159,,msci europe sri select reduced fossil fuels,True,False,58,1231,0,0,2020-01-02
+KX1G.DE,LU1681046774,ftse lowest rated eurozone government bond investment grade | APERTO,EU159,,ftse lowest rated eurozone government bond investment grade,True,False,58,1231,0,0,2020-01-02
+LBNK.DE,LU1834983477,stoxx europe 600 banks | APERTO,EU159,,stoxx europe 600 banks,True,False,24,661,0,0,2024-03-25
+LBRE.DE,LU1834983550,stoxx europe 600 basic resources | APERTO,EU159,,stoxx europe 600 basic resources,True,False,24,639,0,0,2024-04-25
+LEEU.DE,LU1812091194,ftse epra nareit developed europe | APERTO,EU159,,ftse epra nareit developed europe,True,False,20,752,0,0,2023-11-13
+LGWS.DE,LU1598690169,msci emu value | APERTO,EU159,,msci emu value,True,False,18,603,0,0,2024-06-17
+LGWU.DE,LU1598689153,msci emu small cap esg broad ctb select | APERTO,EU159,,msci emu small cap esg broad ctb select,True,False,22,685,0,0,2024-02-19
+LHTC.DE,LU1834986900,stoxx europe 600 health care | APERTO,EU159,,stoxx europe 600 health care,True,False,24,639,0,0,2024-04-25
+LIRU.DE,LU1834987973,stoxx europe 600 insurance | APERTO,EU159,,stoxx europe 600 insurance,True,False,23,661,0,0,2024-03-25
+LOGS.DE,LU1834988278,stoxx europe 600 energy screened | APERTO,EU159,,stoxx europe 600 energy screened,True,False,24,639,1,1,2024-04-25
+LYQ2.DE,LU1650487413,bloomberg euro treasury 50bn 1 3 year bond | APERTO,EU159,,bloomberg euro treasury 50bn 1 3 year bond,True,False,56,1231,0,0,2020-01-02
+LYQ7.DE,LU1650491282,bloomberg euro government inflation linked bond | APERTO,EU159,,bloomberg euro government inflation linked bond,True,False,58,1231,0,0,2020-01-02
+LYSX.DE,FR0007054358,euro stoxx 50 | APERTO,EU159,,euro stoxx 50,True,False,58,1231,0,0,2020-01-02
+LYXC.DE,LU1287023003,bloomberg euro treasury 50bn 5 7 year bond | APERTO,EU159,,bloomberg euro treasury 50bn 5 7 year bond,True,False,40,1231,0,0,2020-01-02
+LYXD.DE,LU1287023185,bloomberg euro treasury 50bn 7 10 year bond | APERTO,EU159,,bloomberg euro treasury 50bn 7 10 year bond,True,False,57,1231,0,0,2020-01-02
+LYXIB.MC,FR0010251744,ibex 35 | APERTO,EU159,,ibex 35,True,False,58,1232,1,1,2020-01-02
+OD7F.DE,GB00B15KXV33,bloomberg wti crude oil multi tenor | APERTO,EU159,,bloomberg wti crude oil multi tenor,True,False,0,0,0,0,
+OD7L.DE,JE00BN7KB334,bloomberg natural gas | APERTO,EU159,,bloomberg natural gas,True,False,0,0,0,0,
+OSX6.DE,LU0599613147,stoxx europe 600 esg broad market equal weight | APERTO,EU159,,stoxx europe 600 esg broad market equal weight,True,False,4,1232,0,0,2020-01-02
+S7XE.DE,IE00B3Q19T94,euro stoxx optimised banks | APERTO,EU159,,euro stoxx optimised banks,True,False,58,1232,4,1,2020-01-02
+SC00.DE,IE00B5MTY077,stoxx europe 600 optimised chemicals | APERTO,EU159,,stoxx europe 600 optimised chemicals,True,False,37,1232,0,0,2020-01-02
+SC01.DE,IE00B5MTY309,stoxx europe 600 optimised construction materials | APERTO,EU159,,stoxx europe 600 optimised construction materials,True,False,52,1232,0,0,2020-01-02
+SC02.DE,IE00B5MTYK77,stoxx europe 600 optimised financial services | APERTO,EU159,,stoxx europe 600 optimised financial services,True,False,7,1232,0,0,2020-01-02
+SC03.DE,IE00B5MTYL84,stoxx europe 600 optimised food beverage | APERTO,EU159,,stoxx europe 600 optimised food beverage,True,False,23,1232,0,0,2020-01-02
+SC06.DE,IE00B5MTZ488,stoxx europe 600 optimised media | APERTO,EU159,,stoxx europe 600 optimised media,True,False,0,1232,0,0,2020-01-02
+SC0E.DE,IE00B60SWY32,msci europe | APERTO,EU159,,msci europe,True,False,49,1232,0,0,2020-01-02
+SC0S.DE,IE00B5MJYX09,stoxx europe 600 optimised industrial goods services | APERTO,EU159,,stoxx europe 600 optimised industrial goods services,True,False,56,1232,1,0,2020-01-02
+SC0U.DE,IE00B5MTWD60,stoxx europe 600 optimised banks | APERTO,EU159,,stoxx europe 600 optimised banks,True,False,49,1232,1,0,2020-01-02
+SC0Y.DE,IE00B5MTXJ97,stoxx europe 600 optimised insurance | APERTO,EU159,,stoxx europe 600 optimised insurance,True,False,44,1232,0,0,2020-01-02
+SC0Z.DE,IE00B5MTXK03,stoxx europe 600 optimised utilities | APERTO,EU159,,stoxx europe 600 optimised utilities,True,False,7,1232,0,0,2020-01-02
+SELD.DE,LU1812092168,stoxx europe select dividend 30 | APERTO,EU159,,stoxx europe select dividend 30,True,False,26,685,0,0,2024-02-19
+SPYZ.DE,IE00BKWQ0G16,msci europe financials 20 35 capped | APERTO,EU159,,msci europe financials 20 35 capped,True,False,57,1231,0,0,2020-01-02
+SXR7.DE,IE00B53QG562,msci emu | APERTO,EU159,,msci emu,True,False,58,1231,0,0,2020-01-02
+SXRD.DE,IE00B3VWLG82,msci uk small cap | APERTO,EU159,,msci uk small cap,True,False,15,1231,0,0,2020-01-02
+SXRJ.DE,IE00B3VWMM18,msci emu small cap | APERTO,EU159,,msci emu small cap,True,False,58,1231,0,0,2020-01-02
+SXRP.DE,IE00B3VTML14,bloomberg euro government bond 3 7 | APERTO,EU159,,bloomberg euro government bond 3 7,True,False,58,1231,0,0,2020-01-02
+SXRQ.DE,IE00B3VTN290,bloomberg euro government bond 10 | APERTO,EU159,,bloomberg euro government bond 10,True,False,58,1232,0,0,2020-01-02
+SXRY.DE,IE00B53L4X51,ftse mib | APERTO,EU159,,ftse mib,True,False,49,1227,0,0,2020-01-02
+SYB3.DE,IE00B6YX5F63,bloomberg euro 1 3 year treasury bond | APERTO,EU159,,bloomberg euro 1 3 year treasury bond,True,False,58,1232,0,0,2020-01-02
+TELE.PA,LU1834988609,stoxx europe 600 telecommunications | APERTO,EU159,,stoxx europe 600 telecommunications,True,False,24,645,0,0,2024-04-17
+UEFD.DE,LU0671493277,msci emu small cap | APERTO,EU159,,msci emu small cap,True,False,50,1232,0,0,2020-01-02
+UIM4.DE,LU0147308422,msci emu | APERTO,EU159,,msci emu,True,False,56,1232,0,0,2020-01-02
+UIMA.DE,LU0446734104,msci europe | APERTO,EU159,,msci europe,True,False,37,1231,0,0,2020-01-02
+UIME.DE,LU0446734369,msci emu value | APERTO,EU159,,msci emu value,True,False,41,1231,0,0,2020-01-02
+UTI.MI,LU1834988864,stoxx europe 600 utilities | APERTO,EU159,,stoxx europe 600 utilities,True,False,24,643,0,0,2024-04-17
+V50A.DE,LU1681047236,euro stoxx 50 | APERTO,EU159,,euro stoxx 50,True,False,58,1231,0,0,2020-01-02
+X03G.DE,LU0643975161,iboxx eur germany | APERTO,EU159,,iboxx eur germany,True,False,58,1232,0,0,2020-01-02
+X57E.DE,LU0290357176,markit iboxx eur eurozone 5 7 | APERTO,EU159,,markit iboxx eur eurozone 5 7,True,False,58,1232,0,0,2020-01-02
+X710.DE,LU0290357259,markit iboxx eur eurozone 7 10 | APERTO,EU159,,markit iboxx eur eurozone 7 10,True,False,57,1232,0,0,2020-01-02
+XAD5.DE,DE000A1E0HR8,gold | APERTO,EU159,,gold,True,False,58,1228,0,0,2020-01-02
+XASX.DE,LU0292097747,msci uk imi low carbon sri selection capped | APERTO,EU159,,msci uk imi low carbon sri selection capped,True,False,54,1231,0,0,2020-01-02
+XB4A.DE,LU0659579063,atx | APERTO,EU159,,atx,True,False,58,1232,0,0,2020-01-02
+XDN0.DE,IE00B9MRHC27,msci nordic countries | APERTO,EU159,,msci nordic countries,True,False,58,1232,0,0,2020-01-02
+XEIN.DE,LU0290358224,bloomberg euro government inflation linked bond | APERTO,EU159,,bloomberg euro government inflation linked bond,True,False,58,1232,0,0,2020-01-02
+XESC.DE,LU0380865021,euro stoxx 50 | APERTO,EU159,,euro stoxx 50,True,False,58,1232,0,0,2020-01-02
+XESP.DE,LU0592216393,solactive spain 40 | APERTO,EU159,,solactive spain 40,True,False,57,1232,0,0,2020-01-02
+XESX.DE,LU0274211217,euro stoxx 50 | APERTO,EU159,,euro stoxx 50,True,False,58,1232,0,0,2020-01-02
+XGLE.DE,LU0290355717,iboxx eur sovereigns eurozone | APERTO,EU159,,iboxx eur sovereigns eurozone,True,False,58,1232,0,0,2020-01-02
+XMEU.DE,LU0274209237,msci europe | APERTO,EU159,,msci europe,True,False,58,1231,0,0,2020-01-02
+XREA.DE,IE00BP8FKB21,ftse epra nareit developed europe ex uk capped | APERTO,EU159,,ftse epra nareit developed europe ex uk capped,True,False,58,1231,0,0,2020-01-02
+XS6R.DE,LU0292104899,msci europe utilities 20 35 capped | APERTO,EU159,,msci europe utilities 20 35 capped,True,False,28,1232,0,0,2020-01-02
+XS7R.DE,LU0292103651,msci europe financials 20 35 capped | APERTO,EU159,,msci europe financials 20 35 capped,True,False,54,1232,0,0,2020-01-02
+XSMI.DE,LU0274221281,solactive swiss large cap | APERTO,EU159,,solactive swiss large cap,True,False,58,1231,0,0,2020-01-02
+XSX6.DE,LU0328475792,stoxx europe 600 | APERTO,EU159,,stoxx europe 600,True,False,58,1232,0,0,2020-01-02
+XXSC.DE,LU0322253906,msci europe small cap | APERTO,EU159,,msci europe small cap,True,False,58,1231,2,1,2020-01-02
+ZPRP.DE,IE00BSJCQV56,ftse epra nareit developed europe ex uk | APERTO,EU159,,ftse epra nareit developed europe ex uk,True,False,58,1232,0,0,2020-01-02
+ZPRX.DE,IE00BSPLC298,msci europe small cap value weighted | APERTO,EU159,,msci europe small cap value weighted,True,False,58,1232,1,0,2020-01-02
+2B76.DE,IE00BYZK4552,istoxx factset automation robotics | APERTO,GLOBAL,2016-09-13,iShares Automation & Robotics UCITS ETF,False,False,58,1228,0,0,2020-01-02
+IS3R.DE,IE00BP3QZ825,msci world momentum | APERTO,GLOBAL,2015-09-21,iShares Edge MSCI World Momentum Factor UCITS ETF (Acc),False,False,58,1228,0,0,2020-01-02
+QDVE.DE,IE00B3WJKG14,s p 500 capped 35 20 information technology | APERTO,GLOBAL,2015-12-02,iShares S&P 500 Information Technology Sector UCITS ETF USD (Acc),False,False,58,1228,0,0,2020-01-02
+SXRV.DE,IE00B53SZB19,nasdaq 100 | APERTO,GLOBAL,2010-03-10,iShares Nasdaq 100 UCITS ETF (Acc),False,False,58,1229,0,0,2020-01-02
+USPY.DE,IE00BYPLS672,ise cyber security ucits | APERTO,GLOBAL,2020-04-20,L&G Cyber Security UCITS ETF,False,False,58,1228,0,0,2020-04-20
+VVSM.DE,IE00BMC38736,marketvector us listed semiconductor 10 capped screened | APERTO,GLOBAL,2020-12-03,VanEck Semiconductor UCITS ETF,False,False,58,1228,0,0,2020-12-14
+XAIX.DE,IE00BGV5VN51,nasdaq global artificial intelligence and big data | APERTO,GLOBAL,2019-02-05,Xtrackers Artificial Intelligence & Big Data UCITS ETF 1C,False,False,58,1228,0,0,2020-01-02
+XDWT.DE,IE00BM67HT60,msci world information technology 20 35 custom | APERTO,GLOBAL,2016-03-22,Xtrackers MSCI World Information Technology UCITS ETF 1C,False,False,58,1228,0,0,2020-01-02
+AMEQ.DE,LU1681041890,msci europe quality | APERTO,STYLE,2018-03-22,Amundi MSCI Europe Quality Factor UCITS ETF EUR (C),False,False,57,1226,0,0,2020-01-02
+CEMQ.DE,IE00BQN1K562,msci europe sector neutral quality | APERTO,STYLE,2015-09-21,iShares Edge MSCI Europe Quality Factor UCITS ETF,False,False,58,1229,0,0,2020-01-02
+CEMR.DE,IE00BQN1K786,msci europe momentum | APERTO,STYLE,2015-09-21,iShares Edge MSCI Europe Momentum Factor UCITS ETF,False,False,58,1228,0,0,2020-01-02
+LGWT.DE,LU1598688189,msci europe growth | APERTO,STYLE,2017-09-08,Amundi MSCI Europe Growth UCITS ETF Dist,False,False,9,561,0,0,2024-04-30
+MJMT.DE,LU1681041460,msci europe momentum | APERTO,STYLE,2018-03-22,Amundi MSCI Europe Momentum Factor UCITS ETF EUR (C),False,False,58,1218,0,0,2020-01-02
+ESIT.DE,IE00BMW42413,msci europe information technology 20 35 capped | APERTO,TECH,2020-11-20,iShares MSCI Europe Information Technology Sector UCITS ETF EUR (Acc),False,True,58,1229,0,0,2020-11-23
+SC0X.DE,IE00B5MTWZ80,stoxx europe 600 optimised technology | APERTO,TECH,2009-07-27,Invesco European Technology Sector UCITS ETF,False,False,53,1189,0,0,2020-01-03
+SPYK.DE,IE00BKWQ0K51,msci europe information technology 20 35 capped | APERTO,TECH,2014-12-09,State Street SPDR MSCI Europe Technology UCITS ETF EUR,False,True,51,1198,0,0,2020-01-02
+EXS2.DE,DE0005933972,tecdax | APERTO,TECH159,,tecdax,True,False,58,1232,0,0,2020-01-02
+EXV3.DE,DE000A0H08Q4,stoxx europe 600 technology | APERTO,TECH159,,stoxx europe 600 technology,True,False,58,1232,9,12,2020-01-02
+LTUG.DE,LU1834988518,stoxx europe 600 technology | APERTO,TECH159,,stoxx europe 600 technology,True,False,24,639,0,0,2024-04-25
+XS8R.DE,LU0292104469,msci europe information technology 20 35 capped | APERTO,TECH159,,msci europe information technology 20 35 capped,True,False,55,1232,0,4,2020-01-02

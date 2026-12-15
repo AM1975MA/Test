@@ -6,6 +6,7 @@
 
 | ID | Stato ora | Prossima prova verificabile | Responsabile |
 |---|---|---|---|
+| [ET46–54](../../research/perseo_20261124/et/et46/README.md) | Conclusi, nessuna promozione | Verificare su nuovi dati credito e limiti del peso. Tenere distinte l'Europa geografica e le esposizioni mondiali su Xetra | Segnali, panieri e conto |
 | [ET40–45](../../research/perseo_20261124/et/et40/README.md) | Conclusi, nessuna promozione | Verificare su mesi nuovi come cambia il peso del secondo ETF con gli indicatori di contesto. Conservare tutti i mercati e gli estremi | Apprendimento e verifica |
 | [ET35–39](../../research/perseo_20261124/et/et35/README.md) | Conclusi, nessuna promozione | Verificare su dati nuovi il momento della diversificazione. Tenere tutti gli episodi estremi. UNICA invariata, E14 candidata e V01 ferma | Conto, rischio e verifica |
 | [ET32–34](../../research/perseo_20261124/et/et32/README.md) | Conclusi, nessuna promozione | Tenere uguale la storia dei due ETF anche a peso zero. Verificare su dati nuovi il contributo del 10% rispetto al favorito e alla cassa | Conto e rischio |
@@ -207,3 +208,9 @@ Sono ricostruiti 82 cicli, di cui 58 con la nuova allocazione. Differenze di CAG
 [Protocollo](https://github.com/AM1975MA/Test/commit/f6c6cdb28ccab579ebbaa28bc704e2badc9a8885) · [Test e diagnosi](../../research/perseo_20261124/et/et40/README.md) · [Risultati](../../research/perseo_20261124/et/et40/out).
 
 Le tre correzioni assieme a otto segnali da dodici strumenti (KX) riducono la perdita di allocazione rispetto al continuo del 28,56% in EU e 3,47% in USA. La aumentano del 34,65% su TR. I rispettivi scarti di CAGR da E14 sono +0,62, +5,01 e −2,92 punti. In EU la riduzione sulla base continua scende al 2,18% togliendo i tre piani che più vi contribuiscono. A parità di esempi aggiunti, le coppie meno correlate migliorano la perdita solo in EU. Tutte le 54 bande simultanee principali includono zero. Ripetizione identica di 20 tabelle e di una tabella diagnostica aggiuntiva. Nessun aggiornamento operativo. UNICA resta il riferimento, E14 candidata e V01 ferma.
+
+## ET46–54 · 15 dicembre 2026 · Variabili esterne e ampliamento EU
+
+[Protocollo segnali](https://github.com/AM1975MA/Test/commit/271abceca2f4a6cd4875ec14fb6b9fdafaae9319) · [Protocollo panieri](https://github.com/AM1975MA/Test/commit/9afd091292a913208ff9e8ebe4671bea7d247bfd) · [Sintesi, dati derivati e codice](../../research/perseo_20261124/et/et46/README.md).
+
+J aggiunge 13 variabili a KX e aumenta la perdita di allocazione di 18,88% USA, 21,76% EU e 14,02% TR. Tutte le bande principali a sei mesi comprendono zero. Sostituire il secondo di E14 con i nuovi candidati porta il CAGR EU dal 25,16% al 24,31% su otto linee europee. Si arriva al 26,81% aprendo a otto ulteriori UCITS mondiali o USA quotati in Europa. Il calo massimo passa da −17,33% a −18,32%. Senza VVSM e USPY il CAGR è 23,35%. Risultati dipendenti dal periodo e dal mandato. Doppio calcolo identico su 30 tabelle. F7, U91, UNICA ed E14 invariati, V01 ferma.

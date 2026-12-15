@@ -1,0 +1,14 @@
+table,column,n,max_error
+accounts,capital,504,9.89530235528946e-10
+accounts,cagr,504,1.99840144432528e-15
+accounts,mdd,504,9.99200722162641e-16
+accounts,orders,504,0
+accounts,stops,504,0
+accounts,cost_pa,504,9.71445146547012e-17
+accounts,exposure,504,0
+monthly,logret,1968,1.99840144432528e-15
+monthly,stops,1968,0
+monthly,blocked,1968,0
+monthly,stale,1968,0
+yearly,ret,168,9.99200722162641e-15
+yearly,mdd,168,9.99200722162641e-16
