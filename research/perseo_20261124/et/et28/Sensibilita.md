@@ -1,0 +1,3 @@
+# Verifica aggiuntiva di sensibilità
+
+Il confronto statico ha favorito una linea per crescita. Estensione post hoc del 15 dicembre 2026 per verificarne la dipendenza dalla taratura delle protezioni. Applicare gli stessi 128 vettori ET28 anche al solo favorito e misurare il differenziale appaiato rispetto a E14 perturbata, il calo massimo e la coda. Nessuna selezione dei parametri. Per il solo favorito mantenere le date di cambio del nome e le revisioni periodiche e lasciare in cassa la posizione sospesa. Per K fisso confrontare inoltre costi maggiorati, ritardo e scenario congiunto sull'intera finestra. Controllare le simulazioni nelle quali il numero richiesto supera due.
