@@ -1,0 +1,33 @@
+symbol,isin,family,section,first_listing,name,eligible,first_open,group
+SC0X.DE,IE00B5MTWZ80,stoxx europe 600 optimised technology | APERTO,TECH,2009-07-27,Invesco European Technology Sector UCITS ETF,53,2020-01-03,PLUS
+SPYK.DE,IE00BKWQ0K51,msci europe information technology 20 35 capped | APERTO,TECH,2014-12-09,State Street SPDR MSCI Europe Technology UCITS ETF EUR,51,2020-01-02,PLUS
+ESIT.DE,IE00BMW42413,msci europe information technology 20 35 capped | APERTO,TECH,2020-11-20,iShares MSCI Europe Information Technology Sector UCITS ETF EUR (Acc),58,2020-11-23,PLUS
+CEMR.DE,IE00BQN1K786,msci europe momentum | APERTO,STYLE,2015-09-21,iShares Edge MSCI Europe Momentum Factor UCITS ETF,58,2020-01-02,PLUS
+MJMT.DE,LU1681041460,msci europe momentum | APERTO,STYLE,2018-03-22,Amundi MSCI Europe Momentum Factor UCITS ETF EUR (C),58,2020-01-02,PLUS
+CEMQ.DE,IE00BQN1K562,msci europe sector neutral quality | APERTO,STYLE,2015-09-21,iShares Edge MSCI Europe Quality Factor UCITS ETF,58,2020-01-02,PLUS
+AMEQ.DE,LU1681041890,msci europe quality | APERTO,STYLE,2018-03-22,Amundi MSCI Europe Quality Factor UCITS ETF EUR (C),57,2020-01-02,PLUS
+LGWT.DE,LU1598688189,msci europe growth | APERTO,STYLE,2017-09-08,Amundi MSCI Europe Growth UCITS ETF Dist,9,2024-04-30,PLUS
+SXRV.DE,IE00B53SZB19,nasdaq 100 | APERTO,GLOBAL,2010-03-10,iShares Nasdaq 100 UCITS ETF (Acc),58,2020-01-02,PLUS
+QDVE.DE,IE00B3WJKG14,s p 500 capped 35 20 information technology | APERTO,GLOBAL,2015-12-02,iShares S&P 500 Information Technology Sector UCITS ETF USD (Acc),58,2020-01-02,PLUS
+XDWT.DE,IE00BM67HT60,msci world information technology 20 35 custom | APERTO,GLOBAL,2016-03-22,Xtrackers MSCI World Information Technology UCITS ETF 1C,58,2020-01-02,PLUS
+VVSM.DE,IE00BMC38736,marketvector us listed semiconductor 10 capped screened | APERTO,GLOBAL,2020-12-03,VanEck Semiconductor UCITS ETF,58,2020-12-14,PLUS
+XAIX.DE,IE00BGV5VN51,nasdaq global artificial intelligence and big data | APERTO,GLOBAL,2019-02-05,Xtrackers Artificial Intelligence & Big Data UCITS ETF 1C,58,2020-01-02,PLUS
+2B76.DE,IE00BYZK4552,istoxx factset automation robotics | APERTO,GLOBAL,2016-09-13,iShares Automation & Robotics UCITS ETF,58,2020-01-02,PLUS
+USPY.DE,IE00BYPLS672,ise cyber security ucits | APERTO,GLOBAL,2020-04-20,L&G Cyber Security UCITS ETF,58,2020-04-20,PLUS
+IS3R.DE,IE00BP3QZ825,msci world momentum | APERTO,GLOBAL,2015-09-21,iShares Edge MSCI World Momentum Factor UCITS ETF (Acc),58,2020-01-02,PLUS
+SEC0.DE,IE000I8KRLL9,msci acwi imi semiconductors semiconductor equipment esg screened select capped | APERTO,GLOBAL,2021-08-06,iShares MSCI Global Semiconductors UCITS ETF USD (Acc),56,2021-08-09,EXTRA
+LSMC.DE,LU1900066033,msci acwi semiconductors semiconductor equipment filtered | APERTO,GLOBAL,2019-02-22,Amundi MSCI Semiconductors UCITS ETF Acc,27,2024-01-30,EXTRA
+CBRS.DE,IE00BF16M727,nasdaq cta cybersecurity | APERTO,GLOBAL,2020-10-07,First Trust Nasdaq Cybersecurity UCITS ETF Acc,58,2020-10-12,EXTRA
+L0CK.DE,IE00BG0J4C88,stoxx global digital security | APERTO,GLOBAL,2018-09-13,iShares Digital Security UCITS ETF USD (Acc),58,2020-01-02,EXTRA
+W1TB.DE,IE00BLPK3577,wisdomtree team8 cybersecurity ucits | APERTO,GLOBAL,2021-01-28,WisdomTree Cybersecurity UCITS ETF USD Acc,58,2021-01-29,EXTRA
+WTEJ.DE,IE00BJGWQN72,bvp nasdaq emerging cloud | APERTO,GLOBAL,2020-08-10,WisdomTree Cloud Computing UCITS ETF USD Acc,58,2020-08-10,EXTRA
+IROB.DE,IE00BMW3QX54,robo stox global robotics and automation | APERTO,GLOBAL,2020-04-20,L&G ROBO Global Robotics and Automation UCITS ETF,58,2020-04-20,EXTRA
+XMLD.DE,IE00BK5BCD43,robo global artificial intelligence | APERTO,GLOBAL,2020-04-20,L&G Artificial Intelligence UCITS ETF,58,2020-04-20,EXTRA
+WTI2.DE,IE00BDVPNG13,nasdaq cta artificial intelligence | APERTO,GLOBAL,2020-08-10,WisdomTree Artificial Intelligence UCITS ETF USD Acc,58,2020-08-10,EXTRA
+ESP0.DE,IE00BYWQWR46,marketvector global video gaming esports screened | APERTO,GLOBAL,2019-06-26,VanEck Video Gaming and eSports UCITS ETF,58,2020-01-02,EXTRA
+XFIN.DE,IE00BLCHJZ35,indxx global fintech thematic | APERTO,GLOBAL,2021-11-18,Global X FinTech UCITS ETF USD Accumulating,20,2021-11-24,EXTRA
+2B79.DE,IE00BYZK4883,istoxx factset digitalisation | APERTO,GLOBAL,2016-09-13,iShares Digitalisation UCITS ETF,58,2020-01-02,EXTRA
+SN5R.DE,IE00BLCHJT74,indxx global internet of things thematic | APERTO,GLOBAL,2021-11-18,Global X Internet of Things UCITS ETF USD Accumulating,5,2021-11-22,EXTRA
+DPGA.DE,IE00BF92J153,solactive digital payments | APERTO,GLOBAL,2021-05-27,L&G Digital Payments UCITS ETF,20,2021-05-28,EXTRA
+BATE.DE,IE00BF0M2Z96,solactive battery value chain | APERTO,GLOBAL,2020-04-20,L&G Battery Value-Chain UCITS ETF,58,2020-04-20,EXTRA
+XMLH.DE,IE00BK5BC677,robo global healthcare technology and innovation | APERTO,GLOBAL,2020-04-20,L&G Healthcare Technology & Innovation UCITS ETF USD Acc,58,2020-04-20,EXTRA
