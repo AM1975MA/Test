@@ -1,0 +1,3 @@
+# ET34-C · Perché anche una quota minuscola cambia il conto europeo
+
+Diagnosi successiva a ET34-B. Sullo storico UE la prova 99,9/0,1 dà un calo dal picco più profondo del solo favorito, anche rimuovendo il limite del 50%. Ricostruire la prima divergenza materiale di esposizione, le eventuali sospensioni e gli stop sui due ruoli, le date dei picchi e dei minimi e gli effetti sul titolo principale. Isolare i cambi di stato dovuti al compagno. Controllare su tutti i mercati le differenze fra monitoraggio della coppia e monitoraggio del favorito. Nessuna ricerca di un peso ottimo, nessun cambiamento del motore operativo.
