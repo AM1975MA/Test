@@ -54,3 +54,7 @@ Nella finestra dal 2022 si eredita lo stato del 2020. Su 82 cicli il MaxDD di F7
 ## Criterio di ripartenza
 
 Avviare P00 su una copia integra con le versioni delle dipendenze del pacchetto. Se l’archivio non è disponibile fermare solo la replica dipendente e indicare esattamente il primo file mancante. Per correggere una versione creare due tracciati separati e quantificare il ponte. Seguire il [piano](../superpowers/plans/2026-12-12-perseo.md) e compilare il [registro](REGISTRO.md) prima di sperimentare.
+
+## Letteratura del 16 dicembre 2026
+
+[Rassegna SciSpace e indice dei 18 studi](letteratura-20261216/README.md). Prima ipotesi da valutare dopo i controlli in corso, misurare la stabilità del margine netto tra coppia proposta e coppia in carica, distinguendola dal rischio dei prezzi. Nota bibliografica senza nuovi test, modifiche alle strategie o cambi di priorità degli esperimenti già registrati.

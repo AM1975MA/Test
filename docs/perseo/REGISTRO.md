@@ -218,3 +218,7 @@ Le tre correzioni assieme a otto segnali da dodici strumenti (KX) riducono la pe
 [Protocollo segnali](https://github.com/AM1975MA/Test/commit/271abceca2f4a6cd4875ec14fb6b9fdafaae9319) · [Protocollo panieri](https://github.com/AM1975MA/Test/commit/9afd091292a913208ff9e8ebe4671bea7d247bfd) · [Sintesi, dati derivati e codice](../../research/perseo_20261124/et/et46/README.md).
 
 J aggiunge 13 variabili a KX e aumenta la perdita di allocazione di 18,88% USA, 21,76% EU e 14,02% TR. Tutte le bande principali a sei mesi comprendono zero. Sostituire il secondo di E14 con i nuovi candidati porta il CAGR EU dal 25,16% al 24,31% su otto linee europee. Si arriva al 26,81% aprendo a otto ulteriori UCITS mondiali o USA quotati in Europa. Il calo massimo passa da −17,33% a −18,32%. Senza VVSM e USPY il CAGR è 23,35%. Risultati dipendenti dal periodo e dal mandato. Doppio calcolo identico su 30 tabelle. F7, U91, UNICA ed E14 invariati, V01 ferma.
+
+## Rassegna bibliografica · 16 dicembre 2026
+
+[Selezione e fonti](letteratura-20261216/README.md) · [Indice CSV](letteratura-20261216/articoli.csv). Diciassette lavori individuati su SciSpace e un confronto aggiunto dalla rivista. Collegamento con ET28, ET55–58C e le tabelle disponibili di ET59–62B. Ipotesi su precisione del margine, sovrapposizione delle esposizioni e scelta del numero di ETF. Nessun nuovo esito calcolato, nessuna scheda di prova aperta o promozione.
