@@ -1,0 +1,21 @@
+AD01C verified 174 common 51 strict 30
+174 exact pairs, dates and favorites from the ET12 archive
+AD01C verified 174 common 51 strict 30
+153 direct enumerations and 12,003 common-window sequences verified
+out/bands.csv: OK
+out/calibration.csv: OK
+out/controls.csv: OK
+out/coverage.csv: OK
+out/enumeration.csv: OK
+out/minus2.csv: OK
+out/monthly.csv: OK
+out/probabilities.csv: OK
+out/summary.csv: OK
+tables/draws_a_a.csv.gz: OK
+tables/draws_a_b.csv.gz: OK
+tables/draws_b_a.csv.gz: OK
+tables/draws_b_b.csv.gz: OK
+tables/minus2_paths.csv.gz: OK
+tables/paths_a.csv.gz: OK
+tables/paths_b.csv.gz: OK
+tables/permutations.csv.gz: OK
