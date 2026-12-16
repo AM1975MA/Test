@@ -1,0 +1,36 @@
+USA checked rows 227 max error relative frequency 3.885780586188048e-15 scored pairs 165300 dates 58
+EU checked rows 228 max error relative frequency 4.746203430272544e-15 scored pairs 744538 dates 57
+TR checked rows 228 max error relative frequency 4.746203430272544e-15 scored pairs 32244517 dates 55
+cell partitions 777 bands 162
+out/bands.csv: OK
+out/cells.csv.gz: OK
+out/clocks01.csv: OK
+out/decisions.csv: OK
+out/direct_bands.csv: OK
+out/direct_lock.csv: OK
+out/direct_months.csv: OK
+out/direct_summary.csv: OK
+out/formation.csv.gz: OK
+out/head.csv: OK
+out/intersection.csv: OK
+out/months01.csv: OK
+out/months_EU.csv: OK
+out/months_TR.csv: OK
+out/months_USA.csv: OK
+out/peers_lock.csv: OK
+out/peers_months.csv: OK
+out/peers_summary.csv: OK
+out/phases.csv: OK
+out/pred_EU.csv: OK
+out/pred_TR.csv: OK
+out/pred_USA.csv: OK
+out/ranks_EU.csv.gz: OK
+out/ranks_TR_0.csv.gz: OK
+out/ranks_TR_1.csv.gz: OK
+out/ranks_TR_2.csv.gz: OK
+out/ranks_TR_3.csv.gz: OK
+out/ranks_USA.csv.gz: OK
+out/summary01.csv: OK
+out/summary02.csv: OK
+out/summary34.csv: OK
+out/votes.csv.gz: OK
