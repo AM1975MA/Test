@@ -1,0 +1,4 @@
+market,brier_lower_all,alerts,recall,cagr,drawdown,stress,omit3
+USA,True,True,True,False,False,True,False
+EU,False,False,False,False,False,False,False
+TR,False,True,True,False,True,False,False
