@@ -1,0 +1,198 @@
+EXTRACT TR 2026-11-02 origins 1674 eligible rows 1016238 stats 1648 eval 62568 mismatches [] risk_corr 3.486770452066226e-14 sec 6.7
+EXTRACT EU 2026-11-02 origins 1694 eligible rows 193446 stats 1671 eval 8391 mismatches ['2020-01-02', '2021-01-04', '2022-01-03', '2023-01-03', '2024-09-03', '2025-01-02', '2025-09-02', '2026-01-02'] risk_corr 4.9000173997078166e-14 sec 3.7
+EXTRACT EU 2026-11-02 origins 1694 eligible rows 158312 stats 1671 eval 6849 mismatches ['2020-01-02', '2021-01-04', '2022-01-03', '2023-01-03', '2024-09-03', '2025-01-02', '2025-09-02', '2026-01-02'] risk_corr 4.699018951725975e-14 sec 3.3
+USA mapped 0 76 TR 1848
+       sum  size
+added           
+False  139   159
+True    32    32
+eu                  159     191
+n_tr             983455  983455
+n_eu_on_tr_date  152743  186943
+same_start       117344  152311
+matched          114489  148753
+same_y            59877   94141
+same_features         0       0
+added                 0   34264
+removed          114489  148753
+BUILD USA cut 2026-11-02 pairs 11456 plans 62
+BUILD EU cut 2026-11-02 pairs 8997 plans 45
+BUILD TR cut 2026-11-02 pairs 13135 plans 57
+CAT OK
+RANK OK
+191 77018 192
+BUILD USA cut 2026-11-02 pairs 11472 plans 62
+BUILD EU cut 2026-11-02 pairs 8438 plans 45
+BUILD TR cut 2026-11-02 pairs 13300 plans 57
+CLEAN OK
+191 77018 192
+BUILD USA cut 2026-11-02 pairs 11551 plans 62
+BUILD EU cut 2026-11-02 pairs 8651 plans 45
+BUILD TR cut 2026-11-02 pairs 13195 plans 57
+P1 OK
+191 77018 192
+BUILD USA cut 2026-11-02 pairs 11484 plans 62
+BUILD EU cut 2026-11-02 pairs 8566 plans 45
+BUILD TR cut 2026-11-02 pairs 13279 plans 57
+P2 OK
+191 77018 192
+BUILD USA cut 2026-11-02 pairs 11556 plans 62
+BUILD EU cut 2026-11-02 pairs 8493 plans 45
+BUILD TR cut 2026-11-02 pairs 13233 plans 57
+P3 OK
+3723 35
+USA 2905 42
+EU 2905 16
+TR 3710 158
+USA 1 F159
+USA 2 F191
+USA 3 D159_A0H0
+USA 4 D191_A0H0
+USA 5 D191_BAL
+USA 6 D191_OUT
+USA 7 F191_BAL
+USA 8 F191_LOCAL
+EU 1 F159
+EU 2 D191
+EU 3 D159_OUT
+EU 4 D191_BAL
+EU 5 D191_LOCAL
+EU 6 F191_OUT
+TR 1 F159
+TR 2 F191
+TR 3 D159
+TR 4 D191
+TR 5 CLEAN
+TR 6 D159_A0H1
+TR 7 D159_A1H0
+TR 8 D159_BAL
+TR 9 D159_LOCAL
+TR 10 D191_A0H0
+TR 11 D191_A0H1
+TR 12 D191_A1H0
+TR 13 D191_BAL
+TR 14 D191_LOCAL
+TR 15 F159_BAL
+TR 16 F159_LOCAL
+TR 17 F191_LOCAL
+TR 18 P1
+TR 19 P2
+TR 20 PAIR
+EU 1 D0
+EU 2 D2
+EU 3 D6
+TR 1 D0
+TR 2 D1
+TR 3 D2
+TR 4 D4
+TR 5 D5
+TR 6 D6
+TR 7 F0
+TR 8 F1
+USA 1 D0
+USA 2 D1
+USA 3 F1
+out/accounts_EU.csv: OK
+out/accounts_TR.csv: OK
+out/accounts_USA.csv: OK
+out/aliases_EU.csv: OK
+out/aliases_TR.csv: OK
+out/aliases_USA.csv: OK
+out/availability.csv: OK
+out/catalog.csv: OK
+out/comparisons.csv: OK
+out/contributions.csv: OK
+out/differences.csv: OK
+out/intervals.csv: OK
+out/masks.csv: OK
+out/matched_etfs.csv: OK
+out/monthly_EU.csv: OK
+out/monthly_TR.csv: OK
+out/monthly_USA.csv: OK
+out/origins.csv: OK
+out/pair_fit_CLEAN.csv: OK
+out/pair_fit_P1.csv: OK
+out/pair_fit_P2.csv: OK
+out/pair_fit_P3.csv: OK
+out/parity_EU.csv: OK
+out/parity_TR.csv: OK
+out/parity_USA.csv: OK
+out/parity_calibration.csv: OK
+out/plans_EU.csv: OK
+out/plans_TR.csv: OK
+out/plans_USA.csv: OK
+out/predictive.csv: OK
+out/proposals_EU.csv: OK
+out/proposals_TR.csv: OK
+out/proposals_USA.csv: OK
+out/rank_fit_CLEAN.csv: OK
+out/rank_fit_P1.csv: OK
+out/rank_fit_P2.csv: OK
+out/rank_fit_P3.csv: OK
+out/shapley_cagr.csv: OK
+out/shapley_proposals.csv: OK
+out/source_accounts_EU.csv: OK
+out/source_accounts_TR.csv: OK
+out/source_accounts_USA.csv: OK
+out/source_aliases_EU.csv: OK
+out/source_aliases_TR.csv: OK
+out/source_aliases_USA.csv: OK
+out/source_parity.csv: OK
+out/source_plans_EU.csv: OK
+out/source_plans_TR.csv: OK
+out/source_plans_USA.csv: OK
+out/use.csv: OK
+tables/nav_EU.csv.gz: OK
+tables/nav_TR.csv.gz: OK
+tables/nav_USA.csv.gz: OK
+tables/orders_EU.csv.gz: OK
+tables/orders_TR_a.csv.gz: OK
+tables/orders_TR_b.csv.gz: OK
+tables/orders_USA.csv.gz: OK
+tables/pair_CAT_a.csv.gz: OK
+tables/pair_CAT_b.csv.gz: OK
+tables/pair_CLEAN_a.csv.gz: OK
+tables/pair_CLEAN_b.csv.gz: OK
+tables/pair_P1_a.csv.gz: OK
+tables/pair_P1_b.csv.gz: OK
+tables/pair_P2_a.csv.gz: OK
+tables/pair_P2_b.csv.gz: OK
+tables/pair_P3_a.csv.gz: OK
+tables/pair_P3_b.csv.gz: OK
+tables/pair_RANK_a.csv.gz: OK
+tables/pair_RANK_b.csv.gz: OK
+tables/proposals.csv.gz: OK
+tables/rank_CAT_a_a.csv.gz: OK
+tables/rank_CAT_a_b_a.csv.gz: OK
+tables/rank_CAT_a_b_b.csv.gz: OK
+tables/rank_CAT_b_a.csv.gz: OK
+tables/rank_CAT_b_b.csv.gz: OK
+tables/rank_CLEAN_a_a.csv.gz: OK
+tables/rank_CLEAN_a_b_a.csv.gz: OK
+tables/rank_CLEAN_a_b_b.csv.gz: OK
+tables/rank_CLEAN_b_a.csv.gz: OK
+tables/rank_CLEAN_b_b.csv.gz: OK
+tables/rank_P1_a_a.csv.gz: OK
+tables/rank_P1_a_b_a.csv.gz: OK
+tables/rank_P1_a_b_b.csv.gz: OK
+tables/rank_P1_b_a.csv.gz: OK
+tables/rank_P1_b_b.csv.gz: OK
+tables/rank_P2_a_a.csv.gz: OK
+tables/rank_P2_a_b_a.csv.gz: OK
+tables/rank_P2_a_b_b.csv.gz: OK
+tables/rank_P2_b_a.csv.gz: OK
+tables/rank_P2_b_b.csv.gz: OK
+tables/rank_P3_a_a.csv.gz: OK
+tables/rank_P3_a_b_a.csv.gz: OK
+tables/rank_P3_a_b_b.csv.gz: OK
+tables/rank_P3_b_a.csv.gz: OK
+tables/rank_P3_b_b.csv.gz: OK
+tables/source_nav_EU.csv.gz: OK
+tables/source_nav_TR.csv.gz: OK
+tables/source_nav_USA.csv.gz: OK
+tables/source_orders_EU.csv.gz: OK
+tables/source_orders_TR.csv.gz: OK
+tables/source_orders_USA.csv.gz: OK
+tables/source_proposals.csv.gz: OK
+Calendar, maturity, counts, reconciliations and contribution sums verified.
+104/104 CSV and private archive SHA-256 verified

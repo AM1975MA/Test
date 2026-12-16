@@ -36,4 +36,7 @@ done
 for pid in "${pids[@]}"; do wait "$pid" || { cat et59/work/logs/source_*.txt; exit 1; }; done
 cat et59/work/logs/source_*.txt
 python -u et59/sources.py results
+python -u et59/audit.py
+python -u et59/private.py > et59/work/private.sha256
+if [[ -f et59/private.sha256 ]]; then cmp et59/private.sha256 et59/work/private.sha256; fi
 if [[ -f et59/SHA256SUMS ]]; then (cd et59 && sha256sum -c SHA256SUMS); fi
