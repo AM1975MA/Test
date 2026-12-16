@@ -1,0 +1,4 @@
+market,n,discordant,activity,MSE_MESE,Brier_MESE,MSE_zero,Brier_zero,MSE_local,Brier_local,E14_return,E14_stress,E14_risk,E14_no3,UNICA_return,UNICA_stress,UNICA_risk,UNICA_no3,PARI_return,B75_return,MESE_return,passed
+USA,0,7,False,True,True,True,True,True,True,False,True,True,False,True,True,True,True,True,True,True,False
+EU,0,0,False,False,False,False,True,False,False,False,True,True,False,True,True,True,True,True,True,False,False
+TR,12,24,True,True,True,False,False,True,False,True,True,False,False,True,True,False,True,True,True,True,False

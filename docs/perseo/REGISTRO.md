@@ -8,6 +8,7 @@
 
 | ID | Stato ora | Prossima prova verificabile | Responsabile |
 |---|---|---|---|
+| [ET69B](esperimenti/2026-12-16_ET69B_v1.md) | Diagnosi in corso | Ripetere il conto senza una scelta alla volta e con lo stesso numero di mesi sorteggiati fra le proposte MESE | Conto |
 | [ET67–69](esperimenti/2026-12-16_ET67-69_v1.md) | In corso | Confrontare il beneficio netto fino al primo cambio con il bersaglio mensile a parità di segnali | Previsione e conto |
 | [ET64–66](https://github.com/AM1975MA/Test/blob/6b047e789b1c5a879eab90141fb95ba144733a08/research/perseo_20261124/et/et64/README.md) | Conclusi. [Scheda](esperimenti/2026-12-16_ET64-66_v1.md) · [Previsioni](https://github.com/AM1975MA/Test/commit/abf14c1881fca7f58e02b672c1a7e9fb1499594e) · [Replica](https://github.com/AM1975MA/Test/commit/cf04dab3c43e7a59404232431139375e7898e794) | STABILE respinta nei tre panieri. Capacità predittiva inconclusiva. Misurare il valore netto fino al primo cambio effettivo | Previsione e conto |
 | [AD05B](https://github.com/AM1975MA/Test/blob/cb827e3e27c9cf4565928213d1ecdb9677b98ec7/research/perseo_20261124/et/ad05/README.md) | Concluso. [Protocollo](https://github.com/AM1975MA/Test/commit/aabc9711929d5ae1262ae136749c7a18b18e1a75) · [Decisioni](https://github.com/AM1975MA/Test/commit/5a8739379d0076f694c8b6c862226a4cec88f826) | Su 41 tagli, il rientro stimato non supera la regola del pareggio. | Conto |
