@@ -2,7 +2,7 @@
 from plans import *
 from concurrent.futures import ProcessPoolExecutor
 from functools import lru_cache
-import gzip, time
+import gzip
 TABLES=HOME/'tables'; TABLES.mkdir(exist_ok=True)
 def pack(f,name):
     with (TABLES/(name+'.csv.gz')).open('wb') as h:
@@ -100,7 +100,6 @@ def placebo(job):
     x=D.simulate(c,t,c.dist,'base')
     return dict(market=m,rotation=i,truncated=n,**stats(x))
 def main():
-    start=time.monotonic()
     for m in MARKETS:D.setup(m)
     print('Contexts ready',flush=True)
     import multiprocessing as mp
