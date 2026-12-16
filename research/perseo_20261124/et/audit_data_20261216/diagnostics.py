@@ -109,10 +109,10 @@ def replication():
                 old=common.loc[(n,d,k)]
                 assert abs(old.ic-s)<1e-10 and old.n==len(t)
                 rows.append(dict(catalog=n,date=d,head=k,n=len(t),ic=s,gate=t.active.iloc[0],
-                                 plan_active=cov.at[d,'active']))
+                                 plan_active_f159=cov.at[d,'active']))
     assert len(rows)==len(common)
     h=save(rows,'common_EU')
     print(h[h['head']=='ridge_raw'].groupby('catalog').ic.mean())
-    print(h[(h['head']=='ridge_raw')&h.plan_active].groupby('catalog').ic.agg(['size','mean']))
+    print(h[(h['head']=='ridge_raw')&h.plan_active_f159].groupby('catalog').ic.agg(['size','mean']))
 if __name__=='__main__':
     selected();economic();replication()

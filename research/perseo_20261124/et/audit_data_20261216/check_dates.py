@@ -1,7 +1,7 @@
 """AD01, data audit of frozen df4dc2f. No Perseo execution module is imported.
 
 Run directly with Python 3.12. To repeat the BON fits, restore et46/out/signals.csv
-from the authorised private archive identified by et55/inputs.sha256. Never commit it.
+from the authorised private archive identified by et55/inputs.sha256 or use replica.py. Never commit it.
 Without that input chronology, labels and non-BON fits are still checked, and the
 missing independent BON replay is explicitly marked. All dates are calendar dates,
 not exchange timestamps or proof of historical vendor publication.
@@ -16,7 +16,7 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parent
 ET = ROOT.parent
-SIG = ET / 'et46/out/signals.csv'
+SIG = Path(os.environ.get('AD01_SIGNALS', ET / 'et46/out/signals.csv'))
 SIG_SHA = '1e25e7310340596eeea82ec7fc36a7f29682614a2dfd0f60af3a535e815aeafa'
 PAIR = 'gap21 gap63 gap126 vol rho ratio divers resilience drawgap confirm'.split()
 MACRO = 'spy size duration gold broadcmd reits cyclical eu_sectors'.split()
@@ -57,7 +57,7 @@ def inputs():
     assert len(a) == 246
     if SIG.exists():
         assert hashlib.sha256(SIG.read_bytes()).hexdigest() == SIG_SHA
-        q = read('signals', 46)
+        q = pd.read_csv(SIG, float_precision='round_trip')
         assert len(q) == 169 and (q.fx < q.close).all() and (q.close < q.date).all()
         a = a.merge(q[['date', 'close'] + BOND], on='date', validate='m:1')
         assert len(a) == 246 and (a.close == a.USA_latest).all()
