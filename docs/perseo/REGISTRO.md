@@ -6,6 +6,7 @@
 
 | ID | Stato ora | Prossima prova verificabile | Responsabile |
 |---|---|---|---|
+| [AD01](esperimenti/2026-12-16_AD01_v1.md) | [Protocollo](https://github.com/AM1975MA/Test/commit/73fe57e9a2fe9d579e59da9f8ab0e5fe38c61b71) e [AD01B](https://github.com/AM1975MA/Test/commit/74717664ad152d3d74c1c8eee3e079f59049c833) | Revisione dei pesi, dei tre conti e del ranking. Prima replica tecnica | Revisione indipendente |
 | [ET55–58](esperimenti/2026-12-16_ET55-58_v1.md) | [Protocollo depositato](https://github.com/AM1975MA/Test/commit/0721d14a30dd10ba9367f1e96d8650e5a86a765c) | Riaddestramento F7 e credito locale. [Estensione ET58B](esperimenti/2026-12-16_ET58B_v1.md) | Modelli e conto |
 | [ET46–54](../../research/perseo_20261124/et/et46/README.md) | Conclusi, nessuna promozione | Verificare su nuovi dati credito e limiti del peso. Tenere distinte l'Europa geografica e le esposizioni mondiali su Xetra | Segnali, panieri e conto |
 | [ET40–45](../../research/perseo_20261124/et/et40/README.md) | Conclusi, nessuna promozione | Verificare su mesi nuovi come cambia il peso del secondo ETF con gli indicatori di contesto. Conservare tutti i mercati e gli estremi | Apprendimento e verifica |
