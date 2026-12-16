@@ -1,0 +1,4 @@
+market,n,events,end_loss,e14_events,e14_end_loss,recovered,e14_hits,role_changes,raw_complete,raw_events,raw_both,avg_first
+USA,58,12,7,10,6,5,9,0,58,14,12,7.583333333333333
+EU,58,13,4,11,5,9,9,0,57,14,10,10
+TR,58,17,10,17,8,7,13,18,57,22,17,9.4117647058823533

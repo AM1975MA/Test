@@ -1,0 +1,7 @@
+market,rule,control,added,lost,new_hits,missed_vs_control,both_alert
+USA,Risk,Vol,3,3,0,1,2
+USA,Rel,RelVol,5,7,0,4,6
+EU,Risk,Vol,0,0,0,0,0
+EU,Rel,RelVol,3,6,0,0,5
+TR,Risk,Vol,4,8,0,3,41
+TR,Rel,RelVol,2,8,1,3,7
