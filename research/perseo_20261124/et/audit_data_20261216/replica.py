@@ -45,7 +45,7 @@ def main():
                 command.append(str(folder))
             subprocess.run(command,check=True,cwd=HERE,env=env)
         with ThreadPoolExecutor(max_workers=2) as pool:
-            list(pool.map(run, ['audit','rank','check_account','check_bands','check_dates','diagnostics',
+            list(pool.map(run, ['audit','rank','check_account','check_overlap','check_bands','check_dates','diagnostics',
                                 'coverage_d2','check_fills','grid','check_freno']))
         run('figures')
     if (HERE/'outputs.sha256').exists():

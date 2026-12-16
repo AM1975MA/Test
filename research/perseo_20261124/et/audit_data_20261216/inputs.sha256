@@ -7,3 +7,6 @@ a3e8a104def5bbbfecdfa59e890e98442c8239158ea41c2f6f9e45d855dff0cb  ../et46/out/fo
 d62d9ea4875d568ec999c07d6ee4bb9ea8c910ddfe4e6ed26f3c3a416c6eb026  ../et55/SHA256SUMS
 15fe80d4a1e040b43903af2254689310d9ebfc05fdd2b2edd0693feef946a05f  ../et55/inputs.sha256
 5ddcf2c0fad7c11683aedae1fddbcac27a6e15d1f6036969a9bed611b64a0bb2  ../et55/private.sha256
+8e28ffbebc83d9dddaae9bb395d40ca943f2010193c8bd041eb8789f636b6bf3  ../et59/out/catalog.csv
+3effe20fceba0bed602e42f118264d3166d172f7d97567422a6a925a149acb29  ../et59/out/matched_etfs.csv
+eb52d66081c1ae58f2e81a7677276b026ef1d2b733da0e8492097dd983fb65ce  ../et59/out/origins.csv
