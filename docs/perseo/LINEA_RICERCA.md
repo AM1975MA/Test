@@ -8,7 +8,7 @@
 
 ## Prossime verifiche, in ordine
 
-I numeri indicano priorità proposte. Nessun nuovo esperimento è stato avviato o preregistrato con questa nota. Le prove precedenti restano congelate.
+I numeri indicano priorità proposte. [ET83](esperimenti/2026-12-16_ET83_v1.md) registra la prima verifica e il confronto delle probabilità sullo stesso sfidante. Le prove precedenti restano congelate.
 
 | Ordine | Verifica | Confronto che decide il seguito |
 |---:|---|---|

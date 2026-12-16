@@ -15,7 +15,7 @@
 | Ambito | Stato |
 |---|---|
 | Dati P01 | Certificazione incompleta di universo, esposizioni, distribuzioni e disponibilità. Tenere separati prezzo e rendimento totale. |
-| Sostituzioni | Prima proposta da registrare su mesi nuovi. Misurare le perdite evitate e i guadagni persi mantenendo il titolare. Confrontare con entrambe le decisioni costanti. |
+| Sostituzioni | [ET83](esperimenti/2026-12-16_ET83_v1.md) registrato. Analisi storica distinta dalla conferma su mesi nuovi. Misurare le perdite evitate e i guadagni persi mantenendo il titolare. Confrontare con entrambe le decisioni costanti. |
 | Fonti S01–S16 | [Inventario verificato](letteratura-20261216/inventario_fonti.csv). 13 PDF e 3 schede, S05, S08 e S09. |
 | Osservazioni 2027–28 | [ET73–75B](../../research/perseo_20261124/et/et73/future/README.md) e [AD04](../../research/perseo_20261124/et/ad04/calendar_2027_2028.csv) restano separati. Nessun avvio di V01. |
 | Filoni sospesi | [phase1](phase1.md) ferma a ET23D. I confronti casuali terminano con [ET78C](../../research/perseo_20261124/et/et78c/README.md). |

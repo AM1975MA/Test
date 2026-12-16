@@ -10,7 +10,7 @@
 
 [Priorità dopo ET79–82](LINEA_RICERCA.md) · [Ultimo stato verificato](STATO.md) · [Scheda prima degli esiti](#scheda-da-copiare-prima-degli-esiti)
 
-**16 dicembre 2026 · riordino documentale.** L’ipotesi sul mantenimento del titolare è una proposta, ancora senza ID sperimentale. Le osservazioni 2027–28 hanno schede proprie. Le indicazioni nelle righe delle prove concluse descrivono i rispettivi cicli. La linea attiva prevale per l’ordine delle prossime verifiche.
+**16 dicembre 2026 · riordino documentale.** L’ipotesi sul mantenimento del titolare è registrata in [ET83](esperimenti/2026-12-16_ET83_v1.md). Le osservazioni 2027–28 hanno schede proprie. Le indicazioni nelle righe delle prove concluse descrivono i rispettivi cicli. La linea attiva prevale per l’ordine delle prossime verifiche.
 
 ## Esiti e limiti per ciclo
 
