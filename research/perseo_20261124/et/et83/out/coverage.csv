@@ -1,0 +1,4 @@
+market,n,admitted,valid,complete,prob,n_fallback,ok,missing_incumbent,no_end,veto,nonpositive_target,incomplete_universe,coverage
+USA,58,46,45,45,32,0,45,12,1,0,0,0,0
+EU,58,55,55,43,30,3,55,1,0,1,1,0,0
+TR,58,53,46,32,19,0,46,3,1,1,1,4,2
