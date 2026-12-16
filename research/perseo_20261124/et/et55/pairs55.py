@@ -22,7 +22,8 @@ def mfit(q):
             co.append(dict(month=str(month),objective=target,n_train=len(t),n_months=t.month.nunique(),max_maturity=str(t.end.max().date()),**dict(zip(f,b))))
     return z.drop(columns='month'),pd.DataFrame(co)
 def run(n):
-    loc=W/n/'m2_work/corrette'
+    base_id=n.lstrip('D')
+    loc=W/base_id/'m2_work/corrette'
     for m in ['TR','USA']:
         if not (loc/(m+'.npz')).exists():(loc/(m+'.npz')).symlink_to(R/'corrette'/(m+'.npz'))
     syn.CACHE=gen.native.CACHE=loc
@@ -33,12 +34,13 @@ def run(n):
         return pd.DataFrame(a['open'],index=dt,columns=a['names']).loc[:cut]
     m6.prices=prices
     meta=prova.metadata
-    if n!='159':
-        ext=catalog().iloc[:int(n)-159]
+    if base_id!='159':
+        ext=catalog().iloc[:int(base_id)-159]
         prova.metadata=lambda m:meta(m) if m!='EU' else pd.concat([meta(m),ext[['family','isin']]])
+        syn.market.metadata=prova.metadata  # also expose new families to the original U76 reserve test
     raw,opp,cov,cand=m6.build();q,coef=mfit(raw)
     save(coef,'pair_fit_'+n);save(cov,'coverage_'+n)
-    q.to_csv(W/n/'pairs.csv.gz',index=False,compression={'method':'gzip','mtime':0},float_format='%.14g')
+    q.reindex(sorted(q.columns),axis=1).to_csv(W/n/'pairs.csv.gz',index=False,compression={'method':'gzip','mtime':0},float_format='%.14g')
     if n=='159':
         ref=syn.source();key=['market','date','a','b','active','UNION']
         pd.testing.assert_frame_equal(q[key],ref[key])
