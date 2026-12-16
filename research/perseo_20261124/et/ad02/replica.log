@@ -1,0 +1,98 @@
+3 verified private archives and ET28 engine ready
+Executing plans
+votes 1940
+plans 2328
+coverage 194
+       eligible      common       fallback     archive_fallback
+            min  sum    min   sum      min sum              min sum
+market
+EU            8  569     50  3392    False   0            False   3
+TR            7  761     50  4574    False   0            False   0
+USA          10  580     63  3654    False   0            False   0
+Executing accounts
+Contexts ready
+216 accounts validated, 36 locked strategies and markets
+174 rotations including 3 original calendars
+Executing evaluate
+market        metric  months  block  estimate     low    high  p_max  valid_draws  family
+   USA            ic      54      6   -0.0248 -0.1662  0.1165 0.9996        12000      12
+   USA equal_vs_pool      54      6    0.2549 -1.8943  2.4041 1.0000        12000      12
+   USA  vote_vs_pool      54      6    0.4293 -2.4482  3.3067 1.0000        12000      12
+   USA  vote_vs_pair      54      6   -1.7810 -5.1272  1.5652 0.6357        12000      12
+    EU            ic      54      6   -0.0042 -0.1689  0.1604 1.0000        12000      12
+    EU equal_vs_pool      54      6   -0.1033 -1.0891  0.8825 1.0000        12000      12
+    EU  vote_vs_pool      54      6   -0.0186 -1.2219  1.1847 1.0000        12000      12
+    EU  vote_vs_pair      54      6   -1.4457 -2.9309  0.0395 0.0603        12000      12
+    TR            ic      54      6   -0.0068 -0.1287  0.1152 1.0000        12000      12
+    TR equal_vs_pool      54      6   -0.8670 -2.3341  0.6002 0.5146        12000      12
+    TR  vote_vs_pool      54      6   -1.3904 -3.0911  0.3102 0.1676        12000      12
+    TR  vote_vs_pair      54      6   -2.9289 -5.6101 -0.2477 0.0238        12000      12
+Executing economics
+market  trunc  original_pct  median_pct  lower_pct  upper_pct  beaten  maxdd_better  n
+   USA      0        37.676      35.188     30.807     40.800      41            50 57
+    EU      0        17.518      18.063     14.869     21.217      22            23 57
+    TR      0        34.767      38.211     35.128     43.508       5             7 57
+market  rule         ref  months  block  estimate      low    high  p_max  valid_draws  family
+   USA   V80         E14      58      6  -36.0531 -73.2576  1.1514 0.0654        12000      18
+   USA   V80       UNICA      58      6  -31.7791 -68.2087  4.6505 0.1354        12000      18
+   USA   V80     SoloCap      58      6  -33.7343 -76.9067  9.4380 0.2374        12000      18
+   USA   V80  EqualNames      58      6   -0.2224 -13.4529 13.0081 1.0000        12000      18
+   USA   V80 RoleWeights      58      6  -25.9287 -61.9678 10.1104 0.3355        12000      18
+   USA KOnly         E14      58      6  -13.0405 -22.9538 -3.1272 0.0042        12000      18
+    EU   V80         E14      58      6  -22.2668 -36.6501 -7.8835 0.0002        12000      18
+    EU   V80       UNICA      58      6  -21.6295 -36.0035 -7.2556 0.0003        12000      18
+    EU   V80     SoloCap      58      6  -23.6615 -37.9151 -9.4080 0.0001        12000      18
+    EU   V80  EqualNames      58      6    0.9382  -4.9472  6.8235 0.9999        12000      18
+    EU   V80 RoleWeights      58      6  -18.1988 -30.6875 -5.7102 0.0005        12000      18
+    EU KOnly         E14      58      6   -6.2936 -13.6097  1.0225 0.1472        12000      18
+    TR   V80         E14      58      6  -30.5327 -53.2524 -7.8129 0.0032        12000      18
+    TR   V80       UNICA      58      6  -23.3186 -46.2855 -0.3516 0.0452        12000      18
+    TR   V80     SoloCap      58      6  -27.6373 -51.5702 -3.7045 0.0163        12000      18
+    TR   V80  EqualNames      58      6   -4.0493 -12.5236  4.4251 0.8176        12000      18
+    TR   V80 RoleWeights      58      6  -20.9222 -39.9229 -1.9216 0.0236        12000      18
+    TR KOnly         E14      58      6  -12.9434 -25.0426 -0.8441 0.0292        12000      18
+Executing frontier
+AD02B 388 plans. Fallbacks 0
+market    rule     ref  months  block  estimate      low    high  p_max  valid_draws  family
+   USA      C2     E14      58      6   -5.1728 -13.7307  3.3851 0.5875        12000      21
+   USA      C2 SoloCap      58      6   -2.8540  -8.2548  2.5467 0.7542        12000      21
+   USA      C2   UNICA      58      6   -0.8988 -12.9071 11.1095 1.0000        12000      21
+   USA CLibera     E14      58      6   -7.8179 -20.5265  4.8908 0.5630        12000      21
+   USA CLibera SoloCap      58      6   -5.4991 -11.0807  0.0825 0.0574        12000      21
+   USA CLibera   UNICA      58      6   -3.5439 -19.2896 12.2019 0.9993        12000      21
+   USA CLibera      C2      58      6   -2.6450  -9.2831  3.9930 0.9503        12000      21
+    EU      C2     E14      58      6   -1.3510  -2.9036  0.2015 0.1340        12000      21
+    EU      C2 SoloCap      58      6   -2.7458  -8.8496  3.3580 0.8914        12000      21
+    EU      C2   UNICA      58      6   -0.7138  -2.7012  1.2736 0.9764        12000      21
+    EU CLibera     E14      58      6    0.6085  -5.3484  6.5655 1.0000        12000      21
+    EU CLibera SoloCap      58      6   -0.7862  -3.7734  2.2009 0.9977        12000      21
+    EU CLibera   UNICA      58      6    1.2458  -5.0324  7.5239 0.9997        12000      21
+    EU CLibera      C2      58      6    1.9596  -3.7680  7.6871 0.9837        12000      21
+    TR      C2     E14      58      6   -0.8777  -6.1180  4.3626 0.9999        12000      21
+    TR      C2 SoloCap      58      6    2.0176  -4.9196  8.9549 0.9955        12000      21
+    TR      C2   UNICA      58      6    6.3364  -9.0850 21.7578 0.9388        12000      21
+    TR CLibera     E14      58      6   -3.4831 -10.3306  3.3644 0.7959        12000      21
+    TR CLibera SoloCap      58      6   -0.5877  -4.5869  3.4114 1.0000        12000      21
+    TR CLibera   UNICA      58      6    3.7310  -9.6538 17.1158 0.9967        12000      21
+    TR CLibera      C2      58      6   -2.6054  -8.0627  2.8519 0.8520        12000      21
+market    rule     k  material  K1  K2  K3plus  Kmax  Kchanges  effective  equiv  favorite  outside  favorite_prior  fallback  changed
+    EU      C2 1.845     1.845   9  49       0     2        14      1.557  1.244     0.768    0.000            0.71         0       15
+    EU CLibera 2.603     2.534   9  23      26     6        35      1.325  1.226     0.872    0.112            0.71         0       58
+    TR      C2 1.828     1.810  10  48       0     2        16      1.468  1.272     0.804    0.000            0.72         0       21
+    TR CLibera 2.534     2.362  10  23      25     7        43      1.345  1.270     0.863    0.102            0.72         0       57
+   USA      C2 1.810     1.810  11  47       0     2        17      1.489  1.366     0.796    0.000            0.72         0       18
+   USA CLibera 2.931     2.793  11  12      35     7        42      1.376  1.391     0.856    0.129            0.72         0       58
+Executing validate
+nav_count      436968
+orders_all     139740
+orders_2022    103214
+stops_2022       6712
+dtype: int64
+error_fee    1.006129e-11
+err_cagr     5.856426e-14
+err_mdd      1.013634e-13
+err_month    9.478529e-14
+dtype: float64
+AD02 and AD02B: all planned positions, monthly intervals and NAVs validated
+Executing figures
+All checksums match

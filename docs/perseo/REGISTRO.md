@@ -8,6 +8,7 @@
 
 | ID | Stato ora | Prossima prova verificabile | Responsabile |
 |---|---|---|---|
+| [AD02 e AD02B](https://github.com/AM1975MA/Test/blob/94a290d701e57de9decce37bd42a029381f9c172/research/perseo_20261124/et/ad02/README.md) | Conclusi. [Piano](esperimenti/2026-12-16_AD02_v1.md) · [Estensione](esperimenti/2026-12-16_AD02B_v1.md) | Selezione per voti respinta. Vantaggio europeo del favorito a pesi liberi concentrato in febbraio 2022. Nessuna promozione | Dati, previsione e conto |
 | [ET63 e 63B](../../research/perseo_20261124/et/et63/README.md) | Conclusi. [Protocollo](https://github.com/AM1975MA/Test/commit/3909c0678dcaeaa4e0d7767b2ff9ed54cc78d0e4) · [63B](https://github.com/AM1975MA/Test/commit/4e8d7ed28e69cc449be17bd2cd0f0f5ff686320b) · [Tabelle](https://github.com/AM1975MA/Test/tree/b8b8a520ce82f0e3c23fb2a35ab0ac05aa8e66e7/research/perseo_20261124/et/et63) | Distinguere selezione della coppia, ordinamento e vantaggio del cambio. Nessuna promozione | Diagnosi |
 | [ET59–62B](../../research/perseo_20261124/et/et59/README.md) | Conclusi. [Protocollo](https://github.com/AM1975MA/Test/commit/12c2a85433f206b731a1a3a910f3c4d9f3074747) · [62B](https://github.com/AM1975MA/Test/commit/2cc870a5053cb263540d6222ed9c8dfe14c327fd) · [Risultati verificati](https://github.com/AM1975MA/Test/commit/fb358acbe0dc603e6299dfbae079350a696c1cd4) | Verificare su mesi nuovi la stabilità del margine e l’effetto della storia locale. Nessuna promozione | Modelli e conto |
 | [ET55–58C](../../research/perseo_20261124/et/et55/README.md) | Conclusi. [Scheda](https://github.com/AM1975MA/Test/commit/0721d14a30dd10ba9367f1e96d8650e5a86a765c) · [58B](https://github.com/AM1975MA/Test/commit/bc2bde9f0da17a1ec20cfde500da9a2e51e4cc16) · [58C](https://github.com/AM1975MA/Test/commit/df4dc2ff812fbd60eab5998bb28c4e42772e3015) · [Esiti](https://github.com/AM1975MA/Test/commit/00090124f2c8b700db475651572af0bbc1e09012) | Separare disponibilità e storia della calibrazione. Verificare sovrapposizioni EU e TR. Nessuna promozione | Modelli e conto |
@@ -227,3 +228,18 @@ J aggiunge 13 variabili a KX e aumenta la perdita di allocazione di 18,88% USA, 
 ## 16 dicembre 2026 · Capacità predittiva dopo ET63
 
 [Valutazione dei 18 studi](letteratura-20261216/PREDITTIVITA.md) rispetto a [ET63 e 63B](https://github.com/AM1975MA/Test/blob/def5d648a453bb1c57a233fcaf6b4a527edb3070/research/perseo_20261124/et/et63/README.md). Ipotesi per distinguere i due titolari mediante la frequenza dei vantaggi giornalieri relativi. Approfondimenti distinti sulla precisione osservata fra le alternative scartate, sulla stabilità del margine a nomi fissi e sulla frequenza di selezione dello stesso sfidante. Sola lettura critica. Nessuna nuova prova registrata o eseguita, nessuna promozione.
+
+## 16 dicembre 2026 · AD02 e AD02B, scelta dei nomi, del numero e dei pesi
+
+[Rapporto completo](https://github.com/AM1975MA/Test/blob/94a290d701e57de9decce37bd42a029381f9c172/research/perseo_20261124/et/ad02/README.md) · [Scheda AD02](https://github.com/AM1975MA/Test/commit/d66df2c52f3801954795dd639a7419ea9ab88393) · [Estensione dopo AD02](https://github.com/AM1975MA/Test/commit/8ff025a15708b75a4d487561db73399bbfc5bb58) · [Replica](https://github.com/AM1975MA/Test/commit/42a8cc9533b571fd01aa15c31ff20760b22f9e32). D2 da gennaio 2022 a ottobre 2026, confronto con E14. Cambi contati come insieme di nomi diverso per V80 e peso del favorito diverso per CLibera sul primo piano mensile. Gli ordini simulati includono le revisioni intermedie. Bande simultanee al 95% su differenze log annualizzate per 100, blocchi di sei mesi. Scarti di CAGR e MaxDD in punti, segno positivo favorevole. Stress peggiore sullo scarto di CAGR. Ultima misura in punti log cumulati dopo aver tolto il miglior contributo mensile.
+
+| Conto | Mesi | Piani / cambi / ordini | Differenza e banda | ΔCAGR / ΔMaxDD | Stress peggiore | Senza miglior mese | Esito |
+|---|---|---|---|---|---|---|---|
+| V80 USA | 58/58 | 58 / 58 / 522 | −36,05 [−73,26, +1,15] | −47,51 / −20,55 | −47,66 | −190,06 | Respinto |
+| V80 EU | 58/58 | 58 / 57 / 473 | −22,27 [−36,65, −7,88] | −25,00 / −16,82 | −26,69 | −112,21 | Respinto |
+| V80 TR | 58/58 | 58 / 57 / 559 | −30,53 [−53,25, −7,81] | −40,66 / −10,06 | −40,70 | −153,78 | Respinto |
+| CLibera USA | 58/58 | 58 / 58 / 616 | −7,82 [−20,53, +4,89] | −11,81 / −5,21 | −11,88 | −41,81 | Respinto |
+| CLibera EU | 58/58 | 58 / 58 / 338 | +0,61 [−5,35, +6,57] | +0,76 / +0,85 | −0,35 | −0,65 | Respinto |
+| CLibera TR | 58/58 | 58 / 57 / 472 | −3,48 [−10,33, +3,36] | −5,29 / +1,13 | −5,54 | −19,70 | Respinto |
+
+V80 manca la soglia economica iniziale in tutti i panieri e perde anche con copertura dei voti al 70% e 90%. Capacità predittiva inconclusiva sui 54 mesi comuni. CLibera EU supera la soglia di crescita base ma fallisce con costo e ritardo congiunti e senza febbraio 2022. C2 perde ovunque contro E14. UNICA invariata, E14 candidata. Replica esatta di 110 file. Archivi dei prezzi nel perimetro privato. Verifiche separate per AD02 e interne per AD02B.
