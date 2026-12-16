@@ -14,7 +14,7 @@ def main():
         old.prepare(Path(sys.argv[1]).resolve(strict=True),root)
         env=dict(os.environ,AD03_ROOT=str(root),PYTHONDONTWRITEBYTECODE='1',
                  OPENBLAS_NUM_THREADS='1',MKL_NUM_THREADS='1',OMP_NUM_THREADS='1')
-        for script in ('signals','forecast','paths','evaluate','verify'):
+        for script in ('signals','forecast','relative','paths','evaluate','verify'):
             print('Executing',script,flush=True)
             subprocess.run([sys.executable,str(HERE/(script+'.py'))],check=True,cwd=HERE,env=env)
     if (HERE/'outputs.sha256').is_file():old.archive.verify(HERE/'outputs.sha256')
