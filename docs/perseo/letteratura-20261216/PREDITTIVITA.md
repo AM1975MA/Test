@@ -1,5 +1,7 @@
 # Perseo · Come distinguere due ETF già selezionati
 
+> **Aggiornamento del 16 dicembre 2026.** [Rilettura delle 18 fonti](RILETTURA.md) e [risultati FI01–04](https://github.com/AM1975MA/Test/blob/e8bb24022f844849d2f17a8ef95fd6d4812c46cb/research/perseo_20261124/et/fi01/README.md). Il doppio ordinamento di *Frog in the Pan* riguarda l’intero universo. Le prove sul confronto giornaliero fra ETF sono adattamenti separati. La nota originale segue per tracciabilità.
+
 16 dicembre 2026 · Nota di ricerca sui [18 lavori](README.md) dopo [ET63 e 63B](https://github.com/AM1975MA/Test/blob/def5d648a453bb1c57a233fcaf6b4a527edb3070/research/perseo_20261124/et/et63/README.md). [Fonti e versioni](articoli.csv) · [Registro](../REGISTRO.md) · [Stato](../STATO.md)
 
 **La prima ipotesi che proverei è la continuità del vantaggio di un ETF sull’altro.** Due fondi possono salire con grande regolarità perché replicano in parte lo stesso mercato. Per scegliere il favorito interessa sapere con quale continuità il primo ha guadagnato terreno proprio sul secondo. Misurerei separatamente se questo criterio sta ancora funzionando su altre coppie simili.

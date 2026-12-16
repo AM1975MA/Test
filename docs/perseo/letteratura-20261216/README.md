@@ -1,5 +1,7 @@
 # Perseo ETF · Quando conviene sostituire un titolo in portafoglio?
 
+> **Aggiornamento del 16 dicembre 2026.** [Rilettura delle 18 fonti](RILETTURA.md) e [risultati FI01–04](https://github.com/AM1975MA/Test/blob/e8bb24022f844849d2f17a8ef95fd6d4812c46cb/research/perseo_20261124/et/fi01/README.md). Il doppio ordinamento di *Frog in the Pan* riguarda l’intero universo. Le prove sul confronto giornaliero fra ETF sono adattamenti separati. La nota originale segue per tracciabilità.
+
 **Rassegna del 16 dicembre 2026** · [Indice dei 18 lavori in CSV](articoli.csv) · [Stato](../STATO.md) · [Registro](../REGISTRO.md)
 
 **Prima scelta di ricerca.** Misurare quanto è stabile il vantaggio stimato dello sfidante sul titolare. Due proposte con lo stesso guadagno previsto possono avere affidabilità diversa. Il criterio ha valore se aiuta a distinguere i cambi che avrebbero ripagato il costo da quelli che sarebbe stato meglio evitare.
