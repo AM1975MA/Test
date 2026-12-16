@@ -23,7 +23,7 @@ if __name__=='__main__':
     with tempfile.TemporaryDirectory() as work:
         prepare(Path(sys.argv[1]),Path(work))
         env=dict(os.environ,AD05_ROOT=work,PYTHONDONTWRITEBYTECODE="1",OPENBLAS_NUM_THREADS="1",MKL_NUM_THREADS="1",OMP_NUM_THREADS="1")
-        for script in ('panel','forecast','accounts','reentry_signals','reentry_accounts','score','distance','verify'):
+        for script in ('panel','forecast','accounts','reentry_signals','reentry_accounts','score','distance','verify','detail'):
             subprocess.run([sys.executable,script+'.py'],cwd=HERE,env=env,check=True)
         check('results.sha256')
         print('AD05 OK')

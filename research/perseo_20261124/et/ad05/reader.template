@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Perseo · Quanto vale prevedere il recupero?</title>
+<style>
+:root{--ink:#122f38;--paper:#f6f5ee;--soft:#516568;--line:#cdd7d3;--green:#00675a;--red:#a63822;--gold:#ffda8b}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.53 system-ui,-apple-system,Arial,sans-serif;font-variant-numeric:tabular-nums}header{background:#11343e;color:#fff}.wrap{max-width:980px;margin:auto;padding:28px 5%}header .wrap{padding-top:32px;padding-bottom:38px}h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.07;letter-spacing:-.03em}h1{font-size:clamp(36px,6.6vw,67px);margin:26px 0 16px}h2{font-size:clamp(29px,4.6vw,41px);margin:8px 0 14px}p{margin:9px 0 15px}header p{max-width:695px;color:#deeeeb;font-size:1.09rem}header b{color:var(--gold)}.eyebrow{font:bold 12px/1.5 system-ui;letter-spacing:.13em;text-transform:uppercase;color:var(--green)}header .eyebrow{color:var(--gold)}.meta{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}.muted,small{font-size:.87rem;color:var(--soft)}nav{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:3}nav .wrap{display:flex;align-items:center;padding-top:10px;padding-bottom:10px;gap:6px}nav button{cursor:pointer;border:none;background:#eef2f0;min-width:60px;font-weight:700;border-radius:6px;padding:11px 15px;font-size:15px;color:var(--ink)}button[aria-pressed=true]{color:white;background:var(--green)}nav .muted{margin-left:auto}section{border-bottom:1px solid var(--line);padding:36px 0}main.wrap{padding-top:0}table{width:100%;font-size:.95rem;border-collapse:collapse;line-height:1.4;margin:16px 0 12px}th,td{text-align:right;padding:10px 6px;border-bottom:1px solid var(--line)}th{font-size:.84em;color:var(--soft);font-weight:600}td:first-child,th:first-child{text-align:left;padding-left:0}tr:last-child td{border-bottom:0}tr.active{background:#dcece6;font-weight:650}tr.active td:first-child{padding-left:6px}.neg{color:var(--red)}.pos{color:var(--green)}.note{border-left:4px solid var(--green);background:#e2ede8;margin:18px 0 0;padding:16px 18px;font-size:.97rem}.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px 28px}.chart{background:white;border:1px solid #dfe5e3;border-radius:12px;padding:18px;margin:12px 0 4px}.line{display:flex;justify-content:space-between;gap:8px;align-items:baseline;font-size:.9rem}.track{background:#e1e9e9;position:relative;height:9px;border-radius:2px;margin:5px 0 13px}.track:after{content:'';position:absolute;left:50%;border-left:1px solid #122f38;top:-3px;height:15px}.bar{height:9px;border-radius:2px;background:#08776b}.bar.alt{background:#9e643f}label{font-size:.86rem;font-weight:600}select{font:inherit;max-width:100%;border:1px solid #9cadab;border-radius:6px;background:white;color:var(--ink);padding:9px 10px;margin:5px 0;display:block;width:100%}.filters{display:flex;gap:10px;flex-wrap:wrap}.filters label{flex:1 1 140px}details{margin:18px 0}summary{cursor:pointer;font-weight:650}a{color:var(--green)}.links{display:flex;gap:16px;flex-wrap:wrap}footer{padding:24px 0}strong{font-weight:680}.big{font:normal 2.15rem/1.1 Georgia,serif;letter-spacing:-.04em}.numbers{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:22px 0}.numbers div{border-top:2px solid #177d70;padding-top:10px}.numbers small{display:block;margin-top:3px}
+@media(max-width:650px){.grid{grid-template-columns:1fr;gap:0}nav .muted{font-size:.72rem;text-align:right}nav button{padding:10px 12px;min-width:50px}.wrap{padding-left:4.7%;padding-right:4.7%}table{font-size:.84rem}th,td{padding:9px 3px}.big{font-size:1.72rem}.numbers small{font-size:.77rem}section{padding:28px 0}.chart{padding:15px}.line{font-size:.84rem}}@media print{nav{position:static}.chart,table,.note{break-inside:avoid}body{font-size:12px}header{background:white;color:var(--ink)}header p,header b,header .eyebrow{color:var(--ink)}section{padding:16px 0}}
+</style></head>
+<body>
+<header><div class="wrap"><div class="meta"><span class="eyebrow">Perseo &nbsp; / &nbsp; AD05 · B · C</span><span>16 dicembre 2026</span></div>
+<h1>Quanto vale prevedere<br>il recupero?</h1>
+<p>Il modello riconosce molti ritorni al pareggio. La distanza dalla soglia spiega gran parte del risultato. <b>Anticipare il rientro non ha battuto l’attesa del pareggio in nessuno dei tre panieri.</b></p>
+<div style="color:#aecac9;font-size:.86rem">Gennaio 2022 – ottobre 2026 &nbsp; · &nbsp; 58 mesi &nbsp; · &nbsp; 2.977 previsioni &nbsp; · &nbsp; Simulazioni storiche</div></div></header>
+<nav aria-label="Paniere"><div class="wrap"><button aria-pressed="false">USA</button><button aria-pressed="true">EU</button><button aria-pressed="false">TR</button><span class="muted" id="counter"></span></div></nav>
+<main class="wrap">
+<noscript><p>Attiva JavaScript per esplorare i singoli panieri. Sul totale il guadagno medio di AUC rispetto al saldo è +0,016 con intervallo al 95% da −0,012 a +0,048.</p></noscript>
+<section><div class="eyebrow">01 &nbsp; / &nbsp; Il segnale</div><h2>Può risalire e restare in perdita</h2>
+<p>Un conto sceso da 100 a 92 può salire a 96 senza tornare a 100. Per chi decide se ridurre oggi, quel rialzo del 4,35% conta.</p>
+<p id="alert"></p><div class="numbers" id="numbers"></div>
+<div class="note" id="interpret"></div>
+<p class="muted">Conteggi giornalieri tra le osservazioni in cui la persistenza prevista superava la probabilità di pareggio. Più osservazioni possono appartenere allo stesso piano. Il rendimento parte dall’apertura successiva al segnale e arriva fino a cinque intervalli dopo o al piano nuovo.</p>
+</section>
+<section><div class="eyebrow">02 &nbsp; / &nbsp; Capacità predittiva</div><h2>Quanto aggiunge la traiettoria?</h2>
+<p>Il punteggio semplice ordina i casi in base alla vicinanza al pareggio. Il modello completo conosce anche volatilità, età del piano e andamento recente.</p>
+<div class="grid"><div class="chart"><b>Ritorno al pareggio</b><p class="muted">AUC per metodo</p><div id="rank"></div></div>
+<div class="chart"><b>Lo stesso punteggio di recupero</b><p class="muted">AUC per evento osservato</p><div id="mirror"></div></div></div>
+<p class="muted">Scala 0–1. La tacca a 0,50 indica un ordinamento casuale. La soglia inferiore è alla stessa distanza logaritmica del pareggio, nella direzione opposta. L’AUC misura quanto bene il punteggio ordina i casi.</p>
+<div class="note"><strong>Media sui tre panieri</strong> &nbsp; Il modello completo guadagna 0,016 di AUC rispetto al saldo. L’intervallo al 95% va da −0,012 a +0,048. L’incremento è incerto.</div>
+<details open><summary>Previsioni e risultati osservati</summary><table><thead><tr><th>Indicatore</th><th>Previsto</th><th>Osservato</th></tr></thead><tbody id="metrics"></tbody></table>
+<p class="muted">Ogni piano con casi utili pesa uguale. Perdita e rialzo sono escursioni massime dall’apertura di esecuzione. La persistenza richiede una perdita residua di almeno il 2% e un saldo finale inferiore a quello di esecuzione. Il tempo medio include solo i recuperi riusciti, con zero per chi è già in pari all’esecuzione.</p></details>
+</section>
+<section><div class="eyebrow">03 &nbsp; / &nbsp; Il conto dopo i costi</div><h2>Conviene cambiare peso?</h2>
+<p id="decide"></p>
+<div class="filters"><label>Periodo<select id="year"><option value="2022">Dal 2022</option><option value="2024">Dal 2024</option></select></label>
+<label>Esecuzione<select id="sc"><option value="base">Base</option><option value="cost">30 punti base</option><option value="lag">Ritardo di un giorno</option><option value="joint">Stress congiunto</option><option value="intere">Quote intere</option><option value="no_primo_stop">Senza stop iniziale</option></select></label></div>
+<table><thead><tr><th>Regola</th><th>CAGR</th><th>Δ E14<br>punti</th><th>Calo max</th></tr></thead><tbody id="results"></tbody></table>
+<div id="delta" class="note"></div>
+<details><summary>Come leggere le regole</summary><p><b>E14</b> è la candidata di riferimento. <b>UNICA</b> è la strategia ufficiale. <b>Solo valore</b> decide la riduzione per beneficio previsto, senza il filtro sul recupero.</p><p>Le altre quattro regole partono dagli stessi tagli di AD04C. <b>Fine piano</b> tiene il peso ridotto. <b>Pareggio</b> lo ripristina appena il conto ombra torna almeno in pari. <b>Rientro stimato</b> può anticiparlo se il beneficio previsto supera 5 punti base. <b>Cinque sedute</b> attende cinque intervalli.</p><p>Rendimenti annui composti dopo i costi simulati, prima delle imposte. Base con 15 punti base e un’unità monetaria per ordine. Stress con 30 punti base, un giorno di ritardo e 10 punti base di attrito sugli stop. Ogni strategia conserva la propria storia.</p></details>
+</section>
+<section><div class="eyebrow">04 &nbsp; / &nbsp; I singoli casi</div><h2>Dentro le 41 riduzioni di AD04C</h2>
+<p id="cases"></p><label>Piano mensile · simulazione base dal 2022<select id="episode"></select></label>
+<div id="single"></div>
+<p class="muted">Rendimento del conto continuo dall’apertura del taglio all’apertura del piano successivo. Sono inclusi i costi sostenuti in questo intervallo. Gli scarti tra conti possono riflettere differenze precedenti. Il simbolo — indica che il peso resta ridotto fino al nuovo piano.</p>
+</section>
+<footer><div class="eyebrow">Metodo e verifiche</div><p>Conto ombra Solo, con le difese storiche del favorito di E14. Stima a partire dal 2020 con esclusione del mese precedente e prima osservazione alla quinta apertura. Valutazione delle 1.154 finestre in perdita con almeno un intervallo eseguibile. Ricampionamento di 12.000 serie di mesi comuni ai panieri, in blocchi di sei mesi.</p>
+<p>Ricerca esplorativa su uno storico già esaminato. Nessuna modifica alle strategie in uso. Replica su 180 conti, con 54 confronti storici. Ultima valorizzazione il 2 novembre 2026.</p>
+<div class="links"><a href="https://github.com/AM1975MA/Test/tree/81e92cbdd4d9cbb04c47936b7991d24a980390e5/research/perseo_20261124/et/ad05/">Tabelle e codice</a><a href="https://github.com/AM1975MA/Test/commit/570d8e527c20cce18e268def902aab0cf7efc724">Protocollo AD05</a><a href="https://github.com/AM1975MA/Test/commit/aabc9711929d5ae1262ae136749c7a18b18e1a75">AD05B</a><a href="https://github.com/AM1975MA/Test/commit/fa781b53579aa290c8898fa85a9af60c172aecd5">AD05C</a></div></footer>
+</main>
+<script>
+const data=DATA_JSON;
+const $=id=>document.getElementById(id),fmt=(x,n=2)=>Number(x).toLocaleString('it-IT',{minimumFractionDigits:n,maximumFractionDigits:n}),pct=x=>fmt(100*x)+'%',pp=x=>(x>0?'+':'')+fmt(x*100),clr=x=>x>0?'pos':x<0?'neg':'',date=x=>x?x.split('-').reverse().join('/'):'—';
+const codes={E14:'E14',UNICA:'UNICA',SoloValore:'Solo valore',Live:'Fine piano',Pari:'Pareggio',Rientro:'Rientro stimato',Cinque:'Cinque sedute'};
+let item;
+function line(name,v,alt=false){return '<div class="line"><span>'+name+'</span><b>'+fmt(v,3)+'</b></div><div class="track"><div class="bar '+(alt?'alt':'')+'" style="width:'+100*v+'%"></div></div>'}
+function show(m){
+ item=data[m];document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-pressed',String(m===b.textContent)));
+ let c=item.cover;
+ $('counter').textContent=c.underwater+' finestre · '+c.plans+' piani';
+ $('alert').innerHTML='In <b>'+m+'</b> il modello ha giudicato più probabile il deterioramento persistente del ritorno al pareggio in <b>'+c.risk+' finestre di '+item.plans+' piani</b>. Ecco che cosa è successo.';
+ $('numbers').innerHTML=[[item.returned,'ritorni al pareggio'],[item.positive,'rendimenti positivi'],[item.useful,'tagli vantaggiosi']].map(([n,k])=>'<div><span class="big">'+n+' / '+c.risk+'</span><small>'+k+'</small></div>').join('');
+ $('interpret').textContent={EU:'In Europa nessuna delle 55 finestre ha visto un ritorno al pareggio. Il conto ha comunque guadagnato in 38 casi. Ridurre il peso avrebbe aiutato soltanto in 10.',TR:'In TR il conto è tornato in pari 8 volte, ma ha chiuso in rialzo 55 volte. Il vantaggio economico del taglio dipende dal movimento che resta da fare.',USA:'Negli USA il pareggio era raro. Il taglio ha dato un vantaggio in 16 finestre su 52.'}[m];
+ let auc=(h,e='recover')=>item.auc.find(a=>a.score===h&&a.endpoint===e).auc;
+ $('rank').innerHTML=line('Saldo',auc('balance'),true)+line('Stato',auc('Stato_recover'))+line('Percorso',auc('Percorso_recover'));
+ $('mirror').innerHTML=line('Pareggio',auc('Percorso_recover'))+line('Soglia inferiore',auc('Percorso_recover','mirror'),true)+line('Rendimento positivo',auc('Percorso_recover','positive_finish'));
+ $('metrics').innerHTML=Object.entries({persist:'Persistenza',depth:'Perdita residua',rise:'Rialzo massimo',recover:'Pareggio',speed:'Tempo in sedute',finish:'Rendimento finale'}).map(([k,n])=>{let a=item.forecast.find(b=>b.target===k),f=k==='speed'?fmt:pct;return '<tr><td>'+n+'</td><td>'+f(a.pred)+'</td><td>'+f(a.actual)+'</td></tr>'}).join('');
+ $('decide').innerHTML='Il modello ha previsto un beneficio del taglio superiore a 5 punti base in <b>'+c.value+' finestre</b>. Nessuna coincide con le '+c.risk+' segnalazioni di rischio. La regola congiunta mantiene quindi i pesi di E14.';
+ let eps=item.episodes,early=eps.filter(a=>a.Rientro_days<a.Pari_days);
+ $('cases').textContent='Il modello ha anticipato il pareggio in '+early.length+' dei '+eps.length+' piani di '+m+'. '+(early.length?'L’asterisco indica un anticipo.':'In tutti i casi le due regole hanno scelto lo stesso momento.');
+ $('episode').innerHTML=eps.map((a,i)=>'<option value="'+i+'">'+a.month+(a.Rientro_days<a.Pari_days?' *':'')+'</option>').join('');
+ $('episode').value=String(eps.length-1);account();episode();
+}
+function account(){
+ let rows=item.accounts.filter(r=>r.year===$('year').value*1&&r.scenario===$('sc').value),find=k=>rows.find(a=>a.rule===k);
+ $('results').innerHTML=Object.keys(codes).map(k=>{let r=find(k),v=r.cagr-find('E14').cagr;return '<tr class="'+(k==='Rientro'?'active':'')+'"><td>'+codes[k]+'</td><td>'+pct(r.cagr)+'</td><td class="'+clr(v)+'">'+(k==='E14'?'—':pp(v))+'</td><td>'+pct(r.mdd)+'</td></tr>'}).join('');
+ let v=find('Rientro').cagr-find('Pari').cagr;
+ $('delta').innerHTML='Rientro stimato rispetto al pareggio &nbsp; <b class="'+clr(v)+'">'+pp(v)+' punti di CAGR</b>. Ordini simulati complessivi, '+find('Rientro').orders+' contro '+find('Pari').orders+'.';
+}
+function episode(){
+ let a=item.episodes[+$('episode').value],diff=a.Rientro_net-a.Pari_net;
+ $('single').innerHTML='<p class="muted">Taglio il '+date(a.cut_date)+' · Piano successivo il '+date(a.end)+'</p><table><thead><tr><th>Regola</th><th>Rientro</th><th>Risultato</th></tr></thead><tbody>'+['Live','Pari','Rientro','Cinque'].map(k=>'<tr class="'+(k==='Rientro'?'active':'')+'"><td>'+codes[k]+'</td><td>'+date(a[k+'_back'])+'</td><td>'+pct(a[k+'_net'])+'</td></tr>').join('')+'</tbody></table><p>Scarto dalla regola Pareggio &nbsp; <b class="'+clr(diff)+'">'+pp(diff)+' punti</b></p>';
+}
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>show(b.textContent));$('sc').onchange=account;$('year').onchange=account;$('episode').onchange=episode;show('EU');
+</script></body></html>
