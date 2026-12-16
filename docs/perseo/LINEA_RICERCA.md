@@ -8,6 +8,8 @@
 
 ## Prossime verifiche, in ordine
 
+**[ET84–86](esperimenti/2026-12-16_ET84-86_v1.md)** registra le priorità 2–4 sui dati storici. Si verifica se il rendimento dei fondi simili aiuta a stimare lo scarto dalla media, scegliere lo sfidante e migliorare il conto.
+
 I numeri indicano priorità proposte. [ET83](esperimenti/2026-12-16_ET83_v1.md) registra la prima verifica e il confronto delle probabilità sullo stesso sfidante. Le prove precedenti restano congelate.
 
 | Ordine | Verifica | Confronto che decide il seguito |

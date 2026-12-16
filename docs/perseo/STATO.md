@@ -12,6 +12,8 @@
 
 ## Cosa resta aperto
 
+**[ET84–86](esperimenti/2026-12-16_ET84-86_v1.md)** registra le priorità 2–4 sui dati storici. Si verifica se il rendimento dei fondi simili aiuta a stimare lo scarto dalla media, scegliere lo sfidante e migliorare il conto.
+
 | Ambito | Stato |
 |---|---|
 | Dati P01 | Certificazione incompleta di universo, esposizioni, distribuzioni e disponibilità. Tenere separati prezzo e rendimento totale. |
