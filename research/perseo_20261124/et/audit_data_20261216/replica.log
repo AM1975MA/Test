@@ -1,0 +1,164 @@
+inputs.sha256 9 verified
+SHA256SUMS 93 verified
+6 private archives verified
+AD01 66 contrasts 58 months
+       positive  negative
+block
+3             0         0
+6             0         0
+12            0         1
+market   family  candidates first_winner  rank_late late_winner  rank_corr  early_e14_pp  late_e14_pp  folds  below_median  below_pct  ties  winners  train_median_gap  test_median_gap
+   USA unique24          24          LKX       14.0          LO     -0.276        -0.824        7.052    252           135     53.571     0        8             2.215           -0.082
+   USA    all28          28          E14       27.0        Solo     -0.296         0.000        0.000    252           158     62.698     0       10             3.858           -0.505
+   USA   focus4           4          LKX        3.0        LBON      0.000        -0.824        7.052    252           111     44.048     0        4             0.506            0.052
+    EU unique24          24            H       23.0          LO     -0.421         0.595       -0.447    252           196     77.778     0       12             1.005           -0.440
+    EU    all28          28         Solo        1.0        Solo     -0.259         1.188        3.561    252           112     44.444     0       11             2.180            0.117
+    EU   focus4           4          BON        3.0        LBON     -0.800        -0.609        1.694    252           223     88.492     0        4             0.456           -0.312
+    TR unique24          24            C        2.0           P     -0.125         0.632        3.449    252             5      1.984     0        5             6.140            4.274
+    TR    all28          28            C        4.0        Solo     -0.082         0.632        3.449    252            29     11.508     0        7             6.752            2.803
+    TR   focus4           4           KX        3.0         LKX      0.000        -6.293        1.184    252            70     27.778     0        3             0.570            0.149
+market catalog  n  mature  calibrated_mature  wins  mean_net_log_pp  n_accepted  n_applied  n_accepted_mature  wins_accepted  mean_accepted_log_pp  brier_cal  rank_net  forecast_MSE_vs_zero_pct  match_proposed
+    EU     159 24      24                 16     9           -1.253           0          0                  0              0                   NaN      0.251     0.031                  -103.847               0
+    TR     159 30      29                 18    17            0.530           4          4                  4              3                 3.743      0.246     0.323                    10.317               4
+   USA     159 32      32                 21    14           -1.159           0          0                  0              0                   NaN      0.260     0.132                   -13.688               0
+    EU     175 24      24                 16    10           -0.794           0          0                  0              0                   NaN      0.258    -0.086                  -120.362               0
+    TR     175 31      30                 19    18            0.388           4          4                  4              3                 3.029      0.250     0.362                     5.936               4
+   USA     175 31      31                 20    14           -1.288           3          3                  3              1                -5.433      0.266     0.175                   -16.005               3
+    EU     191 23      23                 15     7           -1.486           0          0                  0              0                   NaN      0.241     0.192                  -124.613               0
+    TR     191 31      30                 19    18            0.290           5          5                  4              3                 3.029      0.251     0.374                     5.073               5
+   USA     191 33      33                 21    16           -0.372           3          3                  3              1                -7.129      0.269     0.216                     1.964               3
+    EU    D159 40      39                 32    12           -1.256           0          0                  0              0                   NaN      0.219    -0.166                   -70.724               0
+    TR    D159 43      39                 32    21           -0.221           4          4                  4              3                 1.945      0.252     0.324                     4.070               4
+   USA    D159 47      47                 37    18           -1.789           0          0                  0              0                   NaN      0.242     0.104                   -14.639               0
+    EU    D191 34      33                 26    12           -1.380           2          2                  2              1                -1.048      0.244     0.090                   -76.419               2
+    TR    D191 43      39                 32    21           -0.414           6          6                  6              4                 0.908      0.249     0.357                    -1.025               6
+   USA    D191 48      48                 38    17           -1.669           0          0                  0              0                   NaN      0.244     0.128                   -14.460               0
+  kind catalog market      head  n  n_spread  early  late      ic  ic_early  ic_late  ic_positive  top2_log_pp  top2_early  top2_late  top2_no3
+  pair     159     EU        pr 28        26     13    15  0.1203    0.1350   0.1075           18       0.0430     -0.0194     0.0964   -0.4584
+  pair     159     TR        pr 27        25     14    13  0.1681    0.1301   0.2090           16       0.6040      0.0389     1.2161   -0.2374
+  pair     159    USA        pr 40        40     20    20  0.0702    0.0060   0.1345           23      -0.3168     -2.0950     1.4614   -1.2546
+ticker     159     EU    D_LIST 40        40     22    18  0.0588    0.0976   0.0114           25      -0.4539     -1.0489     0.2734   -0.9369
+ticker     159     EU ridge_raw 40        40     22    18  0.0422    0.0044   0.0883           20       0.9798      0.8727     1.1107    0.4583
+ticker     159     EU   top_raw 40        40     22    18  0.0417    0.0506   0.0308           22       0.3637      0.1760     0.5931   -0.0554
+ticker     159     TR    D_LIST 42        42     22    20  0.0048   -0.0337   0.0471           21      -0.5982     -1.2484     0.1172   -2.1446
+ticker     159     TR ridge_raw 42        42     22    20  0.0329    0.0050   0.0636           22       0.3599      0.4029     0.3126   -0.3756
+ticker     159     TR   top_raw 42        42     22    20  0.0091   -0.0453   0.0689           20      -0.0155     -0.4123     0.4210   -1.4736
+ticker     159    USA    D_LIST 45        45     24    21 -0.0037   -0.0364   0.0336           20       0.4463      0.2558     0.6639   -0.2352
+ticker     159    USA ridge_raw 45        45     24    21  0.0681    0.0767   0.0582           30       1.0190      1.3617     0.6274    0.1143
+ticker     159    USA   top_raw 45        45     24    21  0.0255    0.0070   0.0467           24      -0.1643     -0.1344    -0.1986   -0.7967
+     metric market      head  months  block  estimate     low   high  p_max
+         ic     EU    D_LIST      38      6    0.0385 -0.0984 0.1754 0.9889
+         ic     EU ridge_raw      38      6    0.0373 -0.0728 0.1474 0.9595
+         ic     EU   top_raw      38      6    0.0231 -0.1076 0.1537 0.9998
+         ic     TR    D_LIST      38      6   -0.0127 -0.0911 0.0657 1.0000
+         ic     TR ridge_raw      38      6    0.0197 -0.0648 0.1042 0.9978
+         ic     TR   top_raw      38      6   -0.0073 -0.0977 0.0830 1.0000
+         ic    USA    D_LIST      38      6   -0.0389 -0.1272 0.0494 0.8394
+         ic    USA ridge_raw      38      6    0.0560 -0.0862 0.1983 0.9061
+         ic    USA   top_raw      38      6    0.0086 -0.1085 0.1257 1.0000
+top2_log_pp     EU    D_LIST      38      6   -0.3792 -2.0291 1.2707 0.9980
+top2_log_pp     EU ridge_raw      38      6    0.9951 -0.1864 2.1766 0.1408
+top2_log_pp     EU   top_raw      38      6    0.3959 -0.9573 1.7490 0.9844
+top2_log_pp     TR    D_LIST      38      6   -1.1879 -4.5012 2.1255 0.9429
+top2_log_pp     TR ridge_raw      38      6    0.4551 -1.3311 2.2413 0.9954
+top2_log_pp     TR   top_raw      38      6   -0.5155 -4.1743 3.1432 1.0000
+top2_log_pp    USA    D_LIST      38      6    0.1704 -1.1792 1.5200 1.0000
+top2_log_pp    USA ridge_raw      38      6    1.2824 -1.2774 3.8423 0.7234
+top2_log_pp    USA   top_raw      38      6   -0.2430 -2.3398 1.8537 1.0000
+ET55: 468 nested windows, 69542 tickets
+abs_error_cagr           2.697842e-14
+abs_error_mdd            6.153411e-14
+max_abs_error_account    5.897505e-13
+max_abs_error_fee        1.006129e-11
+max_abs_error_year       1.254552e-13
+max_abs_error_month      8.203160e-14
+ET55 economic bounds 42 max absolute error 4.4825254619240695e-15
+same_end common 28
+native common 37
+market   sample         metric  n  positive  mean  median  early  late   no1    no3    best   worst
+    EU same_end pair_excess_pp 42        28 1.871   2.398  2.276 1.621 1.725  1.472 2023-06 2026-10
+    EU same_end         gap_pp 42        22 0.528   0.313 -0.751 1.315 0.124 -0.530 2026-02 2023-12
+    TR same_end pair_excess_pp 34        20 2.037   0.922 -0.547 3.273 1.438  0.544 2026-05 2026-10
+    TR same_end         gap_pp 34        19 1.696   0.855 -0.114 2.561 0.963 -0.092 2026-04 2026-09
+   USA same_end pair_excess_pp 58        39 2.997   2.924  2.632 3.255 2.598  1.852 2026-04 2022-06
+   USA same_end         gap_pp 58        36 1.797   2.466 -2.957 5.152 0.990 -0.430 2026-04 2022-07
+    EU   native pair_excess_pp 42        28 1.871   2.398  2.276 1.621 1.725  1.472 2023-06 2026-10
+    EU   native         gap_pp 42        22 0.528   0.313 -0.751 1.315 0.124 -0.530 2026-02 2023-12
+    TR   native pair_excess_pp 45        24 1.631   0.201 -0.801 2.974 1.173  0.500 2026-05 2026-10
+    TR   native         gap_pp 45        24 1.294   0.518 -0.305 2.176 0.735 -0.054 2026-04 2026-09
+   USA   native pair_excess_pp 58        39 2.997   2.924  2.632 3.255 2.598  1.852 2026-04 2022-06
+   USA   native         gap_pp 58        36 1.797   2.466 -2.957 5.152 0.990 -0.430 2026-04 2022-07
+market  sum_pp  up_1bp  down_1bp  up_10bp  down_10bp  sum_2026_pp             common_best  without_common_pp  best3_share  worst_year_remaining_pp
+   USA  20.658      23        12       19          9       12.037 2026-02/2022-01/2026-04              2.054       90.058                    8.621
+    EU   3.080       5         0        3          0        0.967 2026-02/2022-01/2026-04              3.080       95.965                    1.247
+    TR  34.868      11         4        8          3       25.453 2026-02/2022-01/2026-04              7.041       87.338                    9.416
+catalog
+159     0.043250
+175     0.057768
+191     0.065751
+D159    0.046163
+D191    0.067926
+Name: ic, dtype: float64
+         size      mean
+catalog
+159        31  0.043203
+175        31  0.058391
+191        31  0.066157
+D159       31  0.043203
+D191       31  0.066157
+market sample         metric  n   mean  median  early  late    no3  wins
+    EU    all pair_excess_pp 51  1.643   2.205  1.696 1.603  1.305    33
+    EU    all         gap_pp 51  0.834   1.085  0.042 1.435 -0.007    29
+    TR    all pair_excess_pp 56  2.258   0.922  1.351 2.938  1.348    32
+    TR    all         gap_pp 56 -0.926  -1.392 -3.351 0.892 -2.145    24
+   USA    all pair_excess_pp 58  2.997   2.924  2.632 3.255  1.852    39
+   USA    all         gap_pp 58  1.797   2.466 -2.957 5.152 -0.430    36
+    EU common pair_excess_pp 51  1.643   2.205  1.696 1.603  1.305    33
+    EU common         gap_pp 51  0.834   1.085  0.042 1.435 -0.007    29
+    TR common pair_excess_pp 51  1.957   0.680  0.927 2.738  0.933    28
+    TR common         gap_pp 51 -0.883  -1.576 -2.585 0.408 -2.226    22
+   USA common pair_excess_pp 51  2.485   2.790  1.536 3.205  1.303    33
+   USA common         gap_pp 51  2.402   2.459 -2.368 6.020 -0.111    32
+Verified 156 paths, 270888 NAVs, 69542 simulated orders.
+Maximum absolute NAV discrepancy: 2.9336661100387573e-08
+market  n  early_n  late_n       winner  ic_early  ic_late  rank_late     rho  ridge_rank  best_ic  median_ic           best
+   USA 45       24      21  D_H42_M6_R3    0.1115   0.0972       43.0  0.1943        11.0   0.1112     0.0426   W_H42_M6_R12
+    EU 40       22      18 W_H10_M6_R12    0.0931   0.0216       89.0 -0.1192        52.0   0.0989     0.0486  W_H5_MEXP_R12
+    TR 42       22      20  M_H21_M6_R3    0.0385   0.0710       49.0 -0.4440        44.0   0.0613     0.0288 M_H42_MEXP_R12
+       positive  negative
+block
+3             0         0
+6             0         0
+12            0         0
+market scenario left right  dcagr_pp    log_pp  without3_pp  changed_days  max_abs_error_et55
+   USA     base   F8 UNICA  3.425520 10.883805    -7.168254          1204                 0.0
+   USA     base  E14    F8  3.142666  9.773864    -1.695591          1197                 0.0
+   USA     base  E14 UNICA  6.568186 20.657669     2.053844          1204                 0.0
+    EU     base   F8 UNICA  0.248733  0.965003     0.000262           121                 0.0
+    EU     base  E14    F8  0.546907  2.115063     0.034612          1111                 0.0
+    EU     base  E14 UNICA  0.795640  3.080066     0.124271          1111                 0.0
+    TR     base   F8 UNICA 10.757113 34.868212     4.414963          1221                 0.0
+    TR     base  E14    F8  0.000000  0.000000     0.000000             0                 0.0
+    TR     base  E14 UNICA 10.757113 34.868212     4.414963          1221                 0.0
+market scenario  rule  cagr_pct  storico_pct   mdd_pct  worst_pct  es5_pct
+   USA     base UNICA  50.30048     50.30048 -24.84473   -6.87008 -3.56491
+   USA     base    F8  53.72600     53.16156 -20.98264   -7.78363 -3.70841
+   USA     base   E14  56.86867     56.29336 -20.98153   -7.78363 -3.72128
+    EU     base UNICA  24.36211     24.36211 -18.83096   -5.94156 -2.64848
+    EU     base    F8  24.61085     24.61085 -18.83096   -5.94156 -2.65575
+    EU     base   E14  25.15775     25.15775 -17.33174   -5.94145 -2.65573
+    TR     base UNICA  43.68515     42.64797 -26.31401   -7.30982 -3.31175
+    TR     base    F8  54.44226     55.28271 -26.24761   -7.30982 -3.34013
+    TR     base   E14  54.44226     55.28271 -26.24761   -7.30982 -3.34013
+check
+F7                  522
+inputs              174
+score_dates         153
+timing_rank_pair    876
+weights             928
+Independent fit: 928 of 928
+err         4.685141e-14
+err_w       5.495604e-15
+err_pred    5.898060e-17
+err_prob    1.076916e-14
+outputs.sha256 47 verified
