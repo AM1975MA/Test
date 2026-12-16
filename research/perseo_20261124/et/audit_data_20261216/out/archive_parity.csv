@@ -1,0 +1,7 @@
+head,field,rows,both_finite,max_abs
+ridge_raw,native_logret,75476,73585,4.99600361081e-15
+ridge_raw,ridge_raw,75476,63930,5.03069808033e-16
+top_raw,native_logret,75476,73585,4.99600361081e-15
+top_raw,top_raw,75476,63930,5.05151476204e-15
+D_LIST,native_logret,75476,73585,4.99600361081e-15
+D_LIST,D_LIST,75476,63930,7.1054273576e-14
