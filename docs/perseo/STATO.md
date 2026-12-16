@@ -117,6 +117,8 @@ Avviare P00 su una copia integra con le versioni delle dipendenze del pacchetto.
 
 ## Letteratura del 16 dicembre 2026
 
+[Nuovo ordine delle prove su predizione, ranking e regressione](https://github.com/AM1975MA/Test/blob/b328b0a3290981f9d26ddca37cf326b8e9c5e616/docs/perseo/letteratura-20261216/PREDIZIONE_RANKING_REGRESSIONE.md) · [Sintesi PDF](letteratura-20261216/Perseo_SciSpace_Priorita_ETF.pdf). Per le nuove proposte bibliografiche usare questa sequenza. Prima isolare il contributo dei singoli fondi a esposizioni comparabili, con medie esatte. Primo modello suggerito, regressione trasversale sul rendimento relativo mensile rispetto alla Ridge di E01. Seguono probabilità, ranking delle sostituzioni e correzione del margine selezionato. Nessuna nuova prova avviata. Restano validi i vincoli delle schede già registrate.
+
 [Rassegna SciSpace e indice dei 18 studi](letteratura-20261216/README.md). Prima ipotesi da valutare dopo i controlli in corso, misurare la stabilità del margine netto tra coppia proposta e coppia in carica, distinguendola dal rischio dei prezzi. Nota bibliografica senza nuovi test, modifiche alle strategie o cambi di priorità degli esperimenti già registrati.
 
 [Approfondimento dopo ET63](letteratura-20261216/PREDITTIVITA.md). Per una futura prova sul favorito, isolare quanto aggiunge la frequenza giornaliera di sovraperformance rispetto al rendimento cumulato e alla volatilità del differenziale. Tenere separata la verifica dell’affidabilità del modello sulle alternative scartate. Ipotesi da registrare prima di eventuali calcoli. Priorità, modelli e conti invariati.
