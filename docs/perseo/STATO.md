@@ -70,3 +70,5 @@ Avviare P00 su una copia integra con le versioni delle dipendenze del pacchetto.
 ## Letteratura del 16 dicembre 2026
 
 [Rassegna SciSpace e indice dei 18 studi](letteratura-20261216/README.md). Prima ipotesi da valutare dopo i controlli in corso, misurare la stabilità del margine netto tra coppia proposta e coppia in carica, distinguendola dal rischio dei prezzi. Nota bibliografica senza nuovi test, modifiche alle strategie o cambi di priorità degli esperimenti già registrati.
+
+[Approfondimento dopo ET63](letteratura-20261216/PREDITTIVITA.md). Per una futura prova sul favorito, isolare quanto aggiunge la frequenza giornaliera di sovraperformance rispetto al rendimento cumulato e alla volatilità del differenziale. Tenere separata la verifica dell’affidabilità del modello sulle alternative scartate. Ipotesi da registrare prima di eventuali calcoli. Priorità, modelli e conti invariati.

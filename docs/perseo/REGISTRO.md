@@ -223,3 +223,7 @@ J aggiunge 13 variabili a KX e aumenta la perdita di allocazione di 18,88% USA, 
 ## Rassegna bibliografica · 16 dicembre 2026
 
 [Selezione e fonti](letteratura-20261216/README.md) · [Indice CSV](letteratura-20261216/articoli.csv). Diciassette lavori individuati su SciSpace e un confronto aggiunto dalla rivista. Collegamento con ET28, ET55–58C e le tabelle disponibili di ET59–62B. Ipotesi su precisione del margine, sovrapposizione delle esposizioni e scelta del numero di ETF. Nessun nuovo esito calcolato, nessuna scheda di prova aperta o promozione.
+
+## 16 dicembre 2026 · Capacità predittiva dopo ET63
+
+[Valutazione dei 18 studi](letteratura-20261216/PREDITTIVITA.md) rispetto a [ET63 e 63B](https://github.com/AM1975MA/Test/blob/def5d648a453bb1c57a233fcaf6b4a527edb3070/research/perseo_20261124/et/et63/README.md). Ipotesi per distinguere i due titolari mediante la frequenza dei vantaggi giornalieri relativi. Approfondimenti distinti sulla precisione osservata fra le alternative scartate, sulla stabilità del margine a nomi fissi e sulla frequenza di selezione dello stesso sfidante. Sola lettura critica. Nessuna nuova prova registrata o eseguita, nessuna promozione.
