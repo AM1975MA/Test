@@ -1,0 +1,4 @@
+market,cash,cash_base,cash_freq,n_diff,correct,ties,random_at_least,delta_log_no3,omitted,delta_log_no1,support_ok,brier_ok,band_ok,cagr_ok,drawdown_ok,stress_ok,omit_ok
+USA,8,6,0,8,3,0,612,-0.141642189863585,2026-06|2025-08|2024-04,-0.1215168140434693,False,False,False,False,True,False,False
+EU,13,10,9,7,7,0,143,-0.06045420965759159,2022-06|2022-09|2022-01,-0.02261755737338374,True,True,False,False,True,False,False
+TR,21,21,11,20,9,0,298,-0.1491592879864255,2022-12|2026-03|2025-01,-0.1219392040173319,True,True,False,False,True,False,False

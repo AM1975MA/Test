@@ -21,7 +21,7 @@ def main():
         prepare(Path(sys.argv[1]).resolve(strict=True),root)
         env=dict(os.environ,AD03_ROOT=str(root),PYTHONDONTWRITEBYTECODE='1',
                  OPENBLAS_NUM_THREADS='1',MKL_NUM_THREADS='1',OMP_NUM_THREADS='1')
-        for script in ('data','predict','accounts','report','check'):
+        for script in ('data','predict','accounts','report','cash','check'):
             print('Executing',script,flush=True)
             subprocess.run([sys.executable,str(HERE/(script+'.py'))],check=True,cwd=HERE,env=env)
     if (HERE/'outputs.sha256').is_file():archive.verify(HERE/'outputs.sha256')
