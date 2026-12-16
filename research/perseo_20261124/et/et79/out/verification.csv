@@ -1,0 +1,4 @@
+market,records,max_ledger_error,n_forecasts,n_paths,order_rows,decisions,omitted
+USA,25,0,4118,25,14629,986,5
+EU,28,0,5949,28,11116,1160,8
+TR,27,0,48177,27,15238,1102,7

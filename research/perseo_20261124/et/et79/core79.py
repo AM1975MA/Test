@@ -5,8 +5,15 @@ H=Path(__file__).resolve().parent
 P=H.parent; O=H/'out'; O.mkdir(exist_ok=True)
 Q=Path(os.environ.get('ET79_Q',P/'inspect')).resolve()
 sys.path[:0]=[str(Q/'prova'),str(Q/'studio')]
-from rettifiche import carica
-from ranking import FIELDS as X,choose
+X=['ORIG','top2','top10','VOL','mom21','MOM','mom126','distance']
+def carica(m):
+    from rettifiche import carica as load
+    from ranking import FIELDS
+    assert FIELDS==X
+    return load(m)
+def choose(a,k):
+    from ranking import choose as decide
+    return decide(a,k)
 from types import SimpleNamespace as NS
 M=['USA','EU','TR']; D=['market','date']; ID=D+['ticker']
 def save(v,k):
