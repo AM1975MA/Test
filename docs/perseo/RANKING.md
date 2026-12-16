@@ -1,5 +1,7 @@
 # R01 · scegliere quale ETF sostituire
 
+> **Specifica di replica.** Il test originario R01 è stato respinto sui prezzi. In ET80 si sono riutilizzati i vincoli sulle sostituzioni. [Stato](STATO.md) · [Nuove priorità](LINEA_RICERCA.md)
+
 [Indice](README.md) · [Disegno e P02](../superpowers/specs/2026-12-12-perseo-design.md) · [Regressione parallela](RENDIMENTI.md) · [Conto](PROTOCOLLO.md)
 
 **Domanda.** A nomi disponibili, pesi e difese invariati, quanto si recupera scegliendo direttamente la migliore azione tra quelle praticabili? La correlazione di rango può crescere mentre si perdono i vincitori in testa. In [F24](DECISIONI.md) è successo. Anche una previsione ben calibrata sull’intero paniere può sovrastimare il vincitore, come in [M6](MODELLI.md).
@@ -13,7 +15,7 @@ Il primo evento F7 attivo del mese è l’unica opportunità. Fuori da tale even
 3. Per ogni azione calcolare prima della decisione il maggior costo stimato di transizione rispetto al piano, in frazione di NAV. Usare le ultime quotazioni ammesse e gli stessi arrotondamenti e lotti del motore. Sono inclusi ticket e costo proporzionale sulle differenze rispetto alle posizioni detenute. Lo scarto può essere negativo. Se il preventivo manca per un’azione valida, conservare il piano, segnalare la data e separarla nelle metriche. Per lo stress tenere fissa la regola di stima base.
 4. Massimizzare il punteggio incluso lo zero. A parità entro 1e−12 preferire il piano, poi posizione ORIG minore, gamba 1 e ID stabile crescente. Applicare il veto di riserva F32 sulla proposta migliore. Se bocciata, conservare il piano senza ripescaggi. Registrare proposta prima del veto, azione finale, obiettivo, ordine ed eseguito. Vietato usare l’apertura futura nel preventivo.
 
-## Modello da preregistrare
+## Modello della prova originaria
 
 Al posto della classifica di tutti i duelli F33, ogni esempio è l’intero insieme di azioni di **una** decisione. Un errore che rinuncia a 3 punti di rendimento pesa più di uno che ne perde 0,1. Tutte le caratteristiche derivano dalla medesima lista F32 di otto campi già disponibili. Usare ORIG, top2, top10, VOL, mom21, MOM, mom126 e distance. Normalizzarle con media e deviazione ponderate del solo training E01, scala unitaria se costante. Niente identificativi di mercato, data o ticker. Non aggiungere filtri di conferma al primo esperimento.
 

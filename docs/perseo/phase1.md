@@ -9,6 +9,6 @@ Linea sospesa il 14 dicembre 2026 su richiesta di Alessandro. Stato integrale pr
 | ET22 | Rischio di errore di Q2 sui dieci e sottogruppi. Nessun vantaggio robusto. |
 | [ET23–D](../../research/perseo_20261124/et/et23/README.md) | Controllo di O8 fuori dalla rosa, taratura sui titolari, confronto con il compagno. Il 7→8 a distanza di tre sedute sui due titolari dà 87 confronti interni, positivi in media fino al nuovo piano e negativi a 21 sedute, con bande che comprendono zero. |
 
-Alla ripresa conservare D su 24 nuovi piani per mercato, astensioni incluse, senza adattamenti. Separare da D il primo 7→8 del solo titolare rispetto al compagno, O7 e O8 persistenti, stratificando per giorni residui e con durata fissa di controllo su dati nuovi. Nessuna automazione avviata. Nessun cambio a UNICA, Q2, Q3, E14 o V01.
+Solo in caso di riapertura di phase1, conservare D su 24 nuovi piani per mercato, astensioni incluse, senza adattamenti. Separare da D il primo 7→8 del solo titolare rispetto al compagno, O7 e O8 persistenti, stratificando per giorni residui e con durata fissa di controllo su dati nuovi. Nessuna automazione avviata. Nessun cambio a UNICA, Q2, Q3, E14 o V01.
 
-[ET24](esperimenti/ET24_20261214_v1.md) apre una verifica separata, per singola serie, senza rosa, piano o selezione di UNICA. Prima va dimostrato un anticipo dei prezzi al di là delle informazioni già disponibili.
+[ET24](esperimenti/ET24_20261214_v1.md) ed ET25–27 hanno esaminato separatamente i singoli strumenti. Le prove sono concluse. [Indice dei risultati](../../research/perseo_20261124/et/README.md) · [Linea di ricerca attuale](LINEA_RICERCA.md).

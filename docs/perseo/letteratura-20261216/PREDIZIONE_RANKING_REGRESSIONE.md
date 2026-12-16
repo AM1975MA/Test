@@ -4,7 +4,7 @@
 
 **Domanda.** Al rinnovo mensile, quali modelli aiutano a scegliere ETF acquistabili in USA, Europa e Trade Republic (TR), a prevederne i rendimenti e a riconoscere una sostituzione che ripaga i costi?
 
-**Decisione di ricerca.** Prima attribuire il vantaggio della coppia alle esposizioni e ai singoli fondi. Il primo modello da provare è una regressione trasversale mensile ispirata a Han e colleghi. In seguito stimare probabilità, mettere alla prova l’ordine dei candidati e correggere il margine del vincitore. Sono cinque passaggi prioritari. I tre successivi richiedono dati ulteriori. L’ordine è il mio giudizio su utilità, rischio di ripetizione e fattibilità. Nessun articolo esaminato convalida direttamente la scelta mensile di due ETF long-only di Perseo al netto dei suoi costi.
+**Aggiornamento dopo [ET79–82](https://github.com/AM1975MA/Test/blob/0ee2fbc3b2c72330719d97c63e11baf7d9b63990/research/perseo_20261124/et/et79/README.md).** Le prove 2–5 sono state eseguite nelle varianti Perseo. La prima resta parziale. Le 6–8 richiedono dati ulteriori. Consultare la [linea di ricerca attiva](../LINEA_RICERCA.md) per il seguito. Il testo conserva le motivazioni e i criteri originari. Nessun articolo esaminato convalida direttamente la scelta mensile di due ETF long-only di Perseo al netto dei suoi costi.
 
 Le sigle S01–S16 identificano le fonti della presente rassegna. I numeri 1–8 indicano priorità, senza assegnare nuovi ID sperimentali. Nessun calcolo di performance nuovo, nessuna preregistrazione, modifica a UNICA, promozione di E14 o avvio di V01. Phase1 resta sospesa. Per il numero di posizioni resta valida [D01-K](https://github.com/AM1975MA/Test/blob/4c96dd8fed77ec810f4c10fce86f7f77451027ea/research/perseo_20261124/et/et28/README.md). Il 50/50 fra i due titolari serve a confrontare i nomi mantenendo fissi i pesi.
 
@@ -30,9 +30,9 @@ Le sigle S01–S16 identificano le fonti della presente rassegna. I numeri 1–8
 4. **Informazione fra settori.** S07–S10 motivano una prova con legami direzionali, distinta dai rendimenti di fondi correlati. S11 è il confronto più vicino sul piano della frequenza e degli strumenti. L’ordine medio, misurato con la correlazione di rango, passa da 0,009 a 0,052 rispetto alla media mobile. La direzione sale dal 51,50% al 53,38% contro le Ridge separate. Sono confronti diversi. Il rango zero viene scelto nel 36,2% dei mesi. Le evidenze a 36 mesi non reggono a 48 o 60 e le strategie economiche hanno anche una gamba corta.
 5. **Quando rinviare.** S02 è un documento di lavoro sul momentum pluriennale. Il rischio di escludere fondi giovani giustifica un controllo su date identiche. S12 trasferisce modelli alle criptovalute. S13 richiede partecipazioni e consensi storici ancora da verificare in H4. S15 e S16 riguardano flussi distinti. I rimborsi aggregati e la componente inattesa giornaliera possono dare segnali diversi. Dopo [U88, U89 e H5–H6](https://github.com/AM1975MA/Test/blob/4c96dd8fed77ec810f4c10fce86f7f77451027ea/docs/perseo/SEGNALI.md) lascerei in attesa i flussi finché non siano ricostruibili osservazione, orario e orizzonte.
 
-## Sequenza vincolante per la proposta di ricerca
+## Sequenza originaria delle otto proposte
 
-La graduatoria specifica l’ordine raccomandato. Prima di ogni calcolo occorre depositare la scheda della singola prova. Una bocciatura impedisce di utilizzare quella modifica a valle come se fosse approvata. Il successivo modello indipendente conserva il proprio controllo congelato. Se mancano dati, annotare il blocco e proseguire solo con verifiche indipendenti.
+La graduatoria documenta l’ordine proposto prima di ET79–82. Prima di ogni calcolo occorre depositare la scheda della singola prova. Una bocciatura impedisce di utilizzare quella modifica a valle come se fosse approvata. Il successivo modello indipendente conserva il proprio controllo congelato. Se mancano dati, annotare il blocco e proseguire solo con verifiche indipendenti.
 
 ### 1 · Che cosa sa scegliere Perseo?
 

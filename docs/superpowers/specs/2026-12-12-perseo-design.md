@@ -1,6 +1,8 @@
 # Perseo · come scegliere due ETF e stimare il rendimento atteso
 
-[Indice della ricerca](../../perseo/README.md) · [Piano eseguibile](../plans/2026-12-12-perseo.md) · 12 dicembre 2026
+> **Disegno storico del 12 dicembre 2026.** Da usare per le repliche di quel ciclo. Per la ripresa consultare [stato](../../perseo/STATO.md) e [priorità](../../perseo/LINEA_RICERCA.md).
+
+[Indice della ricerca](../../perseo/README.md) · [Piano originario](../plans/2026-12-12-perseo.md) · 12 dicembre 2026
 
 **Decisione di progetto.** Misurare prima il valore delle alternative che il sistema può davvero comprare. Confrontare poi due modi di scegliere tra quelle alternative. Uno ordina le sostituzioni in funzione della perdita economica di una scelta sbagliata. L’altro stima in unità di rendimento quanto vale ciascun ETF, tenendo separata la componente comune. Lasciare intatti pesi e difese finché non è chiara l’origine del guadagno.
 

@@ -2,7 +2,7 @@
 
 [Indice](README.md) · [Disegno](../superpowers/specs/2026-12-12-perseo-design.md) · [Scheda di registrazione](REGISTRO.md)
 
-**Stato del 12 dicembre 2026.** Specifica per i prossimi test. I criteri aggiuntivi sono proposte da congelare prima dei risultati. Nessun nuovo modello è stato addestrato per redigere questo protocollo. Le simulazioni passate restano ricerca retrospettiva. F7 storico e U109 congelati. UNICA è il confronto primario per gli interventi, ACCORDO resta in osservazione.
+**Ambito.** Questo documento conserva il protocollo del 12 dicembre 2026 e le sue soglie. I risultati P00–C01 sono nel [registro](REGISTRO.md). Per le nuove proposte leggere la [linea di ricerca](LINEA_RICERCA.md) e fissare prima degli esiti ogni differenza dal protocollo di riferimento. Per le repliche prevale la scheda datata dell’esperimento. V01 resta ferma.
 
 ## P00 e P01 · accettare gli input
 

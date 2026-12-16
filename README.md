@@ -1,9 +1,5 @@
-"# Test" 
-"# Test" 
+# Test
 
 ## Perseo
 
-[Base del progetto ETF e risultati dei test sui tre panieri](research/perseo_20261124/BASE_PROGETTO_ETF.md)
-
-
-[Perseo · piano dei test, ranking, rendimenti attesi e agenti del 12 dicembre 2026](docs/perseo/README.md)
+[Guida al progetto ETF](docs/perseo/README.md) · [Linea di ricerca](docs/perseo/LINEA_RICERCA.md) · [Stato](docs/perseo/STATO.md) · [Registro](docs/perseo/REGISTRO.md) · [Base del progetto e contratto dei dati](research/perseo_20261124/BASE_PROGETTO_ETF.md)

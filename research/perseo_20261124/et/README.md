@@ -1,8 +1,6 @@
 # Perseo · Registro delle ricerche ET
 
-**15 dicembre 2026** · USA, Europa e Trade Republic (TR). UNICA è il riferimento. E14 resta sperimentale, V01 fermo. Nessun aggiornamento operativo.
-
-[phase1](../../../docs/perseo/phase1.md) è sospesa a ET23D. ET24 studia ogni strumento fuori dalla selezione di UNICA. Conservare separati i due filoni.
+**16 dicembre 2026.** [Stato](../../../docs/perseo/STATO.md) · [Linea di ricerca](../../../docs/perseo/LINEA_RICERCA.md) · [Registro e schede](../../../docs/perseo/REGISTRO.md). Il filone [phase1](../../../docs/perseo/phase1.md) è sospeso a ET23D. ET24–27 riguardano verifiche separate.
 
 ## Come proseguire
 
@@ -14,10 +12,29 @@ I pacchetti originali di ricerca contengono prezzi e altre serie con diritti di 
 
 | ID | Rapporto | Stato sintetico |
 |---|---|---|
+| ET79–82 e verifiche B | [Rendimento relativo e ranking](et79/README.md) | Vantaggio predittivo inconclusivo. Cambi respinti. |
+| ET76–78C | [Peso del secondo e diagnosi finale](et78c/README.md) | Chiuso il confronto casuale. MARGINE non promosso. |
+| ET73–75B | [Primo tratto e residuo](et73/README.md) | DUE respinta. [Finestra distinta 2027–28](et73/future/README.md). |
+| ET70–72B | [Durata e filtro economico](et70/README.md) | Filtro respinto. |
+| ET67–69B | [Beneficio netto](et67/README.md) | Evidenza fragile alle omissioni. |
+| ET64–66 | [Margine della coppia](et64/README.md) | Esiti storici, nessuna promozione. |
+| ET63 e 63B | [Coppia e favorito](et63/README.md) | Distinguere valore della coppia e ordine dei due. |
+| ET59–62B | [Disponibilità e calibrazione](et59/README.md) | Separare copertura e origine della calibrazione. |
+| ET55–58C | [Ampliamento europeo](et55/README.md) | Separare i cataloghi 159, 175 e 191. |
+| ET46–54 | [Variabili esterne](et46/README.md) | Nessuna promozione. |
+| ET40–45 | [Informazione fra ETF](et40/README.md) | Nessuna promozione. |
+| ET35–39 | [Pesi continui](et35/README.md) | Nessuna promozione. |
+| ET32–34 | [Contributo del secondo](et32/README.md) | Confronti con favorito e cassa. |
+| D01-K ed ET28–31 | [Numero di ETF](et28/README.md) | Diversificazione libera in ricerca. |
+| FI01–04 e controlli | [Confronti fra coppie](fi01/README.md) | Misurare le date indipendenti. |
+| AD05 e controlli | [Recupero e perdita residua](ad05/README.md) | Distinguere saldo e rendimento futuro. |
+| AD04 e controlli | [Riduzione del favorito](ad04/README.md) | Respinta. Osservazione USA separata. |
+| AD03 e controlli | [Rischio e scelta del secondo](ad03/README.md) | Esclusioni respinte. |
+| AD02 e controlli | [Nomi, numero e pesi](ad02/README.md) | Nessuna promozione. |
 | ET26–27 e 27B | [Anticipo degli assi e segnali fra strumenti](et26/README.md) · [Bande](et26/risultati/bande.csv) | Picchi riprodotti dai segni casuali. I quattro differenziali insieme peggiorano i 30 confronti |
 | ET25 e B | [Traiettoria continua V, R, A](et25/README.md) · [2.083 serie](et25/risultati/indice21.csv) | Nessun guadagno robusto. Verificare sempre la scala sui primi cambi di segno |
 | ET24 e B | [Anticipo dei prezzi sul singolo ETF](et24/README.md) · [2.083 serie](et24/risultati/indice21.csv) | Nessun guadagno individuale robusto a 21 sedute, 1.134 serie con almeno 36 mesi |
-| ET23–ET23D | [Ottanti e traiettoria](et23/README.md) · [87 confronti](et23/risultati/D_comuni.csv) | Regola generale respinta. 7→8 da verificare su nuovi dati |
+| ET23–ET23D | [Ottanti e traiettoria](et23/README.md) · [87 confronti](et23/risultati/D_comuni.csv) | Regola generale respinta. 7→8 sospeso con phase1 |
 | ET22 ed ET22B | [Affidabilità delle previsioni](et22/README.md) · [Tabella interattiva](et22/Perseo_ET22_Affidabilita.html) | Candidatura respinta. Replica eseguibile con gli input derivati inclusi |
 | ET21 | [Fase e residuo](et21/Perseo_ET21_Fase_e_residuo.pdf) · [Metodo](et21/LEGGIMI.md) | Nessun guadagno comune riaddestrando Q2 |
 | ET20 | [Segno della coppia](et20/Perseo_ET20_Fase.pdf) · [Metodo](et20/LEGGIMI.md) | D resta in osservazione sui futuri piani |

@@ -6,7 +6,15 @@
 
 **Versione documentale del 16 dicembre 2026.** La data di questo documento non è la data di registrazione di un futuro esperimento. Le righe di progetto non rappresentano test avviati.
 
-| ID | Stato ora | Prossima prova verificabile | Responsabile |
+## Lettura del registro
+
+[Priorità dopo ET79–82](LINEA_RICERCA.md) · [Ultimo stato verificato](STATO.md) · [Scheda prima degli esiti](#scheda-da-copiare-prima-degli-esiti)
+
+**16 dicembre 2026 · riordino documentale.** L’ipotesi sul mantenimento del titolare è una proposta, ancora senza ID sperimentale. Le osservazioni 2027–28 hanno schede proprie. Le indicazioni nelle righe delle prove concluse descrivono i rispettivi cicli. La linea attiva prevale per l’ordine delle prossime verifiche.
+
+## Esiti e limiti per ciclo
+
+| ID | Stato documentato | Limite o controllo specifico | Responsabile |
 |---|---|---|---|
 | [ET79](esperimenti/2026-12-16_ET79-82_v1.md) e [ET79B](esperimenti/2026-12-16_ET79B_v1.md) | [Inconclusivo sul vantaggio predittivo](https://github.com/AM1975MA/Test/blob/b0717e3fe81f307209a25e7606aa6d1005527875/research/perseo_20261124/et/et79/README.md). LASSO nullo in 60 stime. Foresta sopra 0,25 di Brier nei tre panieri. Sensibilità alla scala successiva. | Conservare i controlli zero e 50%. Verificare su date nuove. | Codex, controlli interni |
 | [ET80](esperimenti/2026-12-16_ET79-82_v1.md) e [ET80B](esperimenti/2026-12-16_ET80B-82B_v1.md) | [Respinta la sostituzione comune](https://github.com/AM1975MA/Test/blob/b0717e3fe81f307209a25e7606aa6d1005527875/research/perseo_20261124/et/et79/README.md). SWAP contro mantenimento −1,20, −1,18, −1,61 punti lordi per piano. Ridge ripete 166 coppie ORIG su 166. Dipendenza da top2 verificata a posteriori. | Distinguere il contributo di un nuovo segnale dall’ordine di partenza. | Codex, controlli interni |
@@ -37,20 +45,23 @@
 | [ET35–39](../../research/perseo_20261124/et/et35/README.md) | Conclusi, nessuna promozione | Verificare su dati nuovi il momento della diversificazione. Tenere tutti gli episodi estremi. UNICA invariata, E14 candidata e V01 ferma | Conto, rischio e verifica |
 | [ET32–34](../../research/perseo_20261124/et/et32/README.md) | Conclusi, nessuna promozione | Tenere uguale la storia dei due ETF anche a peso zero. Verificare su dati nuovi il contributo del 10% rispetto al favorito e alla cassa | Conto e rischio |
 | [D01-K ed ET28–31](../../research/perseo_20261124/et/et28/README.md) | Conclusi, nessuna promozione | K libero in ricerca. Un ETF rende di più ma aumenta le perdite. E14 resta candidata. V01 ferma | Conto e rischio |
-| ET26–27 e 27B | Conclusi | Archiviare le due configurazioni. Nessun vantaggio robusto a 21 sedute | Previsioni per ETF |
+| ET26–27 e 27B | Conclusi | Due configurazioni archiviate. Nessun vantaggio robusto a 21 sedute | Previsioni per ETF |
 | ET25 e B | Conclusi | Nessun vantaggio robusto di velocità, distanze, accelerazione o curvatura sui singoli strumenti | Previsioni per ETF |
 | ET24 e B | Conclusi | Nessun anticipo incrementale robusto a 21 sedute | Previsioni per ETF |
-| [phase1](phase1.md) | Sospesa | Ripresa dai segnali di coppia ET20 e ET23D su dati nuovi | Coppia |
+| [phase1](phase1.md) | Sospesa | ET20 ed ET23D restano punti di archivio fino alla riapertura del filone | Coppia |
 | ET23 | Concluso | O8 non supera la verifica esterna. 7→8 tra i titolari inconclusivo | Direzione e coppia |
 | F36-AUDIT | Ricalcolato, esplorativo | [Riscontro di 173 sezioni per modello](F36.md) | Rendimenti |
-| P00 | Parziale | Manifesti verificati, servono le repliche dai dati e la parità dei piani | Dati e conto |
-| P01 | Proposto | Cronologia, gennaio, disponibilità e confronti storici corretti | Dati |
-| P02 | Proposto | A−B, B−C, C−D e frequenza di interventi possibili | Ranking e conto |
-| R01 | Proposto | Rimpianto sul set di azioni contro mantenimento | Ranking |
-| E01 | Proposto | MSE dei primi dieci contro zero e media locale | Rendimenti |
-| C01 | Proposto | Intero percorso dei conti e stress dei due candidati | Conto |
-| E02 | Sospeso | Solo se l’errore dopo selezione è documentato e il nuovo protocollo è fissato | Rendimenti |
-| V01 | Futuro | Un candidato congelato, potenza e date di riesame | Revisore indipendente |
+| P00 | Superato sul pacchetto del 12 dicembre | 510 file verificati, 208 tabelle riprodotte e 48 percorsi riconciliati. Ripetere la parità a ogni cambio di versione | Dati e conto |
+| P01 e P01-B | Parziali | Cronologia di disponibilità e rettifiche incompleta. Nessuna certificazione di rendimento totale | Dati |
+| P02 | Inconclusivo | Copertura prudente 57/57, 26/58 e 33/57. Solo diagnosi del conto | Ranking e conto |
+| R01 | Respinto sui prezzi | Confronto originario contro mantenimento. Restano utilizzabili i vincoli sulle azioni | Ranking |
+| E01 | Respinto sui prezzi | Nessun vantaggio comune contro zero e media locale. Ristima usata come controllo in ET79 | Rendimenti |
+| C01 | Nessuna candidatura | Nessuna delle sei combinazioni di metodo e mercato supera la prima soglia base | Conto |
+| E02 | Sospeso | Nessuna riapertura implicita da ET81 | Rendimenti |
+| D01, E03, R02 | Diagnosi e varianti archiviate | D01 di attribuzione è distinto da D01-K sulla diversificazione | Diagnosi |
+| V01 | Non avviata | Nessuna candidatura in conferma. Potenza e riesame da fissare prima dell’avvio | Revisore indipendente |
+
+Per le decisioni P00–C01 e le estensioni usare i verbali del [pacchetto del 12 dicembre](https://chatgpt.com/library?file_id=libfile_fde3_f-ebfc655d3be8819181e815af53f276e9_549d1bce98388191a0aeb13709c4eff9&account_id=personal), SHA-256 `a6846e5cf170bd6ec3f5075ea1a22f250fa882f7fa54dbd101680558afef18b2`. Le repliche su input congelati non certificano la disponibilità storica delle informazioni.
 
 ## Scheda da copiare prima degli esiti
 
@@ -90,6 +101,13 @@ Conservare il collegamento a hash, fit, previsioni prima del risultato, controll
 - **INCONCLUSIVO** se campione, supporto o intervalli non consentono il giudizio richiesto. Indicare la quantità di evidenza mancante.
 - **RESPINTO** se il criterio predefinito è violato con dati idonei. Registrare la prima soglia fallita e le altre misure disponibili. Il rigetto di una regola non prova che ogni uso del segnale sia inutile.
 - **CANDIDATO** se supera le condizioni della fase. Specificare la fase successiva e preservare il confronto. Non aggiornare automaticamente il portafoglio.
+
+## Verbali e annotazioni storiche
+
+<details>
+<summary>Espandi le registrazioni precedenti e gli esempi di compilazione</summary>
+
+Le indicazioni di seguito valgono per la data e il protocollo di ciascun esperimento. Le priorità attuali si trovano nella [linea di ricerca](LINEA_RICERCA.md).
 
 ## Esempio compilato in forma abbreviata
 
@@ -271,3 +289,5 @@ J aggiunge 13 variabili a KX e aumenta la perdita di allocazione di 18,88% USA, 
 | CLibera TR | 58/58 | 58 / 57 / 472 | −3,48 [−10,33, +3,36] | −5,29 / +1,13 | −5,54 | −19,70 | Respinto |
 
 V80 manca la soglia economica iniziale in tutti i panieri e perde anche con copertura dei voti al 70% e 90%. Capacità predittiva inconclusiva sui 54 mesi comuni. CLibera EU supera la soglia di crescita base ma fallisce con costo e ritardo congiunti e senza febbraio 2022. C2 perde ovunque contro E14. UNICA invariata, E14 candidata. Replica esatta di 110 file. Archivi dei prezzi nel perimetro privato. Verifiche separate per AD02 e interne per AD02B.
+
+</details>

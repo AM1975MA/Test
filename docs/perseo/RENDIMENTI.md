@@ -1,5 +1,7 @@
 # E01 · quanto rendimento attendersi da ogni ETF
 
+> **Specifica di replica.** Il test originario E01 è stato respinto sui prezzi. In ET79 la ristima di Ridge a scadenza mensile serve da controllo. [Stato](STATO.md) · [Nuove priorità](LINEA_RICERCA.md)
+
 [Indice](README.md) · [Riscontro numerico](F36.md) · [Azioni ammesse](RANKING.md) · [Protocollo](PROTOCOLLO.md)
 
 **Domanda.** Possiamo battere sia la previsione zero sia una media storica semplice sui titoli che arrivano veramente alla scelta? E possiamo stimare bene la differenza fra sfidante e titolare? I due confronti separano un miglioramento del mercato complessivo da quello utile a scegliere i nomi.
