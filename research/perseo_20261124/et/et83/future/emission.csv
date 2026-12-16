@@ -1,0 +1,1 @@
+market,month,date,emitted_utc,open_utc,latest_input_utc,source_commit,input_sha256,rank_sha256,ref1,ref2,orig1,orig2,action,old,challenger,keep,weight,cost,raw,veto,reason,eligible,G_old,G_new,C_old,C_new,P_old,P_new,votes,complete,gate,greedy,both,pair_votes,cut,last_fit,n_fit,hist,basic,plus
