@@ -1,0 +1,4 @@
+market,changes,veto,DETECT,PRED,DISCORD,GROWTH,STRESS,RISK,NO3,EXACT,pass_all
+USA,0,0,False,False,False,False,True,True,False,False,False
+EU,0,0,False,False,False,False,True,True,False,False,False
+TR,18,6,True,False,True,False,False,True,False,False,False
