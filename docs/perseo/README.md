@@ -2,7 +2,7 @@
 
 **Ripresa del 16 dicembre 2026.** [Linea di ricerca](LINEA_RICERCA.md) · [Stato verificato](STATO.md) · [Registro delle prove](REGISTRO.md)
 
-La prima domanda riguarda la scelta fra mantenere un titolare e accettare uno sfidante. In [ET79–82](https://github.com/AM1975MA/Test/blob/0ee2fbc3b2c72330719d97c63e11baf7d9b63990/research/perseo_20261124/et/et79/README.md) la regressione ha selezionato esattamente le stesse coppie di ORIG in 166 casi su 166. Le regole di cambio sono state respinte. UNICA resta il riferimento, E14 la candidata. Ricerca e simulazione, senza ordini reali.
+[ET83](../../research/perseo_20261124/et/et83/README.md) e [ET84–86](../../research/perseo_20261124/et/et84/README.md) hanno verificato il mantenimento dei titolari, le previsioni e la sostituzione. Le varianti restano sotto UNICA nei tre conti. Per il seguito, considerare i costi degli errori sulle decisioni discordanti. UNICA resta il riferimento, E14 la candidata. Ricerca e simulazione, senza ordini reali.
 
 ## Da dove partire
 

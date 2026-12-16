@@ -12,6 +12,7 @@ I pacchetti originali di ricerca contengono prezzi e altre serie con diritti di 
 
 | ID | Rapporto | Stato sintetico |
 |---|---|---|
+| ET84–86 e 86B | [Rendimento dei fondi simili](et84/README.md) | Rendimento relativo, ranking, cambio e conto. Variante respinta. |
 | ET83 e 83B | [Mantenere o cambiare](et83/README.md) | Filtro respinto. Affidabilità della graduatoria inconclusiva. |
 | ET79–82 e verifiche B | [Rendimento relativo e ranking](et79/README.md) | Vantaggio predittivo inconclusivo. Cambi respinti. |
 | ET76–78C | [Peso del secondo e diagnosi finale](et78c/README.md) | Chiuso il confronto casuale. MARGINE non promosso. |

@@ -6,7 +6,7 @@
 
 **Mandato.** Selezione mensile di ETF acquistabili, stima dei rendimenti e controllo del rischio su tre conti separati. USA in USD, EU e Trade Republic (TR) in EUR. Applicare una regola comune e riportare i risultati per conto. Nessuna autorizzazione a operare sui mercati.
 
-**Ultima decisione.** [ET79–82](https://github.com/AM1975MA/Test/blob/0ee2fbc3b2c72330719d97c63e11baf7d9b63990/research/perseo_20261124/et/et79/README.md) lascia UNICA come riferimento ed E14 come candidata. Prima di introdurre altre sostituzioni valutare quando mantenere il titolare. Registrare la nuova ipotesi prima di osservare gli esiti. V01 ferma. Restano sospesi phase1 e i portafogli casuali.
+**Ultima decisione.** [ET83](et/et83/README.md) e [ET84–86](et/et84/README.md) lasciano UNICA come riferimento ed E14 come candidata. Nessuna regola di cambio supera i criteri. Verificare su nuove date i costi degli errori di sostituzione. V01 ferma. Restano sospesi phase1 e i portafogli casuali.
 
 ## Riferimenti e confini della ricerca
 
