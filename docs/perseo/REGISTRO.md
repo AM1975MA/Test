@@ -8,6 +8,7 @@
 
 | ID | Stato ora | Prossima prova verificabile | Responsabile |
 |---|---|---|---|
+| [FI01–04](esperimenti/2026-12-16_FI01-04_v1.md) | In corso · [blocco](https://github.com/AM1975MA/Test/commit/43081254aae096978873ed7382695b4d8359f9ce) | [Rilettura delle 18 fonti](letteratura-20261216/RILETTURA.md), ordinamenti PRET e ID, tutte le coppie, trasferimento e stabilità | Previsione e revisione |
 | [ET72B](esperimenti/2026-12-16_ET72B_v1.md) | Diagnosi in corso | Misurare il costo dei falsi allarmi a parità di cambi evitati, sugli stessi 924 conti TR | Conto |
 | [ET70–72](esperimenti/2026-12-16_ET70-72_v1.md) | In corso | Prevedere il primo cambio e misurare il valore del preavviso su NETTO rispetto a E14 e UNICA | Previsione e conto |
 | [ET69B](https://github.com/AM1975MA/Test/blob/de47dd84b40460703c6bc7d1e08195522d0b5a11/research/perseo_20261124/et/et67/out/random_accounts.csv) | Diagnosi conclusa. [Scheda](esperimenti/2026-12-16_ET69B_v1.md) · [Omissioni](https://github.com/AM1975MA/Test/blob/de47dd84b40460703c6bc7d1e08195522d0b5a11/research/perseo_20261124/et/et67/out/omissions.csv) | TR perde il vantaggio in tre omissioni singole. 304 su 1.000 conti casuali condizionati raggiungono il CAGR di NETTO. Replica esatta di 96 file complessivi | Conto |
