@@ -8,6 +8,7 @@
 
 | ID | Stato ora | Prossima prova verificabile | Responsabile |
 |---|---|---|---|
+| [AD04](esperimenti/2026-12-16_AD04_v1.md) | In corso | Prevedere le perdite del conto sul favorito e verificare la protezione rispetto a frequenza e volatilità | Rischio e conto |
 | [AD03 e AD03B](https://github.com/AM1975MA/Test/blob/9eda9cfd7780e89f3809e34fdf679254673d362b/research/perseo_20261124/et/ad03/README.md) | Concluse. [Protocollo AD03](https://github.com/AM1975MA/Test/commit/0733d63d5b0968cc469bac5debd743594eb2ac29) · [Previsioni](https://github.com/AM1975MA/Test/commit/f94c0c72e9e0841f3c3c6c9376afb5fa9c00911e) · [AD03B](https://github.com/AM1975MA/Test/commit/fc7983f447d847a71342fd6cce63449099fb060a) | Scelte di esclusione respinte, segnale predittivo inconclusivo. Verificare su mesi nuovi il rischio del favorito separatamente dal valore di B rispetto alla cassa | Previsione e conto |
 | [ET64–66](esperimenti/2026-12-16_ET64-66_v1.md) | In corso | Confrontare i due titolari a parità di calendario. Misurare continuità, incertezza e astensione | Previsione e conto |
 | [AD02 e AD02B](https://github.com/AM1975MA/Test/blob/94a290d701e57de9decce37bd42a029381f9c172/research/perseo_20261124/et/ad02/README.md) | Conclusi. [Piano](esperimenti/2026-12-16_AD02_v1.md) · [Estensione](esperimenti/2026-12-16_AD02B_v1.md) | Selezione per voti respinta. Vantaggio europeo del favorito a pesi liberi concentrato in febbraio 2022. Nessuna promozione | Dati, previsione e conto |
