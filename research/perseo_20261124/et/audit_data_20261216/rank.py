@@ -23,9 +23,14 @@ def score(frame,key,columns,y,kind):
             rx=rankdata(x);rx-=rx.mean()
             if np.linalg.norm(rx)*np.linalg.norm(ry)==0: continue
             ic=rx@ry/(np.linalg.norm(rx)*np.linalg.norm(ry))
+            # Freeze names using only scores. Never promote the third choice because a label is absent.
+            origin=t.dropna(subset=[col])
+            x=origin[col].to_numpy()
             cutoff=np.partition(x,-2)[-2];w=(x>cutoff).astype(float)
             w[x==cutoff]=(2-w.sum())/sum(x==cutoff)
-            rows.append(dict(**tag,head=col,n=len(x),ic=ic,top2_log_pp=100*(w@value/2-value.mean())))
+            chosen=origin.loc[w>0,y].to_numpy()
+            spread=100*(w[w>0]@chosen/2-value.mean())
+            rows.append(dict(**tag,head=col,n=len(z),ic=ic,top2_log_pp=spread,missing_selected=int(np.isnan(chosen).sum())))
     return rows,coverage
 def main():
     allrows=[];cover=[]
@@ -46,9 +51,9 @@ def main():
     summary=[]
     for k,v in g.groupby(ids):
         x=v[v.month<'2024'];y=v[v.month>='2024']
-        summary.append(dict(zip(ids,k))|dict(n=len(v),early=len(x),late=len(y),ic=v.ic.mean(),ic_early=x.ic.mean(),ic_late=y.ic.mean(),
+        summary.append(dict(zip(ids,k))|dict(n=len(v),n_spread=v.top2_log_pp.count(),early=len(x),late=len(y),ic=v.ic.mean(),ic_early=x.ic.mean(),ic_late=y.ic.mean(),
            ic_positive=(v.ic>0).sum(),top2_log_pp=v.top2_log_pp.mean(),top2_early=x.top2_log_pp.mean(),top2_late=y.top2_log_pp.mean(),
-           top2_no3=v.top2_log_pp.nsmallest(len(v)-3).mean()))
+           top2_no3=v.top2_log_pp.nsmallest(v.top2_log_pp.count()-3).mean()))
     h=save(summary,'rank_summary')
     base=h[h.catalog=='159']
     print(base.round(4).to_string(index=False))
