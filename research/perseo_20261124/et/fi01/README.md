@@ -54,7 +54,7 @@ FI03 verifica se l’accuratezza relativa già maturata sulle altre coppie aiuta
 | Beneficio sul Brier, positivo se utile | Mesi comuni | USA | EU | TR |
 |---|---:|---:|---:|---:|
 | FI03, aggiunta degli esclusi | 41 | −0,00219 | −0,00111 | +0,00133 |
-| FI04, aggiunta della dispersione | 49 | +0,01345 | −0,00893 | +0,00279 |
+| FI04, aggiunta della dispersione | 49 | +0,01346 | −0,00893 | +0,00279 |
 | FI04, aggiunta della conferma | 49 | −0,01135 | −0,01910 | +0,00716 |
 
 [Medie su date proprie](out/summary34.csv) · [Intersezioni](out/intersection.csv) · [27 contrasti, bande e omissioni](out/bands.csv). 12.000 ricampionamenti sincronizzati a blocchi di mesi per configurazione, blocco principale 6 e controlli 3/12. Nessuno dei 27 intervalli principali al 95% esclude zero. A 12 mesi il solo W−L USA a un mese ha limite inferiore +0,049, che scende a −0,372 alla soglia prudente del 98,75%. Le bande non annullano il riuso dello storico.
