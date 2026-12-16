@@ -80,11 +80,12 @@ def experiment():
     z.to_pickle(TMP/'adjusted.pkl');export(z,'proposals')
     for m in M:save59(z[z.market.eq(m)],'proposals_'+m)
     print(len(z),z.rule.nunique(),flush=True)
-def decisions(m):
-    allp=pd.read_pickle(TMP/'adjusted.pkl')
+def decisions(m,allp=None):
+    extra=allp is not None
+    if not extra:allp=pd.read_pickle(TMP/'adjusted.pkl')
     ans=[];baseplan=pd.read_csv(R/'m5'/f'plan_{m}.csv',parse_dates=['date','known']).set_index('date')
     meta=pa.prova.metadata
-    for cat in ['159','191']:
+    for cat in (['191'] if extra else ['159','191']):
         plans={};details={}
         for rule,p in allp.groupby('rule'):
             if ('159' in rule)!=(cat=='159'):continue
@@ -118,7 +119,9 @@ def decisions(m):
                 cols=AB+['accepted','proposal','calibrated','score','prob']
                 pd.testing.assert_frame_equal(a[cols],ref[cols],check_dtype=False,atol=1.e-10,rtol=0.)
             ans.append(a.reset_index().assign(rule=rule,market=m))
-    d=pd.concat(ans,ignore_index=True);save59(d,'plans_'+m)
+    d=pd.concat(ans,ignore_index=True)
+    if extra:return d
+    save59(d,'plans_'+m)
     print(m,len(d),d.changed.sum(),flush=True)
 if __name__=='__main__':
     if sys.argv[1]=='adjust':experiment()
