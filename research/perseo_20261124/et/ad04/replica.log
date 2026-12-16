@@ -1,0 +1,35 @@
+3 verified private archives and ET28 engine ready
+Executing signals
+        n21  n63  windows
+market                   
+EU       17   49        0
+TR       17   51        4
+USA      21   63      106
+Missing per feature {'lnvol': 0, 'shock': 0, 'downshare': 0, 'underwater': 1, 'market_shock': 0, 'history': 2}
+Executing forecast
+58 monthly prefixes and future perturbations matched. Forecasts saved 174
+Executing relative
+AD04B verified on 174 prefixes
+Executing paths
+ref 54 ledgers checked
+Matched 492 common-state episodes; 42 events.
+ad04 90 ledgers checked
+ad04b 54 ledgers checked
+348 schedules including controls and identical rotations
+Executing evaluate
+All gates passed? {('EU', 'Rel'): False, ('EU', 'Risk'): False, ('TR', 'Rel'): False, ('TR', 'Risk'): False, ('USA', 'Rel'): False, ('USA', 'Risk'): False}
+Executing early
+AD04C checked 246 truncated shadow accounts, 58 expanding fits
+Executing early_accounts
+AD04C 72 accounts, 174 paired episodes
+Executing early_report
+AD04C all gates passed? {'USA': False, 'EU': False, 'TR': False}
+Executing verify
+Recomputed 837 fitted probabilities and 696 continuous estimates. Errors 7.1323367212272615e-09 3.7816971776294395e-16
+Alert and hit counts match
+Accounts 270 marks 468180 simulated fills 120888
+fee_error             1.080025e-12
+return_or_dd_error    6.217249e-15
+month_error           9.700574e-15
+dtype: float64
+AD04 checks passed
