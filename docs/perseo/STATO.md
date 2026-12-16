@@ -123,7 +123,7 @@ Avviare P00 su una copia integra con le versioni delle dipendenze del pacchetto.
 
 ## Letteratura del 16 dicembre 2026
 
-[File individuali S01–S16](letteratura-20261216/inventario_fonti.csv) · 13 PDF da SSRN, SMU, arXiv e MDPI, 588 pagine. S05, S08 e S09 disponibili come schede con collegamenti. Per il recupero usare la versione indicata dall’impronta nell’archivio privato. Verificare a parte la presenza dei singoli file nella sezione Fonti del progetto ETF.
+[File individuali S01–S16](letteratura-20261216/inventario_fonti.csv) · 13 PDF da SSRN, SMU, arXiv e MDPI, 588 pagine. S05, S08 e S09 disponibili come schede con collegamenti. Per il recupero usare la versione indicata dall’impronta nell’archivio privato. Il 16 dicembre 2026 la verifica nel browser, dopo il ricaricamento di Fonti nel progetto ETF, ha confermato una voce per ciascuno dei sedici file e le due fonti precedenti.
 
 [Nuovo ordine delle prove su predizione, ranking e regressione](https://github.com/AM1975MA/Test/blob/b328b0a3290981f9d26ddca37cf326b8e9c5e616/docs/perseo/letteratura-20261216/PREDIZIONE_RANKING_REGRESSIONE.md) · [Sintesi PDF](letteratura-20261216/Perseo_SciSpace_Priorita_ETF.pdf). Per le nuove proposte bibliografiche usare questa sequenza. Prima isolare il contributo dei singoli fondi a esposizioni comparabili, con medie esatte. Primo modello suggerito, regressione trasversale sul rendimento relativo mensile rispetto alla Ridge di E01. Seguono probabilità, ranking delle sostituzioni e correzione del margine selezionato. Nessuna nuova prova avviata. Restano validi i vincoli delle schede già registrate.
 
