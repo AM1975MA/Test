@@ -1,0 +1,1 @@
+market,mi,month,date,known,cutoff,A,B,n,n_late,n_local,n_recent,recent_long,last_end,last_month,fallback,survival,p,direct,early,conditional,late,gain,uncut,local,local_early,local_late,joint_direct,joint,DUE,NETTO,early_05,early_95,late_05,late_95,gain_05,gain_95,signal_sha256,history_sha256,recorded_utc,open_utc,evidence_sha256,previous_record_sha256,status

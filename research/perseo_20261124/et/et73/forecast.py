@@ -3,9 +3,10 @@ from base import *
 from concurrent.futures import ProcessPoolExecutor
 from estimate import fit, REL
 
-def predict(i,f,z,replicas=500):
+def predict(i,f,z,replicas=500,single_market=None):
     test=f.loc[f.mi==i].sort_values('market').reset_index(drop=True)
-    assert list(test.market)==sorted(M) and test.month.nunique()==1
+    expected=sorted(M) if single_market is None else [single_market]
+    assert list(test.market)==expected and test.month.nunique()==1
     date=test.month.iloc[0]+'-01'
     assert test.complete.all() and (test.known<test.date).all() and (test.cutoff<test.date).all()
     assert test[REL].notna().all().all()
