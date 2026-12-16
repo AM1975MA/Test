@@ -8,6 +8,7 @@
 
 | ID | Stato ora | Prossima prova verificabile | Responsabile |
 |---|---|---|---|
+| [ET72B](esperimenti/2026-12-16_ET72B_v1.md) | Diagnosi in corso | Misurare il costo dei falsi allarmi a parità di cambi evitati, sugli stessi 924 conti TR | Conto |
 | [ET70–72](esperimenti/2026-12-16_ET70-72_v1.md) | In corso | Prevedere il primo cambio e misurare il valore del preavviso su NETTO rispetto a E14 e UNICA | Previsione e conto |
 | [ET69B](https://github.com/AM1975MA/Test/blob/de47dd84b40460703c6bc7d1e08195522d0b5a11/research/perseo_20261124/et/et67/out/random_accounts.csv) | Diagnosi conclusa. [Scheda](esperimenti/2026-12-16_ET69B_v1.md) · [Omissioni](https://github.com/AM1975MA/Test/blob/de47dd84b40460703c6bc7d1e08195522d0b5a11/research/perseo_20261124/et/et67/out/omissions.csv) | TR perde il vantaggio in tre omissioni singole. 304 su 1.000 conti casuali condizionati raggiungono il CAGR di NETTO. Replica esatta di 96 file complessivi | Conto |
 | [ET67–69](https://github.com/AM1975MA/Test/blob/de47dd84b40460703c6bc7d1e08195522d0b5a11/research/perseo_20261124/et/et67/README.md) | Conclusi. [Scheda](esperimenti/2026-12-16_ET67-69_v1.md) · [Previsioni](https://github.com/AM1975MA/Test/commit/b0d0f5bbf474b2587bba887f98cb6048d6a84ea9) · [Conti](https://github.com/AM1975MA/Test/commit/6bf02a029bb4a7d9dd9ec97176477731f2fab098) | NETTO mantiene E14 in USA ed EU. In TR 5 interventi favorevoli su 12, +0,89 punti di CAGR e rischio oltre soglia a costi doppi. Nessuna promozione | Previsione e conto |
