@@ -25,6 +25,8 @@ I numeri indicano priorità proposte. [ET83](esperimenti/2026-12-16_ET83_v1.md) 
 
 ## Che cosa cambia dopo le prove
 
+**16 dicembre 2026 · [ET83 e verifica ET83B](https://github.com/AM1975MA/Test/blob/e6fd0d6f4f38607faa08c2a2ea1c0d0353a42c7e/research/perseo_20261124/et/et83/README.md).** [Scheda](esperimenti/2026-12-16_ET83_v1.md) · [Previsioni](https://github.com/AM1975MA/Test/commit/c38040ba0ec3eb9f02b7ff64088ae618e555f15a) · [Perseo_ET83.pdf](https://chatgpt.com/library?file_id=libfile_fde3_f-7bd8bc055e488191a952385007bfa749_549d1bce98388191a0aeb13709c4eff9&account_id=personal). Il filtro di crescita, coerenza e persistenza accetta 52 cambi con esito misurabile su 146 proposte. Solo 20 battono il titolare dopo i costi stimati. Contro il mantenimento perde in media 0,59, 0,23 e 0,81 punti per proposta in USA, EU e TR. I conti continui perdono 2,74, 4,48 e 8,47 punti annui su UNICA. I tre segnali aumentano il Brier locale. Solo 12 mesi comuni per il confronto delle probabilità. ET83B migliora la copertura e non conferma una misura affidabile del ranking. Regola di cambio respinta. Nessuna modifica a UNICA, E14 o V01.
+
 Da gennaio 2022 a ottobre 2026 sono state registrate 58.244 previsioni ETF su 174 piani. Ogni piano appartiene a un mese e a un paniere. Le singole previsioni dello stesso mese condividono informazioni ed esiti di mercato. Il campione varia con la domanda. Le stime trimestrali usano una storia dal 2020. L’ultima valorizzazione è del 2 novembre 2026.
 
 | Misura retrospettiva | USA | EU | TR |

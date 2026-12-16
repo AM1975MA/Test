@@ -12,6 +12,7 @@ I pacchetti originali di ricerca contengono prezzi e altre serie con diritti di 
 
 | ID | Rapporto | Stato sintetico |
 |---|---|---|
+| ET83 e 83B | [Mantenere o cambiare](et83/README.md) | Filtro respinto. Affidabilità della graduatoria inconclusiva. |
 | ET79–82 e verifiche B | [Rendimento relativo e ranking](et79/README.md) | Vantaggio predittivo inconclusivo. Cambi respinti. |
 | ET76–78C | [Peso del secondo e diagnosi finale](et78c/README.md) | Chiuso il confronto casuale. MARGINE non promosso. |
 | ET73–75B | [Primo tratto e residuo](et73/README.md) | DUE respinta. [Finestra distinta 2027–28](et73/future/README.md). |
