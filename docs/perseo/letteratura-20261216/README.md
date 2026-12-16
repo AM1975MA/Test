@@ -1,5 +1,7 @@
 # Perseo ETF · Quando conviene sostituire un titolo in portafoglio?
 
+[Inventario dei file S01–S16](inventario_fonti.csv) · 13 testi in PDF e 3 schede bibliografiche. I PDF restano nell’archivio privato **Perseo_ETF_16_fonti.zip** (SHA-256 `f436f4c91b7433a19bcb16cdfeaa4f851262b49af5968a64acd51fd6c31c6eb7`). Il catalogo riporta versione per impronta, provenienza e istruzioni di ripristino. Il DOI identifica il lavoro di riferimento. Le versioni di archivio possono differire da quella pubblicata.
+
 > **Seguito · 16 dicembre 2026.** [Predizione, ranking e regressione degli ETF](PREDIZIONE_RANKING_REGRESSIONE.md) · [16 schede SciSpace](fonti_predizione.csv). Quattordici aggiunte ai 18 lavori iniziali e due riletture. Per le priorità dopo FI01–04 ed ET75B usare la nuova sequenza di otto prove. Il testo sottostante documenta le proposte precedenti.
 
 > **Aggiornamento del 16 dicembre 2026.** [Rilettura delle 18 fonti](RILETTURA.md) e [risultati FI01–04](https://github.com/AM1975MA/Test/blob/e8bb24022f844849d2f17a8ef95fd6d4812c46cb/research/perseo_20261124/et/fi01/README.md). Il doppio ordinamento di *Frog in the Pan* riguarda l’intero universo. Le prove sul confronto giornaliero fra ETF sono adattamenti separati. La nota originale segue per tracciabilità.

@@ -247,6 +247,8 @@ J aggiunge 13 variabili a KX e aumenta la perdita di allocazione di 18,88% USA, 
 
 ## 16 dicembre 2026 · SciSpace, predizione, ranking e regressione degli ETF
 
+**Raccolta dei documenti.** [Inventario](letteratura-20261216/inventario_fonti.csv) dei 16 file, con titolo, origine, DOI, numero di pagine, byte, SHA-256 e recupero. Verificati titolo, leggibilità e integrità del pacchetto privato. I PDF comprendono versioni di lavoro. [S05](letteratura-20261216/schede/S05_Scheda_Liu_Shrinking_forecasts.md), [S08](letteratura-20261216/schede/S08_Scheda_Ashraf_Trade_network.md) e [S09](letteratura-20261216/schede/S09_Scheda_Yan_Factor_momentum.md) sono schede bibliografiche. Nessuna prova finanziaria avviata.
+
 [Analisi e criteri per otto prove](https://github.com/AM1975MA/Test/blob/b328b0a3290981f9d26ddca37cf326b8e9c5e616/docs/perseo/letteratura-20261216/PREDIZIONE_RANKING_REGRESSIONE.md) · [Catalogo](letteratura-20261216/fonti_predizione.csv) · [Sintesi PDF](letteratura-20261216/Perseo_SciSpace_Priorita_ETF.pdf). Sedici studi, quattordici nuovi rispetto ai diciotto iniziali e due riletture. Cinque priorità con i controlli di Perseo, tre proposte subordinate a dati storici aggiuntivi. Prima verifica consigliata su ET63 con confronti deterministici tra coppie ed esposizioni. Per la parte predittiva distinguere errore sul rendimento relativo, probabilità di superare la mediana, qualità delle sostituzioni e margine netto. Ricerca bibliografica chiusa. Nessun nuovo ID sperimentale, esito di backtest o modifica operativa.
 
 ## 16 dicembre 2026 · AD02 e AD02B, scelta dei nomi, del numero e dei pesi
