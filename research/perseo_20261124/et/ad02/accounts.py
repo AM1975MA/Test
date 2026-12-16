@@ -9,14 +9,14 @@ def pack(f,name):
         with gzip.GzipFile(filename='',fileobj=h,mode='wb',mtime=0,compresslevel=6) as z:
             f.to_csv(z,index=False,float_format='%.14g')
 @lru_cache(maxsize=3)
-def frozen(m):
-    p=pd.read_csv(OUT/'plans.csv',parse_dates=['date'],float_precision='round_trip')
+def frozen(m,extra=False):
+    p=pd.read_csv(OUT/('plans_b.csv' if extra else 'plans.csv'),parse_dates=['date'],float_precision='round_trip')
     return p[p.market==m]
 def tape(c,r,rotation=None):
     if r=='UNICA':
         u,t,_,_=D.native(c.m)
         return np.column_stack((t[:,:-2],np.zeros((c.n,c.cash+2-t.shape[1])),t[:,-2:])),0
-    z=frozen(c.m); names=c.q['tickers']
+    z=frozen(c.m,r in ('C2','CLibera')); names=c.q['tickers']
     if rotation is None:
         z=z[z.rule.eq(r)]
         assert len(z)==len(c.blocks)
