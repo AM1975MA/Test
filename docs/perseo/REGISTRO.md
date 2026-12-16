@@ -1,13 +1,15 @@
 # Registro esperimenti · Perseo
 
+**Ramo attivo** [research/perseo-et-20261214](https://github.com/AM1975MA/Test/tree/research/perseo-et-20261214). [Salvataggio permanente su Test](../../AGENTS.md).
+
 [Indice](README.md) · [Protocollo](PROTOCOLLO.md) · [Agenti](AGENTI.md)
 
 **Versione documentale del 16 dicembre 2026.** La data di questo documento non è la data di registrazione di un futuro esperimento. Le righe di progetto non rappresentano test avviati.
 
 | ID | Stato ora | Prossima prova verificabile | Responsabile |
 |---|---|---|---|
-| [AD01](esperimenti/2026-12-16_AD01_v1.md) | [Protocollo](https://github.com/AM1975MA/Test/commit/73fe57e9a2fe9d579e59da9f8ab0e5fe38c61b71) e [AD01B](https://github.com/AM1975MA/Test/commit/74717664ad152d3d74c1c8eee3e079f59049c833) | Revisione dei pesi, dei tre conti e del ranking. Prima replica tecnica | Revisione indipendente |
-| [ET55–58](esperimenti/2026-12-16_ET55-58_v1.md) | [Protocollo depositato](https://github.com/AM1975MA/Test/commit/0721d14a30dd10ba9367f1e96d8650e5a86a765c) | Riaddestramento F7 e credito locale. [Estensione ET58B](esperimenti/2026-12-16_ET58B_v1.md) | Modelli e conto |
+| [AD01](esperimenti/2026-12-16_AD01_v1.md) | [Protocollo](https://github.com/AM1975MA/Test/commit/73fe57e9a2fe9d579e59da9f8ab0e5fe38c61b71) e [AD01B](https://github.com/AM1975MA/Test/commit/74717664ad152d3d74c1c8eee3e079f59049c833) | Estensione [AD01C](esperimenti/2026-12-16_AD01C_v1.md). Riconciliazione ET58C e controlli dei nomi | Revisione indipendente |
+| [ET55–58C](../../research/perseo_20261124/et/et55/README.md) | Conclusi. [Scheda](https://github.com/AM1975MA/Test/commit/0721d14a30dd10ba9367f1e96d8650e5a86a765c) · [58B](https://github.com/AM1975MA/Test/commit/bc2bde9f0da17a1ec20cfde500da9a2e51e4cc16) · [58C](https://github.com/AM1975MA/Test/commit/df4dc2ff812fbd60eab5998bb28c4e42772e3015) · [Esiti](https://github.com/AM1975MA/Test/commit/00090124f2c8b700db475651572af0bbc1e09012) | Separare disponibilità e storia della calibrazione. Verificare sovrapposizioni EU e TR. Nessuna promozione | Modelli e conto |
 | [ET46–54](../../research/perseo_20261124/et/et46/README.md) | Conclusi, nessuna promozione | Verificare su nuovi dati credito e limiti del peso. Tenere distinte l'Europa geografica e le esposizioni mondiali su Xetra | Segnali, panieri e conto |
 | [ET40–45](../../research/perseo_20261124/et/et40/README.md) | Conclusi, nessuna promozione | Verificare su mesi nuovi come cambia il peso del secondo ETF con gli indicatori di contesto. Conservare tutti i mercati e gli estremi | Apprendimento e verifica |
 | [ET35–39](../../research/perseo_20261124/et/et35/README.md) | Conclusi, nessuna promozione | Verificare su dati nuovi il momento della diversificazione. Tenere tutti gli episodi estremi. UNICA invariata, E14 candidata e V01 ferma | Conto, rischio e verifica |

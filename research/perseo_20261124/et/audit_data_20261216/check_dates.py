@@ -169,6 +169,33 @@ def validate_weights(base, forecasts):
     return out
 
 
+def check_pair_inputs(n, fit):
+    """AD01 supplementary evidence from pair_* tables archived after the freeze.
+
+    Each monthly M6 fit uses only earlier, mature pairs with both targets.
+    This checks counts, distinct origin months and latest maturity at each fit.
+    No date, target, or initial fit from the frozen files is changed.
+    """
+    parts = sorted((ET/'et55/tables').glob(f'pair_{n}_*.csv.gz'))
+    if not parts:
+        return dict(pair_rechecked=0, status='missing_supplement')
+    assert len(parts) == 2
+    data = pd.concat([pd.read_csv(x) for x in parts], ignore_index=True)
+    assert not data.duplicated(DATEKEY+['a','b']).any()
+    assert (data.known < data.date).all() and (data.date < data.end).all()
+    mature = data.dropna(subset=['y', 'dd']).sort_values('end').reset_index(drop=True)
+    month_count = (~mature.date.str[:7].duplicated()).cumsum()
+    for r in fit.itertuples():
+        size = int(mature.end.searchsorted(r.month+'-01', side='left'))
+        assert size == r.n_train and size > 0
+        assert month_count.iat[size-1] == r.n_months
+        assert mature.end.iat[size-1] == r.max_maturity
+    december = data[(data.market=='TR') & (data.date=='2023-12-04')]
+    return dict(pair_rechecked=len(fit), status='matched',
+                pairs_total=len(data), pairs_without_both_targets=len(data)-len(mature),
+                tr_20231204_pairs=len(december), tr_20231204_y=int(december.y.count()))
+
+
 def f7_checks(n, base):
     """Trace maturities and decisions from records, not private fitted functions."""
     rank, pair, scores, plans, cov, prop = [
@@ -252,7 +279,8 @@ def f7_checks(n, base):
                      absent_dates='|'.join(sorted(set(MONTH[24:])-set(dates.index.str[:7]))),
                      dates_no_fit='|'.join(dates.index[dates.pred.eq(0)])))
     rows.append(dict(check='timing_rank_pair', sample='F'+str(n),market='ALL',
-                     observations=len(rank)+len(pair), n_rank_fit=len(rank), n_pair_fit=len(pair)))
+                     observations=len(rank)+len(pair), n_rank_fit=len(rank), n_pair_fit=len(pair),
+                     **check_pair_inputs(n, pair)))
     return rows
 
 

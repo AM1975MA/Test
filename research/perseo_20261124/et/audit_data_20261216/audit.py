@@ -213,15 +213,15 @@ def native():
                 rate=(v.iloc[-1]/v.iloc[0])**(365.2425/(v.index[-1]-v.index[0]).days)-1
                 dd=(v/v.cummax()-1).min()
                 o=tr[(tr.market==m)&(tr.n==n)&(tr.bps==int(fee))&(tr.lag==int(lag))&(tr.date>=str(yr))]
-                if n.isnumeric():
-                    a=ref[(ref.n==int(n))&(ref.bps==int(fee))&(ref.lag==int(lag))&(ref.year==yr)]
+                if n in set(ref.n.astype(str)):
+                    a=ref[(ref.n.astype(str)==n)&(ref.bps==int(fee))&(ref.lag==int(lag))&(ref.year==yr)]
                     assert len(a)==1
                     np.testing.assert_allclose([rate,dd],a[['cagr','mdd']].values[0],rtol=0,atol=1e-11)
                 checks.append(dict(market=m,catalog=n,fee_bp=fee,lag=lag,year=yr,n_orders=len(o),cagr_pct=rate*100,mdd_pct=dd*100))
     save(checks,'native')
     rows=[]
-    for n in ('159','175','191'):
-        p=get('proposals_'+n)
+    for n in ('159','175','191','D159','D191'):
+        p=get('proposals_'+n).query('date >= "2022-01"')
         d=get('plans_'+n)
         d=d[d.date.between('2022-01','2026-11')]
         x=p.merge(d[['date','market','accepted','changed','a','b','proposed_a','proposed_b']],on=['market','date'],suffixes=('','_plan'),validate='1:1')
@@ -241,8 +241,8 @@ def native():
     save(rows,'proposals')
     # Correct identities for interpretations of rejected offers, preserving the original decisions.
     detail=[]
-    for n in ('159','175','191'):
-        t=get('proposals_'+n).rename(columns={'a':'offer_a','b':'offer_b'})
+    for n in ('159','175','191','D159','D191'):
+        t=get('proposals_'+n).query('date >= "2022-01"').rename(columns={'a':'offer_a','b':'offer_b'})
         d=get('plans_'+n)
         j=t.merge(d[['date','market','a','b','accepted','guard','changed']],on=['date','market'],validate='1:1')
         detail.append(j.assign(catalog=n)[['catalog','market','date','end','offer_a','offer_b','a','b','accepted','guard','changed','net']])

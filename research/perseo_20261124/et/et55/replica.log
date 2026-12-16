@@ -1,0 +1,116 @@
+inputs/ETF/Perseo_ET12_ET14_Ricerca.zip: OK
+inputs/ETF/Perseo_ET20_Ricerca.zip: OK
+inputs/ETF/Perseo_ET46-54_Dati.zip: OK
+inputs/ETF/Perseo_M4_Frequenza_Orizzonte_20261211.zip: OK
+inputs/ETF/Perseo_M5_Listwise_Top2_20261211.zip: OK
+inputs/ETF/Perseo_M6_Sintesi_Opportunita_Rischio_20261211.zip: OK
+inputs/ETF/Perseo_Q_Ricerca_20261213.zip: OK
+out/accounts.csv: OK
+out/eu_accounts.csv: OK
+out/eu_nav.csv: OK
+out/eu_orders.csv: OK
+out/eu_plans.csv: OK
+out/eu_summary.csv: OK
+out/eu_universe.csv: OK
+out/forecasts.csv: OK
+out/nav.csv: OK
+out/orders.csv: OK
+out/signals.csv: OK
+USA PLAN F7 REGENERATED PASS
+EU PLAN F7 REGENERATED PASS
+TR PLAN F7 REGENERATED PASS
+EXTRACT TR 2026-11-02 origins 1674 eligible rows 1016238 stats 1648 eval 62568 mismatches [] risk_corr 3.486770452066226e-14 sec 10.5
+EXTRACT USA 2026-11-02 origins 1718 eligible rows 125414 stats 1697 eval 6059 mismatches [] risk_corr 2.303199488054993e-14 sec 4.8
+EXTRACT EU 2026-11-02 origins 1694 eligible rows 158312 stats 1671 eval 6849 mismatches ['2020-01-02', '2021-01-04', '2022-01-03', '2023-01-03', '2024-09-03', '2025-01-02', '2025-09-02', '2026-01-02'] risk_corr 4.699018951725975e-14 sec 5.1
+EXTRACT EU 2026-11-02 origins 1694 eligible rows 176388 stats 1671 eval 7643 mismatches ['2020-01-02', '2021-01-04', '2022-01-03', '2023-01-03', '2024-09-03', '2025-01-02', '2025-09-02', '2026-01-02'] risk_corr 5.3208466439442685e-14 sec 4.8
+EXTRACT EU 2026-11-02 origins 1694 eligible rows 193446 stats 1671 eval 8391 mismatches ['2020-01-02', '2021-01-04', '2022-01-03', '2023-01-03', '2024-09-03', '2025-01-02', '2025-09-02', '2026-01-02'] risk_corr 4.9000173997078166e-14 sec 4.9
+EXTRACT EU 2024-06-14 origins 1096 eligible rows 118070 stats 1076 eval 5325 mismatches ['2020-01-02', '2021-01-04', '2022-01-03', '2023-01-03'] risk_corr 3.9283891455114995e-14 sec 2.6
+parity D_LIST 2.3092638912203256e-14
+parity ridge_raw 1.9949319973733282e-17
+parity top_raw 2.498001805406602e-16
+159 75476 192
+175 76270 192
+191 77018 192
+D159 75476 225
+D191 77018 225
+BUILD USA cut 2026-11-02 pairs 11456 plans 62
+BUILD EU cut 2026-11-02 pairs 8713 plans 46
+BUILD TR cut 2026-11-02 pairs 13135 plans 57
+M6 replica pr 9.996344030316351e-17
+M6 replica pd 9.996344030316351e-17
+M6 replica y 9.985502008591496e-17
+M6 replica dd 9.996344030316351e-17
+USA {'proposal': 32, 'calibrated': 21, 'accepted': 0, 'changed': 0}
+EU {'proposal': 24, 'calibrated': 16, 'accepted': 0, 'changed': 0}
+TR {'proposal': 30, 'calibrated': 19, 'accepted': 4, 'changed': 0}
+BUILD USA cut 2026-11-02 pairs 11622 plans 62
+BUILD EU cut 2026-11-02 pairs 8367 plans 45
+BUILD TR cut 2026-11-02 pairs 12879 plans 57
+USA {'proposal': 31, 'calibrated': 20, 'accepted': 3, 'changed': 3}
+EU {'proposal': 24, 'calibrated': 16, 'accepted': 0, 'changed': 0}
+TR {'proposal': 31, 'calibrated': 20, 'accepted': 4, 'changed': 1}
+BUILD USA cut 2026-11-02 pairs 11349 plans 62
+BUILD EU cut 2026-11-02 pairs 8563 plans 45
+BUILD TR cut 2026-11-02 pairs 13047 plans 57
+USA {'proposal': 33, 'calibrated': 21, 'accepted': 3, 'changed': 3}
+EU {'proposal': 23, 'calibrated': 15, 'accepted': 0, 'changed': 0}
+TR {'proposal': 31, 'calibrated': 20, 'accepted': 5, 'changed': 2}
+BUILD USA cut 2026-11-02 pairs 13517 plans 73
+BUILD EU cut 2026-11-02 pairs 10666 plans 56
+BUILD TR cut 2026-11-02 pairs 14845 plans 65
+USA {'proposal': 50, 'calibrated': 37, 'accepted': 0, 'changed': 0}
+EU {'proposal': 42, 'calibrated': 33, 'accepted': 0, 'changed': 0}
+TR {'proposal': 46, 'calibrated': 35, 'accepted': 4, 'changed': 2}
+BUILD USA cut 2026-11-02 pairs 13390 plans 73
+BUILD EU cut 2026-11-02 pairs 10410 plans 54
+BUILD TR cut 2026-11-02 pairs 14863 plans 65
+USA {'proposal': 51, 'calibrated': 38, 'accepted': 0, 'changed': 0}
+EU {'proposal': 36, 'calibrated': 27, 'accepted': 2, 'changed': 2}
+TR {'proposal': 46, 'calibrated': 35, 'accepted': 6, 'changed': 4}
+ET56–58 episodes 121
+                        loss       mse     brier         w
+market group model                                        
+EU     BASE  LBON   0.000328  0.000031  0.287779  0.319536
+             LKX    0.000338  0.000031  0.287192  0.321663
+             PBON   0.000248  0.000028  0.271678  0.300265
+             PKX    0.000258  0.000028  0.271456  0.299545
+       S175  LBON   0.001046  0.000075  0.289194  0.259860
+             LKX    0.001032  0.000075  0.291049  0.262001
+       S191  LBON   0.001080  0.000080  0.276799  0.212502
+             LKX    0.001061  0.000080  0.283815  0.213347
+TR     BASE  LBON   0.001076  0.000156  0.291915  0.253128
+             LKX    0.001016  0.000152  0.282169  0.257544
+             PBON   0.001056  0.000149  0.280211  0.247943
+             PKX    0.001000  0.000146  0.269597  0.253974
+USA    BASE  LBON   0.001494  0.000184  0.258015  0.188132
+             LKX    0.001457  0.000182  0.255407  0.194664
+             PBON   0.001512  0.000180  0.246567  0.197232
+             PKX    0.001468  0.000179  0.245393  0.204920
+26 x 6 PASS, reconciliation 3.492459654808e-10
+market group model     cagr       mdd  orders  stale  blocked
+   USA  BASE   PKX 0.618753 -0.251703     320      0        0
+   USA  BASE   LKX 0.629369 -0.262017     324      0        0
+   USA  BASE  PBON 0.619496 -0.252436     325      0        0
+   USA  BASE  LBON 0.630199 -0.263204     324      0        0
+    EU  BASE   PKX 0.257757 -0.166964     260      1        0
+    EU  BASE   LKX 0.256094 -0.155948     260      1        0
+    EU  BASE  PBON 0.260898 -0.166567     260      1        0
+    EU  BASE  LBON 0.258395 -0.155323     256      1        0
+    TR  BASE   PKX 0.515180 -0.274228     349      9        0
+    TR  BASE   LKX 0.517321 -0.275632     349      9        0
+    TR  BASE  PBON 0.505551 -0.274518     347      8        0
+    TR  BASE  LBON 0.506213 -0.275685     349      9        0
+    EU  S175   LKX 0.261305 -0.186217     279      7        0
+    EU  S175  LBON 0.258621 -0.186997     279      7        0
+    EU  S191   LKX 0.235150 -0.188789     285      6        0
+    EU  S191  LBON 0.233137 -0.189205     285      6        0
+   USA  BASE UNICA 0.503005 -0.248447     418      0        0
+   USA  BASE   E14 0.568687 -0.209815     323      0        0
+    EU  BASE UNICA 0.243621 -0.188310     261      1        0
+    EU  BASE   E14 0.251578 -0.173317     257      1        0
+    TR  BASE UNICA 0.436851 -0.263140     399      9        0
+    TR  BASE   E14 0.544423 -0.262476     350      9        0
+    EU  S175   E14 0.268113 -0.183182     274      7        0
+    EU  S191   E14 0.228570 -0.191470     293      7        0
+    EU    N2   E14 0.228014 -0.188851     286      7        0
+    EU    N7   E14 0.267013 -0.186727     272      6        0
