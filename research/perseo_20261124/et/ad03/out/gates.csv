@@ -1,0 +1,34 @@
+market,criterion,value,threshold,passed
+USA,solo,6,>=12,False
+USA,pair,52,>=12,True
+USA,Brier vs Base,-0.001547016650969813,>0,False
+USA,lower vs Base,-0.005773720508009225,>0,False
+USA,Brier vs Freq,-0.006256917785605917,>0,False
+USA,lower vs Freq,-0.01925332838590394,>0,False
+USA,Brier vs Fair,-0.0008102207972341105,>0,False
+USA,CAGR,0.01455022652022131,>=0.005,True
+USA,drawdown,-0.06941880319854948,>=-0.01,False
+USA,stress,0.01351582258134121,>=0,True
+USA,omit3,-0.08978270699889836,>=0,False
+EU,solo,4,>=12,False
+EU,pair,54,>=12,True
+EU,Brier vs Base,0.0007280188946652602,>0,True
+EU,lower vs Base,-0.003977263258260493,>0,False
+EU,Brier vs Freq,-0.00258024721464074,>0,False
+EU,lower vs Freq,-0.009971653762600844,>0,False
+EU,Brier vs Fair,0.001478022172664741,>0,True
+EU,CAGR,-0.002084345902950313,>=0.005,False
+EU,drawdown,-7.222473696499865e-06,>=-0.01,True
+EU,stress,-0.002638079728521897,>=0,False
+EU,omit3,-0.02204670298812027,>=0,False
+TR,solo,2,>=12,False
+TR,pair,56,>=12,True
+TR,Brier vs Base,-0.00184385637517507,>0,False
+TR,lower vs Base,-0.006653276558525113,>0,False
+TR,Brier vs Freq,0.003250782616617653,>0,True
+TR,lower vs Freq,-0.009575963898062367,>0,False
+TR,Brier vs Fair,-0.001268209928333807,>0,False
+TR,CAGR,0.00235932881468659,>=0.005,False
+TR,drawdown,4.075802235159465e-07,>=-0.01,True
+TR,stress,-0.0014727667742922,>=0,False
+TR,omit3,-0.01044643784842287,>=0,False
