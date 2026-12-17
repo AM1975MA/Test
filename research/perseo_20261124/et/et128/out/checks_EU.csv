@@ -1,0 +1,14 @@
+key,archive,orders,error
+UNICA-fixed-shock-base,UNICA_on_base,396,0
+UNICA-off-shock-base,UNICA_off_base,374,0
+PO_equal-fixed-shock-base,PO_equal_on_base,381,0
+PO_equal-off-shock-base,PO_equal_off_base,351,0
+PO_mv-fixed-shock-base,PO_mv_on_base,367,0
+PO_mv-off-shock-base,PO_mv_off_base,345,0
+OO_equal-fixed-shock-base,OO_equal_on_base,401,0
+OO_equal-off-shock-base,OO_equal_off_base,375,0
+VO_equal-fixed-shock-base,VO_equal_on_base,394,0
+VO_equal-off-shock-base,VO_equal_off_base,357,0
+UNICA-fixed-shock-cost,UNICA_on_cost,396,0
+UNICA-fixed-shock-lag,UNICA_on_lag,390,0
+UNICA-fixed-shock-joint,UNICA_on_joint,390,0
