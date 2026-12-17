@@ -2,6 +2,8 @@
 
 **17 dicembre 2026.** [Stato](../../../docs/perseo/STATO.md) · [Linea di ricerca](../../../docs/perseo/LINEA_RICERCA.md) · [Registro e schede](../../../docs/perseo/REGISTRO.md). Il filone [phase1](../../../docs/perseo/phase1.md) è sospeso a ET23D. ET24–27 riguardano verifiche separate.
 
+[ET114–117 · Quattro verifiche sui pesi](et114/README.md) · Mantenere la ripartizione di UNICA.
+
 ## Come proseguire
 
 Salvare ogni nuova prova in **AM1975MA/Test** sul ramo di ricerca. Prima dei calcoli, pubblicare la scheda datata in `docs/perseo/esperimenti`. Conservare anche gli esiti negativi, con codice, versioni, previsioni, metriche, verifiche e commit di riferimento. Aggiornare il registro e controllare che il commit sia leggibile su GitHub.

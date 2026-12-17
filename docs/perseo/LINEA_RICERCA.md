@@ -1,4 +1,4 @@
-# Perseo · Linea di ricerca dopo ET108–110
+# Perseo · Linea di ricerca dopo ET114–117
 
 **17 dicembre 2026 · USA, Europa (EU) e Trade Republic (TR).** UNICA resta il riferimento per il conto. E14 resta candidata. F7 fornisce i titolari e il confronto storico. ORIG ordina i fondi prima delle correzioni. V01 è ferma, phase1 e i confronti con portafogli casuali sono sospesi.
 
@@ -7,6 +7,12 @@
 [Rapporto ET79–82](https://github.com/AM1975MA/Test/blob/b0717e3fe81f307209a25e7606aa6d1005527875/research/perseo_20261124/et/et79/README.md) · [Scheda iniziale](https://github.com/AM1975MA/Test/commit/fa5f5463bb5d914beb60190af508f3731679a59e) · [Stime prima della misura](https://github.com/AM1975MA/Test/commit/61f1c4138c9a086c05bc671273780e606215f92b) · [Risultati e codice](https://github.com/AM1975MA/Test/commit/3632fd63cf983b91d4c08951a4bfb9e4950dd5d1)
 
 ## Priorità ed esiti dello storico
+
+**[ET114–117](https://github.com/AM1975MA/Test/blob/ada7d172d0adecaba744fec97557baa43c033c07/research/perseo_20261124/et/et114/README.md) · 17 dicembre 2026 · mantenere i pesi di UNICA.** [Perseo_ET114-117.pdf](https://chatgpt.com/library?file_id=libfile_fde3_f-b45f669c7e4c8191b6fe467820579a8b_549d1bce98388191a0aeb13709c4eff9&account_id=personal) · [Perseo_ET114-117_decisioni.csv](https://chatgpt.com/library?file_id=libfile_fde3_f-98144b16990c819182122edb0f7db5c9_549d1bce98388191a0aeb13709c4eff9&account_id=personal) · [Scheda](https://github.com/AM1975MA/Test/blob/d557561d13fd5017618b0190ac2b5c07c6524e84/docs/perseo/esperimenti/2026-12-17_ET114-117_v1.md) · [Piani congelati](https://github.com/AM1975MA/Test/commit/cc98497f3448b5f2e08b0b24b585c54785bbd800) · [Risultati](https://github.com/AM1975MA/Test/commit/4a85e49ba2abcc134331873f1013be17be04c40b).
+
+**Rialzo e rinunce.** L’ETF da ridurre supera la mediana mensile di almeno 5 punti in 12/53 casi USA, 14/57 EU e 18/53 TR. In TR batte l’altro ETF in 12 di questi 18 mesi, ma solo 10 volte fino al rinnovo F7. Il vantaggio di Brier rispetto alla frequenza diventa incerto con blocchi di 12 mesi. Nessuna riduzione robusta dell’errore sul guadagno sacrificato. Sulle 115 rinunce il valore medio di mantenere i pesi rispetto al rinforzo sistematico è +14,33 pb USA, −11,37 EU e −4,72 TR. Dal 2024 −5,68, −17,95 e −17,97 pb per rinuncia.
+
+**Dimensionamento.** Sulle 52 scelte ET102 ridurre il trasferimento in funzione della volatilità relativa porta il CAGR a 50,59% USA, 24,37% EU e 43,72% TR. Scarti di +0,286, +0,010 e +0,035 punti su UNICA. Tutti gli intervalli economici simultanei comprendono zero. 84 conti riconciliati, 48 riferimenti e 24.804 eseguiti verificati, 24 file replicati incluso il controllo aggiuntivo sugli orizzonti. Sviluppo retrospettivo sugli stessi mesi. UNICA, E14 e V01 invariati. Separato da ET111–113.
 
 **[ET111–113](esperimenti/2026-12-17_ET111-113_v1.md) · 17 dicembre 2026.** Registrate le stime di rialzo, errore e rinuncia al titolare e la scelta della frazione da trasferire. Confronti sulle stesse date, fino a tre ETF soltanto in ricerca.
 
