@@ -10,6 +10,7 @@ if [[ "${1:-check}" == full ]]; then
     sha256sum --quiet -c et119/locked.sha256
     python3 et119/positions.py
     python3 et119/score.py
+    python3 et119/diagnose.py
 fi
 sha256sum --quiet -c et119/locked.sha256
 sha256sum --quiet -c et119/outputs.sha256
