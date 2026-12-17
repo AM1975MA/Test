@@ -16,6 +16,7 @@
 
 | ID | Stato documentato | Limite o controllo specifico | Responsabile |
 |---|---|---|---|
+| [ET99–101](esperimenti/2026-12-17_ET99-101_v1.md) | Registrata la prova del margine atteso di sostituzione. | Probabilità per ruolo, guadagni sacrificati, perdite evitate e preventivo incrementale. | Codex, controlli interni |
 | [ET96–98](esperimenti/2026-12-17_ET96-98_v1.md) | Registrata la previsione del margine netto tra titolari. | Due direzioni, mantenimento, preventivi e costi effettivi. | Codex, controlli interni |
 | [ET93–95](esperimenti/2026-12-17_ET93-95_v1.md) | [Correzione dei pesi respinta](https://github.com/AM1975MA/Test/blob/0f0c9f5dc7b0ffcf66bdb00fcd3948cda1afdc0e/research/perseo_20261124/et/et93/README.md). Migliore riconosciuto in 92/170 coppie. 14 forti vincitori aumentati, 12 ridotti. | Solo 13 mesi comuni informativi. Δ CAGR +0,31 USA, −2,19 EU, +0,36 TR in punti. Ritardo sfavorevole nei tre panieri. | Codex, controlli interni |
 | [ET90–92](esperimenti/2026-12-17_ET90-92_v1.md) | [Correzione del filtro respinta](https://github.com/AM1975MA/Test/blob/7170e165ae0cb221aa5a4b321e492b3839121d84/research/perseo_20261124/et/et90/README.md). I cambi sacrificano forti vincitori, soprattutto negli USA. | Brier senza conferma simultanea. Δ CAGR su UNICA −5,72, 0 e +1,69 punti. TR fragile. Replica 33 file. | Codex, controlli interni |
