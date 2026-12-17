@@ -8,6 +8,8 @@
 
 ## Priorità ed esiti dello storico
 
+**[ET118](esperimenti/2026-12-17_ET118_v1.md) · 17 dicembre 2026.** Riesame per componente e verifica incrociata delle interazioni. Risultato locale, decisione e conto hanno valutazioni distinte.
+
 **[ET114–117](https://github.com/AM1975MA/Test/blob/ada7d172d0adecaba744fec97557baa43c033c07/research/perseo_20261124/et/et114/README.md) · 17 dicembre 2026 · mantenere i pesi di UNICA.** [Perseo_ET114-117.pdf](https://chatgpt.com/library?file_id=libfile_fde3_f-b45f669c7e4c8191b6fe467820579a8b_549d1bce98388191a0aeb13709c4eff9&account_id=personal) · [Perseo_ET114-117_decisioni.csv](https://chatgpt.com/library?file_id=libfile_fde3_f-98144b16990c819182122edb0f7db5c9_549d1bce98388191a0aeb13709c4eff9&account_id=personal) · [Scheda](https://github.com/AM1975MA/Test/blob/d557561d13fd5017618b0190ac2b5c07c6524e84/docs/perseo/esperimenti/2026-12-17_ET114-117_v1.md) · [Piani congelati](https://github.com/AM1975MA/Test/commit/cc98497f3448b5f2e08b0b24b585c54785bbd800) · [Risultati](https://github.com/AM1975MA/Test/commit/4a85e49ba2abcc134331873f1013be17be04c40b).
 
 **Rialzo e rinunce.** L’ETF da ridurre supera la mediana mensile di almeno 5 punti in 12/53 casi USA, 14/57 EU e 18/53 TR. In TR batte l’altro ETF in 12 di questi 18 mesi, ma solo 10 volte fino al rinnovo F7. Il vantaggio di Brier rispetto alla frequenza diventa incerto con blocchi di 12 mesi. Nessuna riduzione robusta dell’errore sul guadagno sacrificato. Sulle 115 rinunce il valore medio di mantenere i pesi rispetto al rinforzo sistematico è +14,33 pb USA, −11,37 EU e −4,72 TR. Dal 2024 −5,68, −17,95 e −17,97 pb per rinuncia.
