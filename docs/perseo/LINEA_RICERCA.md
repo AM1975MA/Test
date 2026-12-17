@@ -8,6 +8,8 @@
 
 ## Priorità ed esiti dello storico
 
+**[ET111–113](esperimenti/2026-12-17_ET111-113_v1.md) · 17 dicembre 2026.** Registrate le stime di rialzo, errore e rinuncia al titolare e la scelta della frazione da trasferire. Confronti sulle stesse date, fino a tre ETF soltanto in ricerca.
+
 **[ET108–110](https://github.com/AM1975MA/Test/blob/5be4517e0263c7ebdfb6daa40202435e08862008/research/perseo_20261124/et/et108/README.md) · 17 dicembre 2026 · recupero dei forti insufficiente.** [Perseo_ET108-110.pdf](https://chatgpt.com/library?file_id=libfile_fde3_f-dce37e7585308191a5b6f37a9b5ebdd1_549d1bce98388191a0aeb13709c4eff9&account_id=personal) · [Perseo_ET108-110_decisioni.csv](https://chatgpt.com/library?file_id=libfile_fde3_f-c543b13fefe88191a28d2060a95b22a0_549d1bce98388191a0aeb13709c4eff9&account_id=personal) · [Protocollo](https://github.com/AM1975MA/Test/blob/f33de0a8e38f62b189b150527262f163c1397daf/docs/perseo/esperimenti/2026-12-17_ET108-110_v1.md) · [Previsioni](https://github.com/AM1975MA/Test/commit/417723d53f064c34d0e828629d0103d12b225ac1) · [Conti e verifiche](https://github.com/AM1975MA/Test/commit/261c40f7b506048761afb0bfea838ddfcd43456f).
 
 **Il significato dei 33 esclusi.** ET105 lasciava passare appena 6 proposte su 146 esiti verificabili, di cui una delle 34 forti. Fra i 33 esclusi, 27 battevano anche il titolare al netto dei costi. La correzione sullo sfidante selezionato ne recupera 2. Il confronto simmetrico ne recupera 17 a peso fisso, 16 arrivano in posizione e 14 aiutano il conto alla prova di omissione individuale. Tuttavia, dei 60 nuovi cambi misurabili, 38 sono sfavorevoli.

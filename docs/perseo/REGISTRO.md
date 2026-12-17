@@ -16,6 +16,7 @@
 
 | ID | Stato documentato | Limite o controllo specifico | Responsabile |
 |---|---|---|---|
+| [ET111–113](esperimenti/2026-12-17_ET111-113_v1.md) | Registrato il dimensionamento parziale. | Tre stime, quote 0–100%, mantenimento, metà e intero sulle stesse date. | Codex, controlli interni |
 | [ET108–110](esperimenti/2026-12-17_ET108-110_v1.md) | [Recupero dei forti insufficiente](https://github.com/AM1975MA/Test/blob/5be4517e0263c7ebdfb6daa40202435e08862008/research/perseo_20261124/et/et108/README.md). | 17 dei 27 forti utili recuperati, 38 nuovi cambi dannosi. Δ CAGR su UNICA −0,03 / −12,49 / −5,33 pp. | Codex, controlli interni |
 | [ET105–107](esperimenti/2026-12-17_ET105-107_v1.md) | [Previsione diretta respinta](https://github.com/AM1975MA/Test/blob/f6a3cbb5405da2fe4d821072a5150f64e59b7437/research/perseo_20261124/et/et105/README.md). | 6 cambi su 154. Persi 27 sfidanti forti convenienti. Δ CAGR su UNICA −0,72 / 0,00 / −0,39 pp. | Codex, controlli interni |
 | [ET102–104](esperimenti/2026-12-17_ET102-104_v1.md) | [Rinforzo selettivo respinto](https://github.com/AM1975MA/Test/blob/8824a23277f252262eda68000cdb70704962a310/research/perseo_20261124/et/et102/README.md) | A pari rischio attivo +2,13 punti USA, −0,27 EU e +0,01 TR sul sistematico. Rischio USA oltre soglia. [Piani](https://github.com/AM1975MA/Test/commit/0960f38fdb0f5743bf7b00caeda8902b2927b429) · [Misure](https://github.com/AM1975MA/Test/commit/ebfda1c709d74c39c9bbe44c7d89e6f82cab48a2). | Codex, replica interna dei 26 file |
