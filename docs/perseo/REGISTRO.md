@@ -18,6 +18,7 @@
 
 | ID | Stato documentato | Limite o controllo specifico | Responsabile |
 |---|---|---|---|
+| [ET122–125](esperimenti/2026-12-17_ET122-125_v1.md) | [Segno a parità di rischio, 15 componenti](https://github.com/AM1975MA/Test/blob/bbe105066a3a801734581f0fcaee5e98efb15061/research/perseo_20261124/et/et122/README.md). | Ipotesi EU da conservare. Vantaggio incerto sul caso. 72 conti. | Codex, controlli interni |
 | [ET119–121](esperimenti/2026-12-17_ET119-121_v1.md) | [Ampiezza informativa, segno incerto](https://github.com/AM1975MA/Test/blob/9d427ef35ccb1211af1ec1d0f083912037cf8bbe/research/perseo_20261124/et/et119/README.md). | 5.811 rialzi relativi. AUC TR migliore di ORIG, incremento sulla volatilità incerto. | Codex, controlli interni |
 | [ET118B](esperimenti/2026-12-17_ET118B_v1.md) | [Compatibilità con la soglia](https://github.com/AM1975MA/Test/blob/99766a535e8dbe4563cad1e20c913ad033ff891f/research/perseo_20261124/et/et118b/README.md). Merito locale USA incerto. | 1.848 azioni simulate. Nessuna interazione precisa, nessun nuovo conto. | Codex |
 | [ET121B](esperimenti/2026-12-17_ET121B_v1.md) | [Rosa e scelta](https://github.com/AM1975MA/Test/blob/99766a535e8dbe4563cad1e20c913ad033ff891f/research/perseo_20261124/et/et121b/README.md). Graduatoria TR da conservare. | 1.566 coppie. Contributo rispetto alla volatilità incerto. | Codex |

@@ -46,6 +46,7 @@ Il coordinatore confronta mantenimento, sostituzione, variazione del peso e liqu
 | HF04 e F9 | Conservare come ipotesi di stima. In HF04 piccolo vantaggio incerto e 0 decisioni cambiate su 156. | La regola provata non sfrutta la modifica. |
 | ET55 | Conservare il risultato di ordinamento EU. | I 15 cambi bloccati perdevano in media. Evitare di eliminare automaticamente il filtro. |
 | ET108 ed ET111 | Beneficio locale USA da verificare. In EU e TR ET111 è peggiore nella stima puntuale. | Non promuovere gli abbinamenti. Nessuna interazione di soglia provata. |
+| [ET122–125](https://github.com/AM1975MA/Test/blob/bbe105066a3a801734581f0fcaee5e98efb15061/research/perseo_20261124/et/et122/README.md) | Conservare persistenza e accelerazione EU come ipotesi, oltre alle fasce scalate nei tre panieri. | Segno incerto sul caso. Nessun vantaggio uniforme nei pesi, nessuna promozione. |
 | ET119–121B | Conservare il risultato di graduatoria TR contro ORIG. Vantaggio incerto rispetto alla volatilità. | Nessuna prova di un miglior selettore finale o di un conto migliore. |
 
 Prossima priorità di ricerca per l’orchestrazione. Verificare su dati nuovi la qualità delle fasce di rischio dei titolari, a previsione centrale fissa. Misurare separatamente se la fascia aiuta a dimensionare l’esposizione. Non cambiare le raccolte già registrate.

@@ -6,6 +6,8 @@
 
 [ET114–117 · Quattro verifiche sui pesi](et114/README.md) · Mantenere la ripartizione di UNICA.
 
+[ET122–125 · Segno a parità di rischio](et122/README.md) · Diagnosi per componente, coppie e quattro prove sui pesi.
+
 [ET119–121 · Forti rialzi su tutto il catalogo](et119/README.md) · Verifica della previsione e degli scarti nella graduatoria.
 
 ## Come proseguire
