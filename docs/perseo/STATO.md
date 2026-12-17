@@ -10,7 +10,9 @@
 
 **Conto D2.** Dimezzando un solo peso fino al piano F7 successivo, lo scarto annuo composto rispetto a UNICA è −4,90 punti USA, 0 EU e +1,69 TR. In USA la flessione massima scende dal 24,84% al 17,41%, con 11 dei 17 allarmi su UNG. In EU nessun allarme. In TR lo scarto passa a −0,71 senza il 2 ottobre 2026 e a +0,71 togliendo entrambi i mesi di allarme privi di esito. L'unico caso grave intercettato in TR non modifica gli ordini. Stop e rientri cambiano l'entità dei risultati. Nessuna conferma simultanea. Controlli interni e replica su 38 file, senza validazione indipendente.
 
-**Prossima ipotesi da registrare.** A parità di volatilità, si riescono a distinguere i forti ribassi relativi dai forti rialzi? Stimare separatamente le due probabilità e verificare su date nuove se le perdite evitate superano i rialzi sacrificati e i costi. Conservare il confronto con il mantenimento del titolare. Nessuna esclusione per strumento e nessuna nuova regola attiva.
+**[ET90–92](esperimenti/2026-12-17_ET90-92_v1.md) · 17 dicembre 2026.** Registrata la verifica dei grandi rialzi sacrificati e della direzione a parità di rischio. Nessun intervento reale.
+
+**Ipotesi ET90–92.** A parità di volatilità, si riescono a distinguere i forti ribassi relativi dai forti rialzi? Stimare separatamente le due probabilità e verificare su date nuove se le perdite evitate superano i rialzi sacrificati e i costi. Conservare il confronto con il mantenimento del titolare. Nessuna esclusione per strumento e nessuna nuova regola attiva.
 
 ## Verifiche precedenti
 

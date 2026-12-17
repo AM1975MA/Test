@@ -12,6 +12,8 @@
 
 **16 dicembre 2026 · riordino documentale.** L’ipotesi sul mantenimento del titolare è registrata in [ET83](esperimenti/2026-12-16_ET83_v1.md). Le osservazioni 2027–28 hanno schede proprie. Le indicazioni nelle righe delle prove concluse descrivono i rispettivi cicli. La linea attiva prevale per l’ordine delle prossime verifiche.
 
+**[ET90–92](esperimenti/2026-12-17_ET90-92_v1.md) · 17 dicembre 2026.** Registrata la verifica dei grandi rialzi sacrificati e della direzione a parità di rischio. Nessun intervento reale.
+
 ## Esiti e limiti per ciclo
 
 | ID | Stato documentato | Limite o controllo specifico | Responsabile |
