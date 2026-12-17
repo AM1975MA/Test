@@ -4,6 +4,8 @@
 
 ## Ultimo ciclo verificato
 
+**[ET108–110](esperimenti/2026-12-17_ET108-110_v1.md) · 17 dicembre 2026.** Registrate la calibrazione sullo sfidante selezionato e la prova simmetrica per recuperare rialzi utili. Fisse le proposte ET83. Verifica delle perdite riaperte e confronto a pari attività.
+
 **[ET105–107](https://github.com/AM1975MA/Test/blob/f6a3cbb5405da2fe4d821072a5150f64e59b7437/research/perseo_20261124/et/et105/README.md) · 17 dicembre 2026 · confronto diretto respinto.** [Perseo_ET105-107.pdf](https://chatgpt.com/library?file_id=libfile_fde3_f-2fc9e967776481918abd210cfe98c79d_549d1bce98388191a0aeb13709c4eff9&account_id=personal) · [Perseo_ET105-107_decisioni.csv](https://chatgpt.com/library?file_id=libfile_fde3_f-94f7bc22f618819183f068310d338f2f_549d1bce98388191a0aeb13709c4eff9&account_id=personal) · [Protocollo](https://github.com/AM1975MA/Test/blob/827db3660dec40fd4e247a84ce96da608c473af9/docs/perseo/esperimenti/2026-12-17_ET105-107_v1.md) · [Previsioni](https://github.com/AM1975MA/Test/commit/6201a98853b3808f0bbca492872079266dede54e) · [Conti e verifiche](https://github.com/AM1975MA/Test/commit/f87a00487cd5782cef4ded14b1780c158d691072).
 
 **Il costo di tenere il titolare.** Delle 154 proposte ET83, 146 hanno un esito mensile verificabile. Stimando direttamente il differenziale, si accetta un cambio negli USA, nessuno in EU e cinque su TR. Due sono redditizi. Dei 34 sfidanti almeno 5 punti sopra la mediana, 33 restano esclusi e 27 avrebbero battuto anche il titolare al netto dei costi. La regola evita 79 degli 83 cambi sfavorevoli. Dal 2024 respinge tutte le 88 proposte, fra cui 38 convenienti su 83 misurabili.
