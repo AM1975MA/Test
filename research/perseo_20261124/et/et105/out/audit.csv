@@ -1,0 +1,4 @@
+market,accounts,orders,max_nav_error,coverage,no_forecast,missing,enough_changes,beats_unica,passes_stress,maxdd_ok,beats_f7,robust_loo,log_ex3,forecast_pass,decision_pass,economic_lower_positive
+USA,30,418,0,45,0,1,False,False,False,True,True,False,False,False,False,False
+EU,28,261,0,55,0,0,False,False,True,True,True,,False,False,False,False
+TR,34,406,0,46,0,7,False,False,False,True,True,False,False,False,False,False
