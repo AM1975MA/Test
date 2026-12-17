@@ -8,6 +8,8 @@
 
 [ET96–98](../../research/perseo_20261124/et/et96/README.md) conferma i pesi di UNICA dopo il confronto fra costo di spostamento e rialzo sacrificato. Negli USA il calo massimo peggiora oltre il limite di rischio. In EU e TR lo spostamento riduce il rendimento.
 
+[ET102–104](../../research/perseo_20261124/et/et102/README.md) verifica se il modello sa quando rafforzare il fondo più pesato. Il valore aggiunto della scelta dei mesi rimane incerto. Conservare UNICA.
+
 ## Da dove partire
 
 | Esigenza | Documento | Uso |

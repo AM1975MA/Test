@@ -12,6 +12,7 @@ I pacchetti originali di ricerca contengono prezzi e altre serie con diritti di 
 
 | ID | Rapporto | Stato sintetico |
 |---|---|---|
+| ET102–104 | [Rinforzo selettivo e rischio](et102/README.md) | 52 aumenti, 50 valutabili. Vantaggio sul sistematico incerto. Pesi invariati. |
 | ET99–101 ed ET100B | [Probabilità per ruolo e costo delle uscite](et99/README.md) | 86 coppie su 170. Filtro respinto. Replica dei 35 file e verifica di 74 conti. |
 | ET96–98 | [Trasferimenti fra titolari](et96/README.md) | 59 utili su 116 misurabili. Rischio USA oltre soglia, scarto negativo EU e TR. Pesi invariati. |
 | ET93–95 | [Traiettoria, ranking e pesi](et93/README.md) | 42 modifiche, 21 utili a pesi fissi. Correzione respinta. |

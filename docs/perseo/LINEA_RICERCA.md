@@ -1,4 +1,4 @@
-# Perseo · Linea di ricerca dopo ET99–101
+# Perseo · Linea di ricerca dopo ET102–104
 
 **17 dicembre 2026 · USA, Europa (EU) e Trade Republic (TR).** UNICA resta il riferimento per il conto. E14 resta candidata. F7 fornisce i titolari e il confronto storico. ORIG ordina i fondi prima delle correzioni. V01 è ferma, phase1 e i confronti con portafogli casuali sono sospesi.
 
@@ -8,7 +8,13 @@
 
 ## Priorità ed esiti dello storico
 
-**[ET102–104](esperimenti/2026-12-17_ET102-104_v1.md) · 17 dicembre 2026.** Registrato il confronto del rinforzo selettivo del fondo più pesato con quello sistematico a rischio confrontabile. Sviluppo retrospettivo, nessuna modifica a UNICA.
+**[ET102–104](https://github.com/AM1975MA/Test/blob/8824a23277f252262eda68000cdb70704962a310/research/perseo_20261124/et/et102/README.md) · 17 dicembre 2026 · rinforzo selettivo respinto.** [Perseo_ET102-104.pdf](https://chatgpt.com/library?file_id=libfile_fde3_f-ffa0b750ed2c8191bcfaafedd3911a23_549d1bce98388191a0aeb13709c4eff9&account_id=personal) · [Perseo_ET102-104_decisioni.csv](https://chatgpt.com/library?file_id=libfile_fde3_f-642b03e1ae8c8191873dabc9971c05bb_549d1bce98388191a0aeb13709c4eff9&account_id=personal) · [Protocollo](https://github.com/AM1975MA/Test/blob/517d9e68ce154345c9e7927f4b46d8f5824d86b5/docs/perseo/esperimenti/2026-12-17_ET102-104_v1.md) · [Piani congelati](https://github.com/AM1975MA/Test/commit/0960f38fdb0f5743bf7b00caeda8902b2927b429) · [Conti, intervalli e replica](https://github.com/AM1975MA/Test/commit/ebfda1c709d74c39c9bbe44c7d89e6f82cab48a2).
+
+**Quando aumentare il peso dominante.** Sui 174 piani già osservati, il modello di ET96 sceglie 52 volte di trasferire il 10% della quota congiunta al fondo più pesato. Nei 50 casi con scadenza osservata il rinforzo scelto rende in media +76,05 pb USA, +0,88 EU e +2,28 TR. Nei 115 casi scartati avrebbe reso −14,33, +11,37 e +4,72 pb. Solo negli USA la previsione riduce l'errore rispetto sia a zero sia alla media storica.
+
+**Concentrazione e rischio.** Scarto di CAGR rispetto a UNICA +4,75 punti USA, +0,02 EU e −0,45 TR. Il rinforzo sistematico ottiene già +3,60 negli USA. La scelta dei mesi aggiunge +1,15 punti rispetto al sistematico negli USA, −1,14 EU e +0,34 TR. A parità di rischio attivo, equiparato solo a posteriori, gli scarti diventano +2,13, −0,27 e +0,01 punti. Gli intervalli simultanei sul vantaggio logaritmico comprendono zero. Il calo massimo USA peggiora di 2,48 punti. Togliendo i tre mesi più favorevoli alla selezione, lo scarto logaritmico sul sistematico è negativo nei tre mercati. Riprodotti 26 file e verificati 120 conti. UNICA invariata.
+
+**Prossima verifica sui pesi.** Su mesi nuovi misurare se il segnale evita di ridurre ETF che stanno per guadagnare più di quello rinforzato. Registrare anche i guadagni persi astenendosi. Confrontare con il rinforzo sistematico, separare i contributi dei due fondi e verificare la dipendenza da singoli mesi e ticker. Nessuna nuova raccolta attivata.
 
 **[ET99–101 ed ET100B](https://github.com/AM1975MA/Test/blob/7577b60bb53a2825dc6dbbf746bd535b2776db69/research/perseo_20261124/et/et99/README.md) · 17 dicembre 2026 · filtro di sostituzione respinto.** [Perseo_ET99-101.pdf](https://chatgpt.com/library?file_id=libfile_fde3_f-027bf68f56948191993a74a68d9ed3c9_549d1bce98388191a0aeb13709c4eff9&account_id=personal) · [Scheda iniziale](https://github.com/AM1975MA/Test/commit/3eb50606bfb265d021193ecccb4c22a8ccde3142) · [Previsioni](https://github.com/AM1975MA/Test/commit/360ab75ac48005fb38fcb180023c7d0bad59fb16) · [Diagnosi aggiunta dopo il conteggio dei cambi](https://github.com/AM1975MA/Test/commit/479f6d9ae9cf2b33a14ed66a06fe890896123ca8) · [Estensione](https://github.com/AM1975MA/Test/commit/0c93c58b1e49c1c2a2b35f3967a98d802f9ad92e) · [Esiti e replica](https://github.com/AM1975MA/Test/commit/f848156e293b938659804a53def94e35cdcd3b7e).
 
@@ -23,8 +29,6 @@
 **Trasferimento fra i titolari.** A nomi invariati, confrontare il mantenimento con lo spostamento del 10% della quota congiunta nelle due direzioni. La regressione considera il contributo atteso di entrambi gli ETF, il costo incrementale e una riserva per il ripristino. Fino al piano F7 successivo risultano utili 30/47 trasferimenti USA, 18/40 EU e 11/29 TR. Netto medio per trasferimento rispettivamente +43,43, −8,77 e −23,19 pb sul conto. In 17 dei 57 insuccessi il fondo aumentato ha dato un contributo positivo inferiore al guadagno sacrificato sul cedente.
 
 **Conto e rischio.** In 58 mesi per mercato lo scarto di CAGR rispetto a UNICA è +4,72 punti USA, −0,99 EU e −2,10 TR. Lo stress combinato lascia +3,81, −0,75 e −2,34. Negli USA il calo massimo peggiora di 2,48 punti contro il limite di un punto. Solo gli USA riducono l'errore rispetto a zero e ai soli costi. Gli intervalli simultanei principali includono zero. Replica interna dei 26 file e riscontro di 24 conti di controllo, senza dati nuovi.
-
-**Prossima verifica sui pesi.** A posteriori, negli USA sono riusciti 22 aumenti su 26 del fondo già più pesato e 8 su 21 verso quello minore. In EU e TR il primo gruppo guadagna in media solo 0,9 e 2,3 pb. Su mesi nuovi verificare se la previsione aggiunge valore rispetto al semplice aumento della quota dominante, a parità di rischio. Nessun filtro aggiunto.
 
 **[ET93–95](https://github.com/AM1975MA/Test/blob/0f0c9f5dc7b0ffcf66bdb00fcd3948cda1afdc0e/research/perseo_20261124/et/et93/README.md) · 17 dicembre 2026 · conservare i pesi di UNICA.** [Perseo_ET93-95.pdf](https://chatgpt.com/library?file_id=libfile_fde3_f-d61dd7c3506881918ba4c07e054ffbef_549d1bce98388191a0aeb13709c4eff9&account_id=personal) · [Scheda e cinque studi SciSpace](https://github.com/AM1975MA/Test/commit/21bcb93cfaf235f01d270880057f4239b6cc2bf1) · [Previsioni congelate](https://github.com/AM1975MA/Test/commit/f1ddc246665c6c92f193722e0797f3893340a5f9) · [Risultati e replica](https://github.com/AM1975MA/Test/commit/a1dfb952a3b133a8242bb2be05e08ee7b2afe9d4).
 
