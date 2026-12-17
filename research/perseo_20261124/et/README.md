@@ -1,5 +1,7 @@
 # Perseo · Registro delle ricerche ET
 
+[ET127 · Primo orchestratore](et127/README.md) · 216 conti con rose, selettori, pesi, stop e costi. [Risultati](et127/Perseo_ET127_conti.csv)
+
 [ET126 · Classifica dei componenti](et126/README.md) · 15 layer, 46 confronti sui tre panieri. [Tabella](et126/Perseo_ET126_classifiche.csv)
 
 **17 dicembre 2026.** [Stato](../../../docs/perseo/STATO.md) · [Linea di ricerca](../../../docs/perseo/LINEA_RICERCA.md) · [Registro e schede](../../../docs/perseo/REGISTRO.md). Il filone [phase1](../../../docs/perseo/phase1.md) è sospeso a ET23D. ET24–27 riguardano verifiche separate.
