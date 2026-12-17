@@ -1,0 +1,4 @@
+market,calendar,complete,catalog,total,pred,any_pred,possible,valid,scored,no_prediction,unpredicted_winners,rep_without_history,reps_missing_model,fallback_months,distinct_winners
+EU,58,58,159,9222,8265,157,9222,8641,8255,386,29,0,19,3,120
+TR,58,55,1848,107184,71605,1748,101640,74487,65953,8534,429,0,179,0,1157
+USA,58,57,76,4408,4408,76,4332,4332,4332,0,0,0,0,0,72
