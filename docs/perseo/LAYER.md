@@ -1,0 +1,51 @@
+# Perseo · Una domanda per componente
+
+**Decisione metodologica del 17 dicembre 2026.** Il verdetto sul conto vale per la combinazione provata. Una previsione può meritare di essere conservata anche se la strategia che la utilizza viene respinta. Vale anche l’inverso. Un conto migliore non convalida da solo una previsione.
+
+## Le domande
+
+| Modulo | Unica domanda | Misura primaria o verifica |
+|---|---|---|
+| Disponibilità | Quali strumenti potevo davvero considerare a quella data? | Copertura, cronologia ed esclusioni improprie |
+| Famiglie | Quale linea rappresenta una data esposizione? | Copertura di famiglie distinte, scostamento dal sottostante |
+| Ampiezza | Quanto è probabile un movimento estremo in entrambe le direzioni? | Brier contro volatilità |
+| Segno | Dato un estremo, quanto è probabile che sia positivo? | Brier condizionato e AUC del segno |
+| Magnitudine | Quanto vale in media il movimento nello scenario indicato? | Errore di stima per scenario e verifica delle code |
+| Incertezza | Entro quale fascia ricade il rendimento? | Punteggio d’intervallo e copertura |
+| Graduatoria | Quale ordine assegno ai candidati per il bersaglio stabilito? | Correlazione di rango o AUC secondo il bersaglio |
+| Rosa | A parità di posti, quante opportunità restano accessibili? | Richiamo e precisione, ribassi aggiunti |
+| Sostituzione | Quanto rende in più lo sfidante rispetto a chi uscirebbe? | MSE del differenziale contro zero e stima precedente |
+| Costi | Quanto capitale assorbe la modifica? | Errore del preventivo contro attrito osservato |
+| Dipendenza | Quanto rischio condividono le esposizioni? | Errore della covarianza prevista |
+| Dimensionamento | Quale quota rispetta il budget di rischio assegnato? | Scostamento dal rischio obiettivo, concentrazione |
+| Uscita | Quanto si evita uscendo ora? | Perdita evitata meno ripresa sacrificata a rientro fisso |
+| Rientro | Quanto si recupera rientrando ora? | Differenziale netto a uscita e orizzonte fissi |
+| Esecuzione | Quanto del piano è stato realizzato? | Scostamento di quantità, prezzi e tempi |
+
+La tabella definisce i ruoli di ricerca. Solo una parte è già implementata in modo separato. Il numero di ETF è una decisione della strategia in funzione delle opportunità e dei vincoli. Due posti sono un controllo sperimentale.
+
+## La strategia compone le risposte
+
+Ogni risposta riporta data di disponibilità, identità degli strumenti, valuta, orizzonte, unità, riferimento, versione e condizioni di validità. Mancante, neutra e negativa sono condizioni differenti. Si può calcolare la probabilità di forte rialzo moltiplicando la probabilità di estremo per il segno condizionato sullo stesso evento. Per il rendimento atteso servono anche gli importi dei movimenti, incluso lo scenario centrale. Non sommare due volte volatilità, rischio o commissioni. Non scambiare la probabilità di forte rialzo con il vantaggio sul titolare.
+
+Il coordinatore confronta mantenimento, sostituzione, variazione del peso e liquidità tra le azioni ammissibili. Per ogni azione espone beneficio atteso rispetto al mantenimento, costo, esposizione al rischio e incertezza. Applica la funzione obiettivo e i limiti concordati prima della prova. Registra quale risposta ha cambiato l’azione, quali alternative ha respinto e per quale motivo. Una scelta ottima dipende dall’obiettivo e dalle informazioni accessibili. Resta esposta all’errore di previsione.
+
+## Regola per ogni nuova prova
+
+1. Dichiarare domanda, risposta, campione, metrica locale, confronto semplice, soglia minima e incertezza prima degli esiti. Congelare anche le astensioni.
+2. Misurare il componente su tutti i casi osservabili pertinenti, inclusi quelli poi scartati. Conservare il verdetto locale, anche se il conto sarà negativo. Se manca una misura locale registrare «non misurato».
+3. Provare vecchio e nuovo componente con la stessa regola a valle, poi entrambi con la regola adattata. Calibrare separatamente sui soli dati precedenti maturi, con uguale budget e medesima procedura. Se si ottimizzano parametri usare finestre temporali interne e una successiva verifica esterna. Congelare i quattro abbinamenti prima degli esiti esterni.
+4. Misurare l’interazione come variazione del vantaggio del nuovo sul vecchio tra le due regole. Separare azioni cambiate, capitale, costo degli errori e rinunce. Controllare anche attività e rischio comparabili. Senza disaccordi registrare «decisione invariata». Con incertezza elevata registrare «interazione inconclusiva».
+5. Solo per la combinazione completa misurare patrimonio netto, CAGR, calo massimo, turnover, tempi di recupero, costi e stabilità. Ripetere stress e omissioni previste dalla scheda. Nessuna promozione senza verifica indipendente su dati nuovi.
+
+## Cosa recuperare
+
+| Evidenza | Decisione sul componente | Decisione sulla combinazione |
+|---|---|---|
+| HF03B | Conservare per stimare fasce sui titolari EU. Punteggio d’intervallo migliorato del 3,17%, stabile nei tre blocchi esaminati. | Nessun mandato di cambiare l’esposizione. |
+| HF04 e F9 | Conservare come ipotesi di stima. In HF04 piccolo vantaggio incerto e 0 decisioni cambiate su 156. | La regola provata non sfrutta la modifica. |
+| ET55 | Conservare il risultato di ordinamento EU. | I 15 cambi bloccati perdevano in media. Evitare di eliminare automaticamente il filtro. |
+| ET108 ed ET111 | Beneficio locale USA da verificare. In EU e TR ET111 è peggiore nella stima puntuale. | Non promuovere gli abbinamenti. Nessuna interazione di soglia provata. |
+| ET119–121B | Conservare il risultato di graduatoria TR contro ORIG. Vantaggio incerto rispetto alla volatilità. | Nessuna prova di un miglior selettore finale o di un conto migliore. |
+
+Prossima priorità di ricerca per l’orchestrazione. Verificare su dati nuovi la qualità delle fasce di rischio dei titolari, a previsione centrale fissa. Misurare separatamente se la fascia aiuta a dimensionare l’esposizione. Non cambiare le raccolte già registrate.
