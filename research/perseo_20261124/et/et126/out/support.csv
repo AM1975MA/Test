@@ -1,0 +1,124 @@
+task,market,available,common,observations
+Disponibilità,USA,57,55,4180
+Disponibilità,EU,58,55,8200
+Disponibilità,TR,55,55,74487
+Ultima chiusura,USA,57,55,55
+Ultima chiusura,EU,58,55,55
+Ultima chiusura,TR,55,55,55
+Ampiezza catalogo,USA,57,55,4180
+Ampiezza catalogo,EU,58,55,7839
+Ampiezza catalogo,TR,55,55,65953
+Segno P01,USA,57,55,776
+Segno P01,EU,58,55,544
+Segno P01,TR,55,55,5739
+Graduatoria rialzi,USA,56,49,3479
+Graduatoria rialzi,EU,52,49,5032
+Graduatoria rialzi,TR,55,49,40178
+Rosa rialzi,USA,57,26,260
+Rosa rialzi,EU,57,26,260
+Rosa rialzi,TR,27,26,260
+Rosa ribassi,USA,57,26,260
+Rosa ribassi,EU,57,26,260
+Rosa ribassi,TR,27,26,260
+Rosa richiamo,USA,56,24,218
+Rosa richiamo,EU,51,24,126
+Rosa richiamo,TR,27,24,1731
+Dipendenza,USA,57,53,53
+Dipendenza,EU,57,53,53
+Dipendenza,TR,54,53,53
+Dimensionamento rischio,USA,57,53,53
+Dimensionamento rischio,EU,57,53,53
+Dimensionamento rischio,TR,54,53,53
+Concentrazione,USA,57,53,53
+Concentrazione,EU,57,53,53
+Concentrazione,TR,54,53,53
+Ampiezza titolari,USA,57,55,110
+Ampiezza titolari,EU,58,55,110
+Ampiezza titolari,TR,55,55,110
+Rialzi titolari,USA,57,55,110
+Rialzi titolari,EU,58,55,110
+Rialzi titolari,TR,55,55,110
+Ribassi titolari,USA,57,55,110
+Ribassi titolari,EU,58,55,110
+Ribassi titolari,TR,55,55,110
+Segno titolari,USA,42,13,18
+Segno titolari,EU,28,13,16
+Segno titolari,TR,39,13,18
+Scarto titolari,USA,57,55,110
+Scarto titolari,EU,58,55,110
+Scarto titolari,TR,55,55,110
+Guadagno atteso,USA,57,55,110
+Guadagno atteso,EU,58,55,110
+Guadagno atteso,TR,55,55,110
+Perdita attesa,USA,57,55,110
+Perdita attesa,EU,58,55,110
+Perdita attesa,TR,55,55,110
+Magnitudine Centro,USA,47,31,41
+Magnitudine Centro,EU,53,31,51
+Magnitudine Centro,TR,42,31,45
+Magnitudine Rialzo,USA,31,7,9
+Magnitudine Rialzo,EU,23,7,10
+Magnitudine Rialzo,TR,27,7,10
+Magnitudine Ribasso,USA,15,1,2
+Magnitudine Ribasso,EU,6,1,1
+Magnitudine Ribasso,TR,15,1,1
+Fascia 80%,USA,44,42,84
+Fascia 80%,EU,45,42,84
+Fascia 80%,TR,42,42,84
+Copertura fascia,USA,44,42,84
+Copertura fascia,EU,45,42,84
+Copertura fascia,TR,42,42,84
+Famiglie 2+,USA,57,55,165
+Famiglie 2+,EU,58,55,1061
+Famiglie 2+,TR,55,55,9146
+Famiglie 3+,USA,0,0,0
+Famiglie 3+,EU,58,0,0
+Famiglie 3+,TR,55,0,0
+Scarto primi dieci,USA,57,55,550
+Scarto primi dieci,EU,58,55,550
+Scarto primi dieci,TR,55,55,546
+Sostituzione base,USA,45,35,35
+Sostituzione base,EU,55,35,35
+Sostituzione base,TR,46,35,35
+Sostituzione estesa,USA,45,35,35
+Sostituzione estesa,EU,55,35,35
+Sostituzione estesa,TR,46,35,35
+Allocazione ET40,USA,58,58,58
+Allocazione ET40,EU,58,58,58
+Allocazione ET40,TR,58,58,58
+Scelta finale,USA,57,50,100
+Scelta finale,EU,58,50,100
+Scelta finale,TR,50,50,100
+Segno catalogo,USA,57,55,832
+Segno catalogo,EU,58,55,675
+Segno catalogo,TR,55,55,7627
+AUC catalogo,USA,56,50,3800
+AUC catalogo,EU,53,50,7157
+AUC catalogo,TR,55,50,60409
+Importo rialzi,USA,56,50,455
+Importo rialzi,EU,53,50,341
+Importo rialzi,TR,55,50,4269
+Importo ribassi,USA,56,49,336
+Importo ribassi,EU,53,49,331
+Importo ribassi,TR,55,49,3001
+Importo centro,USA,57,55,3348
+Importo centro,EU,58,55,7164
+Importo centro,TR,55,55,58326
+Intervallo catalogo,USA,57,55,4180
+Intervallo catalogo,EU,58,55,7839
+Intervallo catalogo,TR,55,55,65953
+Copertura catalogo,USA,57,55,4180
+Copertura catalogo,EU,58,55,7839
+Copertura catalogo,TR,55,55,65953
+Segno a pari rischio,USA,43,25,133
+Segno a pari rischio,EU,32,25,185
+Segno a pari rischio,TR,55,25,10201
+Tutti gli scambi,USA,45,38,558
+Tutti gli scambi,EU,56,38,587
+Tutti gli scambi,TR,51,38,599
+Rosa ET124,USA,57,49,490
+Rosa ET124,EU,58,49,490
+Rosa ET124,TR,49,49,490
+Ribassi ET124,USA,57,49,490
+Ribassi ET124,EU,58,49,490
+Ribassi ET124,TR,49,49,490

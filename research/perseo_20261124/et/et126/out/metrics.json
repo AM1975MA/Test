@@ -1,0 +1,349 @@
+{
+  "Disponibilità": [
+    "% coperti",
+    "max",
+    [
+      "ET87",
+      "100 differenze",
+      "Entrambi"
+    ]
+  ],
+  "Ultima chiusura": [
+    "% presente",
+    "max",
+    [
+      "ET87",
+      "100 differenze",
+      "Entrambi"
+    ]
+  ],
+  "Ampiezza catalogo": [
+    "Brier",
+    "min",
+    [
+      "ET90 volatilità",
+      "Frequenza passata"
+    ]
+  ],
+  "Segno P01": [
+    "Brier",
+    "min",
+    [
+      "ET90 esteso",
+      "ET90 volatilità",
+      "Neutro"
+    ]
+  ],
+  "Graduatoria rialzi": [
+    "AUC",
+    "max",
+    [
+      "ORIG",
+      "Volatilità",
+      "ET90 esteso",
+      "Ridge",
+      "Ridge locale",
+      "Media 8",
+      "Lasso",
+      "Logistica",
+      "Foresta",
+      "ALL",
+      "SWAP"
+    ]
+  ],
+  "Rosa rialzi": [
+    "% posti",
+    "max",
+    [
+      "ORIG",
+      "Volatilità",
+      "ET90 esteso",
+      "Ridge",
+      "Ridge locale",
+      "Media 8",
+      "Lasso",
+      "Logistica",
+      "Foresta",
+      "ALL",
+      "SWAP"
+    ]
+  ],
+  "Rosa ribassi": [
+    "% posti",
+    "min",
+    [
+      "ORIG",
+      "Volatilità",
+      "ET90 esteso",
+      "Ridge",
+      "Ridge locale",
+      "Media 8",
+      "Lasso",
+      "Logistica",
+      "Foresta",
+      "ALL",
+      "SWAP"
+    ]
+  ],
+  "Rosa richiamo": [
+    "% eventi",
+    "max",
+    [
+      "ORIG",
+      "Volatilità",
+      "ET90 esteso",
+      "Ridge",
+      "Ridge locale",
+      "Media 8",
+      "Lasso",
+      "Logistica",
+      "Foresta",
+      "ALL",
+      "SWAP"
+    ]
+  ],
+  "Dipendenza": [
+    "MSE (pb⁴)",
+    "min",
+    [
+      "Zero",
+      "21 sedute",
+      "63 sedute",
+      "126 sedute",
+      "Metà 63"
+    ]
+  ],
+  "Dimensionamento rischio": [
+    "pb/giorno",
+    "min",
+    [
+      "UNICA",
+      "F7",
+      "Parità",
+      "Inversa vol.",
+      "Minima varianza"
+    ]
+  ],
+  "Concentrazione": [
+    "HHI",
+    "min",
+    [
+      "UNICA",
+      "F7",
+      "Parità",
+      "Inversa vol.",
+      "Minima varianza"
+    ]
+  ],
+  "Ampiezza titolari": [
+    "Brier",
+    "min",
+    [
+      "ET90",
+      "ET93",
+      "ET99",
+      "Frequenza ruolo"
+    ]
+  ],
+  "Rialzi titolari": [
+    "Brier",
+    "min",
+    [
+      "ET90",
+      "ET99",
+      "Frequenza ruolo",
+      "ET93 V",
+      "ET93 M",
+      "ET93 P"
+    ]
+  ],
+  "Ribassi titolari": [
+    "Brier",
+    "min",
+    [
+      "ET90",
+      "ET99",
+      "Frequenza ruolo",
+      "ET93 V",
+      "ET93 M",
+      "ET93 P"
+    ]
+  ],
+  "Segno titolari": [
+    "Brier",
+    "min",
+    [
+      "Neutro",
+      "Frequenza ruolo",
+      "ET99",
+      "ET90 esteso",
+      "ET90 base",
+      "ET90 volatilità",
+      "Frequenza P01",
+      "ET90 massimo",
+      "ET90 asimmetria",
+      "ET90 ampiezza interna",
+      "ET93 V",
+      "ET93 M",
+      "ET93 P"
+    ]
+  ],
+  "Scarto titolari": [
+    "MSE (pp²)",
+    "min",
+    [
+      "Zero",
+      "ET90 con importi ET99",
+      "ET99",
+      "Frequenza ruolo",
+      "ET93 V",
+      "ET93 M",
+      "ET93 P"
+    ]
+  ],
+  "Guadagno atteso": [
+    "MSE (pp²)",
+    "min",
+    [
+      "Zero",
+      "ET90 con importi ET99",
+      "ET99",
+      "Frequenza ruolo"
+    ]
+  ],
+  "Perdita attesa": [
+    "MSE (pp²)",
+    "min",
+    [
+      "Zero",
+      "ET90 con importi ET99",
+      "ET99",
+      "Frequenza ruolo"
+    ]
+  ],
+  "Magnitudine Centro": [
+    "MSE (pp²)",
+    "min",
+    [
+      "ET93 mercato",
+      "ET99 ruolo"
+    ]
+  ],
+  "Magnitudine Rialzo": [
+    "MSE (pp²)",
+    "min",
+    [
+      "ET93 mercato",
+      "ET99 ruolo"
+    ]
+  ],
+  "Magnitudine Ribasso": [
+    "MSE (pp²)",
+    "min",
+    [
+      "ET93 mercato",
+      "ET99 ruolo"
+    ]
+  ],
+  "Fascia 80%": [
+    "IS (pp)",
+    "min",
+    [
+      "Quantili storici",
+      "Quantili scalati"
+    ]
+  ],
+  "Copertura fascia": [
+    "% dentro",
+    "target",
+    [
+      "Quantili storici",
+      "Quantili scalati"
+    ]
+  ],
+  "Famiglie 2+": [
+    "MAE (pb)",
+    "min",
+    [
+      "P01",
+      "Alfabetico",
+      "Giorni di volume"
+    ]
+  ],
+  "Famiglie 3+": [
+    "MAE (pb)",
+    "min",
+    [
+      "P01",
+      "Alfabetico",
+      "Giorni di volume"
+    ]
+  ],
+  "Scarto primi dieci": [
+    "MSE (pp²)",
+    "min",
+    [
+      "Zero",
+      "Ridge",
+      "Ridge locale",
+      "Media 8",
+      "Lasso",
+      "ET84 affini"
+    ]
+  ],
+  "Sostituzione base": [
+    "MSE (pp²)",
+    "min",
+    [
+      "Zero",
+      "ET105",
+      "ET108",
+      "ET111"
+    ]
+  ],
+  "Sostituzione estesa": [
+    "MSE (pp²)",
+    "min",
+    [
+      "Zero",
+      "ET105",
+      "ET108",
+      "ET111",
+      "ET99",
+      "Frequenza ruolo",
+      "ET90 con importi ET99"
+    ]
+  ],
+  "Allocazione ET40": [
+    "perdita × 10⁴",
+    "min",
+    [
+      "C",
+      "H",
+      "N",
+      "R",
+      "G",
+      "K",
+      "X",
+      "KX",
+      "L",
+      "S",
+      "XO"
+    ]
+  ],
+  "Scelta finale": [
+    "saldo (pp)",
+    "max",
+    [
+      "OO",
+      "OP",
+      "OS",
+      "PO",
+      "PP",
+      "PS",
+      "VO",
+      "VP",
+      "VS"
+    ]
+  ]
+}

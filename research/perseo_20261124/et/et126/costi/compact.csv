@@ -1,0 +1,9 @@
+layer,model,USA,EU,TR,unit,better
+Costi apertura,ET96,0.01720664319,0.007406220845,0.008201067907,pb,min
+Costi apertura,Due gambe e due ticket,3.259400335,3.62387701,4.051004655,pb,min
+Costi apertura,Zero,0.7183487342,0.6819583623,0.756662741,pb,min
+Costi rinnovo,ET96,2.304542934,0.4254449642,1.233281948,pb,min
+Costi rinnovo,Due gambe e due ticket,3.99149027,3.77333472,4.372718066,pb,min
+Costi rinnovo,Zero,2.556856574,0.9517767336,1.93691458,pb,min
+Esecuzione,Apertura del piano,0,0,0,pb,min
+Esecuzione,Una seduta dopo,993.3333333,923.1372549,993.3333333,pb,min
