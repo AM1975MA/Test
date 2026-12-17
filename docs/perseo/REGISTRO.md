@@ -18,6 +18,7 @@
 
 | ID | Stato documentato | Limite o controllo specifico | Responsabile |
 |---|---|---|---|
+| [ET126](esperimenti/2026-12-17_ET126_v1.md) | [Classifica dei 15 layer](https://github.com/AM1975MA/Test/blob/fdc10bc734eef9edac531250ec3facf69950cd89/research/perseo_20261124/et/et126/README.md). 46 confronti, 223 voci sul campione principale. | ET90 e fasce adattate stabili contro i riferimenti. Recuperati ET96 ed ET99. Segno incerto, nessun conto composito. | Codex, verifica e replica delle misure |
 | [ET122–125](esperimenti/2026-12-17_ET122-125_v1.md) | [Segno a parità di rischio, 15 componenti](https://github.com/AM1975MA/Test/blob/bbe105066a3a801734581f0fcaee5e98efb15061/research/perseo_20261124/et/et122/README.md). | Ipotesi EU da conservare. Vantaggio incerto sul caso. 72 conti. | Codex, controlli interni |
 | [ET119–121](esperimenti/2026-12-17_ET119-121_v1.md) | [Ampiezza informativa, segno incerto](https://github.com/AM1975MA/Test/blob/9d427ef35ccb1211af1ec1d0f083912037cf8bbe/research/perseo_20261124/et/et119/README.md). | 5.811 rialzi relativi. AUC TR migliore di ORIG, incremento sulla volatilità incerto. | Codex, controlli interni |
 | [ET118B](esperimenti/2026-12-17_ET118B_v1.md) | [Compatibilità con la soglia](https://github.com/AM1975MA/Test/blob/99766a535e8dbe4563cad1e20c913ad033ff891f/research/perseo_20261124/et/et118b/README.md). Merito locale USA incerto. | 1.848 azioni simulate. Nessuna interazione precisa, nessun nuovo conto. | Codex |

@@ -1,5 +1,7 @@
 # Perseo · Registro delle ricerche ET
 
+[ET126 · Classifica dei componenti](et126/README.md) · 15 layer, 46 confronti sui tre panieri. [Tabella](et126/Perseo_ET126_classifiche.csv)
+
 **17 dicembre 2026.** [Stato](../../../docs/perseo/STATO.md) · [Linea di ricerca](../../../docs/perseo/LINEA_RICERCA.md) · [Registro e schede](../../../docs/perseo/REGISTRO.md). Il filone [phase1](../../../docs/perseo/phase1.md) è sospeso a ET23D. ET24–27 riguardano verifiche separate.
 
 [ET118 · Riesame](et118/README.md) · [ET118B · Soglie](et118b/README.md) · [ET121B · Rose e coppie](et121b/README.md) · [Una domanda per componente](../../../docs/perseo/LAYER.md)
