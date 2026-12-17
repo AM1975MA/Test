@@ -1,5 +1,7 @@
 # Perseo · Registro delle ricerche ET
 
+[ET128 · Stop adattivi](et128/README.md) · 18 dicembre 2026 · [147 conti](et128/Perseo_ET128_conti.csv)
+
 [ET127 · Primo orchestratore](et127/README.md) · 216 conti con rose, selettori, pesi, stop e costi. [Risultati](et127/Perseo_ET127_conti.csv)
 
 [ET126 · Classifica dei componenti](et126/README.md) · 15 layer, 46 confronti sui tre panieri. [Tabella](et126/Perseo_ET126_classifiche.csv)
