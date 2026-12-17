@@ -4,6 +4,8 @@
 
 [ET87–89](../../research/perseo_20261124/et/et87/README.md) ha verificato la previsione degli errori gravi e gli effetti di stop e rientri. Dimezzamento respinto. Le prove [ET83](../../research/perseo_20261124/et/et83/README.md) e [ET84–86](../../research/perseo_20261124/et/et84/README.md) restano i riferimenti per mantenimento e sostituzione. Su date nuove distinguere gli scarti positivi da quelli negativi e misurare il costo degli errori. UNICA resta il riferimento, E14 la candidata. Ricerca e simulazione, senza ordini reali.
 
+[ET90–92](../../research/perseo_20261124/et/et90/README.md) conferma il costo di alcuni rialzi sacrificati e respinge il filtro corretto. [ET93–95](../../research/perseo_20261124/et/et93/README.md) verifica la ripartizione tra i due ETF. Confermati i pesi di UNICA. I vantaggi USA e TR scompaiono con un solo giorno di ritardo e il conto EU peggiora.
+
 ## Da dove partire
 
 | Esigenza | Documento | Uso |
