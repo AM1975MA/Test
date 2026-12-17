@@ -4,6 +4,8 @@
 
 ## Ultimo ciclo verificato
 
+**[ET93–95](esperimenti/2026-12-17_ET93-95_v1.md) · 17 dicembre 2026.** Registrata la verifica retrospettiva delle due code di rendimento, del ranking interno e dei pesi e del costo dei vincitori penalizzati. Attesa delle misure.
+
 **[ET87–89, ET87B ed ET89B](https://github.com/AM1975MA/Test/blob/b9e53926c7f9bc8fd5f579bdc0cb962c48c512a1/research/perseo_20261124/et/et87/README.md) · 17 dicembre 2026 · dimezzamento respinto.** [Perseo_ET87-89.pdf](https://chatgpt.com/library?file_id=libfile_fde3_f-cff26d159d448191b701b5a241fec492_549d1bce98388191a0aeb13709c4eff9&account_id=personal) · [Scheda iniziale](https://github.com/AM1975MA/Test/commit/e9a62d54b844ce1c46a71712af711f32dec2da9e) · [Probabilità prima della misura](https://github.com/AM1975MA/Test/commit/5329805b31bcbb90aa5fd79ba59f3e32d80cd279) · [Risultati](https://github.com/AM1975MA/Test/commit/13423ff0c49763ab72c3c0597ed6f1778e44793c) · [Controlli e replica](https://github.com/AM1975MA/Test/commit/89e6b293f4b5b980a0fb5bc0d119d05961af0a38).
 
 **Previsione e ranking.** Sui 340 esiti disponibili per 348 posizioni, il filtro intercetta 7 dei 39 scarti di almeno 5 punti sotto la mediana al rinnovo mensile. Fra i 21 allarmi con esito, 10 anticipano invece uno scarto di almeno 5 punti sopra la mediana. Altri due allarmi TR entrano nel conto senza esito mensile valido. Il modello non migliora il Brier rispetto a entrambi i riferimenti in alcun paniere. Individua il peggiore fra i due titolari in 87 coppie su 170. In TR la graduatoria coincide sempre con quella della sola volatilità.
