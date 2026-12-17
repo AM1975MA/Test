@@ -4,7 +4,7 @@
 
 [Indice](README.md) · [Protocollo](PROTOCOLLO.md) · [Agenti](AGENTI.md)
 
-**Versione documentale del 16 dicembre 2026.** La data di questo documento non è la data di registrazione di un futuro esperimento. Le righe di progetto non rappresentano test avviati.
+**Versione documentale del 17 dicembre 2026.** La data di questo documento non è la data di registrazione di un futuro esperimento. Le righe di progetto non rappresentano test avviati.
 
 ## Lettura del registro
 
@@ -16,7 +16,7 @@
 
 | ID | Stato documentato | Limite o controllo specifico | Responsabile |
 |---|---|---|---|
-| [ET87–89](esperimenti/2026-12-17_ET87-89_v1.md) | Registrata la previsione di sottoperformance grave. | Confrontare con frequenza, volatilità, UNICA e F7. | Codex, controlli interni |
+| [ET87–89](esperimenti/2026-12-17_ET87-89_v1.md), [ET87B](esperimenti/2026-12-17_ET87B_v1.md) e [ET89B](esperimenti/2026-12-17_ET89B_v1.md) | [Dimezzamento respinto](https://github.com/AM1975MA/Test/blob/b9e53926c7f9bc8fd5f579bdc0cb962c48c512a1/research/perseo_20261124/et/et87/README.md). 7 casi gravi riconosciuti su 39 e 10 forti vincitori segnalati. Δ CAGR in punti contro UNICA −4,90 USA, 0 EU e +1,69 TR. | 55 mesi comuni di previsione e 58 di conto. ET87B dopo i conteggi, ET89B dopo i risultati. In TR omettere il 2 ottobre 2026 porta il margine a −0,71. Replica integrale dei 38 file. | Codex, controlli interni |
 | [ET84–86](esperimenti/2026-12-16_ET84-86_v1.md) e [ET86B](esperimenti/2026-12-16_ET86B_v1.md) | [Respinta la variante sui fondi simili](https://github.com/AM1975MA/Test/blob/baba36bcc17b9fb817e35b5646d55ccd68e48f01/research/perseo_20261124/et/et84/README.md). Una coppia diversa su 166. Conti sotto UNICA anche sotto stress. | 55 mesi comuni per MSE, 35 per decisioni, 25 per probabilità e 58 per conti. Attribuzione settoriale incompleta. | Codex, controlli interni |
 | [ET83](esperimenti/2026-12-16_ET83_v1.md) e [ET83B](esperimenti/2026-12-16_ET83B_v1.md) | [Respinto il filtro sui cambi](https://github.com/AM1975MA/Test/blob/e6fd0d6f4f38607faa08c2a2ea1c0d0353a42c7e/research/perseo_20261124/et/et83/README.md). Venti vittorie su 52 cambi valutabili. Analisi predittiva inconclusiva. | 35 mesi comuni per il confronto economico, 12 per le probabilità. 142 conti, 36 controlli, 32 impronte replicate. Nessuna osservazione prospettica. | Codex, controlli interni |
 | [ET79](esperimenti/2026-12-16_ET79-82_v1.md) e [ET79B](esperimenti/2026-12-16_ET79B_v1.md) | [Inconclusivo sul vantaggio predittivo](https://github.com/AM1975MA/Test/blob/b0717e3fe81f307209a25e7606aa6d1005527875/research/perseo_20261124/et/et79/README.md). LASSO nullo in 60 stime. Foresta sopra 0,25 di Brier nei tre panieri. Sensibilità alla scala successiva. | Conservare i controlli zero e 50%. Verificare su date nuove. | Codex, controlli interni |

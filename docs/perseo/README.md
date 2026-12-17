@@ -1,8 +1,8 @@
 # Perseo · Guida al progetto ETF
 
-**Ripresa del 16 dicembre 2026.** [Linea di ricerca](LINEA_RICERCA.md) · [Stato verificato](STATO.md) · [Registro delle prove](REGISTRO.md)
+**Ripresa del 17 dicembre 2026.** [Linea di ricerca](LINEA_RICERCA.md) · [Stato verificato](STATO.md) · [Registro delle prove](REGISTRO.md)
 
-[ET83](../../research/perseo_20261124/et/et83/README.md) e [ET84–86](../../research/perseo_20261124/et/et84/README.md) hanno verificato il mantenimento dei titolari, le previsioni e la sostituzione. Le varianti restano sotto UNICA nei tre conti. Per il seguito, considerare i costi degli errori sulle decisioni discordanti. UNICA resta il riferimento, E14 la candidata. Ricerca e simulazione, senza ordini reali.
+[ET87–89](../../research/perseo_20261124/et/et87/README.md) ha verificato la previsione degli errori gravi e gli effetti di stop e rientri. Dimezzamento respinto. Le prove [ET83](../../research/perseo_20261124/et/et83/README.md) e [ET84–86](../../research/perseo_20261124/et/et84/README.md) restano i riferimenti per mantenimento e sostituzione. Su date nuove distinguere gli scarti positivi da quelli negativi e misurare il costo degli errori. UNICA resta il riferimento, E14 la candidata. Ricerca e simulazione, senza ordini reali.
 
 ## Da dove partire
 

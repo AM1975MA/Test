@@ -2,11 +2,11 @@
 
 ## Da dove riprendere
 
-**16 dicembre 2026.** Aprire [stato](../../docs/perseo/STATO.md), [linea di ricerca](../../docs/perseo/LINEA_RICERCA.md) e [registro](../../docs/perseo/REGISTRO.md) sul [ramo attivo](https://github.com/AM1975MA/Test/tree/research/perseo-et-20261214). Verificare il commit più recente. Per un risultato storico usare sempre il commit di quella prova.
+**17 dicembre 2026.** Aprire [stato](../../docs/perseo/STATO.md), [linea di ricerca](../../docs/perseo/LINEA_RICERCA.md) e [registro](../../docs/perseo/REGISTRO.md) sul [ramo attivo](https://github.com/AM1975MA/Test/tree/research/perseo-et-20261214). Verificare il commit più recente. Per un risultato storico usare sempre il commit di quella prova.
 
 **Mandato.** Selezione mensile di ETF acquistabili, stima dei rendimenti e controllo del rischio su tre conti separati. USA in USD, EU e Trade Republic (TR) in EUR. Applicare una regola comune e riportare i risultati per conto. Nessuna autorizzazione a operare sui mercati.
 
-**Ultima decisione.** [ET83](et/et83/README.md) e [ET84–86](et/et84/README.md) lasciano UNICA come riferimento ed E14 come candidata. Nessuna regola di cambio supera i criteri. Verificare su nuove date i costi degli errori di sostituzione. V01 ferma. Restano sospesi phase1 e i portafogli casuali.
+**Ultima decisione.** [ET87–89](et/et87/README.md) respinge la riduzione del peso su allarme. UNICA resta il riferimento, E14 candidata. Verificare su date nuove se, a parità di volatilità, si possono distinguere forti rialzi e ribassi relativi. Conservare i controlli sulle sostituzioni di [ET83](et/et83/README.md) ed [ET84–86](et/et84/README.md). V01 ferma. Restano sospesi phase1 e i portafogli casuali.
 
 ## Riferimenti e confini della ricerca
 

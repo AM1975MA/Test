@@ -1,6 +1,6 @@
 # Perseo · Registro delle ricerche ET
 
-**16 dicembre 2026.** [Stato](../../../docs/perseo/STATO.md) · [Linea di ricerca](../../../docs/perseo/LINEA_RICERCA.md) · [Registro e schede](../../../docs/perseo/REGISTRO.md). Il filone [phase1](../../../docs/perseo/phase1.md) è sospeso a ET23D. ET24–27 riguardano verifiche separate.
+**17 dicembre 2026.** [Stato](../../../docs/perseo/STATO.md) · [Linea di ricerca](../../../docs/perseo/LINEA_RICERCA.md) · [Registro e schede](../../../docs/perseo/REGISTRO.md). Il filone [phase1](../../../docs/perseo/phase1.md) è sospeso a ET23D. ET24–27 riguardano verifiche separate.
 
 ## Come proseguire
 
@@ -12,6 +12,7 @@ I pacchetti originali di ricerca contengono prezzi e altre serie con diritti di 
 
 | ID | Rapporto | Stato sintetico |
 |---|---|---|
+| ET87–89, 87B e 89B | [Rischio di grave sottoperformance](et87/README.md) | 7 casi gravi su 39. Dimezzamento respinto. Verificati ordini, stop e rientri. |
 | ET84–86 e 86B | [Rendimento dei fondi simili](et84/README.md) | Rendimento relativo, ranking, cambio e conto. Variante respinta. |
 | ET83 e 83B | [Mantenere o cambiare](et83/README.md) | Filtro respinto. Affidabilità della graduatoria inconclusiva. |
 | ET79–82 e verifiche B | [Rendimento relativo e ranking](et79/README.md) | Vantaggio predittivo inconclusivo. Cambi respinti. |
