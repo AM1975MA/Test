@@ -12,6 +12,7 @@ I pacchetti originali di ricerca contengono prezzi e altre serie con diritti di 
 
 | ID | Rapporto | Stato sintetico |
 |---|---|---|
+| ET108–110 | [Sfidanti forti e costo delle sostituzioni](et108/README.md) | A parità di 66 cambi, 18 forti utili contro 17. Entrambe le varianti respinte. |
 | ET105–107 | [Prevedere il differenziale sfidante meno titolare](et105/README.md) | Respinto. Due cambi utili su sei, nessun vantaggio su UNICA. |
 | ET102–104 | [Rinforzo selettivo e rischio](et102/README.md) | 52 aumenti, 50 valutabili. Vantaggio sul sistematico incerto. Pesi invariati. |
 | ET99–101 ed ET100B | [Probabilità per ruolo e costo delle uscite](et99/README.md) | 86 coppie su 170. Filtro respinto. Replica dei 35 file e verifica di 74 conti. |
