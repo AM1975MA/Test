@@ -11,6 +11,7 @@ if [[ "${1:-check}" == full ]]; then
     python3 et114/book.py
     python3 et114/score.py
     python3 et114/check.py
+    python3 et114/horizon.py
 fi
 sha256sum --quiet -c et114/locked.sha256
 sha256sum --quiet -c et114/outputs.sha256
