@@ -6,7 +6,7 @@
 
 **Mandato.** Selezione mensile di ETF acquistabili, stima dei rendimenti e controllo del rischio su tre conti separati. USA in USD, EU e Trade Republic (TR) in EUR. Applicare una regola comune e riportare i risultati per conto. Nessuna autorizzazione a operare sui mercati.
 
-**Decisione sui pesi.** [ET93–95](et/et93/README.md) lascia invariata la ripartizione di UNICA. La traiettoria non giustifica il passaggio a pesi uguali. La prossima verifica riguarda il margine del trasferimento su date nuove.
+**Decisione sui pesi.** [ET93–95](et/et93/README.md) lascia invariata la ripartizione di UNICA. La traiettoria non giustifica il passaggio a pesi uguali. [ET96–98](et/et96/README.md) respinge lo spostamento del 10% della quota congiunta. In EU e TR il conto perde terreno. Negli USA guadagna con un calo massimo oltre il limite. Confrontare su mesi nuovi il modello con il semplice aumento del peso dominante a parità di rischio.
 
 **Decisione sugli allarmi.** [ET87–89](et/et87/README.md) ed [ET90–92](et/et90/README.md) respingono il dimezzamento e la relativa correzione. Conservare il confronto sulle sostituzioni di [ET83](et/et83/README.md) ed [ET84–86](et/et84/README.md). E14 rimane candidata, V01 ferma. Restano sospesi phase1 e i portafogli casuali.
 

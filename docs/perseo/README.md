@@ -6,6 +6,8 @@
 
 [ET90–92](../../research/perseo_20261124/et/et90/README.md) conferma il costo di alcuni rialzi sacrificati e respinge il filtro corretto. [ET93–95](../../research/perseo_20261124/et/et93/README.md) verifica la ripartizione tra i due ETF. Confermati i pesi di UNICA. I vantaggi USA e TR scompaiono con un solo giorno di ritardo e il conto EU peggiora.
 
+[ET96–98](../../research/perseo_20261124/et/et96/README.md) conferma i pesi di UNICA dopo il confronto fra costo di spostamento e rialzo sacrificato. Negli USA il calo massimo peggiora oltre il limite di rischio. In EU e TR lo spostamento riduce il rendimento.
+
 ## Da dove partire
 
 | Esigenza | Documento | Uso |

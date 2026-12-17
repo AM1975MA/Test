@@ -16,7 +16,7 @@ Il periodo di stima parte a gennaio 2020. In EU il primo piano coincide con l'av
 | EU | 18/40 | +30,02 | −17,63 | +12,04 | −33,22 | +0,01 | −8,77 | 17 |
 | TR | 11/29 | +39,74 | −22,95 | +15,71 | −55,41 | −0,30 | −23,19 | 26 |
 
-Medie per intervento in punti base (pb) sul conto. Le prime due componenti riguardano il ricevente, le altre due il cedente. Differenze di arrotondamento possibili. Il netto sul secondo orizzonte è rispettivamente +43,43, −8,77 e −23,13 pb. Fra i 57 insuccessi, in 17 casi il fondo aumentato apporta un guadagno inferiore al rialzo sacrificato sul cedente. Su TR il 4 dicembre 2023 il trasferimento da IE000XAGSCY5 a IE000I8KRLL9 stimava +9,43 pb netti. Al 3 gennaio il contributo è +61,67 pb, la rinuncia vale 339,56 pb e il risparmio di costi 4,75 pb. Risultato −273,14 pb.
+Medie per intervento in punti base (pb) sul conto. Le prime due componenti riguardano il ricevente, le altre due il cedente. Differenze di arrotondamento possibili. Il netto sul secondo orizzonte è rispettivamente +43,43, −8,77 e −23,12 pb. Fra i 57 insuccessi, in 17 casi il fondo aumentato apporta un guadagno inferiore al rialzo sacrificato sul cedente. Su TR il 4 dicembre 2023 il trasferimento da IE000XAGSCY5 a IE000I8KRLL9 stimava +9,43 pb netti. Al 3 gennaio il contributo è +61,67 pb, la rinuncia vale 339,56 pb e il risparmio di costi 4,75 pb. Risultato −273,14 pb.
 
 ## ET97 · Previsione trimestrale del margine
 

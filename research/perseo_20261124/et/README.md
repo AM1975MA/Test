@@ -13,6 +13,7 @@ I pacchetti originali di ricerca contengono prezzi e altre serie con diritti di 
 | ID | Rapporto | Stato sintetico |
 |---|---|---|
 | ET99–101 ed ET100B | [Probabilità per ruolo e costo delle uscite](et99/README.md) | 86 coppie su 170. Filtro respinto. Replica dei 35 file e verifica di 74 conti. |
+| ET96–98 | [Trasferimenti fra titolari](et96/README.md) | 59 utili su 116 misurabili. Rischio USA oltre soglia, scarto negativo EU e TR. Pesi invariati. |
 | ET93–95 | [Traiettoria, ranking e pesi](et93/README.md) | 42 modifiche, 21 utili a pesi fissi. Correzione respinta. |
 | ET90–92 | [Grandi rialzi sacrificati e direzione degli scarti](et90/README.md) | Correzione respinta. Sottostima dei rialzi sui titolari F7. Verificati 23 allarmi e 52 sostituzioni. |
 | ET87–89, 87B e 89B | [Rischio di grave sottoperformance](et87/README.md) | 7 casi gravi su 39. Dimezzamento respinto. Verificati ordini, stop e rientri. |
