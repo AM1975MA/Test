@@ -1,0 +1,4 @@
+market,checks,accounts,trades,max_error,decisions,measured,positive_bounds,negative_bounds
+USA,passed,28,10465,0,46,45,0,0
+EU,passed,28,7584,0,55,55,0,0
+TR,passed,28,10417,0,53,46,0,0
