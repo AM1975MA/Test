@@ -1,0 +1,7 @@
+scenario,key,error,n
+base,expanded,5.8207660913467e-11,575
+base,UNICA_on_base,5.8207660913467e-11,575
+base,UNICA_off_base,2.9103830456734e-11,412
+cost,expanded,2.9103830456734e-11,575
+lag,expanded,2.9103830456734e-11,572
+joint,expanded,2.9103830456734e-11,572
