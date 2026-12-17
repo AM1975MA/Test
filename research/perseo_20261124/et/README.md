@@ -12,6 +12,7 @@ I pacchetti originali di ricerca contengono prezzi e altre serie con diritti di 
 
 | ID | Rapporto | Stato sintetico |
 |---|---|---|
+| ET90–92 | [Grandi rialzi sacrificati e direzione degli scarti](et90/README.md) | Correzione respinta. Sottostima dei rialzi sui titolari F7. Verificati 23 allarmi e 52 sostituzioni. |
 | ET87–89, 87B e 89B | [Rischio di grave sottoperformance](et87/README.md) | 7 casi gravi su 39. Dimezzamento respinto. Verificati ordini, stop e rientri. |
 | ET84–86 e 86B | [Rendimento dei fondi simili](et84/README.md) | Rendimento relativo, ranking, cambio e conto. Variante respinta. |
 | ET83 e 83B | [Mantenere o cambiare](et83/README.md) | Filtro respinto. Affidabilità della graduatoria inconclusiva. |

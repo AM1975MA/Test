@@ -12,13 +12,12 @@
 
 **16 dicembre 2026 · riordino documentale.** L’ipotesi sul mantenimento del titolare è registrata in [ET83](esperimenti/2026-12-16_ET83_v1.md). Le osservazioni 2027–28 hanno schede proprie. Le indicazioni nelle righe delle prove concluse descrivono i rispettivi cicli. La linea attiva prevale per l’ordine delle prossime verifiche.
 
-**[ET90–92](esperimenti/2026-12-17_ET90-92_v1.md) · 17 dicembre 2026.** Registrata la verifica dei grandi rialzi sacrificati e della direzione a parità di rischio. Nessun intervento reale.
-
 ## Esiti e limiti per ciclo
 
 | ID | Stato documentato | Limite o controllo specifico | Responsabile |
 |---|---|---|---|
 | [ET93–95](esperimenti/2026-12-17_ET93-95_v1.md) | Registrata la prova sui pesi e sugli scarti estremi. | Stessi dati di ET87. Confronti con volatilità, momentum e mantenimento. | Codex, controlli interni |
+| [ET90–92](esperimenti/2026-12-17_ET90-92_v1.md) | [Correzione del filtro respinta](https://github.com/AM1975MA/Test/blob/7170e165ae0cb221aa5a4b321e492b3839121d84/research/perseo_20261124/et/et90/README.md). I cambi sacrificano forti vincitori, soprattutto negli USA. | Brier senza conferma simultanea. Δ CAGR su UNICA −5,72, 0 e +1,69 punti. TR fragile. Replica 33 file. | Codex, controlli interni |
 | [ET87–89](esperimenti/2026-12-17_ET87-89_v1.md), [ET87B](esperimenti/2026-12-17_ET87B_v1.md) e [ET89B](esperimenti/2026-12-17_ET89B_v1.md) | [Dimezzamento respinto](https://github.com/AM1975MA/Test/blob/b9e53926c7f9bc8fd5f579bdc0cb962c48c512a1/research/perseo_20261124/et/et87/README.md). 7 casi gravi riconosciuti su 39 e 10 forti vincitori segnalati. Δ CAGR in punti contro UNICA −4,90 USA, 0 EU e +1,69 TR. | 55 mesi comuni di previsione e 58 di conto. ET87B dopo i conteggi, ET89B dopo i risultati. In TR omettere il 2 ottobre 2026 porta il margine a −0,71. Replica integrale dei 38 file. | Codex, controlli interni |
 | [ET84–86](esperimenti/2026-12-16_ET84-86_v1.md) e [ET86B](esperimenti/2026-12-16_ET86B_v1.md) | [Respinta la variante sui fondi simili](https://github.com/AM1975MA/Test/blob/baba36bcc17b9fb817e35b5646d55ccd68e48f01/research/perseo_20261124/et/et84/README.md). Una coppia diversa su 166. Conti sotto UNICA anche sotto stress. | 55 mesi comuni per MSE, 35 per decisioni, 25 per probabilità e 58 per conti. Attribuzione settoriale incompleta. | Codex, controlli interni |
 | [ET83](esperimenti/2026-12-16_ET83_v1.md) e [ET83B](esperimenti/2026-12-16_ET83B_v1.md) | [Respinto il filtro sui cambi](https://github.com/AM1975MA/Test/blob/e6fd0d6f4f38607faa08c2a2ea1c0d0353a42c7e/research/perseo_20261124/et/et83/README.md). Venti vittorie su 52 cambi valutabili. Analisi predittiva inconclusiva. | 35 mesi comuni per il confronto economico, 12 per le probabilità. 142 conti, 36 controlli, 32 impronte replicate. Nessuna osservazione prospettica. | Codex, controlli interni |

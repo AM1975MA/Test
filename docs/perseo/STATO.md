@@ -4,17 +4,21 @@
 
 ## Ultimo ciclo verificato
 
-**[ET93–95](esperimenti/2026-12-17_ET93-95_v1.md) · 17 dicembre 2026.** Registrata la verifica retrospettiva delle due code di rendimento, del ranking interno e dei pesi e del costo dei vincitori penalizzati. Attesa delle misure.
+**[ET93–95](esperimenti/2026-12-17_ET93-95_v1.md) · 17 dicembre 2026.** Registrata la verifica retrospettiva delle due code di rendimento, del ranking interno e dei pesi e del costo dei vincitori penalizzati. [Misure disponibili](https://github.com/AM1975MA/Test/commit/a1dfb952a3b133a8242bb2be05e08ee7b2afe9d4).
+
+**[ET90–92](https://github.com/AM1975MA/Test/blob/7170e165ae0cb221aa5a4b321e492b3839121d84/research/perseo_20261124/et/et90/README.md) · 17 dicembre 2026 · correzione del filtro respinta.** [Perseo_ET90-92.pdf](https://chatgpt.com/library?file_id=libfile_fde3_f-6915dc0761848191b6bdfd819164a694_549d1bce98388191a0aeb13709c4eff9&account_id=personal) · [Otto studi SciSpace](https://github.com/AM1975MA/Test/blob/7170e165ae0cb221aa5a4b321e492b3839121d84/research/perseo_20261124/et/et90/LETTERATURA.md) · [Protocollo](https://github.com/AM1975MA/Test/commit/bd2b7a1727bb8ac9357e498ed57b5e3f8c8f4371) · [Previsioni](https://github.com/AM1975MA/Test/commit/560b161816d1381bf44d1ac978b0aee8aa872629) · [Misure e replica](https://github.com/AM1975MA/Test/commit/f1d184d717b19112b73e3d929f5dd5aaa38d1549).
+
+**Rialzi sacrificati.** Fra 52 sostituzioni valutabili di ET83, 13 lasciano un futuro forte vincitore e 11 di queste peggiorano il risultato. Queste 13 uscite spiegano il 94,48% dello svantaggio netto dei cambi USA, il 68,31% EU e il 33,80% TR a pesi fissi. Usare la nuova probabilità evita 9 degli 11 cambi dannosi sui forti vincitori e blocca anche 10 cambi redditizi su 20. Il saldo dei cambi rimasti è negativo ovunque.
+
+**Direzione e conto.** Sui 340 esiti dei titolari il modello sottostima i forti rialzi in ciascun paniere. Su 55 mesi comuni tutte le bande simultanee dell’errore includono zero. In USA la nuova regola annulla 11 dei 17 tagli, conservando 4 forti vincitori e 5 forti perdenti. Lo scarto di rendimento annuo composto rispetto a UNICA è −5,72 punti USA, 0 EU senza allarmi e +1,69 TR con gli stessi sei interventi del vecchio filtro. Senza il 2 ottobre 2026 in TR diventa −0,71. Controlli interni, replica di 33 file e 127 conti riconciliati. UNICA invariata.
+
+**Da verificare su date nuove dopo ET90–92.** Calibrare le probabilità sui titolari già selezionati e misurare la dimensione del possibile guadagno sacrificato rispetto alla perdita evitata, a parità di peso e dopo i costi. Mantenere il confronto con chi conserva il titolare. Nessuna esclusione di strumento o nuova regola attiva.
 
 **[ET87–89, ET87B ed ET89B](https://github.com/AM1975MA/Test/blob/b9e53926c7f9bc8fd5f579bdc0cb962c48c512a1/research/perseo_20261124/et/et87/README.md) · 17 dicembre 2026 · dimezzamento respinto.** [Perseo_ET87-89.pdf](https://chatgpt.com/library?file_id=libfile_fde3_f-cff26d159d448191b701b5a241fec492_549d1bce98388191a0aeb13709c4eff9&account_id=personal) · [Scheda iniziale](https://github.com/AM1975MA/Test/commit/e9a62d54b844ce1c46a71712af711f32dec2da9e) · [Probabilità prima della misura](https://github.com/AM1975MA/Test/commit/5329805b31bcbb90aa5fd79ba59f3e32d80cd279) · [Risultati](https://github.com/AM1975MA/Test/commit/13423ff0c49763ab72c3c0597ed6f1778e44793c) · [Controlli e replica](https://github.com/AM1975MA/Test/commit/89e6b293f4b5b980a0fb5bc0d119d05961af0a38).
 
 **Previsione e ranking.** Sui 340 esiti disponibili per 348 posizioni, il filtro intercetta 7 dei 39 scarti di almeno 5 punti sotto la mediana al rinnovo mensile. Fra i 21 allarmi con esito, 10 anticipano invece uno scarto di almeno 5 punti sopra la mediana. Altri due allarmi TR entrano nel conto senza esito mensile valido. Il modello non migliora il Brier rispetto a entrambi i riferimenti in alcun paniere. Individua il peggiore fra i due titolari in 87 coppie su 170. In TR la graduatoria coincide sempre con quella della sola volatilità.
 
 **Conto D2.** Dimezzando un solo peso fino al piano F7 successivo, lo scarto annuo composto rispetto a UNICA è −4,90 punti USA, 0 EU e +1,69 TR. In USA la flessione massima scende dal 24,84% al 17,41%, con 11 dei 17 allarmi su UNG. In EU nessun allarme. In TR lo scarto passa a −0,71 senza il 2 ottobre 2026 e a +0,71 togliendo entrambi i mesi di allarme privi di esito. L'unico caso grave intercettato in TR non modifica gli ordini. Stop e rientri cambiano l'entità dei risultati. Nessuna conferma simultanea. Controlli interni e replica su 38 file, senza validazione indipendente.
-
-**[ET90–92](esperimenti/2026-12-17_ET90-92_v1.md) · 17 dicembre 2026.** Registrata la verifica dei grandi rialzi sacrificati e della direzione a parità di rischio. Nessun intervento reale.
-
-**Ipotesi ET90–92.** A parità di volatilità, si riescono a distinguere i forti ribassi relativi dai forti rialzi? Stimare separatamente le due probabilità e verificare su date nuove se le perdite evitate superano i rialzi sacrificati e i costi. Conservare il confronto con il mantenimento del titolare. Nessuna esclusione per strumento e nessuna nuova regola attiva.
 
 ## Verifiche precedenti
 
