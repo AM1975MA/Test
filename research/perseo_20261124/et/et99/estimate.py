@@ -90,16 +90,19 @@ def emit(v,pars):
         x[h+'_mean']=x[h+'_gain']-x[h+'_loss']
         fields+=cols+[h+'_'+j for j in ['gain','loss','tail','mean']]
     return x[list(v.columns.drop(['raw_up','raw_mid','raw_down']))+['last','n']+fields].copy()
-def decisions(v):
+def decisions(v,all_candidates=False):
     s=old.read('swaps')
     a=pd.read_csv(P/'et83/out/events.csv',usecols=K+['action','veto','raw','gate'],float_precision='round_trip')
-    s=s.merge(a.loc[a.gate,K+['action','veto','raw']].rename(columns={'raw':'ridge_gross'}),on=K,validate='1:1')
+    if all_candidates:
+        e=pd.read_csv(P/'et83/out/events.csv',usecols=K+['month','old','challenger','weight','cost','eligible','gate'],float_precision='round_trip')
+        s=e[e.eligible].drop(columns='eligible')
+    s=s.merge(a.loc[a.gate|all_candidates,K+['action','veto','raw']].rename(columns={'raw':'ridge_gross'}),on=K,validate='1:1')
     for role,side in zip(ROLES,['old','challenger']):
         f=v[v.role==role].set_index(ID)
         c=['ok']+[j+'_'+k for j in MOD for k in ['up','gain','loss','tail','mean']]
         s=s.merge(f[c].add_prefix(role+'_').reset_index().rename(columns={'ticker':side}),on=K+[side],validate='1:1')
-    assert len(s)==55 and not s.veto.any() and (s.action>0).all()
-    assert np.allclose(s.held_raw_up,s.old_p) and np.allclose(s.alt_raw_up,s.new_p)
+    assert len(s)==(154 if all_candidates else 55) and not s.veto.any() and (s.action>0).all()
+    if not all_candidates:assert np.allclose(s.held_raw_up,s.old_p) and np.allclose(s.alt_raw_up,s.new_p)
     for h in MOD:
         g=h+'_gross';b=h+'_net'
         s[g]=s.weight*(s['alt_'+h+'_mean']-s['held_'+h+'_mean'])
@@ -126,5 +129,9 @@ def main():
     d=decisions(x)
     write(params,'params');write(x[x.role=='held'],'held');pack(x[x.role=='alt'],'alternatives')
     write(d,'decisions')
+    extra=decisions(x,True)
+    checkcols=list(extra.columns)
+    pd.testing.assert_frame_equal(extra[extra.gate].reset_index(drop=True),d[checkcols].reset_index(drop=True))
+    write(extra,'wider')
     print(d.groupby('market')[['gate','cal_go','raw_go','freq_go']].sum())
 if __name__=='__main__':main()
