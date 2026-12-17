@@ -10,7 +10,17 @@ assert hashlib.sha256(q.read_bytes()).hexdigest()=='471e5d18a6345011ade99afd95a7
 def data(m):
     with zipfile.ZipFile(q) as f:
         d=np.load(io.BytesIO(f.read('inputs/Perseo_F29/frozen/corrette/'+m+'.npz')))
-        return {k:d[k] for k in ('names','dates','volume','close','open')}
+        a={k:d[k] for k in ('names','dates','volume','close','open')}
+        if m=='USA':return a
+        t=rd(io.BytesIO(f.read('prova/data/d_variazioni.csv')))
+        u=rd(io.BytesIO(f.read('prova/data/d_ottobre_locale.csv')))
+        v=pd.concat([t,u[u.market.eq('TR')]]).query("market==@m and uso=='scambi'")
+        assert len(v)==dict(EU=21,TR=91)[m]
+        i=pd.DatetimeIndex(a['dates']).get_indexer(pd.to_datetime(v.day))
+        j=pd.Index(a['names']).get_indexer(v.ticker)
+        assert i.min()>=0 and j.min()>=0 and np.isnan(a['close'][i,j]).all()
+        for c in ('volume','close','open'):a[c][i,j]=v[c].to_numpy()
+        return a
 def plans():
     with zipfile.ZipFile(q) as f:return rd(io.BytesIO(f.read('strategia/risultati/regole_piani.csv'))).dropna(subset=['a']).set_index(key)
 def cov(d,idx,i,j):
