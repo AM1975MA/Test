@@ -1,0 +1,612 @@
+﻿Prova;Campione;Componente;Unità;Obiettivo;USA;EU;TR;rank_USA;rank_EU;rank_TR;Rango medio;Posizione;n_USA;n_EU;n_TR;Primo stabile nei panieri;Layer
+Ampiezza catalogo;comune;ET90 volatilità;Brier;min;0,1369374103;0,07461026916;0,09152181329;1;1;1;1;1;55;55;55;USA EU TR;Ampiezza
+Ampiezza catalogo;comune;Frequenza passata;Brier;min;0,1608992986;0,08140494402;0,1037970904;2;2;2;2;2;55;55;55;;Ampiezza
+Ampiezza catalogo;dal2024;ET90 volatilità;Brier;min;0,1295239355;0,06467057178;0,08623423847;1;1;1;1;1;33;33;33;;Ampiezza
+Ampiezza catalogo;dal2024;Frequenza passata;Brier;min;0,1545379239;0,07068634986;0,09888697959;2;2;2;2;2;33;33;33;;Ampiezza
+Ampiezza catalogo;locale;ET90 volatilità;Brier;min;0,1379709629;0,07776228568;0,09152181329;1;1;1;1;1;57;58;55;;Ampiezza
+Ampiezza catalogo;locale;Frequenza passata;Brier;min;0,162078246;0,08488662456;0,1037970904;2;2;2;2;2;57;58;55;;Ampiezza
+Ampiezza titolari;comune;ET99;Brier;min;0,2141626963;0,1937771876;0,2176350696;1;1;1;1;1;55;55;55;TR;Ampiezza
+Ampiezza titolari;comune;ET90;Brier;min;0,2267986362;0,1985222937;0,2602688048;3;2;3;2,666666667;2;55;55;55;;Ampiezza
+Ampiezza titolari;comune;Frequenza ruolo;Brier;min;0,2538122494;0,1995853863;0,2597828249;4;3;2;3;3;55;55;55;;Ampiezza
+Ampiezza titolari;comune;ET93;Brier;min;0,2258424734;0,2046827678;0,2632952211;2;4;4;3,333333333;4;55;55;55;;Ampiezza
+Ampiezza titolari;dal2024;ET99;Brier;min;0,2215707636;0,2139173249;0,1991276258;1;1;1;1;1;33;33;33;;Ampiezza
+Ampiezza titolari;dal2024;ET93;Brier;min;0,2372508093;0,2304389018;0,2530992204;2;4;2;2,666666667;2;33;33;33;;Ampiezza
+Ampiezza titolari;dal2024;ET90;Brier;min;0,2399839313;0,223575067;0,2564939319;3;3;3;3;3;33;33;33;;Ampiezza
+Ampiezza titolari;dal2024;Frequenza ruolo;Brier;min;0,2511664574;0,2143446384;0,258573878;4;2;4;3,333333333;4;33;33;33;;Ampiezza
+Ampiezza titolari;locale;ET99;Brier;min;0,2116875562;0,2015047949;0,2176350696;1;1;1;1;1;57;58;55;;Ampiezza
+Ampiezza titolari;locale;Frequenza ruolo;Brier;min;0,2540817413;0,2057481667;0,2597828249;4;2;2;2,666666667;2;57;58;55;;Ampiezza
+Ampiezza titolari;locale;ET90;Brier;min;0,2225639818;0,2071767597;0,2602688048;3;3;3;3;3;57;58;55;;Ampiezza
+Ampiezza titolari;locale;ET93;Brier;min;0,2219978248;0,2128686934;0,2632952211;2;4;4;3,333333333;4;57;58;55;;Ampiezza
+Costi apertura;comune;ET96;pb;min;0,01720664319;0,007406220845;0,008201067907;1;1;1;1;1;51;51;51;USA EU;Costi
+Costi apertura;comune;Zero;pb;min;0,7183487342;0,6819583623;0,756662741;2;2;2;2;2;51;51;51;;Costi
+Costi apertura;comune;Due gambe e due ticket;pb;min;3,259400335;3,62387701;4,051004655;3;3;3;3;3;51;51;51;;Costi
+Costi rinnovo;comune;ET96;pb;min;2,304542934;0,4254449642;1,233281948;1;1;1;1;1;50;50;50;EU;Costi
+Costi rinnovo;comune;Zero;pb;min;2,556856574;0,9517767336;1,93691458;2;2;2;2;2;50;50;50;;Costi
+Costi rinnovo;comune;Due gambe e due ticket;pb;min;3,99149027;3,77333472;4,372718066;3;3;3;3;3;50;50;50;;Costi
+Allocazione ET40;comune;S;perdita × 10⁴;min;14,73920921;3,292883178;6,852144323;4;6;1;3,666666667;1;58;58;58;;Dimensionamento
+Allocazione ET40;comune;L;perdita × 10⁴;min;14,98486062;2,821072732;7,690934619;5;2;6;4,333333333;2;58;58;58;;Dimensionamento
+Allocazione ET40;comune;R;perdita × 10⁴;min;15,18231392;2,937035613;7,065243397;7;4;3;4,666666667;3;58;58;58;;Dimensionamento
+Allocazione ET40;comune;H;perdita × 10⁴;min;14,63852738;2,857352792;8,245171401;1;3;10;4,666666667;3;58;58;58;;Dimensionamento
+Allocazione ET40;comune;KX;perdita × 10⁴;min;14,68292326;2,58279963;9,996682291;3;1;11;5;5;58;58;58;;Dimensionamento
+Allocazione ET40;comune;N;perdita × 10⁴;min;15,79765909;3,245869322;7,007220162;9;5;2;5,333333333;6;58;58;58;;Dimensionamento
+Allocazione ET40;comune;C;perdita × 10⁴;min;15,21055526;3,615252505;7,424299118;8;9;4;7;7;58;58;58;;Dimensionamento
+Allocazione ET40;comune;XO;perdita × 10⁴;min;14,6663698;4,019824902;7,941971449;2;11;9;7,333333333;8;58;58;58;;Dimensionamento
+Allocazione ET40;comune;X;perdita × 10⁴;min;15,1561242;3,977275901;7,693806709;6;10;7;7,666666667;9;58;58;58;;Dimensionamento
+Allocazione ET40;comune;K;perdita × 10⁴;min;16,41714038;3,614904362;7,61769045;10;8;5;7,666666667;9;58;58;58;;Dimensionamento
+Allocazione ET40;comune;G;perdita × 10⁴;min;18,21684035;3,319990165;7,792948332;11;7;8;8,666666667;11;58;58;58;;Dimensionamento
+Allocazione ET40;dal2024;KX;perdita × 10⁴;min;10,68431799;1,904454371;8,024955027;1;1;8;3,333333333;1;34;34;34;;Dimensionamento
+Allocazione ET40;dal2024;K;perdita × 10⁴;min;12,70357726;2,761214607;7,620244266;2;3;6;3,666666667;2;34;34;34;;Dimensionamento
+Allocazione ET40;dal2024;S;perdita × 10⁴;min;12,81757822;3,505131688;6,745802721;3;8;2;4,333333333;3;34;34;34;;Dimensionamento
+Allocazione ET40;dal2024;R;perdita × 10⁴;min;13,23407693;2,915568128;7,230016613;6;5;3;4,666666667;4;34;34;34;;Dimensionamento
+Allocazione ET40;dal2024;N;perdita × 10⁴;min;13,56129927;3,142497797;6,722931564;8;7;1;5,333333333;5;34;34;34;;Dimensionamento
+Allocazione ET40;dal2024;G;perdita × 10⁴;min;16,89449917;2,642882753;7,270292301;11;2;4;5,666666667;6;34;34;34;;Dimensionamento
+Allocazione ET40;dal2024;L;perdita × 10⁴;min;13,78704988;2,864621683;7,74977696;9;4;7;6,666666667;7;34;34;34;;Dimensionamento
+Allocazione ET40;dal2024;C;perdita × 10⁴;min;13,5544444;3,93079506;7,405067461;7;9;5;7;8;34;34;34;;Dimensionamento
+Allocazione ET40;dal2024;XO;perdita × 10⁴;min;13,11996517;4,596141787;8,09714185;4;11;9;8;9;34;34;34;;Dimensionamento
+Allocazione ET40;dal2024;X;perdita × 10⁴;min;13,12361554;4,380301432;8,236705194;5;10;10;8,333333333;10;34;34;34;;Dimensionamento
+Allocazione ET40;dal2024;H;perdita × 10⁴;min;14,06883367;3,007231665;8,354129892;10;6;11;9;11;34;34;34;;Dimensionamento
+Allocazione ET40;locale;S;perdita × 10⁴;min;14,73920921;3,292883178;6,852144323;4;6;1;3,666666667;1;58;58;58;;Dimensionamento
+Allocazione ET40;locale;L;perdita × 10⁴;min;14,98486062;2,821072732;7,690934619;5;2;6;4,333333333;2;58;58;58;;Dimensionamento
+Allocazione ET40;locale;R;perdita × 10⁴;min;15,18231392;2,937035613;7,065243397;7;4;3;4,666666667;3;58;58;58;;Dimensionamento
+Allocazione ET40;locale;H;perdita × 10⁴;min;14,63852738;2,857352792;8,245171401;1;3;10;4,666666667;3;58;58;58;;Dimensionamento
+Allocazione ET40;locale;KX;perdita × 10⁴;min;14,68292326;2,58279963;9,996682291;3;1;11;5;5;58;58;58;;Dimensionamento
+Allocazione ET40;locale;N;perdita × 10⁴;min;15,79765909;3,245869322;7,007220162;9;5;2;5,333333333;6;58;58;58;;Dimensionamento
+Allocazione ET40;locale;C;perdita × 10⁴;min;15,21055526;3,615252505;7,424299118;8;9;4;7;7;58;58;58;;Dimensionamento
+Allocazione ET40;locale;XO;perdita × 10⁴;min;14,6663698;4,019824902;7,941971449;2;11;9;7,333333333;8;58;58;58;;Dimensionamento
+Allocazione ET40;locale;X;perdita × 10⁴;min;15,1561242;3,977275901;7,693806709;6;10;7;7,666666667;9;58;58;58;;Dimensionamento
+Allocazione ET40;locale;K;perdita × 10⁴;min;16,41714038;3,614904362;7,61769045;10;8;5;7,666666667;9;58;58;58;;Dimensionamento
+Allocazione ET40;locale;G;perdita × 10⁴;min;18,21684035;3,319990165;7,792948332;11;7;8;8,666666667;11;58;58;58;;Dimensionamento
+Concentrazione;comune;Parità;HHI;min;0,5;0,5;0,5;1;1;1;1;1;53;53;53;;Dimensionamento
+Concentrazione;comune;Inversa vol.;HHI;min;0,5515685173;0,5156102436;0,5349150885;2;2;2;2;2;53;53;53;;Dimensionamento
+Concentrazione;comune;F7;HHI;min;0,5555555556;0,5555555556;0,5555555556;3;3;3;3;3;53;53;53;;Dimensionamento
+Concentrazione;comune;UNICA;HHI;min;0,6001048218;0,5909329141;0,6001048218;4;4;4;4;4;53;53;53;;Dimensionamento
+Concentrazione;comune;Minima varianza;HHI;min;0,7329664072;0,6975947214;0,7667270983;5;5;5;5;5;53;53;53;;Dimensionamento
+Concentrazione;dal2024;Parità;HHI;min;0,5;0,5;0,5;1;1;1;1;1;33;33;33;;Dimensionamento
+Concentrazione;dal2024;Inversa vol.;HHI;min;0,5546106811;0,5139300488;0,5340823877;2;2;2;2;2;33;33;33;;Dimensionamento
+Concentrazione;dal2024;F7;HHI;min;0,5555555556;0,5555555556;0,5555555556;3;3;3;3;3;33;33;33;;Dimensionamento
+Concentrazione;dal2024;UNICA;HHI;min;0,5955387205;0,5871212121;0,6060606061;4;4;4;4;4;33;33;33;;Dimensionamento
+Concentrazione;dal2024;Minima varianza;HHI;min;0,7590425611;0,636775403;0,7493144802;5;5;5;5;5;33;33;33;;Dimensionamento
+Concentrazione;locale;Parità;HHI;min;0,5;0,5;0,5;1;1;1;1;1;57;57;54;;Dimensionamento
+Concentrazione;locale;Inversa vol.;HHI;min;0,5505695683;0,5151028671;0,535696338;2;2;2;2;2;57;57;54;;Dimensionamento
+Concentrazione;locale;F7;HHI;min;0,5555555556;0,5555555556;0,5555555556;3;3;3;3;3;57;57;54;;Dimensionamento
+Concentrazione;locale;UNICA;HHI;min;0,5994152047;0,5921052632;0,6005658436;4;4;4;4;4;57;57;54;;Dimensionamento
+Concentrazione;locale;Minima varianza;HHI;min;0,7345432963;0,7002059263;0,7710469668;5;5;5;5;5;57;57;54;;Dimensionamento
+Dimensionamento rischio;comune;Minima varianza;pb/giorno;min;141,0030092;123,7046675;143,884658;1;1;1;1;1;53;53;53;;Dimensionamento
+Dimensionamento rischio;comune;Inversa vol.;pb/giorno;min;148,2953931;124,5746506;148,5038464;2;2;2;2;2;53;53;53;;Dimensionamento
+Dimensionamento rischio;comune;Parità;pb/giorno;min;168,9767006;127,1626475;158,7175378;3;3;3;3;3;53;53;53;;Dimensionamento
+Dimensionamento rischio;comune;F7;pb/giorno;min;174,1961244;128,2498395;161,4848024;4;4;4;4;4;53;53;53;;Dimensionamento
+Dimensionamento rischio;comune;UNICA;pb/giorno;min;177,8313666;129,1375676;164,6116832;5;5;5;5;5;53;53;53;;Dimensionamento
+Dimensionamento rischio;dal2024;Minima varianza;pb/giorno;min;137,3617502;111,3261925;147,7371424;1;1;1;1;1;33;33;33;;Dimensionamento
+Dimensionamento rischio;dal2024;Inversa vol.;pb/giorno;min;146,9684537;112,6505763;152,7635421;2;2;2;2;2;33;33;33;;Dimensionamento
+Dimensionamento rischio;dal2024;Parità;pb/giorno;min;169,3879376;115,1175644;163,6050893;3;3;3;3;3;33;33;33;;Dimensionamento
+Dimensionamento rischio;dal2024;F7;pb/giorno;min;181,355503;117,7750957;170,6116378;4;4;4;4;4;33;33;33;;Dimensionamento
+Dimensionamento rischio;dal2024;UNICA;pb/giorno;min;186,5524799;119,408516;175,2559058;5;5;5;5;5;33;33;33;;Dimensionamento
+Dimensionamento rischio;locale;Minima varianza;pb/giorno;min;141,5285434;121,5748073;142,7195796;1;1;1;1;1;57;57;54;;Dimensionamento
+Dimensionamento rischio;locale;Inversa vol.;pb/giorno;min;149,8272286;122,687433;147,6568977;2;2;2;2;2;57;57;54;;Dimensionamento
+Dimensionamento rischio;locale;Parità;pb/giorno;min;170,2260458;125,2349046;158,2141925;3;3;3;3;3;57;57;54;;Dimensionamento
+Dimensionamento rischio;locale;F7;pb/giorno;min;173,7767529;126,1302499;160,469073;4;4;4;4;4;57;57;54;;Dimensionamento
+Dimensionamento rischio;locale;UNICA;pb/giorno;min;176,7964773;126,9286867;163,3478869;5;5;5;5;5;57;57;54;;Dimensionamento
+Dipendenza;comune;63 sedute;MSE (pb⁴);min;590849626;219400592,8;304898016,4;4;1;1;2;1;53;53;53;;Dipendenza
+Dipendenza;comune;126 sedute;MSE (pb⁴);min;484493384,8;236674987,5;348011189,5;1;3;3;2,333333333;2;53;53;53;;Dipendenza
+Dipendenza;comune;21 sedute;MSE (pb⁴);min;555307460,7;221979737,8;320444362,9;3;2;2;2,333333333;2;53;53;53;;Dipendenza
+Dipendenza;comune;Metà 63;MSE (pb⁴);min;500449242,9;249601675,4;513177868,7;2;4;4;3,333333333;4;53;53;53;;Dipendenza
+Dipendenza;comune;Zero;MSE (pb⁴);min;611002459,2;438495736,2;1029295304;5;5;5;5;5;53;53;53;;Dipendenza
+Dipendenza;dal2024;126 sedute;MSE (pb⁴);min;565015298,7;200183657,2;486729697,8;1;2;3;2;1;33;33;33;;Dipendenza
+Dipendenza;dal2024;Metà 63;MSE (pb⁴);min;627199629,8;196462917,8;697510342,2;2;1;4;2,333333333;2;33;33;33;;Dipendenza
+Dipendenza;dal2024;21 sedute;MSE (pb⁴);min;777361354;227148302,3;370054929,3;4;4;1;3;3;33;33;33;;Dipendenza
+Dipendenza;dal2024;63 sedute;MSE (pb⁴);min;789678635,1;214843866,7;414035112,3;5;3;2;3,333333333;4;33;33;33;;Dipendenza
+Dipendenza;dal2024;Zero;MSE (pb⁴);min;677927367,8;294036065,9;1335035178;3;5;5;4,333333333;5;33;33;33;;Dipendenza
+Dipendenza;locale;63 sedute;MSE (pb⁴);min;558051511,4;206563566,1;299903560,2;4;1;1;2;1;57;57;54;;Dipendenza
+Dipendenza;locale;126 sedute;MSE (pb⁴);min;457251664;225051835,8;342988270,3;1;3;3;2,333333333;2;57;57;54;;Dipendenza
+Dipendenza;locale;21 sedute;MSE (pb⁴);min;522730804,7;208362987,8;314776853,5;3;2;2;2,333333333;2;57;57;54;;Dipendenza
+Dipendenza;locale;Metà 63;MSE (pb⁴);min;484130529;234008039,6;503677530,7;2;4;4;3,333333333;4;57;57;54;;Dipendenza
+Dipendenza;locale;Zero;MSE (pb⁴);min;603473356,6;413688840,4;1011073481;5;5;5;5;5;57;57;54;;Dipendenza
+Rialzi titolari;comune;ET99;Brier;min;0,2109754093;0,1779144066;0,2105697075;1;1;1;1;1;55;55;55;;Direzione
+Rialzi titolari;comune;Frequenza ruolo;Brier;min;0,2180229013;0,1791543858;0,2306715939;2;2;2;2;2;55;55;55;;Direzione
+Rialzi titolari;comune;ET90;Brier;min;0,2250766312;0,191702174;0,246370401;3;3;4;3,333333333;3;55;55;55;;Direzione
+Rialzi titolari;comune;ET93 P;Brier;min;0,2253779411;0,1925586498;0,2459244215;4;5;3;4;4;55;55;55;;Direzione
+Rialzi titolari;comune;ET93 V;Brier;min;0,2267623671;0,192487477;0,2484851267;5;4;6;5;5;55;55;55;;Direzione
+Rialzi titolari;comune;ET93 M;Brier;min;0,2269390493;0,1931144513;0,2481436866;6;6;5;5,666666667;6;55;55;55;;Direzione
+Rialzi titolari;dal2024;ET99;Brier;min;0,2328055227;0,1877769378;0,2265330979;1;2;1;1,333333333;1;33;33;33;;Direzione
+Rialzi titolari;dal2024;Frequenza ruolo;Brier;min;0,2367836681;0,1869291867;0,2566534159;2;1;2;1,666666667;2;33;33;33;;Direzione
+Rialzi titolari;dal2024;ET90;Brier;min;0,2546387378;0,2074608495;0,2799511684;3;3;5;3,666666667;3;33;33;33;;Direzione
+Rialzi titolari;dal2024;ET93 P;Brier;min;0,2547987601;0,2090833976;0,275279553;4;5;3;4;4;33;33;33;;Direzione
+Rialzi titolari;dal2024;ET93 M;Brier;min;0,256716471;0,2097736082;0,2789917153;5;6;4;5;5;33;33;33;;Direzione
+Rialzi titolari;dal2024;ET93 V;Brier;min;0,2576800107;0,2087580147;0,2802297542;6;4;6;5,333333333;6;33;33;33;;Direzione
+Rialzi titolari;locale;ET99;Brier;min;0,2049836453;0,1822766105;0,2105697075;1;1;1;1;1;57;58;55;;Direzione
+Rialzi titolari;locale;Frequenza ruolo;Brier;min;0,2132048221;0,1830653625;0,2306715939;2;2;2;2;2;57;58;55;;Direzione
+Rialzi titolari;locale;ET90;Brier;min;0,2181683662;0,1962090393;0,246370401;3;3;4;3,333333333;3;57;58;55;;Direzione
+Rialzi titolari;locale;ET93 P;Brier;min;0,2183919264;0,19722212;0,2459244215;4;4;3;3,666666667;4;57;58;55;;Direzione
+Rialzi titolari;locale;ET93 V;Brier;min;0,2198882836;0,1975047958;0,2484851267;5;5;6;5,333333333;5;57;58;55;;Direzione
+Rialzi titolari;locale;ET93 M;Brier;min;0,2199816424;0,1977702825;0,2481436866;6;6;5;5,666666667;6;57;58;55;;Direzione
+Ribassi titolari;comune;ET90;Brier;min;0,1235676366;0,04557009305;0,121558933;4;3;1;2,666666667;1;55;55;55;;Direzione
+Ribassi titolari;comune;ET99;Brier;min;0,1258909552;0,04436242841;0,1223134021;5;1;2;2,666666667;1;55;55;55;;Direzione
+Ribassi titolari;comune;ET93 P;Brier;min;0,1224145446;0,0466330614;0,1224473643;3;4;3;3,333333333;3;55;55;55;;Direzione
+Ribassi titolari;comune;ET93 V;Brier;min;0,1201336208;0,04704844665;0,1225991088;1;6;4;3,666666667;4;55;55;55;;Direzione
+Ribassi titolari;comune;ET93 M;Brier;min;0,1204293347;0,04672719117;0,122854079;2;5;5;4;5;55;55;55;;Direzione
+Ribassi titolari;comune;Frequenza ruolo;Brier;min;0,1346784645;0,04446663093;0,1252143568;6;2;6;4,666666667;6;55;55;55;;Direzione
+Ribassi titolari;dal2024;ET90;Brier;min;0,1110449702;0,05645746097;0,08819989769;4;2;1;2,333333333;1;33;33;33;;Direzione
+Ribassi titolari;dal2024;ET99;Brier;min;0,1123664003;0,05640355137;0,08972499379;5;1;2;2,666666667;2;33;33;33;;Direzione
+Ribassi titolari;dal2024;ET93 V;Brier;min;0,1074194908;0,05714076272;0,09003466187;2;3;4;3;3;33;33;33;;Direzione
+Ribassi titolari;dal2024;ET93 P;Brier;min;0,10985327;0,05714931995;0,0898967709;3;4;3;3,333333333;4;33;33;33;;Direzione
+Ribassi titolari;dal2024;ET93 M;Brier;min;0,1073214049;0,05750331524;0,09030242098;1;6;5;4;5;33;33;33;;Direzione
+Ribassi titolari;dal2024;Frequenza ruolo;Brier;min;0,1216267495;0,05718887143;0,09824753676;6;5;6;5,666666667;6;33;33;33;;Direzione
+Ribassi titolari;locale;ET90;Brier;min;0,1201064676;0,05113554772;0,121558933;4;3;1;2,666666667;1;57;58;55;;Direzione
+Ribassi titolari;locale;ET99;Brier;min;0,1225915069;0,05020073643;0,1223134021;5;2;2;3;2;57;58;55;;Direzione
+Ribassi titolari;locale;ET93 P;Brier;min;0,1192502028;0,0522564207;0,1224473643;3;5;3;3,666666667;3;57;58;55;;Direzione
+Ribassi titolari;locale;ET93 M;Brier;min;0,1172398252;0,0522180958;0,122854079;2;4;5;3,666666667;3;57;58;55;;Direzione
+Ribassi titolari;locale;ET93 V;Brier;min;0,1168781344;0,05251288591;0,1225991088;1;6;4;3,666666667;3;57;58;55;;Direzione
+Ribassi titolari;locale;Frequenza ruolo;Brier;min;0,1317652865;0,04997218903;0,1252143568;6;1;6;4,333333333;6;57;58;55;;Direzione
+Segno P01;comune;ET90 volatilità;Brier;min;0,2438106563;0,2524325619;0,2481493274;2;2;1;1,666666667;1;55;55;55;;Direzione
+Segno P01;comune;ET90 esteso;Brier;min;0,2413330164;0,2545600419;0,2484008;1;3;2;2;2;55;55;55;;Direzione
+Segno P01;comune;Neutro;Brier;min;0,25;0,25;0,25;3;1;3;2,333333333;3;55;55;55;;Direzione
+Segno P01;dal2024;ET90 esteso;Brier;min;0,2338467018;0,2544659252;0,2393339112;1;3;1;1,666666667;1;33;33;33;;Direzione
+Segno P01;dal2024;ET90 volatilità;Brier;min;0,2401136668;0,2525071071;0,2406462589;2;2;2;2;2;33;33;33;;Direzione
+Segno P01;dal2024;Neutro;Brier;min;0,25;0,25;0,25;3;1;3;2,333333333;3;33;33;33;;Direzione
+Segno P01;locale;ET90 volatilità;Brier;min;0,2444548395;0,2533159327;0,2481493274;2;2;1;1,666666667;1;57;58;55;;Direzione
+Segno P01;locale;ET90 esteso;Brier;min;0,2425384927;0,2555355169;0,2484008;1;3;2;2;2;57;58;55;;Direzione
+Segno P01;locale;Neutro;Brier;min;0,25;0,25;0,25;3;1;3;2,333333333;3;57;58;55;;Direzione
+Segno a pari rischio;comune;ET122;AUC appaiata;max;0,5308427128;0,583719457;0,5155068707;1;1;2;1,333333333;1;25;25;25;;Direzione
+Segno a pari rischio;comune;Volatilità;AUC appaiata;max;0,4716479076;0,5061650506;0,5237475493;4;2;1;2,333333333;2;25;25;25;;Direzione
+Segno a pari rischio;comune;Neutro;AUC appaiata;max;0,5;0,5;0,5;2;3;4;3;3;25;25;25;;Direzione
+Segno a pari rischio;comune;ET90;AUC appaiata;max;0,484984127;0,4518702866;0,5049252016;3;4;3;3,333333333;4;25;25;25;;Direzione
+Segno a pari rischio;dal2024;ET122;AUC appaiata;max;0,5485827664;0,5722789116;0,5305822898;1;1;2;1,333333333;1;14;14;14;;Direzione
+Segno a pari rischio;dal2024;ET90;AUC appaiata;max;0,4833900227;0,4484693878;0,5428499196;3;4;1;2,666666667;2;14;14;14;;Direzione
+Segno a pari rischio;dal2024;Neutro;AUC appaiata;max;0,5;0,5;0,5;2;3;4;3;3;14;14;14;;Direzione
+Segno a pari rischio;dal2024;Volatilità;AUC appaiata;max;0,325170068;0,5615646258;0,5223133498;4;2;3;3;3;14;14;14;;Direzione
+Segno a pari rischio;locale;ET122;AUC appaiata;max;0,5083611479;0,6185308258;0,5036765927;1;1;3;1,666666667;1;43;32;55;;Direzione
+Segno a pari rischio;locale;ET90;AUC appaiata;max;0,5039412784;0,4561486614;0,5265845722;2;4;1;2,333333333;2;43;32;55;;Direzione
+Segno a pari rischio;locale;Volatilità;AUC appaiata;max;0,4814391035;0,5479712077;0,5119189372;4;2;2;2,666666667;3;43;32;55;;Direzione
+Segno a pari rischio;locale;Neutro;AUC appaiata;max;0,5;0,5;0,5;3;3;4;3,333333333;4;43;32;55;;Direzione
+Segno catalogo;comune;Volatilità;Brier;min;0,2438340522;0,2527268082;0,2473499932;2;2;1;1,666666667;1;55;55;55;;Direzione
+Segno catalogo;comune;ET90;Brier;min;0,2417235456;0,2545192631;0,2478380274;1;4;2;2,333333333;2;55;55;55;;Direzione
+Segno catalogo;comune;ET122;Brier;min;0,2446061838;0,2531094857;0,249228902;3;3;3;3;3;55;55;55;;Direzione
+Segno catalogo;comune;Neutro;Brier;min;0,25;0,25;0,25;4;1;4;3;3;55;55;55;;Direzione
+Segno catalogo;dal2024;ET90;Brier;min;0,2351235317;0,2542384291;0,2382502362;1;3;1;1,666666667;1;33;33;33;;Direzione
+Segno catalogo;dal2024;ET122;Brier;min;0,2371157675;0,2567099401;0,2391801219;2;4;2;2,666666667;2;33;33;33;;Direzione
+Segno catalogo;dal2024;Volatilità;Brier;min;0,2404306807;0,252759042;0,2393367384;3;2;3;2,666666667;2;33;33;33;;Direzione
+Segno catalogo;dal2024;Neutro;Brier;min;0,25;0,25;0,25;4;1;4;3;4;33;33;33;;Direzione
+Segno catalogo;locale;Volatilità;Brier;min;0,2444475355;0,2533813705;0,2473499932;2;3;1;2;1;57;58;55;;Direzione
+Segno catalogo;locale;ET90;Brier;min;0,2429053026;0,2552961066;0,2478380274;1;4;2;2,333333333;2;57;58;55;;Direzione
+Segno catalogo;locale;ET122;Brier;min;0,2457017246;0,2524482327;0,249228902;3;2;3;2,666666667;3;57;58;55;;Direzione
+Segno catalogo;locale;Neutro;Brier;min;0,25;0,25;0,25;4;1;4;3;4;57;58;55;;Direzione
+Segno titolari;comune;Frequenza ruolo;Brier;min;0,2114551265;0,1137459714;0,2358945051;1;1;1;1;1;13;13;13;;Direzione
+Segno titolari;comune;ET99;Brier;min;0,2172204934;0,1267703692;0,2380446973;2;2;2;2;2;13;13;13;;Direzione
+Segno titolari;comune;Frequenza P01;Brier;min;0,2319743147;0,2620578881;0,2417391728;3;7;3;4,333333333;3;13;13;13;;Direzione
+Segno titolari;comune;ET93 P;Brier;min;0,2323772153;0,2509403011;0,2480466435;4;5;6;5;4;13;13;13;;Direzione
+Segno titolari;comune;ET93 V;Brier;min;0,2330548017;0,2432684096;0,2590355582;6;3;13;7,333333333;5;13;13;13;;Direzione
+Segno titolari;comune;ET90 asimmetria;Brier;min;0,2363398302;0,2734347422;0,2460887106;7;10;5;7,333333333;5;13;13;13;;Direzione
+Segno titolari;comune;ET93 M;Brier;min;0,2328143323;0,2530352934;0,2587193843;5;6;12;7,666666667;7;13;13;13;;Direzione
+Segno titolari;comune;Neutro;Brier;min;0,25;0,25;0,25;13;4;8;8,333333333;8;13;13;13;;Direzione
+Segno titolari;comune;ET90 esteso;Brier;min;0,239263114;0,2740661719;0,2441771188;11;11;4;8,666666667;9;13;13;13;;Direzione
+Segno titolari;comune;ET90 volatilità;Brier;min;0,2381205775;0,2688714595;0,2539109107;9;8;10;9;10;13;13;13;;Direzione
+Segno titolari;comune;ET90 ampiezza interna;Brier;min;0,24005086;0,2730426553;0,2487194629;12;9;7;9,333333333;11;13;13;13;;Direzione
+Segno titolari;comune;ET90 base;Brier;min;0,237858315;0,2778769322;0,2532148939;8;12;9;9,666666667;12;13;13;13;;Direzione
+Segno titolari;comune;ET90 massimo;Brier;min;0,2381381546;0,2805770408;0,2543385943;10;13;11;11,33333333;13;13;13;13;;Direzione
+Segno titolari;dal2024;Frequenza ruolo;Brier;min;0,2198777772;0,1165286476;0,2259166302;1;1;1;1;1;10;10;10;;Direzione
+Segno titolari;dal2024;ET99;Brier;min;0,2261819852;0,1192968079;0,2262100526;2;2;2;2;2;10;10;10;;Direzione
+Segno titolari;dal2024;Frequenza P01;Brier;min;0,2340756629;0,2557285848;0,2357942608;3;7;3;4,333333333;3;10;10;10;;Direzione
+Segno titolari;dal2024;ET93 P;Brier;min;0,2374430887;0,2441005374;0,2447065186;6;5;6;5,666666667;4;10;10;10;;Direzione
+Segno titolari;dal2024;ET93 M;Brier;min;0,2352400994;0,2435734083;0,2546930335;4;4;12;6,666666667;5;10;10;10;;Direzione
+Segno titolari;dal2024;ET93 V;Brier;min;0,2370501056;0,2343547611;0,2574981887;5;3;13;7;6;10;10;10;;Direzione
+Segno titolari;dal2024;ET90 asimmetria;Brier;min;0,2400102185;0,2648606086;0,2428058841;9;9;5;7,666666667;7;10;10;10;;Direzione
+Segno titolari;dal2024;ET90 base;Brier;min;0,2393919861;0,2665723747;0,2496508451;7;11;8;8,666666667;8;10;10;10;;Direzione
+Segno titolari;dal2024;ET90 ampiezza interna;Brier;min;0,240910152;0,2650185746;0,2454519237;10;10;7;9;9;10;10;10;;Direzione
+Segno titolari;dal2024;Neutro;Brier;min;0,25;0,25;0,25;13;6;9;9,333333333;10;10;10;10;;Direzione
+Segno titolari;dal2024;ET90 esteso;Brier;min;0,2418904842;0,2676391393;0,2409523432;12;12;4;9,333333333;10;10;10;10;;Direzione
+Segno titolari;dal2024;ET90 volatilità;Brier;min;0,2413416202;0,2575306361;0,2524964968;11;8;11;10;12;10;10;10;;Direzione
+Segno titolari;dal2024;ET90 massimo;Brier;min;0,23968459;0,268653615;0,2507459886;8;13;10;10,33333333;13;10;10;10;;Direzione
+Segno titolari;locale;Frequenza ruolo;Brier;min;0,2246940854;0,1796115514;0,2307870171;1;1;1;1;1;42;28;39;;Direzione
+Segno titolari;locale;ET99;Brier;min;0,2345205719;0,1938861644;0,2357360034;2;2;2;2;2;42;28;39;;Direzione
+Segno titolari;locale;Frequenza P01;Brier;min;0,2364263623;0,2617567845;0,2374946927;3;7;3;4,333333333;3;42;28;39;;Direzione
+Segno titolari;locale;ET90 asimmetria;Brier;min;0,2412101378;0,2650173881;0,2545537123;5;9;6;6,666666667;4;42;28;39;;Direzione
+Segno titolari;locale;Neutro;Brier;min;0,25;0,25;0,25;13;3;4;6,666666667;4;42;28;39;;Direzione
+Segno titolari;locale;ET93 P;Brier;min;0,2445623332;0,2575079393;0,2560083072;10;4;7;7;6;42;28;39;;Direzione
+Segno titolari;locale;ET90 volatilità;Brier;min;0,2411384188;0,2689739684;0,2595981785;4;11;9;8;7;42;28;39;;Direzione
+Segno titolari;locale;ET90 ampiezza interna;Brier;min;0,2419615156;0,266698105;0,2573868125;7;10;8;8,333333333;8;42;28;39;;Direzione
+Segno titolari;locale;ET93 V;Brier;min;0,2423116652;0,2578209694;0,2620116747;8;5;12;8,333333333;8;42;28;39;;Direzione
+Segno titolari;locale;ET90 esteso;Brier;min;0,2465542799;0,2644248833;0,2540046547;12;8;5;8,333333333;8;42;28;39;;Direzione
+Segno titolari;locale;ET90 base;Brier;min;0,2416426446;0,2707722335;0,2597405512;6;12;10;9,333333333;11;42;28;39;;Direzione
+Segno titolari;locale;ET93 M;Brier;min;0,2427107683;0,2613369;0,2629267441;9;6;13;9,333333333;11;42;28;39;;Direzione
+Segno titolari;locale;ET90 massimo;Brier;min;0,2454669775;0,2724619207;0,2607795115;11;13;11;11,66666667;13;42;28;39;;Direzione
+Disponibilità;comune;ET87;% coperti;max;100;95,55174607;88,34163194;2;1;1;1,333333333;1;55;55;55;;Disponibilità
+Disponibilità;comune;100 differenze;% coperti;max;100;92,99955261;82,81035277;2;2;2;2;2;55;55;55;;Disponibilità
+Disponibilità;comune;Entrambi;% coperti;max;100;92,723347;82,38560245;2;3;3;2,666666667;3;55;55;55;;Disponibilità
+Disponibilità;dal2024;ET87;% coperti;max;100;95,97380284;88,76413787;2;1;1;1,333333333;1;33;33;33;;Disponibilità
+Disponibilità;dal2024;100 differenze;% coperti;max;100;93,2675856;82,85213126;2;2;2;2;2;33;33;33;;Disponibilità
+Disponibilità;dal2024;Entrambi;% coperti;max;100;93,15065952;82,47408331;2;3;3;2,666666667;3;33;33;33;;Disponibilità
+Disponibilità;locale;ET87;% coperti;max;100;95,48374516;88,34163194;2;1;1;1,333333333;1;57;58;55;;Disponibilità
+Disponibilità;locale;100 differenze;% coperti;max;100;92,91802973;82,81035277;2;2;2;2;2;57;58;55;;Disponibilità
+Disponibilità;locale;Entrambi;% coperti;max;100;92,63300154;82,38560245;2;3;3;2,666666667;3;57;58;55;;Disponibilità
+Ultima chiusura;comune;100 differenze;% presente;max;100;100;100;2;1,5;1,5;1,666666667;1;55;55;55;;Disponibilità
+Ultima chiusura;comune;Entrambi;% presente;max;100;100;100;2;1,5;1,5;1,666666667;1;55;55;55;;Disponibilità
+Ultima chiusura;comune;ET87;% presente;max;100;99,22666788;99,52924036;2;3;3;2,666666667;3;55;55;55;;Disponibilità
+Ultima chiusura;dal2024;100 differenze;% presente;max;100;100;100;2;1,5;1,5;1,666666667;1;33;33;33;;Disponibilità
+Ultima chiusura;dal2024;Entrambi;% presente;max;100;100;100;2;1,5;1,5;1,666666667;1;33;33;33;;Disponibilità
+Ultima chiusura;dal2024;ET87;% presente;max;100;99,40954;99,5294866;2;3;3;2,666666667;3;33;33;33;;Disponibilità
+Ultima chiusura;locale;100 differenze;% presente;max;100;100;100;2;1,5;1,5;1,666666667;1;57;58;55;;Disponibilità
+Ultima chiusura;locale;Entrambi;% presente;max;100;100;100;2;1,5;1,5;1,666666667;1;57;58;55;;Disponibilità
+Ultima chiusura;locale;ET87;% presente;max;100;99,1905954;99,52924036;2;3;3;2,666666667;3;57;58;55;;Disponibilità
+Esecuzione;comune;Apertura del piano;pb;min;0;0;0;1;1;1;1;1;51;51;51;;Esecuzione
+Esecuzione;comune;Una seduta dopo;pb;min;993,3333333;923,1372549;993,3333333;2;2;2;2;2;51;51;51;;Esecuzione
+Famiglie 2+;comune;Alfabetico;MAE (pb);min;1,932974206;12,47331666;10,90351938;2;1;3;2;1;55;55;55;;Famiglie
+Famiglie 2+;comune;Giorni di volume;MAE (pb);min;1,932974206;12,50134353;10,87749755;2;2;2;2;1;55;55;55;;Famiglie
+Famiglie 2+;comune;P01;MAE (pb);min;1,932974206;12,78447374;10,7397549;2;3;1;2;1;55;55;55;;Famiglie
+Famiglie 2+;dal2024;Alfabetico;MAE (pb);min;2,044112432;11,27685819;9,860344689;2;1;3;2;1;33;33;33;;Famiglie
+Famiglie 2+;dal2024;Giorni di volume;MAE (pb);min;2,044112432;11,32356964;9,753186025;2;2;2;2;1;33;33;33;;Famiglie
+Famiglie 2+;dal2024;P01;MAE (pb);min;2,044112432;12,20466161;9,459149084;2;3;1;2;1;33;33;33;;Famiglie
+Famiglie 2+;locale;Alfabetico;MAE (pb);min;1,930086068;12,36137485;10,90351938;2;1;3;2;1;57;58;55;;Famiglie
+Famiglie 2+;locale;Giorni di volume;MAE (pb);min;1,930086068;12,38795205;10,87749755;2;2;2;2;1;57;58;55;;Famiglie
+Famiglie 2+;locale;P01;MAE (pb);min;1,930086068;12,66656977;10,7397549;2;3;1;2;1;57;58;55;;Famiglie
+AUC catalogo;comune;ET90;AUC;max;0,7511606426;0,7874079213;0,8121249671;2;2;1;1,666666667;1;50;50;50;;Graduatoria
+AUC catalogo;comune;Volatilità;AUC;max;0,7463072744;0,8086764366;0,8090247326;3;1;2;2;2;50;50;50;;Graduatoria
+AUC catalogo;comune;ET122;AUC;max;0,7521496211;0,77429585;0,80824747;1;3;3;2,333333333;3;50;50;50;;Graduatoria
+AUC catalogo;dal2024;ET90;AUC;max;0,7815850876;0,8025068751;0,816285391;1;2;1;1,333333333;1;30;30;30;;Graduatoria
+AUC catalogo;dal2024;ET122;AUC;max;0,7805445973;0,7843148521;0,8140274674;2;3;2;2,333333333;2;30;30;30;;Graduatoria
+AUC catalogo;dal2024;Volatilità;AUC;max;0,7696460122;0,8109279074;0,8132078753;3;1;3;2,333333333;2;30;30;30;;Graduatoria
+AUC catalogo;locale;ET90;AUC;max;0,754446466;0,791136307;0,8147882137;2;2;1;1,666666667;1;56;53;55;;Graduatoria
+AUC catalogo;locale;Volatilità;AUC;max;0,75257333;0,81083542;0,8122627459;3;1;2;2;2;56;53;55;;Graduatoria
+AUC catalogo;locale;ET122;AUC;max;0,7556113689;0,7797189226;0,8110809475;1;3;3;2,333333333;3;56;53;55;;Graduatoria
+Graduatoria rialzi;comune;ET90 esteso;AUC;max;0,7515053217;0,7663041705;0,8069899433;1;3;1;1,666666667;1;49;49;49;;Graduatoria
+Graduatoria rialzi;comune;Volatilità;AUC;max;0,7457802032;0,7873799526;0,8036022098;2;1;2;1,666666667;1;49;49;49;;Graduatoria
+Graduatoria rialzi;comune;ORIG;AUC;max;0,7069424775;0,7757795681;0,733955257;3;2;3;2,666666667;3;49;49;49;;Graduatoria
+Graduatoria rialzi;comune;Media 8;AUC;max;0,6782101108;0,6924939214;0,6795465141;4;4;5;4,333333333;4;49;49;49;;Graduatoria
+Graduatoria rialzi;comune;Ridge;AUC;max;0,6432178666;0,6692179967;0,7014846135;6;5;4;5;5;49;49;49;;Graduatoria
+Graduatoria rialzi;comune;Ridge locale;AUC;max;0,6102028516;0,6172643031;0,6508819577;7;6;6;6,333333333;6;49;49;49;;Graduatoria
+Graduatoria rialzi;comune;Logistica;AUC;max;0,6657557138;0,5513183702;0,6422471782;5;7;8;6,666666667;7;49;49;49;;Graduatoria
+Graduatoria rialzi;comune;Foresta;AUC;max;0,6061916282;0,5206470218;0,5711956471;8;8;10;8,666666667;8;49;49;49;;Graduatoria
+Graduatoria rialzi;comune;ALL;AUC;max;0,4600458583;0,3909236281;0,5849317779;10;10;9;9,666666667;9;49;49;49;;Graduatoria
+Graduatoria rialzi;comune;Lasso;AUC;max;0,5;0,5;0,5;9;9;11;9,666666667;9;49;49;49;;Graduatoria
+Graduatoria rialzi;comune;SWAP;AUC;max;0,3223845852;0,3727286214;0,6475988795;11;11;7;9,666666667;9;49;49;49;;Graduatoria
+Graduatoria rialzi;dal2024;ET90 esteso;AUC;max;0,7801215961;0,794765466;0,8143635069;1;3;1;1,666666667;1;29;29;29;;Graduatoria
+Graduatoria rialzi;dal2024;Volatilità;AUC;max;0,7668132633;0,803445094;0,8113155397;2;2;2;2;2;29;29;29;;Graduatoria
+Graduatoria rialzi;dal2024;ORIG;AUC;max;0,7155371029;0,8168934326;0,7698697408;4;1;3;2,666666667;3;29;29;29;;Graduatoria
+Graduatoria rialzi;dal2024;Media 8;AUC;max;0,7187180354;0,7837958658;0,7539764157;3;4;5;4;4;29;29;29;;Graduatoria
+Graduatoria rialzi;dal2024;Ridge;AUC;max;0,6930053889;0,7090765397;0,7669471621;6;6;4;5,333333333;5;29;29;29;;Graduatoria
+Graduatoria rialzi;dal2024;Logistica;AUC;max;0,7111716021;0,6586550464;0,7023462683;5;7;6;6;6;29;29;29;;Graduatoria
+Graduatoria rialzi;dal2024;Ridge locale;AUC;max;0,6530201527;0,7352417649;0,6984330944;7;5;7;6,333333333;7;29;29;29;;Graduatoria
+Graduatoria rialzi;dal2024;Foresta;AUC;max;0,6165255632;0,5768787373;0,6051922541;8;8;9;8,333333333;8;29;29;29;;Graduatoria
+Graduatoria rialzi;dal2024;Lasso;AUC;max;0,5;0,5;0,5;9;9;11;9,666666667;9;29;29;29;;Graduatoria
+Graduatoria rialzi;dal2024;ALL;AUC;max;0,467841481;0,4152080251;0,5906570294;10;10;10;10;10;29;29;29;;Graduatoria
+Graduatoria rialzi;dal2024;SWAP;AUC;max;0,285017716;0,3960943321;0,6265116474;11;11;8;10;10;29;29;29;;Graduatoria
+Graduatoria rialzi;locale;ET90 esteso;AUC;max;0,7554889167;0,771957086;0,8109399995;1;3;1;1,666666667;1;56;52;55;;Graduatoria
+Graduatoria rialzi;locale;Volatilità;AUC;max;0,7528388035;0,7907082733;0,8079286905;2;1;2;1,666666667;1;56;52;55;;Graduatoria
+Graduatoria rialzi;locale;ORIG;AUC;max;0,7133512714;0,7751496533;0,7360352261;3;2;3;2,666666667;3;56;52;55;;Graduatoria
+Graduatoria rialzi;locale;Media 8;AUC;max;0,6888452405;0,6918263943;0,6803275423;4;4;5;4,333333333;4;56;52;55;;Graduatoria
+Graduatoria rialzi;locale;Ridge;AUC;max;0,6538598777;0,6712403894;0,7079557855;6;5;4;5;5;56;52;55;;Graduatoria
+Graduatoria rialzi;locale;Logistica;AUC;max;0,6758605728;0,5537623481;0,6381412516;5;7;8;6,666666667;6;56;52;55;;Graduatoria
+Graduatoria rialzi;locale;Ridge locale;AUC;max;0,6139539064;0,615021321;0,6551267391;7;6;7;6,666666667;6;56;52;55;;Graduatoria
+Graduatoria rialzi;locale;Foresta;AUC;max;0,6131572207;0,5260347375;0,5641708959;8;8;10;8,666666667;8;56;52;55;;Graduatoria
+Graduatoria rialzi;locale;SWAP;AUC;max;0,3049700135;0,3782148036;0,6595157625;11;11;6;9,333333333;9;56;52;55;;Graduatoria
+Graduatoria rialzi;locale;Lasso;AUC;max;0,5;0,5;0,5;9;9;11;9,666666667;10;56;52;55;;Graduatoria
+Graduatoria rialzi;locale;ALL;AUC;max;0,4684335884;0,3961490963;0,582508254;10;10;9;9,666666667;10;56;52;55;;Graduatoria
+Copertura catalogo;comune;Quantili scalati;% dentro;target;81,55502392;82,70924206;81,56302541;1;1;1;1;1;55;55;55;;Incertezza
+Copertura catalogo;comune;Quantili storici;% dentro;target;83,39712919;85,87322266;83,41823136;2;2;2;2;2;55;55;55;;Incertezza
+Copertura catalogo;dal2024;Quantili scalati;% dentro;target;80,62200957;82,11203693;79,54797699;1;1;1;1;1;33;33;33;;Incertezza
+Copertura catalogo;dal2024;Quantili storici;% dentro;target;83,25358852;87,02892958;83,2470987;2;2;2;2;2;33;33;33;;Incertezza
+Copertura catalogo;locale;Quantili scalati;% dentro;target;81,25577101;82,00771177;81,56302541;1;1;1;1;1;57;58;55;;Incertezza
+Copertura catalogo;locale;Quantili storici;% dentro;target;83,24099723;85,36288826;83,41823136;2;2;2;2;2;57;58;55;;Incertezza
+Copertura fascia;comune;Quantili storici;% dentro;target;78,57142857;77,38095238;76,19047619;2;1;1;1,333333333;1;42;42;42;;Incertezza
+Copertura fascia;comune;Quantili scalati;% dentro;target;79,76190476;75;75;1;2;2;1,666666667;2;42;42;42;;Incertezza
+Copertura fascia;dal2024;Quantili scalati;% dentro;target;77,27272727;78,78787879;75,75757576;1;1,5;1,5;1,333333333;1;33;33;33;;Incertezza
+Copertura fascia;dal2024;Quantili storici;% dentro;target;74,24242424;78,78787879;75,75757576;2;1,5;1,5;1,666666667;2;33;33;33;;Incertezza
+Copertura fascia;locale;Quantili storici;% dentro;target;79,54545454;74,44444444;76,19047619;1;1;1;1;1;44;45;42;;Incertezza
+Copertura fascia;locale;Quantili scalati;% dentro;target;80,68181818;72,22222222;75;2;2;2;2;2;44;45;42;;Incertezza
+Fascia 80%;comune;Quantili scalati;IS (pp);min;35,35250481;16,07244676;34,72411534;1;2;1;1,333333333;1;42;42;42;USA;Incertezza
+Fascia 80%;comune;Quantili storici;IS (pp);min;43,85940406;14,94919188;35,81604719;2;1;2;1,666666667;2;42;42;42;;Incertezza
+Fascia 80%;dal2024;Quantili scalati;IS (pp);min;39,6394863;16,00395482;38,88780094;1;2;1;1,333333333;1;33;33;33;;Incertezza
+Fascia 80%;dal2024;Quantili storici;IS (pp);min;48,48960743;14,81464652;39,64721089;2;1;2;1,666666667;2;33;33;33;;Incertezza
+Fascia 80%;locale;Quantili scalati;IS (pp);min;34,55993844;16,75367097;34,72411534;1;2;1;1,333333333;1;44;45;42;;Incertezza
+Fascia 80%;locale;Quantili storici;IS (pp);min;42,83591488;15,41767992;35,81604719;2;1;2;1,666666667;2;44;45;42;;Incertezza
+Intervallo HF03B;comune;Toto;IS (pp);min;37,01448783;19,48977553;31,25813845;1;1;2;1,333333333;1;45;45;45;;Incertezza
+Intervallo HF03B;comune;Toto + vol.;IS (pp);min;37,27655802;19,70037367;31,08616924;2;2;1;1,666666667;2;45;45;45;;Incertezza
+Intervallo HF03B;comune;Volatilità multi;IS (pp);min;38,08681921;20,34631185;31,41105679;3;3;3;3;3;45;45;45;;Incertezza
+Intervallo catalogo;comune;Quantili scalati;IS (pp);min;16,04529368;10,06774574;11,86974164;1;1;1;1;1;55;55;55;USA EU TR;Incertezza
+Intervallo catalogo;comune;Quantili storici;IS (pp);min;18,36591178;10,94256264;13,40577842;2;2;2;2;2;55;55;55;;Incertezza
+Intervallo catalogo;dal2024;Quantili scalati;IS (pp);min;15,42895762;9,40452564;11,6688275;1;1;1;1;1;33;33;33;;Incertezza
+Intervallo catalogo;dal2024;Quantili storici;IS (pp);min;17,87387724;10,17435369;13,2525057;2;2;2;2;2;33;33;33;;Incertezza
+Intervallo catalogo;locale;Quantili scalati;IS (pp);min;16,07228793;10,18702897;11,86974164;1;1;1;1;1;57;58;55;;Incertezza
+Intervallo catalogo;locale;Quantili storici;IS (pp);min;18,41715566;11,13708478;13,40577842;2;2;2;2;2;57;58;55;;Incertezza
+Guadagno atteso;comune;ET99;MSE (pp²);min;98,66988192;9,70281043;52,27339477;1;1;1;1;1;55;55;55;;Magnitudine
+Guadagno atteso;comune;Frequenza ruolo;MSE (pp²);min;101,0072721;9,820954141;55,15969455;2;2;2;2;2;55;55;55;;Magnitudine
+Guadagno atteso;comune;ET90 con importi ET99;MSE (pp²);min;102,0795412;10,4251842;57,64573876;3;3;3;3;3;55;55;55;;Magnitudine
+Guadagno atteso;comune;Zero;MSE (pp²);min;130,1426022;15,95698181;75,39702142;4;4;4;4;4;55;55;55;;Magnitudine
+Guadagno atteso;dal2024;ET99;MSE (pp²);min;101,8981457;9,741241626;72,59501034;1;1;1;1;1;33;33;33;;Magnitudine
+Guadagno atteso;dal2024;Frequenza ruolo;MSE (pp²);min;104,215669;9,770752461;77,29258082;2;2;2;2;2;33;33;33;;Magnitudine
+Guadagno atteso;dal2024;ET90 con importi ET99;MSE (pp²);min;106,822444;10,80626475;81,47264697;3;3;3;3;3;33;33;33;;Magnitudine
+Guadagno atteso;dal2024;Zero;MSE (pp²);min;137,9861913;16,60651329;105,0671919;4;4;4;4;4;33;33;33;;Magnitudine
+Guadagno atteso;locale;ET99;MSE (pp²);min;95,38047156;10,05128945;52,27339477;1;1;1;1;1;57;58;55;;Magnitudine
+Guadagno atteso;locale;Frequenza ruolo;MSE (pp²);min;97,64888231;10,14740359;55,15969455;2;2;2;2;2;57;58;55;;Magnitudine
+Guadagno atteso;locale;ET90 con importi ET99;MSE (pp²);min;98,64902688;10,77213801;57,64573876;3;3;3;3;3;57;58;55;;Magnitudine
+Guadagno atteso;locale;Zero;MSE (pp²);min;125,8915596;16,42623706;75,39702142;4;4;4;4;4;57;58;55;;Magnitudine
+Importo centro;comune;Media storica;MSE (pp²);min;5,345566878;4,343335624;4,616089657;1;2;1;1,333333333;1;55;55;55;USA;Magnitudine
+Importo centro;comune;Scalato per vol.;MSE (pp²);min;5,36775761;4,330935566;4,616858293;2;1;2;1,666666667;2;55;55;55;;Magnitudine
+Importo centro;dal2024;Media storica;MSE (pp²);min;5,312476804;4,092520874;4,493925232;1;2;1;1,333333333;1;33;33;33;;Magnitudine
+Importo centro;dal2024;Scalato per vol.;MSE (pp²);min;5,323592185;4,082861547;4,495252277;2;1;2;1,666666667;2;33;33;33;;Magnitudine
+Importo centro;locale;Media storica;MSE (pp²);min;5,359906758;4,351851003;4,616089657;1;2;1;1,333333333;1;57;58;55;;Magnitudine
+Importo centro;locale;Scalato per vol.;MSE (pp²);min;5,380009092;4,340942634;4,616858293;2;1;2;1,666666667;2;57;58;55;;Magnitudine
+Importo rialzi;comune;Scalato per vol.;MSE (pp²);min;29,54745351;7,681674845;16,23839795;1;2;1;1,333333333;1;50;50;50;USA TR;Magnitudine
+Importo rialzi;comune;Media storica;MSE (pp²);min;35,49656946;6,284145361;19,30691553;2;1;2;1,666666667;2;50;50;50;;Magnitudine
+Importo rialzi;dal2024;Scalato per vol.;MSE (pp²);min;33,82921223;5,539999463;18,32801781;1;2;1;1,333333333;1;30;30;30;;Magnitudine
+Importo rialzi;dal2024;Media storica;MSE (pp²);min;39,52920127;5,136060493;22,16041316;2;1;2;1,666666667;2;30;30;30;;Magnitudine
+Importo rialzi;locale;Scalato per vol.;MSE (pp²);min;27,26306888;7,473876212;15,74527429;1;2;1;1,333333333;1;56;53;55;;Magnitudine
+Importo rialzi;locale;Media storica;MSE (pp²);min;33,46505656;6,119339431;18,44275173;2;1;2;1,666666667;2;56;53;55;;Magnitudine
+Importo ribassi;comune;Scalato per vol.;MSE (pp²);min;18,59091937;3,789612203;8,48146266;1;2;1;1,333333333;1;49;49;49;;Magnitudine
+Importo ribassi;comune;Media storica;MSE (pp²);min;22,00734095;3,331944635;8,694890992;2;1;2;1,666666667;2;49;49;49;;Magnitudine
+Importo ribassi;dal2024;Media storica;MSE (pp²);min;15,35137798;2,839829261;8,669841017;1;1;2;1,333333333;1;28;28;28;;Magnitudine
+Importo ribassi;dal2024;Scalato per vol.;MSE (pp²);min;16,23083689;3,002557652;8,665889248;2;2;1;1,666666667;2;28;28;28;;Magnitudine
+Importo ribassi;locale;Scalato per vol.;MSE (pp²);min;21,77773062;3,80722812;8,486605289;1;2;1;1,333333333;1;56;53;55;;Magnitudine
+Importo ribassi;locale;Media storica;MSE (pp²);min;26,81735381;3,365498639;8,663003778;2;1;2;1,666666667;2;56;53;55;;Magnitudine
+Magnitudine Centro;comune;ET93 mercato;MSE (pp²);min;5,648176152;4,768936322;7,420600587;2;1;1;1,333333333;1;31;31;31;;Magnitudine
+Magnitudine Centro;comune;ET99 ruolo;MSE (pp²);min;5,281987836;4,867793003;7,574058156;1;2;2;1,666666667;2;31;31;31;;Magnitudine
+Magnitudine Centro;dal2024;ET99 ruolo;MSE (pp²);min;6,340664743;4,864502408;6,76569207;1;1;2;1,333333333;1;17;17;17;;Magnitudine
+Magnitudine Centro;dal2024;ET93 mercato;MSE (pp²);min;6,567394245;4,872611456;6,404097147;2;2;1;1,666666667;2;17;17;17;;Magnitudine
+Magnitudine Centro;locale;ET93 mercato;MSE (pp²);min;5,262088002;5,724427631;7,428547849;2;1;1;1,333333333;1;47;53;42;;Magnitudine
+Magnitudine Centro;locale;ET99 ruolo;MSE (pp²);min;4,940585973;5,806286283;7,521930156;1;2;2;1,666666667;2;47;53;42;;Magnitudine
+Magnitudine Rialzo;comune;ET99 ruolo;MSE (pp²);min;320,9767345;6,189934953;67,07258324;1;2;1;1,333333333;1;7;7;7;;Magnitudine
+Magnitudine Rialzo;comune;ET93 mercato;MSE (pp²);min;379,5989834;3,243296655;73,69062255;2;1;2;1,666666667;2;7;7;7;;Magnitudine
+Magnitudine Rialzo;dal2024;ET99 ruolo;MSE (pp²);min;369,3474121;4,178914001;75,97246618;1;2;1;1,333333333;1;6;6;6;;Magnitudine
+Magnitudine Rialzo;dal2024;ET93 mercato;MSE (pp²);min;442,1677296;2,585128268;85,90360227;2;1;2;1,666666667;2;6;6;6;;Magnitudine
+Magnitudine Rialzo;locale;ET99 ruolo;MSE (pp²);min;194,0641047;7,293890201;67,19406159;1;2;1;1,333333333;1;31;23;27;;Magnitudine
+Magnitudine Rialzo;locale;ET93 mercato;MSE (pp²);min;217,6336244;5,23688094;79,72432295;2;1;2;1,666666667;2;31;23;27;;Magnitudine
+Magnitudine Ribasso;comune;ET93 mercato;MSE (pp²);min;11,15170447;0,03507176501;0,0002544061261;2;1;1;1,333333333;1;1;1;1;;Magnitudine
+Magnitudine Ribasso;comune;ET99 ruolo;MSE (pp²);min;7,99856769;1,358465147;5,250205076;1;2;2;1,666666667;2;1;1;1;;Magnitudine
+Magnitudine Ribasso;dal2024;ET93 mercato;MSE (pp²);min;11,15170447;0,03507176501;0,0002544061261;2;1;1;1,333333333;1;1;1;1;;Magnitudine
+Magnitudine Ribasso;dal2024;ET99 ruolo;MSE (pp²);min;7,99856769;1,358465147;5,250205076;1;2;2;1,666666667;2;1;1;1;;Magnitudine
+Magnitudine Ribasso;locale;ET93 mercato;MSE (pp²);min;42,01166053;2,155540441;18,73125729;2;1;1;1,333333333;1;15;6;15;;Magnitudine
+Magnitudine Ribasso;locale;ET99 ruolo;MSE (pp²);min;41,28987947;4,956379232;19,82005194;1;2;2;1,666666667;2;15;6;15;;Magnitudine
+Perdita attesa;comune;ET90 con importi ET99;MSE (pp²);min;20,6775259;3,520901151;11,72820924;1;3;1;1,666666667;1;55;55;55;;Magnitudine
+Perdita attesa;comune;ET99;MSE (pp²);min;21,05422883;3,147806801;11,75297675;2;2;2;2;2;55;55;55;;Magnitudine
+Perdita attesa;comune;Frequenza ruolo;MSE (pp²);min;22,10179775;3,126607396;12,16689197;3;1;3;2,333333333;3;55;55;55;;Magnitudine
+Perdita attesa;comune;Zero;MSE (pp²);min;26,21042083;3,740430981;15,9602904;4;4;4;4;4;55;55;55;;Magnitudine
+Perdita attesa;dal2024;ET90 con importi ET99;MSE (pp²);min;17,94238113;3,259395375;11,33493794;1;3;1;1,666666667;1;33;33;33;;Magnitudine
+Perdita attesa;dal2024;ET99;MSE (pp²);min;18,09251756;2,979187705;11,33705464;2;1;2;1,666666667;1;33;33;33;;Magnitudine
+Perdita attesa;dal2024;Frequenza ruolo;MSE (pp²);min;19,12033638;3,029255056;12,27260314;3;2;3;2,666666667;3;33;33;33;;Magnitudine
+Perdita attesa;dal2024;Zero;MSE (pp²);min;23,39729817;3,869467923;13,93485818;4;4;4;4;4;33;33;33;;Magnitudine
+Perdita attesa;locale;ET90 con importi ET99;MSE (pp²);min;20,05717948;3,646602681;11,72820924;1;3;1;1,666666667;1;57;58;55;;Magnitudine
+Perdita attesa;locale;ET99;MSE (pp²);min;20,44296126;3,299479251;11,75297675;2;2;2;2;2;57;58;55;;Magnitudine
+Perdita attesa;locale;Frequenza ruolo;MSE (pp²);min;21,53032546;3,271803918;12,16689197;3;1;3;2,333333333;3;57;58;55;;Magnitudine
+Perdita attesa;locale;Zero;MSE (pp²);min;25,29920734;3,973650716;15,9602904;4;4;4;4;4;57;58;55;;Magnitudine
+Scarto primi dieci;comune;Ridge;MSE (pp²);min;72,55563046;21,26151009;80,02911517;2;4;1;2,333333333;1;55;55;55;;Magnitudine
+Scarto primi dieci;comune;ET84 affini;MSE (pp²);min;72,3782729;21,28038546;80,13980184;1;5;2;2,666666667;2;55;55;55;;Magnitudine
+Scarto primi dieci;comune;Media 8;MSE (pp²);min;73,05851885;21,1526532;80,31342942;4;1;3;2,666666667;2;55;55;55;;Magnitudine
+Scarto primi dieci;comune;Lasso;MSE (pp²);min;73,36999639;21,17241504;80,47414182;5,5;2,5;4,5;4,166666667;4;55;55;55;;Magnitudine
+Scarto primi dieci;comune;Zero;MSE (pp²);min;73,36999639;21,17241504;80,47414182;5,5;2,5;4,5;4,166666667;4;55;55;55;;Magnitudine
+Scarto primi dieci;comune;Ridge locale;MSE (pp²);min;72,59651152;21,40723786;80,95227926;3;6;6;5;6;55;55;55;;Magnitudine
+Scarto primi dieci;dal2024;ET84 affini;MSE (pp²);min;56,61860733;20,16725078;97,1596515;2;1;2;1,666666667;1;33;33;33;;Magnitudine
+Scarto primi dieci;dal2024;Ridge;MSE (pp²);min;56,64072115;20,28400854;97,13969915;3;2;1;2;2;33;33;33;;Magnitudine
+Scarto primi dieci;dal2024;Media 8;MSE (pp²);min;57,28900214;20,33964143;98,71575632;4;3;3;3,333333333;3;33;33;33;;Magnitudine
+Scarto primi dieci;dal2024;Ridge locale;MSE (pp²);min;56,556739;20,35691997;99,2465332;1;4;6;3,666666667;4;33;33;33;;Magnitudine
+Scarto primi dieci;dal2024;Lasso;MSE (pp²);min;57,59053859;20,41422522;99,12887182;5,5;5,5;4,5;5,166666667;5;33;33;33;;Magnitudine
+Scarto primi dieci;dal2024;Zero;MSE (pp²);min;57,59053859;20,41422522;99,12887182;5,5;5,5;4,5;5,166666667;5;33;33;33;;Magnitudine
+Scarto primi dieci;locale;Ridge;MSE (pp²);min;73,92283498;22,20607168;80,02911517;2;4;1;2,333333333;1;57;58;55;;Magnitudine
+Scarto primi dieci;locale;ET84 affini;MSE (pp²);min;73,70045698;22,24268483;80,13980184;1;5;2;2,666666667;2;57;58;55;;Magnitudine
+Scarto primi dieci;locale;Media 8;MSE (pp²);min;74,38823408;22,10540445;80,31342942;4;1;3;2,666666667;2;57;58;55;;Magnitudine
+Scarto primi dieci;locale;Lasso;MSE (pp²);min;74,6203922;22,10702023;80,47414182;5,5;2,5;4,5;4,166666667;4;57;58;55;;Magnitudine
+Scarto primi dieci;locale;Zero;MSE (pp²);min;74,6203922;22,10702023;80,47414182;5,5;2,5;4,5;4,166666667;4;57;58;55;;Magnitudine
+Scarto primi dieci;locale;Ridge locale;MSE (pp²);min;74,12811861;22,42890639;80,95227926;3;6;6;5;6;57;58;55;;Magnitudine
+Scarto titolari;comune;Frequenza ruolo;MSE (pp²);min;147,1348042;17,74647704;86,89015715;1;1;2;1,333333333;1;55;55;55;;Magnitudine
+Scarto titolari;comune;ET99;MSE (pp²);min;148,018663;17,94588037;84,37662313;2;2;1;1,666666667;2;55;55;55;;Magnitudine
+Scarto titolari;comune;ET90 con importi ET99;MSE (pp²);min;151,4496203;20,06739679;90,54854499;3;7;4;4,666666667;3;55;55;55;;Magnitudine
+Scarto titolari;comune;ET93 P;MSE (pp²);min;156,4745028;19,7286107;90,14361749;6;5;3;4,666666667;3;55;55;55;;Magnitudine
+Scarto titolari;comune;ET93 V;MSE (pp²);min;155,7782995;19,72113116;90,89345511;4;4;6;4,666666667;3;55;55;55;;Magnitudine
+Scarto titolari;comune;Zero;MSE (pp²);min;156,353023;19,69741279;91,35731182;5;3;7;5;6;55;55;55;;Magnitudine
+Scarto titolari;comune;ET93 M;MSE (pp²);min;156,7035556;19,83680842;90,73435689;7;6;5;6;7;55;55;55;;Magnitudine
+Scarto titolari;dal2024;ET99;MSE (pp²);min;148,9599986;18,05861999;106,017453;2;1;1;1,333333333;1;33;33;33;;Magnitudine
+Scarto titolari;dal2024;Frequenza ruolo;MSE (pp²);min;148,8878512;18,080952;111,2859509;1;2;2;1,666666667;2;33;33;33;;Magnitudine
+Scarto titolari;dal2024;ET93 P;MSE (pp²);min;160,4221273;20,43392246;116,3217211;4;4;3;3,666666667;3;33;33;33;;Magnitudine
+Scarto titolari;dal2024;ET90 con importi ET99;MSE (pp²);min;154,1637034;20,52895597;116,7981009;3;6;4;4,333333333;4;33;33;33;;Magnitudine
+Scarto titolari;dal2024;ET93 V;MSE (pp²);min;160,9972745;20,42571903;117,7270184;6;3;6;5;5;33;33;33;;Magnitudine
+Scarto titolari;dal2024;ET93 M;MSE (pp²);min;160,7587712;20,62195472;117,276899;5;7;5;5,666666667;6;33;33;33;;Magnitudine
+Scarto titolari;dal2024;Zero;MSE (pp²);min;161,3834895;20,47598121;119,0020501;7;5;7;6,333333333;7;33;33;33;;Magnitudine
+Scarto titolari;locale;Frequenza ruolo;MSE (pp²);min;142,1191215;18,5219363;86,89015715;1;1;2;1,333333333;1;57;58;55;;Magnitudine
+Scarto titolari;locale;ET99;MSE (pp²);min;143,044542;18,73250245;84,37662313;2;2;1;1,666666667;2;57;58;55;;Magnitudine
+Scarto titolari;locale;ET93 P;MSE (pp²);min;151,3035105;20,46973316;90,14361749;6;4;3;4,333333333;3;57;58;55;;Magnitudine
+Scarto titolari;locale;ET90 con importi ET99;MSE (pp²);min;146,3672114;20,75634242;90,54854499;3;7;4;4,666666667;4;57;58;55;;Magnitudine
+Scarto titolari;locale;Zero;MSE (pp²);min;151,1907669;20,39988778;91,35731182;5;3;7;5;5;57;58;55;;Magnitudine
+Scarto titolari;locale;ET93 V;MSE (pp²);min;150,6261446;20,5000877;90,89345511;4;5;6;5;5;57;58;55;;Magnitudine
+Scarto titolari;locale;ET93 M;MSE (pp²);min;151,5272357;20,56349615;90,73435689;7;6;5;6;7;57;58;55;;Magnitudine
+rientro;comune;SHOCK_DEPTH;pb/evento;max;293,1554874;646,8461024;498,3932866;1;2,5;2;1,833333333;1;55;10;34;;Rientro
+rientro;comune;LOCK1;pb/evento;max;206,6479257;692,1602561;571,9366626;6;1;1;2,666666667;2;55;10;34;;Rientro
+rientro;comune;FAST;pb/evento;max;281,7569245;646,8461024;489,8893443;3;2,5;3;2,833333333;3;55;10;34;;Rientro
+rientro;comune;SHOCK;pb/evento;max;283,5303887;577,8369218;407,7051008;2;4;4;3,333333333;4;55;10;34;;Rientro
+rientro;comune;MA5_CAP;pb/evento;max;206,0947361;441,9702595;354,8288369;7;5;6;6;5;55;10;34;;Rientro
+rientro;comune;ADAPT;pb/evento;max;276,0523456;393,4935226;324,0646753;4;8;7;6,333333333;6;55;10;34;;Rientro
+rientro;comune;LOCK5;pb/evento;max;172,0756608;420,7527882;370,7489653;8;6;5;6,333333333;6;55;10;34;;Rientro
+rientro;comune;CAUTIOUS;pb/evento;max;222,7566035;405,1485714;316,7950628;5;7;8;6,666666667;8;55;10;34;;Rientro
+rientro;comune;Cassa;pb/evento;max;0;0;0;9;9;9;9;9;55;10;34;;Rientro
+Ribassi ET124;comune;ET90;% posti;min;22,85714286;15,71428571;33,06122449;1;2;1;1,333333333;1;49;49;49;;Rosa e scelta
+Ribassi ET124;comune;ET122;% posti;min;23,26530612;14,08163265;35,10204082;2;1;3;2;2;49;49;49;;Rosa e scelta
+Ribassi ET124;comune;Volatilità;% posti;min;24,28571429;16,53061225;34,28571429;3;3;2;2,666666667;3;49;49;49;;Rosa e scelta
+Ribassi ET124;dal2024;ET122;% posti;min;24;16;35,66666667;1,5;2;1;1,5;1;30;30;30;;Rosa e scelta
+Ribassi ET124;dal2024;ET90;% posti;min;24;15,66666667;36,33333333;1,5;1;2;1,5;1;30;30;30;;Rosa e scelta
+Ribassi ET124;dal2024;Volatilità;% posti;min;25,33333333;16,66666667;36,66666667;3;3;3;3;3;30;30;30;;Rosa e scelta
+Ribassi ET124;locale;ET90;% posti;min;22,98245614;14,31034483;33,06122449;1;2;1;1,333333333;1;57;58;49;;Rosa e scelta
+Ribassi ET124;locale;ET122;% posti;min;23,50877193;12,5862069;35,10204082;2;1;3;2;2;57;58;49;;Rosa e scelta
+Ribassi ET124;locale;Volatilità;% posti;min;24,21052632;15,17241379;34,28571429;3;3;2;2,666666667;3;57;58;49;;Rosa e scelta
+Rosa ET124;comune;ET90;% posti;max;30,20408163;13,67346939;35,10204082;1;1;1;1;1;49;49;49;;Rosa e scelta
+Rosa ET124;comune;ET122;% posti;max;28,7755102;12,44897959;34,89795918;3;2;2;2,333333333;2;49;49;49;;Rosa e scelta
+Rosa ET124;comune;Volatilità;% posti;max;29,18367347;11,2244898;33,26530612;2;3;3;2,666666667;3;49;49;49;;Rosa e scelta
+Rosa ET124;dal2024;ET122;% posti;max;28;13,66666667;37,66666667;3;1;1;1,666666667;1;30;30;30;;Rosa e scelta
+Rosa ET124;dal2024;ET90;% posti;max;29;13,33333333;37;1,5;2;2;1,833333333;2;30;30;30;;Rosa e scelta
+Rosa ET124;dal2024;Volatilità;% posti;max;29;11;35,33333333;1,5;3;3;2,5;3;30;30;30;;Rosa e scelta
+Rosa ET124;locale;ET90;% posti;max;30,1754386;18,10344828;35,10204082;1;1;1;1;1;57;58;49;;Rosa e scelta
+Rosa ET124;locale;ET122;% posti;max;29,12280702;16,20689655;34,89795918;2,5;2;2;2,166666667;2;57;58;49;;Rosa e scelta
+Rosa ET124;locale;Volatilità;% posti;max;29,12280702;14,82758621;33,26530612;2,5;3;3;2,833333333;3;57;58;49;;Rosa e scelta
+Rosa rialzi;comune;Volatilità;% posti;max;33,07692308;12,69230769;36,53846154;2;4;1;2,333333333;1;26;26;26;;Rosa e scelta
+Rosa rialzi;comune;ET90 esteso;% posti;max;33,84615385;12,30769231;34,23076923;1;5,5;2;2,833333333;2;26;26;26;;Rosa e scelta
+Rosa rialzi;comune;ORIG;% posti;max;28,46153846;13,84615385;26,92307692;3,5;1,5;5;3,333333333;3;26;26;26;;Rosa e scelta
+Rosa rialzi;comune;Lasso;% posti;max;28,46153846;13,84615385;26,92307692;3,5;1,5;5;3,333333333;3;26;26;26;;Rosa e scelta
+Rosa rialzi;comune;Media 8;% posti;max;21,92307692;13,07692308;26,92307692;8;3;5;5,333333333;5;26;26;26;;Rosa e scelta
+Rosa rialzi;comune;Logistica;% posti;max;25,76923077;5,384615385;29,23076923;5;8;3;5,333333333;5;26;26;26;;Rosa e scelta
+Rosa rialzi;comune;Ridge;% posti;max;23,46153846;12,30769231;25;6;5,5;7;6,166666667;7;26;26;26;;Rosa e scelta
+Rosa rialzi;comune;Ridge locale;% posti;max;23,07692308;9,230769231;17,69230769;7;7;9;7,666666667;8;26;26;26;;Rosa e scelta
+Rosa rialzi;comune;Foresta;% posti;max;18,46153846;4,230769231;0,7692307692;9;9;11;9,666666667;9;26;26;26;;Rosa e scelta
+Rosa rialzi;comune;SWAP;% posti;max;2,307692308;3,076923077;23,46153846;11;10,5;8;9,833333333;10;26;26;26;;Rosa e scelta
+Rosa rialzi;comune;ALL;% posti;max;14,61538461;3,076923077;15;10;10,5;10;10,16666667;11;26;26;26;;Rosa e scelta
+Rosa rialzi;dal2024;Volatilità;% posti;max;32,77777778;11,11111111;36,11111111;1;4,5;1,5;2,333333333;1;18;18;18;;Rosa e scelta
+Rosa rialzi;dal2024;ET90 esteso;% posti;max;31,66666667;10;36,11111111;2;7;1,5;3,5;2;18;18;18;;Rosa e scelta
+Rosa rialzi;dal2024;ORIG;% posti;max;25;15;28,88888889;4,5;1,5;5,5;3,833333333;3;18;18;18;;Rosa e scelta
+Rosa rialzi;dal2024;Lasso;% posti;max;25;15;28,88888889;4,5;1,5;5,5;3,833333333;3;18;18;18;;Rosa e scelta
+Rosa rialzi;dal2024;Media 8;% posti;max;23,88888889;13,33333333;33,88888889;6,5;3;3,5;4,333333333;5;18;18;18;;Rosa e scelta
+Rosa rialzi;dal2024;Logistica;% posti;max;27,77777778;6,666666667;33,88888889;3;8;3,5;4,833333333;6;18;18;18;;Rosa e scelta
+Rosa rialzi;dal2024;Ridge;% posti;max;23,88888889;11,11111111;25,55555556;6,5;4,5;7;6;7;18;18;18;;Rosa e scelta
+Rosa rialzi;dal2024;Ridge locale;% posti;max;22,77777778;10,55555556;18,33333333;8;6;10;8;8;18;18;18;;Rosa e scelta
+Rosa rialzi;dal2024;ALL;% posti;max;18,33333333;3,888888889;19,44444444;9;10,5;9;9,5;9;18;18;18;;Rosa e scelta
+Rosa rialzi;dal2024;SWAP;% posti;max;0,5555555556;3,888888889;23,88888889;11;10,5;8;9,833333333;10;18;18;18;;Rosa e scelta
+Rosa rialzi;dal2024;Foresta;% posti;max;16,11111111;5;1,111111111;10;9;11;10;11;18;18;18;;Rosa e scelta
+Rosa rialzi;locale;ET90 esteso;% posti;max;30,1754386;18,24561403;34,81481481;1;1;2;1,333333333;1;57;57;27;;Rosa e scelta
+Rosa rialzi;locale;Volatilità;% posti;max;29,12280702;14,7368421;37,03703704;2;4;1;2,333333333;2;57;57;27;;Rosa e scelta
+Rosa rialzi;locale;ORIG;% posti;max;24,21052632;16,14035088;28,14814815;4,5;2,5;4,5;3,833333333;3;57;57;27;;Rosa e scelta
+Rosa rialzi;locale;Lasso;% posti;max;24,21052632;16,14035088;28,14814815;4,5;2,5;4,5;3,833333333;3;57;57;27;;Rosa e scelta
+Rosa rialzi;locale;Media 8;% posti;max;24,56140351;13,50877193;27,40740741;3;5;6;4,666666667;5;57;57;27;;Rosa e scelta
+Rosa rialzi;locale;Logistica;% posti;max;22,98245614;6,842105263;29,25925926;7;8;3;6;6;57;57;27;;Rosa e scelta
+Rosa rialzi;locale;Ridge;% posti;max;23,33333333;10;25,18518519;6;7;7;6,666666667;7;57;57;27;;Rosa e scelta
+Rosa rialzi;locale;Ridge locale;% posti;max;21,22807017;10,70175439;17,77777778;8;6;9;7,666666667;8;57;57;27;;Rosa e scelta
+Rosa rialzi;locale;Foresta;% posti;max;16,14035088;4,561403509;0,7407407407;9;9;11;9,666666667;9;57;57;27;;Rosa e scelta
+Rosa rialzi;locale;ALL;% posti;max;13,15789474;2,807017544;15,18518518;10;10;10;10;10;57;57;27;;Rosa e scelta
+Rosa rialzi;locale;SWAP;% posti;max;4,035087719;2,105263158;23,33333333;11;11;8;10;10;57;57;27;;Rosa e scelta
+Rosa ribassi;comune;Foresta;% posti;min;10;7,307692308;1,153846154;3;4,5;1;2,833333333;1;26;26;26;;Rosa e scelta
+Rosa ribassi;comune;Ridge locale;% posti;min;13,84615385;7,307692308;16,15384615;4;4,5;2;3,5;2;26;26;26;;Rosa e scelta
+Rosa ribassi;comune;SWAP;% posti;min;3,076923077;2,307692308;28,07692308;1;1;9;3,666666667;3;26;26;26;;Rosa e scelta
+Rosa ribassi;comune;ALL;% posti;min;7,307692308;5,384615385;26,53846154;2;2;8;4;4;26;26;26;;Rosa e scelta
+Rosa ribassi;comune;Ridge;% posti;min;16,53846154;5,769230769;25,38461539;5;3;5;4,333333333;5;26;26;26;;Rosa e scelta
+Rosa ribassi;comune;Logistica;% posti;min;17,69230769;11,92307692;18,84615385;6;7;3,5;5,5;6;26;26;26;;Rosa e scelta
+Rosa ribassi;comune;Media 8;% posti;min;20,76923077;11,15384615;18,84615385;9;6;3,5;6,166666667;7;26;26;26;;Rosa e scelta
+Rosa ribassi;comune;Lasso;% posti;min;18,07692308;16,92307692;25,76923077;7,5;9,5;6,5;7,833333333;8;26;26;26;;Rosa e scelta
+Rosa ribassi;comune;ORIG;% posti;min;18,07692308;16,92307692;25,76923077;7,5;9,5;6,5;7,833333333;8;26;26;26;;Rosa e scelta
+Rosa ribassi;comune;ET90 esteso;% posti;min;22,30769231;16,53846154;40;10;8;10,5;9,5;10;26;26;26;;Rosa e scelta
+Rosa ribassi;comune;Volatilità;% posti;min;23,84615385;17,30769231;40;11;11;10,5;10,83333333;11;26;26;26;;Rosa e scelta
+Rosa ribassi;dal2024;Foresta;% posti;min;9,444444444;8,333333333;0,5555555556;3;4;1;2,666666667;1;18;18;18;;Rosa e scelta
+Rosa ribassi;dal2024;SWAP;% posti;min;0;2,222222222;25;1;1;7;3;2;18;18;18;;Rosa e scelta
+Rosa ribassi;dal2024;Ridge locale;% posti;min;16,11111111;9,444444444;21,11111111;4;5;2;3,666666667;3;18;18;18;;Rosa e scelta
+Rosa ribassi;dal2024;ALL;% posti;min;6,111111111;6,111111111;26,66666667;2;2;8;4;4;18;18;18;;Rosa e scelta
+Rosa ribassi;dal2024;Logistica;% posti;min;17,22222222;13,33333333;22,22222222;6,5;7;4;5,833333333;5;18;18;18;;Rosa e scelta
+Rosa ribassi;dal2024;Media 8;% posti;min;21,11111111;12,77777778;21,66666667;9;6;3;6;6;18;18;18;;Rosa e scelta
+Rosa ribassi;dal2024;Ridge;% posti;min;17,22222222;7,222222222;28,33333333;6,5;3;9;6,166666667;7;18;18;18;;Rosa e scelta
+Rosa ribassi;dal2024;Lasso;% posti;min;17,22222222;21,11111111;24,44444444;6,5;10,5;5,5;7,5;8;18;18;18;;Rosa e scelta
+Rosa ribassi;dal2024;ORIG;% posti;min;17,22222222;21,11111111;24,44444444;6,5;10,5;5,5;7,5;8;18;18;18;;Rosa e scelta
+Rosa ribassi;dal2024;ET90 esteso;% posti;min;22,22222222;20;43,88888889;10;8,5;11;9,833333333;10;18;18;18;;Rosa e scelta
+Rosa ribassi;dal2024;Volatilità;% posti;min;23,33333333;20;43,33333333;11;8,5;10;9,833333333;10;18;18;18;;Rosa e scelta
+Rosa ribassi;locale;Foresta;% posti;min;12,28070175;5,964912281;1,111111111;3;2;1;2;1;57;57;27;;Rosa e scelta
+Rosa ribassi;locale;Ridge locale;% posti;min;17,36842105;9,122807017;15,92592593;4;4;2;3,333333333;2;57;57;27;;Rosa e scelta
+Rosa ribassi;locale;SWAP;% posti;min;3,157894737;4,912280702;27,03703704;1;1;9;3,666666667;3;57;57;27;;Rosa e scelta
+Rosa ribassi;locale;ALL;% posti;min;9,649122807;6,140350877;25,55555556;2;3;8;4,333333333;4;57;57;27;;Rosa e scelta
+Rosa ribassi;locale;Logistica;% posti;min;18,77192983;10,70175439;18,14814815;8;6;3,5;5,833333333;5;57;57;27;;Rosa e scelta
+Rosa ribassi;locale;Ridge;% posti;min;18,42105263;9,473684211;24,81481481;7;5;6;6;6;57;57;27;;Rosa e scelta
+Rosa ribassi;locale;Media 8;% posti;min;20,52631579;13,33333333;18,14814815;9;7;3,5;6,5;7;57;57;27;;Rosa e scelta
+Rosa ribassi;locale;Lasso;% posti;min;18,24561403;14,21052632;24,81481481;5,5;8,5;6;6,666666667;8;57;57;27;;Rosa e scelta
+Rosa ribassi;locale;ORIG;% posti;min;18,24561403;14,21052632;24,81481481;5,5;8,5;6;6,666666667;8;57;57;27;;Rosa e scelta
+Rosa ribassi;locale;ET90 esteso;% posti;min;22,98245614;14,56140351;38,88888889;10;10;10,5;10,16666667;10;57;57;27;;Rosa e scelta
+Rosa ribassi;locale;Volatilità;% posti;min;24,21052632;15,43859649;38,88888889;11;11;10,5;10,83333333;11;57;57;27;;Rosa e scelta
+Rosa richiamo;comune;Volatilità;% eventi;max;41,9005994;25,74570106;7,377158748;2;6;1;3;1;24;24;24;;Rosa e scelta
+Rosa richiamo;comune;ET90 esteso;% eventi;max;43,78783254;25,43320106;6,525981138;1;7;2;3,333333333;2;24;24;24;;Rosa e scelta
+Rosa richiamo;comune;ORIG;% eventi;max;33,16788536;29,66931217;4,203696832;3,5;2;5,5;3,666666667;3;24;24;24;;Rosa e scelta
+Rosa richiamo;comune;Lasso;% eventi;max;33,16788536;29,66931217;4,203696832;3,5;2;5,5;3,666666667;3;24;24;24;;Rosa e scelta
+Rosa richiamo;comune;Ridge;% eventi;max;29,78839448;27,76289682;4,591239875;6;4;4;4,666666667;5;24;24;24;;Rosa e scelta
+Rosa richiamo;comune;Media 8;% eventi;max;26,87224812;29,66931217;3,949970709;8;2;8;6;6;24;24;24;;Rosa e scelta
+Rosa richiamo;comune;Logistica;% eventi;max;29,15866541;14,83134921;4,71094284;7;8;3;6;6;24;24;24;;Rosa e scelta
+Rosa richiamo;comune;Ridge locale;% eventi;max;31,82197432;27,1875;3,219338789;5;5;9;6,333333333;8;24;24;24;;Rosa e scelta
+Rosa richiamo;comune;SWAP;% eventi;max;3,018162393;5,317460318;4,163020699;11;10;7;9,333333333;9;24;24;24;;Rosa e scelta
+Rosa richiamo;comune;Foresta;% eventi;max;18,93802956;7,410714286;0,07936507936;9;9;11;9,666666667;10;24;24;24;;Rosa e scelta
+Rosa richiamo;comune;ALL;% eventi;max;17,92663355;4,841269841;2,797087311;10;11;10;10,33333333;11;24;24;24;;Rosa e scelta
+Rosa richiamo;dal2024;Volatilità;% eventi;max;41,94545038;26,875;3,950472759;1;6;3;3,333333333;1;16;16;16;;Rosa e scelta
+Rosa richiamo;dal2024;ET90 esteso;% eventi;max;41,62153818;25,625;3,980984878;2;7;2;3,666666667;2;16;16;16;;Rosa e scelta
+Rosa richiamo;dal2024;Logistica;% eventi;max;34,03103841;20,83333333;4,487873506;3;8;1;4;3;16;16;16;;Rosa e scelta
+Rosa richiamo;dal2024;Media 8;% eventi;max;26,41643079;34,58333333;3,849477779;8;2;4;4,666666667;4;16;16;16;;Rosa e scelta
+Rosa richiamo;dal2024;ORIG;% eventi;max;27,60381979;33,54166667;3,678930085;6,5;3,5;5,5;5,166666667;5;16;16;16;;Rosa e scelta
+Rosa richiamo;dal2024;Lasso;% eventi;max;27,60381979;33,54166667;3,678930085;6,5;3,5;5,5;5,166666667;5;16;16;16;;Rosa e scelta
+Rosa richiamo;dal2024;Ridge locale;% eventi;max;31,45892302;34,79166667;2,524860719;5;1;10;5,333333333;7;16;16;16;;Rosa e scelta
+Rosa richiamo;dal2024;Ridge;% eventi;max;31,79396992;28,66071429;3,046764635;4;5;7;5,333333333;7;16;16;16;;Rosa e scelta
+Rosa richiamo;dal2024;ALL;% eventi;max;21,61751443;6,369047619;2,877001119;9;11;8;9,333333333;9;16;16;16;;Rosa e scelta
+Rosa richiamo;dal2024;Foresta;% eventi;max;16,26991064;9,702380952;0,119047619;10;9;11;10;10;16;16;16;;Rosa e scelta
+Rosa richiamo;dal2024;SWAP;% eventi;max;0,5208333333;7,083333333;2,819244022;11;10;9;10;10;16;16;16;;Rosa e scelta
+Rosa richiamo;locale;ET90 esteso;% eventi;max;38,83563186;37,61982571;6,570472892;1;1;2;1,333333333;1;56;51;27;;Rosa e scelta
+Rosa richiamo;locale;Volatilità;% eventi;max;38,26951891;32,50959643;7,411250296;2;5;1;2,666666667;2;56;51;27;;Rosa e scelta
+Rosa richiamo;locale;Media 8;% eventi;max;31,4141538;32,92639278;4,059425623;3;4;5;4;3;56;51;27;;Rosa e scelta
+Rosa richiamo;locale;ORIG;% eventi;max;30,2944823;36,65836705;4,054079724;4,5;2,5;6,5;4,5;4;56;51;27;;Rosa e scelta
+Rosa richiamo;locale;Lasso;% eventi;max;30,2944823;36,65836705;4,054079724;4,5;2,5;6,5;4,5;4;56;51;27;;Rosa e scelta
+Rosa richiamo;locale;Ridge;% eventi;max;29,90876435;24,59772798;4,492357522;6;7;3;5,333333333;6;56;51;27;;Rosa e scelta
+Rosa richiamo;locale;Logistica;% eventi;max;27,96123024;16,96104368;4,43040999;7;8;4;6,333333333;7;56;51;27;;Rosa e scelta
+Rosa richiamo;locale;Ridge locale;% eventi;max;27,8126115;27,28602552;2,967454585;8;6;9;7,666666667;8;56;51;27;;Rosa e scelta
+Rosa richiamo;locale;Foresta;% eventi;max;18,0045624;7,303921569;0,07054673721;9;9;11;9,666666667;9;56;51;27;;Rosa e scelta
+Rosa richiamo;locale;ALL;% eventi;max;17,82805634;5,151338313;2,592119938;10;10;10;10;10;56;51;27;;Rosa e scelta
+Rosa richiamo;locale;SWAP;% eventi;max;3,617221218;3,800446104;3,974633117;11;11;8;10;10;56;51;27;;Rosa e scelta
+Scelta finale;comune;OO;saldo (pp);max;13;14;11;1;1;5,5;2,5;1;50;50;50;;Rosa e scelta
+Scelta finale;comune;PO;saldo (pp);max;6;6;19;3;3;1,5;2,5;1;50;50;50;;Rosa e scelta
+Scelta finale;comune;VO;saldo (pp);max;2;11;19;5,5;2;1,5;3;3;50;50;50;;Rosa e scelta
+Scelta finale;comune;PS;saldo (pp);max;9;-1;15;2;5;4;3,666666667;4;50;50;50;;Rosa e scelta
+Scelta finale;comune;OS;saldo (pp);max;5;-1;-4;4;5;9;6;5;50;50;50;;Rosa e scelta
+Scelta finale;comune;VS;saldo (pp);max;2;-2;11;5,5;7;5,5;6;5;50;50;50;;Rosa e scelta
+Scelta finale;comune;PP;saldo (pp);max;-1;-1;0;8;5;7,5;6,833333333;7;50;50;50;;Rosa e scelta
+Scelta finale;comune;OP;saldo (pp);max;-3;-7;16;9;9;3;7;8;50;50;50;;Rosa e scelta
+Scelta finale;comune;VP;saldo (pp);max;0;-5;0;7;8;7,5;7,5;9;50;50;50;;Rosa e scelta
+Scelta finale;dal2024;OO;saldo (pp);max;16,66666667;10;16,66666667;1;2;4,5;2,5;1;30;30;30;;Rosa e scelta
+Scelta finale;dal2024;VO;saldo (pp);max;3,333333333;11,66666667;16,66666667;5,5;1;4,5;3,666666667;2;30;30;30;;Rosa e scelta
+Scelta finale;dal2024;PO;saldo (pp);max;8,333333333;5;11,66666667;3;3;6;4;3;30;30;30;;Rosa e scelta
+Scelta finale;dal2024;VS;saldo (pp);max;3,333333333;-1,666666667;20;5,5;4,5;2;4;3;30;30;30;;Rosa e scelta
+Scelta finale;dal2024;PS;saldo (pp);max;8,333333333;-5;18,33333333;3;6,5;3;4,166666667;5;30;30;30;;Rosa e scelta
+Scelta finale;dal2024;OS;saldo (pp);max;8,333333333;-1,666666667;0;3;4,5;7;4,833333333;6;30;30;30;;Rosa e scelta
+Scelta finale;dal2024;OP;saldo (pp);max;-10;-11,66666667;25;9;9;1;6,333333333;7;30;30;30;;Rosa e scelta
+Scelta finale;dal2024;PP;saldo (pp);max;-3,333333333;-5;-5;8;6,5;8,5;7,666666667;8;30;30;30;;Rosa e scelta
+Scelta finale;dal2024;VP;saldo (pp);max;-1,666666667;-8,333333333;-5;7;8;8,5;7,833333333;9;30;30;30;;Rosa e scelta
+Scelta finale;locale;OO;saldo (pp);max;12,28070175;13,79310345;11;1;1;5,5;2,5;1;57;58;50;;Rosa e scelta
+Scelta finale;locale;PO;saldo (pp);max;6,140350877;8,620689655;19;3,5;3;1,5;2,666666667;2;57;58;50;;Rosa e scelta
+Scelta finale;locale;VO;saldo (pp);max;2,631578947;12,06896552;19;6;2;1,5;3,166666667;3;57;58;50;;Rosa e scelta
+Scelta finale;locale;PS;saldo (pp);max;7,01754386;1,724137931;15;2;5,5;4;3,833333333;4;57;58;50;;Rosa e scelta
+Scelta finale;locale;VS;saldo (pp);max;4,385964912;1,724137931;11;5;5,5;5,5;5,333333333;5;57;58;50;;Rosa e scelta
+Scelta finale;locale;OS;saldo (pp);max;6,140350877;0;-4;3,5;7;9;6,5;6;57;58;50;;Rosa e scelta
+Scelta finale;locale;PP;saldo (pp);max;-5,263157895;2,586206897;0;8,5;4;7,5;6,666666667;7;57;58;50;;Rosa e scelta
+Scelta finale;locale;OP;saldo (pp);max;-5,263157895;-1,724137931;16;8,5;9;3;6,833333333;8;57;58;50;;Rosa e scelta
+Scelta finale;locale;VP;saldo (pp);max;-4,385964912;-0,8620689655;0;7;8;7,5;7,5;9;57;58;50;;Rosa e scelta
+Sostituzione base;comune;Zero;MSE (pp²);min;191,4295346;40,55501514;46,53680666;3;2;1;2;1;35;35;35;;Sostituzione
+Sostituzione base;comune;ET105;MSE (pp²);min;200,5685408;39,55203645;47,37987895;4;1;2;2,333333333;2;35;35;35;;Sostituzione
+Sostituzione base;comune;ET108;MSE (pp²);min;189,6514806;41,83407503;47,59072601;2;3;3;2,666666667;3;35;35;35;;Sostituzione
+Sostituzione base;comune;ET111;MSE (pp²);min;180,7711401;42,0994025;53,98976361;1;4;4;3;4;35;35;35;;Sostituzione
+Sostituzione base;dal2024;ET108;MSE (pp²);min;139,7634465;53,07321763;41,04139506;3;3;1;2,333333333;1;19;19;19;;Sostituzione
+Sostituzione base;dal2024;ET111;MSE (pp²);min;125,2716232;55,45497471;41,10189084;1;4;2;2,333333333;1;19;19;19;;Sostituzione
+Sostituzione base;dal2024;Zero;MSE (pp²);min;139,1357908;52,29849465;41,13229163;2;2;3;2,333333333;1;19;19;19;;Sostituzione
+Sostituzione base;dal2024;ET105;MSE (pp²);min;152,5477673;50,99299457;43,43441568;4;1;4;3;4;19;19;19;;Sostituzione
+Sostituzione base;locale;Zero;MSE (pp²);min;169,7261574;45,12083868;79,36087914;3;2;1;2;1;45;55;46;;Sostituzione
+Sostituzione base;locale;ET105;MSE (pp²);min;175,5992437;42,46439109;81,19781629;4;1;2;2,333333333;2;45;55;46;;Sostituzione
+Sostituzione base;locale;ET111;MSE (pp²);min;160,7835263;45,92872126;87,39812521;1;3;4;2,666666667;3;45;55;46;;Sostituzione
+Sostituzione base;locale;ET108;MSE (pp²);min;168,654603;46,37993889;81,97103241;2;4;3;3;4;45;55;46;;Sostituzione
+Sostituzione estesa;comune;ET99;MSE (pp²);min;199,3424107;40,43401763;45,39385928;5;3;1;3;1;35;35;35;;Sostituzione
+Sostituzione estesa;comune;Frequenza ruolo;MSE (pp²);min;200,5500804;39,46598045;45,67118868;6;1;3;3,333333333;2;35;35;35;;Sostituzione
+Sostituzione estesa;comune;ET90 con importi ET99;MSE (pp²);min;194,5787308;41,3710605;45,57986494;4;5;2;3,666666667;3;35;35;35;;Sostituzione
+Sostituzione estesa;comune;Zero;MSE (pp²);min;191,4295346;40,55501514;46,53680666;3;4;4;3,666666667;3;35;35;35;;Sostituzione
+Sostituzione estesa;comune;ET105;MSE (pp²);min;200,5685408;39,55203645;47,37987895;7;2;5;4,666666667;5;35;35;35;;Sostituzione
+Sostituzione estesa;comune;ET108;MSE (pp²);min;189,6514806;41,83407503;47,59072601;2;6;6;4,666666667;5;35;35;35;;Sostituzione
+Sostituzione estesa;comune;ET111;MSE (pp²);min;180,7711401;42,0994025;53,98976361;1;7;7;5;7;35;35;35;;Sostituzione
+Sostituzione estesa;dal2024;ET90 con importi ET99;MSE (pp²);min;148,4643747;51,9892272;40,68906924;4;4;1;3;1;19;19;19;;Sostituzione
+Sostituzione estesa;dal2024;ET108;MSE (pp²);min;139,7634465;53,07321763;41,04139506;3;6;2;3,666666667;2;19;19;19;;Sostituzione
+Sostituzione estesa;dal2024;ET111;MSE (pp²);min;125,2716232;55,45497471;41,10189084;1;7;3;3,666666667;2;19;19;19;;Sostituzione
+Sostituzione estesa;dal2024;Zero;MSE (pp²);min;139,1357908;52,29849465;41,13229163;2;5;4;3,666666667;2;19;19;19;;Sostituzione
+Sostituzione estesa;dal2024;ET99;MSE (pp²);min;153,9736486;50,52361799;42,34007366;7;1;5;4,333333333;5;19;19;19;;Sostituzione
+Sostituzione estesa;dal2024;Frequenza ruolo;MSE (pp²);min;148,7222846;50,85008019;43,49376558;5;2;7;4,666666667;6;19;19;19;;Sostituzione
+Sostituzione estesa;dal2024;ET105;MSE (pp²);min;152,5477673;50,99299457;43,43441568;6;3;6;5;7;19;19;19;;Sostituzione
+Sostituzione estesa;locale;Frequenza ruolo;MSE (pp²);min;174,9451863;41,93927797;78,5431123;6;1;1;2,666666667;1;45;55;46;;Sostituzione
+Sostituzione estesa;locale;Zero;MSE (pp²);min;169,7261574;45,12083868;79,36087914;3;4;2;3;2;45;55;46;;Sostituzione
+Sostituzione estesa;locale;ET90 con importi ET99;MSE (pp²);min;170,2425722;45,68199598;79,70541082;4;5;3;4;3;45;55;46;;Sostituzione
+Sostituzione estesa;locale;ET99;MSE (pp²);min;174,120208;42,98032373;81,16400408;5;3;4;4;3;45;55;46;;Sostituzione
+Sostituzione estesa;locale;ET105;MSE (pp²);min;175,5992437;42,46439109;81,19781629;7;2;5;4,666666667;5;45;55;46;;Sostituzione
+Sostituzione estesa;locale;ET111;MSE (pp²);min;160,7835263;45,92872126;87,39812521;1;6;7;4,666666667;5;45;55;46;;Sostituzione
+Sostituzione estesa;locale;ET108;MSE (pp²);min;168,654603;46,37993889;81,97103241;2;7;6;5;7;45;55;46;;Sostituzione
+Tutti gli scambi;comune;ET90;MSE (pp²);min;105,3325582;28,98891516;86,65419504;1;2;2;1,666666667;1;38;38;38;;Sostituzione
+Tutti gli scambi;comune;Zero;MSE (pp²);min;106,4186094;28,74556358;85,92395871;3;1;1;1,666666667;1;38;38;38;;Sostituzione
+Tutti gli scambi;comune;ET122;MSE (pp²);min;105,5491636;29,21279757;87,32064691;2;3;3;2,666666667;3;38;38;38;;Sostituzione
+Tutti gli scambi;dal2024;ET90;MSE (pp²);min;94,56724123;26,92625623;109,5772976;2;1;2;1,666666667;1;21;21;21;;Sostituzione
+Tutti gli scambi;dal2024;Zero;MSE (pp²);min;93,82977188;27,21276994;109,513762;1;3;1;1,666666667;1;21;21;21;;Sostituzione
+Tutti gli scambi;dal2024;ET122;MSE (pp²);min;95,32081766;27,17184232;109,9074177;3;2;3;2,666666667;3;21;21;21;;Sostituzione
+Tutti gli scambi;locale;Zero;MSE (pp²);min;151,2554961;37,76682593;107,4791365;1;1;1;1;1;45;56;51;;Sostituzione
+Tutti gli scambi;locale;ET90;MSE (pp²);min;152,8695304;37,92415675;107,7050055;2;2;2;2;2;45;56;51;;Sostituzione
+Tutti gli scambi;locale;ET122;MSE (pp²);min;154,3258851;37,9650942;108,4876988;3;3;3;3;3;45;56;51;;Sostituzione
+uscita;comune;F9;pb/evento;max;20,752926;-30,66790555;25,99424833;1;5;1;2,333333333;1;55;10;36;;Uscita
+uscita;comune;F8;pb/evento;max;14,87597199;-30,66790555;19,77993916;2;5;2;3;2;55;10;36;;Uscita
+uscita;comune;Mantenere;pb/evento;max;0;0;0;3;1;8;4;3;55;10;36;;Uscita
+uscita;comune;R9;pb/evento;max;-9,353337708;-30,66790555;15,88489288;5,5;5;3;4,5;4;55;10;36;;Uscita
+uscita;comune;Breve9;pb/evento;max;-9,344114727;-30,66790555;0,793538222;4;5;5,5;4,833333333;5;55;10;36;;Uscita
+uscita;comune;R8;pb/evento;max;-9,353337708;-30,66790555;0,793538222;5,5;5;5,5;5,333333333;6;55;10;36;;Uscita
+uscita;comune;Breve8;pb/evento;max;-13,53020733;-30,66790555;0,793538222;7,5;5;5,5;6;7;55;10;36;;Uscita
+uscita;comune;MarketOff;pb/evento;max;-13,53020733;-30,66790555;0,793538222;7,5;5;5,5;6;7;55;10;36;;Uscita
+uscita;comune;UNICA;pb/evento;max;-24,55614469;-50,29738712;-167,1231119;9;9;9;9;9;55;10;36;;Uscita
