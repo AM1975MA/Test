@@ -2,6 +2,8 @@
 
 **17 dicembre 2026.** [Stato](../../../docs/perseo/STATO.md) · [Linea di ricerca](../../../docs/perseo/LINEA_RICERCA.md) · [Registro e schede](../../../docs/perseo/REGISTRO.md). Il filone [phase1](../../../docs/perseo/phase1.md) è sospeso a ET23D. ET24–27 riguardano verifiche separate.
 
+[ET118 · Riesame](et118/README.md) · [ET118B · Soglie](et118b/README.md) · [ET121B · Rose e coppie](et121b/README.md) · [Una domanda per componente](../../../docs/perseo/LAYER.md)
+
 [ET114–117 · Quattro verifiche sui pesi](et114/README.md) · Mantenere la ripartizione di UNICA.
 
 [ET119–121 · Forti rialzi su tutto il catalogo](et119/README.md) · Verifica della previsione e degli scarti nella graduatoria.

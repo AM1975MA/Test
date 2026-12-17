@@ -4,6 +4,10 @@
 
 **Ambito.** Questo documento conserva il protocollo del 12 dicembre 2026 e le sue soglie. I risultati P00–C01 sono nel [registro](REGISTRO.md). Per le nuove proposte leggere la [linea di ricerca](LINEA_RICERCA.md) e fissare prima degli esiti ogni differenza dal protocollo di riferimento. Per le repliche prevale la scheda datata dell’esperimento. V01 resta ferma.
 
+## Giudizio per componente · 17 dicembre 2026
+
+Per ogni nuova ricerca applicare [una domanda per componente](LAYER.md). Annotare nel registro domanda, metrica locale, confronto, incertezza, azioni modificate e giudizio sul conto in campi distinti. Se un passaggio manca, scrivere «non misurato». Un esito di conto non sostituisce una misura locale. Prima di attribuire una perdita alle vecchie regole incrociare entrambi i modelli con entrambe le regole, su date appaiate, distinguendo adattamento, attività e rischio. Restano valide le schede congelate delle prove storiche.
+
 ## P00 e P01 · accettare gli input
 
 - Verificare [i pacchetti e le lacune](STATO.md). Riprodurre prima i generatori già congelati con lo stesso ambiente e lo stesso ordinamento. Confrontare per chiave piano, pesi, timestamp, ordini, commissioni, quantità, saldi e NAV. Richiedere identità degli ID e dei campi discreti, differenze assolute sotto 1e−10 nei pesi e 1e−7 nella valuta del conto. Una corrispondenza del solo CAGR non basta. Riportare la prima divergenza e bloccare i confronti che ne dipendono.

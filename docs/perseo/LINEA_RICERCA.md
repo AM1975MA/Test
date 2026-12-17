@@ -1,6 +1,14 @@
-# Perseo · Linea di ricerca dopo ET119–121
+# Perseo · Linea di ricerca per componenti · ET118B ed ET121B
 
 **17 dicembre 2026 · USA, Europa (EU) e Trade Republic (TR).** UNICA resta il riferimento per il conto. E14 resta candidata. F7 fornisce i titolari e il confronto storico. ORIG ordina i fondi prima delle correzioni. V01 è ferma, phase1 e i confronti con portafogli casuali sono sospesi.
+
+**17 dicembre 2026 · [Valutazione per layer](https://github.com/AM1975MA/Test/blob/99766a535e8dbe4563cad1e20c913ad033ff891f/docs/perseo/LAYER.md).** Ogni componente risponde a una domanda. La strategia combina risposte compatibili per data, orizzonte e unità. Ogni prova conserva tre verdetti distinti su risposta, scelta e conto. Un esito economico negativo riguarda l’abbinamento provato. Non basta per scartare il componente.
+
+**[Riesame storico](https://github.com/AM1975MA/Test/blob/99766a535e8dbe4563cad1e20c913ad033ff891f/research/perseo_20261124/et/et118/RIESAME.md) · [ET118](https://github.com/AM1975MA/Test/blob/99766a535e8dbe4563cad1e20c913ad033ff891f/research/perseo_20261124/et/et118/README.md) · [Controverifica](https://github.com/AM1975MA/Test/blob/99766a535e8dbe4563cad1e20c913ad033ff891f/research/perseo_20261124/et/et118/VERIFICA.md).** Conservare HF03B per le fasce di rischio dei titolari EU. HF04 non ha modificato nessuna delle 156 decisioni dirette o filtrate. Ripercorsi i derivati di 84 conti e 28.466 eseguiti dal 2022. A sei osservazioni nessuna delle 33 bande economiche o delle 15 bande d’errore appaiate esclude zero. Analisi per famiglie, con lacune documentate.
+
+**[ET118B](https://github.com/AM1975MA/Test/blob/99766a535e8dbe4563cad1e20c913ad033ff891f/research/perseo_20261124/et/et118b/README.md) · soglie incrociate.** Su 35 mesi comuni ET108 riduce il MSE USA del 5,44% contro ET105. Il vantaggio medio per proposta cambia da +0,8 a +33,6 pb applicando ai due modelli prima la soglia ET105 e poi quella ET108. Interazione +32,8 pb [−99,5, +165,1]. Con tutti i 45 esiti USA i margini di ET108 sono negativi con entrambe le soglie. Conservare l’ipotesi locale USA, senza promozione.
+
+**[ET121B](https://github.com/AM1975MA/Test/blob/99766a535e8dbe4563cad1e20c913ad033ff891f/research/perseo_20261124/et/et121b/README.md) · nove combinazioni.** Sui 50 mesi comuni TR, usando il criterio del segno per scegliere i due, le rose ORIG, ET90 e volatilità catturano 11, 40 e 36 rialzi forti su 100 posti. Nessuna interazione di selezione conclusiva. Resta aperto il valore incrementale rispetto alla volatilità. UNICA, E14 e V01 invariate.
 
 **Prima domanda da verificare su mesi nuovi.** Quando conviene conservare il titolare? Prima di proporre altre sostituzioni, misurare quanto si perde lasciando uscire un buon ETF e quanto si rinuncia a guadagnare respingendo uno sfidante valido. Il vantaggio deve sopravvivere ai costi e alla verifica sui tre panieri.
 
@@ -14,7 +22,6 @@
 
 **Selezione.** 495 / 420 / 4.896 rialzi di almeno 5 punti sopra la mediana dei rappresentanti. Nei primi dieci ORIG restano 138 / 93 / 134. Dopo l’apertura UNICA ne ritrova 26 / 26 / 14 più 7 / 1 / 20 recuperati da fuori. Sostituendo ORIG con ET90 sui rappresentanti, i primi dieci guadagnano 34 / 12 / 66 rialzi e 27 / 2 / 71 ribassi. Conservare il risultato locale sulla graduatoria TR e distinguere l’effetto della rosa da quello della scelta dei due. 170 mesi-paniere, 55 file di dati replicati, 1.518 eseguiti riconciliati. Storico riusato. UNICA, E14 e V01 invariati.
 
-**[ET118](esperimenti/2026-12-17_ET118_v1.md) · 17 dicembre 2026.** Riesame per componente e verifica incrociata delle interazioni. Risultato locale, decisione e conto hanno valutazioni distinte.
 
 **[ET114–117](https://github.com/AM1975MA/Test/blob/ada7d172d0adecaba744fec97557baa43c033c07/research/perseo_20261124/et/et114/README.md) · 17 dicembre 2026 · mantenere i pesi di UNICA.** [Perseo_ET114-117.pdf](https://chatgpt.com/library?file_id=libfile_fde3_f-b45f669c7e4c8191b6fe467820579a8b_549d1bce98388191a0aeb13709c4eff9&account_id=personal) · [Perseo_ET114-117_decisioni.csv](https://chatgpt.com/library?file_id=libfile_fde3_f-98144b16990c819182122edb0f7db5c9_549d1bce98388191a0aeb13709c4eff9&account_id=personal) · [Scheda](https://github.com/AM1975MA/Test/blob/d557561d13fd5017618b0190ac2b5c07c6524e84/docs/perseo/esperimenti/2026-12-17_ET114-117_v1.md) · [Piani congelati](https://github.com/AM1975MA/Test/commit/cc98497f3448b5f2e08b0b24b585c54785bbd800) · [Risultati](https://github.com/AM1975MA/Test/commit/4a85e49ba2abcc134331873f1013be17be04c40b).
 
