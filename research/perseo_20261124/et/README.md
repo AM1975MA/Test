@@ -4,6 +4,8 @@
 
 [ET114–117 · Quattro verifiche sui pesi](et114/README.md) · Mantenere la ripartizione di UNICA.
 
+[ET119–121 · Forti rialzi su tutto il catalogo](et119/README.md) · Verifica della previsione e degli scarti nella graduatoria.
+
 ## Come proseguire
 
 Salvare ogni nuova prova in **AM1975MA/Test** sul ramo di ricerca. Prima dei calcoli, pubblicare la scheda datata in `docs/perseo/esperimenti`. Conservare anche gli esiti negativi, con codice, versioni, previsioni, metriche, verifiche e commit di riferimento. Aggiornare il registro e controllare che il commit sia leggibile su GitHub.

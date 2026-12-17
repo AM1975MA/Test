@@ -16,6 +16,7 @@
 
 | ID | Stato documentato | Limite o controllo specifico | Responsabile |
 |---|---|---|---|
+| [ET119–121](esperimenti/2026-12-17_ET119-121_v1.md) | [Ampiezza informativa, segno incerto](https://github.com/AM1975MA/Test/blob/9d427ef35ccb1211af1ec1d0f083912037cf8bbe/research/perseo_20261124/et/et119/README.md). | 5.811 rialzi relativi. AUC TR migliore di ORIG, incremento sulla volatilità incerto. | Codex, controlli interni |
 | [ET118](esperimenti/2026-12-17_ET118_v1.md) | Registrato il riesame per componente. | Confronto incrociato fra previsione, soglia, peso e stop. | Codex, controlli interni |
 | [ET114–117](esperimenti/2026-12-17_ET114-117_v1.md) | [Conservare i pesi](https://github.com/AM1975MA/Test/blob/ada7d172d0adecaba744fec97557baa43c033c07/research/perseo_20261124/et/et114/README.md). | Δ CAGR +0,286 / +0,010 / +0,035 pp su UNICA. 84 conti, nessuna conferma su dati nuovi. | Codex, controlli interni |
 | [ET111–113](esperimenti/2026-12-17_ET111-113_v1.md) | [Ingressi parziali](https://github.com/AM1975MA/Test/blob/8b3d6e9be62b76a18a96b1e57d8c00a6162ff279/research/perseo_20261124/et/et111/README.md) respinti. | 9/27 recuperati, 21/35 nuovi cambi sfavorevoli. Δ CAGR +8,10 / −1,21 / −4,37 pp. USA negativo omettendo tre cambi. | Codex, controlli interni |

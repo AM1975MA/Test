@@ -1,4 +1,4 @@
-# Perseo · Linea di ricerca dopo ET114–117
+# Perseo · Linea di ricerca dopo ET119–121
 
 **17 dicembre 2026 · USA, Europa (EU) e Trade Republic (TR).** UNICA resta il riferimento per il conto. E14 resta candidata. F7 fornisce i titolari e il confronto storico. ORIG ordina i fondi prima delle correzioni. V01 è ferma, phase1 e i confronti con portafogli casuali sono sospesi.
 
@@ -7,6 +7,12 @@
 [Rapporto ET79–82](https://github.com/AM1975MA/Test/blob/b0717e3fe81f307209a25e7606aa6d1005527875/research/perseo_20261124/et/et79/README.md) · [Scheda iniziale](https://github.com/AM1975MA/Test/commit/fa5f5463bb5d914beb60190af508f3731679a59e) · [Stime prima della misura](https://github.com/AM1975MA/Test/commit/61f1c4138c9a086c05bc671273780e606215f92b) · [Risultati e codice](https://github.com/AM1975MA/Test/commit/3632fd63cf983b91d4c08951a4bfb9e4950dd5d1)
 
 ## Priorità ed esiti dello storico
+
+**[ET119–121](https://github.com/AM1975MA/Test/blob/9d427ef35ccb1211af1ec1d0f083912037cf8bbe/research/perseo_20261124/et/et119/README.md) · 17 dicembre 2026 · capacità di riconoscere grandi movimenti, segno incerto.** [Perseo_ET119-121.pdf](https://chatgpt.com/library?file_id=libfile_fde3_f-9bbeafe58fbc8191a8b4fe5f940e8066_549d1bce98388191a0aeb13709c4eff9&account_id=personal) · [Perseo_ET119-121_vincitori.csv](https://chatgpt.com/library?file_id=libfile_fde3_f-d77f5c82d3b881918999e9118241ac56_549d1bce98388191a0aeb13709c4eff9&account_id=personal) · [Scheda](https://github.com/AM1975MA/Test/blob/3736a24c950acaea25dd181df4a50bbaea551ccb/docs/perseo/esperimenti/2026-12-17_ET119-121_v1.md) · [Previsioni](https://github.com/AM1975MA/Test/commit/7a2d4568ddc76fa58c3157ba1c29c51a40d324d4) · [Misure](https://github.com/AM1975MA/Test/commit/0223f282c084a64f26ecc2626fba7410d45e8eaf).
+
+**Previsione.** Sull’intero catalogo con dati sufficienti, AUC dei rialzi forti 0,754 USA, 0,791 EU, 0,815 TR. Sola volatilità relativa 0,753, 0,811, 0,812. AUC del segno fra gli estremi 0,546, 0,485, 0,539. Fra i rappresentanti TR, vantaggio di AUC rispetto a ORIG +0,073 [0,017, 0,129] su 49 mesi comuni. Incerto il vantaggio rispetto alla volatilità e nei primi due.
+
+**Selezione.** 495 / 420 / 4.896 rialzi di almeno 5 punti sopra la mediana dei rappresentanti. Nei primi dieci ORIG restano 138 / 93 / 134. Dopo l’apertura UNICA ne ritrova 26 / 26 / 14 più 7 / 1 / 20 recuperati da fuori. Sostituendo ORIG con ET90 sui rappresentanti, i primi dieci guadagnano 34 / 12 / 66 rialzi e 27 / 2 / 71 ribassi. Conservare il risultato locale sulla graduatoria TR e distinguere l’effetto della rosa da quello della scelta dei due. 170 mesi-paniere, 55 file di dati replicati, 1.518 eseguiti riconciliati. Storico riusato. UNICA, E14 e V01 invariati.
 
 **[ET118](esperimenti/2026-12-17_ET118_v1.md) · 17 dicembre 2026.** Riesame per componente e verifica incrociata delle interazioni. Risultato locale, decisione e conto hanno valutazioni distinte.
 

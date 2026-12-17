@@ -6,6 +6,8 @@
 
 **Mandato.** Selezione mensile di ETF acquistabili, stima dei rendimenti e controllo del rischio su tre conti separati. USA in USD, EU e Trade Republic (TR) in EUR. Applicare una regola comune e riportare i risultati per conto. Nessuna autorizzazione a operare sui mercati.
 
+**Ranking.** [ET119–121](et/et119/README.md) localizza le esclusioni. Misurare insieme rialzi e ribassi forti e confrontare con la sola volatilità prima di attribuire valore direzionale.
+
 **Decisione sui pesi.** [ET114–117](et/et114/README.md) conserva i pesi di UNICA dopo il controllo delle rinunce e della modulazione per rischio. [ET93–95](et/et93/README.md) lascia invariata la ripartizione di UNICA. La traiettoria non giustifica il passaggio a pesi uguali. [ET96–98](et/et96/README.md) respinge lo spostamento del 10% della quota congiunta. In EU e TR il conto perde terreno. Negli USA guadagna con un calo massimo oltre il limite. [ET102–104](et/et102/README.md) respinge il rinforzo selettivo. In USA la gran parte del vantaggio si ottiene già con l'aumento sistematico. Verificare su mesi nuovi se l'astensione evita di sacrificare rialzi senza scartare troppi rinforzi redditizi.
 
 **Decisione sugli allarmi.** [ET87–89](et/et87/README.md) ed [ET90–92](et/et90/README.md) respingono il dimezzamento e la relativa correzione. Conservare il confronto sulle sostituzioni di [ET83](et/et83/README.md) ed [ET84–86](et/et84/README.md). E14 rimane candidata, V01 ferma. Restano sospesi phase1 e i portafogli casuali.
