@@ -14,6 +14,7 @@ I pacchetti originali di ricerca contengono prezzi e altre serie con diritti di 
 
 | ID | Rapporto | Stato sintetico |
 |---|---|---|
+| ET111–113 | [Recupero con ingressi parziali](et111/README.md) | 9/27 recuperati, 5,25 quote equivalenti. Vantaggio USA concentrato, confermata UNICA. |
 | ET108–110 | [Sfidanti forti e costo delle sostituzioni](et108/README.md) | A parità di 66 cambi, 18 forti utili contro 17. Entrambe le varianti respinte. |
 | ET105–107 | [Prevedere il differenziale sfidante meno titolare](et105/README.md) | Respinto. Due cambi utili su sei, nessun vantaggio su UNICA. |
 | ET102–104 | [Rinforzo selettivo e rischio](et102/README.md) | 52 aumenti, 50 valutabili. Vantaggio sul sistematico incerto. Pesi invariati. |
