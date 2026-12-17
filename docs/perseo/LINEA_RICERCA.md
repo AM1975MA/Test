@@ -8,6 +8,8 @@
 
 ## Priorità ed esiti dello storico
 
+**[ET105–107](esperimenti/2026-12-17_ET105-107_v1.md) · 17 dicembre 2026.** Registrata la previsione diretta del differenziale sfidante meno titolare sulle proposte ET83. Confronti con media di ruolo, zero, ET83B, ET99 e mantenimento.
+
 **[ET102–104](https://github.com/AM1975MA/Test/blob/8824a23277f252262eda68000cdb70704962a310/research/perseo_20261124/et/et102/README.md) · 17 dicembre 2026 · rinforzo selettivo respinto.** [Perseo_ET102-104.pdf](https://chatgpt.com/library?file_id=libfile_fde3_f-ffa0b750ed2c8191bcfaafedd3911a23_549d1bce98388191a0aeb13709c4eff9&account_id=personal) · [Perseo_ET102-104_decisioni.csv](https://chatgpt.com/library?file_id=libfile_fde3_f-642b03e1ae8c8191873dabc9971c05bb_549d1bce98388191a0aeb13709c4eff9&account_id=personal) · [Protocollo](https://github.com/AM1975MA/Test/blob/517d9e68ce154345c9e7927f4b46d8f5824d86b5/docs/perseo/esperimenti/2026-12-17_ET102-104_v1.md) · [Piani congelati](https://github.com/AM1975MA/Test/commit/0960f38fdb0f5743bf7b00caeda8902b2927b429) · [Conti, intervalli e replica](https://github.com/AM1975MA/Test/commit/ebfda1c709d74c39c9bbe44c7d89e6f82cab48a2).
 
 **Quando aumentare il peso dominante.** Sui 174 piani già osservati, il modello di ET96 sceglie 52 volte di trasferire il 10% della quota congiunta al fondo più pesato. Nei 50 casi con scadenza osservata il rinforzo scelto rende in media +76,05 pb USA, +0,88 EU e +2,28 TR. Nei 115 casi scartati avrebbe reso −14,33, +11,37 e +4,72 pb. Solo negli USA la previsione riduce l'errore rispetto sia a zero sia alla media storica.
