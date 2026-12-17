@@ -8,6 +8,8 @@
 
 ## Priorità ed esiti dello storico
 
+**[ET102–104](esperimenti/2026-12-17_ET102-104_v1.md) · 17 dicembre 2026.** Registrato il confronto del rinforzo selettivo del fondo più pesato con quello sistematico a rischio confrontabile. Sviluppo retrospettivo, nessuna modifica a UNICA.
+
 **[ET99–101 ed ET100B](https://github.com/AM1975MA/Test/blob/7577b60bb53a2825dc6dbbf746bd535b2776db69/research/perseo_20261124/et/et99/README.md) · 17 dicembre 2026 · filtro di sostituzione respinto.** [Perseo_ET99-101.pdf](https://chatgpt.com/library?file_id=libfile_fde3_f-027bf68f56948191993a74a68d9ed3c9_549d1bce98388191a0aeb13709c4eff9&account_id=personal) · [Scheda iniziale](https://github.com/AM1975MA/Test/commit/3eb50606bfb265d021193ecccb4c22a8ccde3142) · [Previsioni](https://github.com/AM1975MA/Test/commit/360ab75ac48005fb38fcb180023c7d0bad59fb16) · [Diagnosi aggiunta dopo il conteggio dei cambi](https://github.com/AM1975MA/Test/commit/479f6d9ae9cf2b33a14ed66a06fe890896123ca8) · [Estensione](https://github.com/AM1975MA/Test/commit/0c93c58b1e49c1c2a2b35f3967a98d802f9ad92e) · [Esiti e replica](https://github.com/AM1975MA/Test/commit/f848156e293b938659804a53def94e35cdcd3b7e).
 
 **Rialzi e ranking.** Calibrando separatamente i due titolari e le alternative, la somma degli errori di Brier sui titolari scende del 3,16% USA, 6,01% EU e 9,53% TR rispetto a ET90. Resta sottostimato il forte rialzo. Solo TR supera entrambi i confronti nella prova principale e il vantaggio su ET90 è incerto con blocchi di 12 mesi. Migliore riconosciuto in 86 coppie su 170 contro 80. Il favorito rende in media meno dell’altro fondo in ciascun mercato.
