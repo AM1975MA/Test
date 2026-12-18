@@ -15,3 +15,5 @@ Queste indicazioni riguardano il solo lavoro Perseo. Per gli altri filoni del re
 ## Memoria permanente ETF · 18 dicembre 2026
 
 Usare sempre Smart Wiki per Perseo. Leggere prima la ripresa breve nello Spazio Perseo ETF e verificare il ramo attivo. Consultare solo le variazioni e le prove pertinenti per ID. A ogni traguardo aggiornare sintesi, registro e riferimenti alle prove, inclusi esiti negativi, limiti e condizione di riesame. Conservare il dettaglio su Test e sincronizzare il Markdown di progetto. Evitare di ricaricare lo storico intero.
+
+Per ogni proposta accettata in chat conservare nella ripresa Smart Wiki il riferimento alla conversazione, le domande numerate, i vincoli e lo stato di ciascuna con prova o lacuna. Prima di chiudere confrontare il mandato originale con le misure effettive. Una diagnosi parziale lascia aperte le altre domande.
