@@ -1,5 +1,7 @@
 # Perseo · Registro delle ricerche ET
 
+[ET139 A/B/C · Direzione comune, ordine individuale e ricombinazione](et139/README.md) · 18 dicembre 2026
+
 [ET138 · Segno fra gli estremi dei dieci di R](et138/README.md) · 18 dicembre 2026
 
 [ET137C · L07, mille simulazioni e quattro confronti](et137/c/README.md) · 18 dicembre 2026
