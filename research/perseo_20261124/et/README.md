@@ -1,5 +1,7 @@
 # Perseo · Registro delle ricerche ET
 
+[ET144 A–E · Dal paniere alla testa della graduatoria](et144/README.md) · 18 dicembre 2026
+
 [ET143 A–F · Segnali indipendenti e panieri interi](et143/README.md) · 18 dicembre 2026
 
 [ET142 A–E · Direzione e quantili](et142/README.md) · 18 dicembre 2026
