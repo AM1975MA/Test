@@ -6,7 +6,7 @@
 
 **Versione documentale del 18 dicembre 2026.** La data di questo documento non è la data di registrazione di un futuro esperimento. Le righe di progetto non rappresentano test avviati.
 
-**Ripresa dopo ET148 A–E.** [Episodi e memoria cumulativa verificati](STATO.md). ET147 A–E resta proposto.
+**Ripresa dopo ET149 A–E.** [Qualità degli allarmi e copertura](STATO.md). ET147 A–E resta proposto.
 
 ## Lettura del registro
 
@@ -22,6 +22,7 @@
 
 | ID | Stato documentato | Limite o controllo specifico | Responsabile |
 |---|---|---|---|
+| [ET149 A–E](esperimenti/2026-12-18_ET149ABCDE_v1.md) | [Risultati](https://github.com/AM1975MA/Test/blob/fcc392fcc41f59929b59836196957ea1f16aa19e/research/perseo_20261124/et/et149/README.md) | Precisione in crescita, copertura in calo. Separare tag da rendimento. | Codex |
 | [ET148 A–E](esperimenti/2026-12-18_ET148ABCDE_v1.md) | [Risultati](https://github.com/AM1975MA/Test/blob/2430fe2434f0c63697c021c1ac8a2de1a7da11ca/research/perseo_20261124/et/et148/README.md) | 13 tag. Memoria verificata su 24 serie. Separare riconoscimento e direzione futura. | Codex |
 | [ET147S](esperimenti/2026-12-18_ET147S_v1.md) | [Risultati](https://github.com/AM1975MA/Test/blob/0672b58c295f2cff5dd508c4632788a5ffe3acbb/research/perseo_20261124/et/et147s/README.md) | Migliora il Brier TR intero. Nessun vantaggio robusto sulla graduatoria. | Codex |
 | [ET146 A–E](esperimenti/2026-12-18_ET146ABCDE_v1.md) | [Risultati](https://github.com/AM1975MA/Test/blob/ae78fded3839acc12fb0803c8c591b3aad0bb163/research/perseo_20261124/et/et146/README.md) | O4 TR sopra caso sullo storico. USA 20 senza filtro sugli esiti a rischio simile 56,1% anche con velocità angolare. | Codex |
