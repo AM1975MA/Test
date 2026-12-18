@@ -20,6 +20,7 @@
 
 | ID | Stato documentato | Limite o controllo specifico | Responsabile |
 |---|---|---|---|
+| [ET140 A/B/C](esperimenti/2026-12-18_ET140ABC_v1.md) | [Bilanciamento, maggioranza, astensione e indicatori](https://github.com/AM1975MA/Test/blob/7809bb0309f23aaa2e9c3b11b68d0752d4b3adc8/research/perseo_20261124/et/et140/README.md) | Nessun vantaggio robusto. Verificare su nuove date dispersione e variazione. | Codex |
 | [ET139 A/B/C](esperimenti/2026-12-18_ET139ABC_v1.md) | [Direzione, ordine e ricombinazione](https://github.com/AM1975MA/Test/blob/8f220188481e9dd1f774713f4c58d1a3d56a4bb4/research/perseo_20261124/et/et139/README.md) | C respinta, 0/105 ribassi TR alla soglia del 50%. Tre componenti verificate. | Codex |
 | [ET138](esperimenti/2026-12-18_ET138_v1.md) | [Segno fra i dieci di R](https://github.com/AM1975MA/Test/blob/875a33fdb037b833a87c43643b36d1cf65724656/research/perseo_20261124/et/et138/README.md) | Indizio TR, solo 16 mesi misti. Nessun vantaggio robusto. Conferma su date nuove aperta. | Codex |
 | [ET137C](esperimenti/2026-12-18_ET137C_v1.md) | [Quattro confronti completati](https://github.com/AM1975MA/Test/blob/6bd9dee05251e82d5e0fde2a589ddf0a8eaa8a23/research/perseo_20261124/et/et137/c/README.md) | TR supera il caso semplice. Copertura condizionata insufficiente. Ordine incerto. | Codex |
