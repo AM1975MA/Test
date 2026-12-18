@@ -18,6 +18,7 @@
 
 | ID | Stato documentato | Limite o controllo specifico | Responsabile |
 |---|---|---|---|
+| [ET131B](esperimenti/2026-12-18_ET131B_v1.md) | [Registrazione](https://github.com/AM1975MA/Test/commit/b71a7b512aaa2a7ed1ed0d28fce65ceaae382515) · Controllo esplorativo successivo a ET131. | L04, correzione del livello a ordine invariato. | Codex |
 | [ET131](esperimenti/2026-12-18_ET131_v1.md) | [Registrazione](https://github.com/AM1975MA/Test/commit/146ad79b55ca933f5a88427861d1882d3f676907) · In corso, direzione fra estremi appaiati per rischio. | Solo L04. Gli altri 14 layer restano congelati. | Codex |
 | [ET130](esperimenti/2026-12-18_ET130_v1.md) | [Quindici verifiche locali](https://github.com/AM1975MA/Test/blob/6780e51ac35045037bd461ef4269eb9b26ef2db2/research/perseo_20261124/et/et130/README.md) · [Piano](https://github.com/AM1975MA/Test/commit/e88df45ec7cd8aea2b6e37f55263ef60e8a1c29f) · [Revisione](https://github.com/AM1975MA/Test/blob/6780e51ac35045037bd461ef4269eb9b26ef2db2/research/perseo_20261124/et/et130/revisione.md) | Ritarare L03 in ricerca. Vantaggio dopo omissioni, incertezza simultanea. L12 e L15 solo tecnici. UNICA invariata. | Codex, replica e revisione separata |
 | [ET129](esperimenti/2026-12-18_ET129_v1.md) | [Pesi, liquidità e scadenza del segnale ET99](https://github.com/AM1975MA/Test/blob/0e98207760342499e8f9fabb0cd6098c5cbaf258/research/perseo_20261124/et/et129/README.md). 150 conti. | Rischio iniziale centrato, utile separare la cassa. Verificare lo scarto al rinnovo F7. UNICA invariata. | Codex, replica e riconciliazione |
