@@ -6,7 +6,7 @@
 
 **Versione documentale del 18 dicembre 2026.** La data di questo documento non è la data di registrazione di un futuro esperimento. Le righe di progetto non rappresentano test avviati.
 
-**Ripresa dopo ET151 A–E.** [Direzione e CAGR diagnostici](STATO.md). ET147 A–E resta proposto.
+**Ripresa dopo ET152 A–E.** [Confronto operativo con UNICA](STATO.md). ET147 A–E resta proposto.
 
 ## Lettura del registro
 
@@ -22,6 +22,7 @@
 
 | ID | Stato documentato | Limite o controllo specifico | Responsabile |
 |---|---|---|---|
+| [ET152 A–E](esperimenti/2026-12-18_ET152ABCDE_v1.md) | [Risultati](https://github.com/AM1975MA/Test/blob/0d9b5cb8fbbb22e5f2cd46041c2130ad5a99988d/research/perseo_20261124/et/et152/README.md) | 30 conti D2. Respinta combinazione al 25% di intensità. | Codex |
 | [ET151 A–E](esperimenti/2026-12-18_ET151ABCDE_v1.md) | [Risultati](https://github.com/AM1975MA/Test/blob/79410d74509de113a60e50df555ee71eee2c4a80/research/perseo_20261124/et/et151/README.md) | Direzione debole tra ETF simultanei. CAGR ET137C–151. | Codex |
 | [ET150 A–E](esperimenti/2026-12-18_ET150ABCDE_v1.md) | [Risultati](https://github.com/AM1975MA/Test/blob/832daabc01100c32abbb42fe82df3be442a3732c/research/perseo_20261124/et/et150/README.md) | A–D conclusi. E storico, conferma su nuove date aperta. | Codex |
 | [ET149 A–E](esperimenti/2026-12-18_ET149ABCDE_v1.md) | [Risultati](https://github.com/AM1975MA/Test/blob/fcc392fcc41f59929b59836196957ea1f16aa19e/research/perseo_20261124/et/et149/README.md) | Precisione in crescita, copertura in calo. Separare tag da rendimento. | Codex |
