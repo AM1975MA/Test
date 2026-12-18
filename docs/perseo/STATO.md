@@ -115,6 +115,7 @@
 
 | Ambito | Stato |
 |---|---|
+| [Riesame del ranking](riesame-20261218/README.md) | Proposta del 18 dicembre dopo ET131B. Verificare la testa delle graduatorie L07 congelate, prima di variare il modello. In ET130 L08 selezionava separatamente. Nessuna prova nuova avviata. |
 | Dati P01 | Certificazione incompleta di universo, esposizioni, distribuzioni e disponibilità. Tenere separati prezzo e rendimento totale. |
 | Sostituzioni | [ET83](https://github.com/AM1975MA/Test/blob/e6fd0d6f4f38607faa08c2a2ea1c0d0353a42c7e/research/perseo_20261124/et/et83/README.md) completato sullo storico. [Schemi vuoti](https://github.com/AM1975MA/Test/blob/e6fd0d6f4f38607faa08c2a2ea1c0d0353a42c7e/research/perseo_20261124/et/et83/future/README.md) per nuove date. Distinguere effetto della selezione, costi e gestione successiva. |
 | Fonti S01–S16 | [Inventario verificato](letteratura-20261216/inventario_fonti.csv). 13 PDF e 3 schede, S05, S08 e S09. |

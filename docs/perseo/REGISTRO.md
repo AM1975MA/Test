@@ -14,6 +14,8 @@
 
 ## Esiti e limiti per ciclo
 
+[Riesame del 18 dicembre dopo ET131B](riesame-20261218/README.md) · Riconciliazione dei dati già pubblicati di ET119–121 ed ET130 e proposta su L07. Nessun nuovo ID sperimentale.
+
 [Regola di lettura per componente](LAYER.md). Le bocciature di combinazioni nei verbali storici non si estendono automaticamente ai moduli.
 
 | ID | Stato documentato | Limite o controllo specifico | Responsabile |
