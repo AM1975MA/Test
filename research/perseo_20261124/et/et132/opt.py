@@ -72,7 +72,7 @@ def lock133():
                 x=np.c_[raw[idx],np.clip((prior-prior.mean())/prior.std(),-3,3)]
                 o=-.25*np.log(r[idx])
                 z={k:o+x@v for k,v in coef.items()}
-                z.update(M=(z['P']+z['S'])/2,R=prior-np.log(r[idx]))
+                z.update(M=(z['P']+z['S'])/2,R=-(rank[idx]*r[idx]))
                 result=dict(row=ids)
                 for k,v in z.items():
                     new=r.copy();order20=np.lexsort((rank[idx],r[idx],-v))
