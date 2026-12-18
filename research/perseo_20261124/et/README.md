@@ -1,5 +1,7 @@
 # Perseo · Registro delle ricerche ET
 
+[ET148 A–E · Episodi giornalieri e memoria cumulativa](et148/README.md) · 18 dicembre 2026
+
 [ET147S · Supervisionato walk-forward](et147s/README.md) · 18 dicembre 2026
 
 [ET146 A–E · O4 e primi 20 USA](et146/README.md) · 18 dicembre 2026
