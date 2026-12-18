@@ -1,5 +1,7 @@
 # Perseo · Registro delle ricerche ET
 
+[ET154 A–E · Opportunità perse](et154/README.md) · 19 dicembre 2026
+
 [ET153 A–E · Veto e controlli casuali](et153/README.md) · 18 dicembre 2026
 
 [ET152 A–E · Confronto operativo](et152/README.md) · 18 dicembre 2026
