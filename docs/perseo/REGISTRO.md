@@ -6,7 +6,7 @@
 
 **Versione documentale del 18 dicembre 2026.** La data di questo documento non è la data di registrazione di un futuro esperimento. Le righe di progetto non rappresentano test avviati.
 
-**Ripresa dopo ET147S.** [Confronto supervisionato concluso](STATO.md). ET147 A–E resta proposto.
+**Ripresa dopo ET147S.** [Confronto supervisionato concluso](STATO.md). [Priorità al registro degli episodi e classificazione cumulativa](STATO.md). ET147 A–E resta proposto.
 
 ## Lettura del registro
 
