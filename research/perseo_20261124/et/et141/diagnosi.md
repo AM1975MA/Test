@@ -1,0 +1,3 @@
+# ET141 · Dopo la lettura principale
+
+W1 aumenta la BA su H nei tre mercati, molto meno su B. Diagnosi esplorativa, senza modifica ai test. Separare distanza fra medie non ponderate assoluta e W1 fra logit centrati per mese. Le due quantità non sono additive. Misurare ciascuna da sola su H e B. Verificare anche la quota dei nomi sostituiti rispetto al mese precedente come controllo della composizione. Nessuna promozione.
