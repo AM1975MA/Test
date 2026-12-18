@@ -18,6 +18,7 @@
 
 | ID | Stato documentato | Limite o controllo specifico | Responsabile |
 |---|---|---|---|
+| [ET129](esperimenti/2026-12-18_ET129_v1.md) | [Pesi, liquidità e scadenza del segnale ET99](https://github.com/AM1975MA/Test/blob/0e98207760342499e8f9fabb0cd6098c5cbaf258/research/perseo_20261124/et/et129/README.md). 150 conti. | Rischio iniziale centrato, utile separare la cassa. Verificare lo scarto al rinnovo F7. UNICA invariata. | Codex, replica e riconciliazione |
 | [ET128](esperimenti/2026-12-18_ET128_v1.md) | [Stop adattivi, rientro e costo delle uscite](https://github.com/AM1975MA/Test/blob/7a3556377464f023b834d210390d15a6244ebbea/research/perseo_20261124/et/et128/README.md). 147 conti. | U93 promettente in TR, concentrazione e stress impediscono una promozione. | Codex, replica e riconciliazione |
 | [ET127](esperimenti/2026-12-17_ET127_v1.md) | [Orchestrazione di rosa, selezione, pesi e stop](https://github.com/AM1975MA/Test/blob/adccb481ec294d2d54132c16d32827ac0bf1a73f/research/perseo_20261124/et/et127/README.md). 216 conti. | Interazione opposta tra EU e TR, incerta. Candidato sotto UNICA nei tre panieri. | Codex, replica e riconciliazione |
 | [ET126](esperimenti/2026-12-17_ET126_v1.md) | [Classifica dei 15 layer](https://github.com/AM1975MA/Test/blob/fdc10bc734eef9edac531250ec3facf69950cd89/research/perseo_20261124/et/et126/README.md). 46 confronti, 223 voci sul campione principale. | ET90 e fasce adattate stabili contro i riferimenti. Recuperati ET96 ed ET99. Segno incerto, nessun conto composito. | Codex, verifica e replica delle misure |

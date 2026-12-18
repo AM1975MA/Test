@@ -1,5 +1,7 @@
 # Perseo · Registro delle ricerche ET
 
+[ET129 · Pesi e liquidità](et129/README.md) · 18 dicembre 2026 · [150 conti](et129/Perseo_ET129_conti.csv)
+
 [ET128 · Stop adattivi](et128/README.md) · 18 dicembre 2026 · [147 conti](et128/Perseo_ET128_conti.csv)
 
 [ET127 · Primo orchestratore](et127/README.md) · 216 conti con rose, selettori, pesi, stop e costi. [Risultati](et127/Perseo_ET127_conti.csv)
