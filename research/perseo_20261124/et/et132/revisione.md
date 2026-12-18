@@ -2,7 +2,7 @@
 
 18 dicembre 2026 · Da `et/` eseguire `python -B et132/review.py --score`. Il programma legge gli archivi originali senza importare i moduli di misura. La verifica delle classifiche può essere isolata con `--orders`.
 
-**Esito.** L07 non supera la regola di avanzamento comune. La perdita USA rispetto a ET90 e il vantaggio EU sono descrittivi. Le bande comprendono zero. In TR le graduatorie coincidono per tutti i 28 mesi dell’analisi.
+**Esito.** L07 non supera la regola di avanzamento comune. Con blocchi di 3 e 6 mesi tutte le bande dei contrasti variabili comprendono zero. Con blocchi di 12 mesi, due bande USA sono interamente negative, L07 contro ET90 [−0,077903, −0,005193] e L07 contro VOL [−0,069794, −0,001067]. Il segnale dipende dalla lunghezza del blocco. In TR le graduatorie coincidono per tutti i 28 mesi dell’analisi.
 
 | Paniere | Mesi dal 2024 | Δ NDCG@10 L07 − ET90 | Banda simultanea 95%, blocchi 6 | Δ senza i 3 mesi migliori | Ribassi in più nei primi 10, totale |
 |---|---:|---:|---:|---:|---:|
