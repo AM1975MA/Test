@@ -20,7 +20,8 @@
 
 | ID | Stato documentato | Limite o controllo specifico | Responsabile |
 |---|---|---|---|
-| [ET135](esperimenti/2026-12-18_ET135_v1.md) | L07. Profondità, recupero e fusione dei ranghi. | Registrato prima delle nuove posizioni. | Codex |
+| [ET135B](esperimenti/2026-12-18_ET135B_v1.md) | Diagnosi dei mesi mancanti e delle posizioni di testa. | Scelta dopo ET135. In corso. | Codex |
+| [ET135](esperimenti/2026-12-18_ET135_v1.md) | [Misure](https://github.com/AM1975MA/Test/commit/539b3dc221e5878fea54d9cb131fdc17f6539ddd) · L07, profondità dinamica. | D non supera R con vantaggio robusto in nessun paniere. | Codex |
 | [ET134B](esperimenti/2026-12-18_ET134B_v1.md) | [Protocollo](https://github.com/AM1975MA/Test/commit/609e85c748e2a0ec11932c38a65ded9f366318ab) · [Ordine e accesso](https://github.com/AM1975MA/Test/blob/9a5b1e56f6c5c7ff8bce802da7d7f1a775b19347/research/perseo_20261124/et/et134/b/revisione.md). | I migliora T2 medio sui tre panieri. Vantaggio incerto e sensibile alle date TR. | Codex |
 | [ET134](esperimenti/2026-12-18_ET134_v1.md) | [Misure](https://github.com/AM1975MA/Test/commit/702bf80cfd4a39f3d625ac6eaa6a42efe9ddba8a) · L07, primi due. | H perde rialzi e NDCG@10 in tutti i panieri rispetto a R. Nessun avanzamento. | Codex |
 | [ET133B](esperimenti/2026-12-18_ET133B_v1.md) | [Protocollo](https://github.com/AM1975MA/Test/commit/c68ba2bc9a5fb365d9ab6a9c6cb6acc5a7468933) · [Diagnosi di R](https://github.com/AM1975MA/Test/blob/aeb87057ccddc65ec068924af6e75bfb87c0512e/research/perseo_20261124/et/et132/README.md) · [84 confronti](https://github.com/AM1975MA/Test/commit/41deacd15db5a07dccb81806320f8bbf6d90c4c7). | R primo in media. Vantaggio fragile in EU e TR, quattro ribassi EU in più rispetto a L07. Nessuna promozione. | Codex |
