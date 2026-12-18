@@ -11,3 +11,7 @@ Queste indicazioni riguardano il solo lavoro Perseo. Per gli altri filoni del re
 5. Le prove sono di ricerca. Non effettuare ordini reali né aggiornare automaticamente riferimenti, configurazioni o dati di produzione. Non pubblicare dati riservati o materiali con diritti non verificati. Ogni conclusione deve rinviare a una revisione immutabile o a un archivio identificato dall’impronta.
 
 [Guida e indice](docs/perseo/README.md)
+
+## Memoria permanente ETF · 18 dicembre 2026
+
+Usare sempre Smart Wiki per Perseo. Leggere prima la ripresa breve nello Spazio Perseo ETF e verificare il ramo attivo. Consultare solo le variazioni e le prove pertinenti per ID. A ogni traguardo aggiornare sintesi, registro e riferimenti alle prove, inclusi esiti negativi, limiti e condizione di riesame. Conservare il dettaglio su Test e sincronizzare il Markdown di progetto. Evitare di ricaricare lo storico intero.
