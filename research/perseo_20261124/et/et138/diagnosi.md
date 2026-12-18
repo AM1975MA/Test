@@ -1,0 +1,3 @@
+# ET138 · Diagnosi aggiuntiva dopo la prima lettura
+
+Nel campione principale TR 16 mesi su 32 presentano una sola direzione fra gli estremi. Per spiegare la divergenza fra AUC e Brier scomporre l'errore quadratico medio per mese fra quadrato dell'errore medio e varianza degli errori. Confrontare P, N, O, E, frequenza storica e 0,5. Calcolare separatamente mesi misti e unidirezionali. La media realizzata fra estremi è nota solo a posteriori, mai un predittore. Diagnosi descrittiva senza cambio di criterio, nessun nuovo modello.
