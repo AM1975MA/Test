@@ -20,7 +20,8 @@
 
 | ID | Stato documentato | Limite o controllo specifico | Responsabile |
 |---|---|---|---|
-| [ET136](esperimenti/2026-12-18_ET136_v1.md) | L07. Rango futuro nei dieci invariati di R. | Registrato prima delle nuove stime. | Codex |
+| [ET136B](esperimenti/2026-12-18_ET136B_v1.md) | Diagnosi dei due estremi interni e confronto con il caso. | Dopo ET136. In corso. | Codex |
+| [ET136](esperimenti/2026-12-18_ET136_v1.md) | [Misure](https://github.com/AM1975MA/Test/commit/dea868fc8ec6a63866fd3c140f597cb6f3cd2ea6) · L07, ordine interno. | A resta sotto I per correlazione media in ciascun paniere. Nessun avanzamento. | Codex |
 | [ET135B](esperimenti/2026-12-18_ET135B_v1.md) | [Protocollo](https://github.com/AM1975MA/Test/commit/b88e76041d50a17736bd199117e7cec0b0cb542f) · [Esiti mancanti e ordine](https://github.com/AM1975MA/Test/blob/f0f2fe36cb6c0093225219ab4b491a1fb25673d9/research/perseo_20261124/et/et135/b/revisione.md). | TR, D sotto R anche agli estremi dei mancanti. Lo scarto NDCG@10 si concentra ai posti 3–10 nei tre panieri. | Codex |
 | [ET135](esperimenti/2026-12-18_ET135_v1.md) | [Misure](https://github.com/AM1975MA/Test/commit/539b3dc221e5878fea54d9cb131fdc17f6539ddd) · L07, profondità dinamica. | D non supera R con vantaggio robusto in nessun paniere. | Codex |
 | [ET134B](esperimenti/2026-12-18_ET134B_v1.md) | [Protocollo](https://github.com/AM1975MA/Test/commit/609e85c748e2a0ec11932c38a65ded9f366318ab) · [Ordine e accesso](https://github.com/AM1975MA/Test/blob/9a5b1e56f6c5c7ff8bce802da7d7f1a775b19347/research/perseo_20261124/et/et134/b/revisione.md). | I migliora T2 medio sui tre panieri. Vantaggio incerto e sensibile alle date TR. | Codex |
