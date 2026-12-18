@@ -6,6 +6,8 @@
 
 **Versione documentale del 18 dicembre 2026.** La data di questo documento non è la data di registrazione di un futuro esperimento. Le righe di progetto non rappresentano test avviati.
 
+**Ripresa dopo ET146.** [Confronto supervisionato su tutti gli ETF-mese](STATO.md) proposto in chat, ET147 non avviato. Nessuna nuova misura.
+
 ## Lettura del registro
 
 [Priorità dopo ET79–82](LINEA_RICERCA.md) · [Ultimo stato verificato](STATO.md) · [Scheda prima degli esiti](#scheda-da-copiare-prima-degli-esiti)
