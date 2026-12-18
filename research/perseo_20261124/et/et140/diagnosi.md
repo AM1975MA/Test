@@ -1,0 +1,3 @@
+# ET140 · Diagnosi aggiuntiva dopo la prima lettura
+
+D migliora la BA della maggioranza nei tre mercati, K soprattutto in USA. Per identificare i contributi provare separatamente base M più deviazione standard logit P, più disaccordo |P−O| medio, più quadrato o più variazione. Valutare BA, AUC e Brier per anno e aggregati, senza selezione o modifica dei test principali. Aggiungere due misure di contesto da q del catalogo, media degli esclusi e scarto fra media dei dieci e degli esclusi, singolarmente. Verificare anche la quota di mesi con coefficiente di logit P negativo in A e U. Analisi esplorativa condizionata alla prima lettura. Nessuna promozione.
