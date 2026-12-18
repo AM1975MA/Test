@@ -12,3 +12,6 @@ Linea sospesa il 14 dicembre 2026 su richiesta di Alessandro. Stato integrale pr
 Solo in caso di riapertura di phase1, conservare D su 24 nuovi piani per mercato, astensioni incluse, senza adattamenti. Separare da D il primo 7→8 del solo titolare rispetto al compagno, O7 e O8 persistenti, stratificando per giorni residui e con durata fissa di controllo su dati nuovi. Nessuna automazione avviata. Nessun cambio a UNICA, Q2, Q3, E14 o V01.
 
 [ET24](esperimenti/ET24_20261214_v1.md) ed ET25–27 hanno esaminato separatamente i singoli strumenti. Le prove sono concluse. [Indice dei risultati](../../research/perseo_20261124/et/README.md) · [Linea di ricerca attuale](LINEA_RICERCA.md).
+
+
+**18 dicembre 2026.** [ET145](https://github.com/AM1975MA/Test/blob/f7cb2fe1106344614c31f4bd55ed8564c616cf30/research/perseo_20261124/et/et145/README.md) riesamina gli assi e gli ottanti sui panieri interi alla data dei piani. Il 7→8 non dà conferma robusta. Il controllo dedicato ai titolari di ET23D resta distinto.
