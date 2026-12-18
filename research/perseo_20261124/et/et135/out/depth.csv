@@ -1,0 +1,4 @@
+market,months,nmin,nmax,kmin,kmedian,kmax,below20,above20
+EU,34,96,110,21,27,46,0,34
+TR,28,718,1099,142,182.5,289,0,28
+USA,33,71,71,12,18,30,24,5
