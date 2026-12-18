@@ -1,5 +1,7 @@
 # Perseo · Registro delle ricerche ET
 
+[ET150 A–E · Anticipo e falsi positivi](et150/README.md) · 18 dicembre 2026
+
 [ET149 A–E · Falsi positivi e copertura](et149/README.md) · 18 dicembre 2026
 
 [ET148 A–E · Episodi giornalieri e memoria cumulativa](et148/README.md) · 18 dicembre 2026
