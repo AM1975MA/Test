@@ -4,6 +4,8 @@
 
 **18 dicembre 2026 · [ET130, schede dei 15 layer](https://github.com/AM1975MA/Test/blob/6780e51ac35045037bd461ef4269eb9b26ef2db2/research/perseo_20261124/et/et130/README.md).** Usare la [tabella per mercato](https://github.com/AM1975MA/Test/blob/6780e51ac35045037bd461ef4269eb9b26ef2db2/research/perseo_20261124/et/et130/Perseo_ET130_layer.csv) per recuperare domanda, metrica, riferimento, alternativa, campione e decisione. La correzione della probabilità di estremo merita una prova su nuove scadenze. Il calcolo giornaliero del budget e la correzione dello scarto dei pesi richiedono una verifica dei costi prima di un uso operativo.
 
+**18 dicembre 2026 · [L04, segno dell’estremo](https://github.com/AM1975MA/Test/blob/8a660281a885e20fed0194f2206ce54b73f5f39c/research/perseo_20261124/et/et131/README.md).** Per misurare quanto il modello distingue i due segni a rischio simile, formare le coppie prima della scadenza e verificare l’ordine fra estremi opposti. Per valutare la probabilità assegnata al singolo ETF, contare ogni estremo con un vicino idoneo una volta, indipendentemente dal successivo segno del vicino. In TR la prima misura migliora di 6,29 punti, ma il Brier individuale passa soltanto da 0,23908 a 0,23888. [ET131B](https://github.com/AM1975MA/Test/blob/8a660281a885e20fed0194f2206ce54b73f5f39c/research/perseo_20261124/et/et131/b/verifica.md) mostra che una correzione comune lascia intatto l’ordine. Le due misure descrivono aspetti diversi della stessa domanda.
+
 ## Le domande
 
 | Modulo | Unica domanda | Misura primaria o verifica |

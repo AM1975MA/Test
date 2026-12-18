@@ -1,5 +1,7 @@
 # Perseo · Registro delle ricerche ET
 
+[ET131 e ET131B · L04, il segno a rischio simile](et131/README.md) · 18 dicembre 2026 · [Rapporto](et131/Perseo_ET131.html) · [Confronti](et131/Perseo_ET131_confronti.csv) · [Replica delle coppie](et131/revisione.md) · [Replica individuale](et131/b/verifica.md)
+
 [ET130 · Una domanda per ognuno dei 15 layer](et130/README.md) · 18 dicembre 2026 · [Schede](et130/Perseo_ET130.html) · [Confronti](et130/Perseo_ET130_layer.csv) · [Revisione](et130/revisione.md)
 
 [ET129 · Pesi e liquidità](et129/README.md) · 18 dicembre 2026 · [150 conti](et129/Perseo_ET129_conti.csv)
