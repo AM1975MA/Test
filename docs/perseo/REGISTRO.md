@@ -6,7 +6,7 @@
 
 **Versione documentale del 18 dicembre 2026.** La data di questo documento non è la data di registrazione di un futuro esperimento. Le righe di progetto non rappresentano test avviati.
 
-**Ripresa dopo ET146.** [Confronto supervisionato su tutti gli ETF-mese](STATO.md) proposto in chat, ET147 non avviato. Nessuna nuova misura.
+**Ripresa dopo ET147S.** [Confronto supervisionato concluso](STATO.md). ET147 A–E resta proposto.
 
 ## Lettura del registro
 
@@ -22,6 +22,7 @@
 
 | ID | Stato documentato | Limite o controllo specifico | Responsabile |
 |---|---|---|---|
+| [ET147S](esperimenti/2026-12-18_ET147S_v1.md) | [Risultati](https://github.com/AM1975MA/Test/blob/0672b58c295f2cff5dd508c4632788a5ffe3acbb/research/perseo_20261124/et/et147s/README.md) | Migliora il Brier TR intero. Nessun vantaggio robusto sulla graduatoria. | Codex |
 | [ET146 A–E](esperimenti/2026-12-18_ET146ABCDE_v1.md) | [Risultati](https://github.com/AM1975MA/Test/blob/ae78fded3839acc12fb0803c8c591b3aad0bb163/research/perseo_20261124/et/et146/README.md) | O4 TR sopra caso sullo storico. USA 20 senza filtro sugli esiti a rischio simile 56,1% anche con velocità angolare. | Codex |
 | [ET145 A–E](esperimenti/2026-12-18_ET145ABCDE_v1.md) | [Risultati](https://github.com/AM1975MA/Test/blob/f7cb2fe1106344614c31f4bd55ed8564c616cf30/research/perseo_20261124/et/et145/README.md) | D supera il caso su TR intero. Primi 20 USA da verificare. Nessuna promozione. | Codex |
 | [ET144 A–E](esperimenti/2026-12-18_ET144ABCDE_v1.md) | [Risultati](https://github.com/AM1975MA/Test/blob/7b57e2eed05c88322fe5d75da532f67d3ddc67dc/research/perseo_20261124/et/et144/README.md) | AUC estremo in calo già nei primi 50. Segno nei dieci sotto 24 mesi. Nessuna modifica. | Codex |

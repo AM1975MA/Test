@@ -1,5 +1,7 @@
 # Perseo · Registro delle ricerche ET
 
+[ET147S · Supervisionato walk-forward](et147s/README.md) · 18 dicembre 2026
+
 [ET146 A–E · O4 e primi 20 USA](et146/README.md) · 18 dicembre 2026
 
 [ET145 A–E · Coppie a rischio simile e ottanti](et145/README.md) · 18 dicembre 2026
