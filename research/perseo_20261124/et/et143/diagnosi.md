@@ -1,0 +1,3 @@
+# ET143 · Controlli aggiuntivi successivi alla prima lettura
+
+USA ΔQ90 + W1 centrata supera le bande contro 50% fra i modelli fissi. Confrontare tutte le coppie con entrambi i componenti singoli su BA, senza interpretare il confronto a posteriori come conferma. Registrare anni e frequenza della scelta progressiva. Verificare anche la separazione fra rialzi forti e ribassi forti nel pannello F con lo stesso modello già congelato, AUC mensile sui soli estremi. Confrontare il modello all con p ET119 sul forte rialzo e media storica per errore di crescita. Non riaddestrare o adottare modelli.
