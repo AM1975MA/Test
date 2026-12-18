@@ -20,6 +20,7 @@
 
 | ID | Stato documentato | Limite o controllo specifico | Responsabile |
 |---|---|---|---|
+| [ET137C](esperimenti/2026-12-18_ET137C_v1.md) | [Quattro confronti completati](https://github.com/AM1975MA/Test/blob/6bd9dee05251e82d5e0fde2a589ddf0a8eaa8a23/research/perseo_20261124/et/et137/c/README.md) | TR supera il caso semplice. Copertura condizionata insufficiente. Ordine incerto. | Codex |
 | [ET137](esperimenti/2026-12-18_ET137_v1.md) e [ET137B](esperimenti/2026-12-18_ET137B_v1.md) | [Composizione e copertura](https://github.com/AM1975MA/Test/blob/e8978536c2c404053b48978e6cc3442e4e24860b/research/perseo_20261124/et/et137/README.md) | Saldi inconclusivi. Copertura massima inferiore all’80% in tutti i panieri. | Codex |
 | [ET136B](esperimenti/2026-12-18_ET136B_v1.md) | [Protocollo](https://github.com/AM1975MA/Test/commit/e033abe7a2dc68c1c749ca36665411565de7659d) · [Estremi e caso](https://github.com/AM1975MA/Test/blob/aace4092baa372fde4ccaeb821a5d9467bd96f8d/research/perseo_20261124/et/et136/b/revisione.md). | Nessun saldo tra primi e ultimi due ha bande simultanee che escludono zero. | Codex |
 | [ET136](esperimenti/2026-12-18_ET136_v1.md) | [Misure](https://github.com/AM1975MA/Test/commit/dea868fc8ec6a63866fd3c140f597cb6f3cd2ea6) · L07, ordine interno. | A resta sotto I per correlazione media in ciascun paniere. Nessun avanzamento. | Codex |

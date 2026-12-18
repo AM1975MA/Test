@@ -1,5 +1,7 @@
 # Perseo · Registro delle ricerche ET
 
+[ET137C · L07, mille simulazioni e quattro confronti](et137/c/README.md) · 18 dicembre 2026
+
 [ET137 e ET137B · L07, composizione dei dieci e copertura](et137/README.md) · 18 dicembre 2026
 
 [ET136 e ET136B · L07, ordine futuro nei dieci di R](et136/README.md) · 18 dicembre 2026 · [Rapporto](et136/Perseo_ET136.html) · [Confronti](et136/Perseo_ET136_risultati.csv) · [Replica](et136/revisione.md) · [Estremi](et136/b/revisione.md)
