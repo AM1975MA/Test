@@ -19,10 +19,13 @@ def measure(d):
     d=d.copy()
     d['gain']=sign*(d.new-d.ref)
     d['over_simple']=sign*(d.new-d.simple)
+    eps=np.where(d.layer.isin(['L10','L12','L15']),1.e-5,1.e-12)
+    d['distinct']=d.gain.abs()>eps
+    d['better']=d.gain>eps
     return d
 mods=measure(mods)
 def aggregate(df):
-    return df.groupby(K,as_index=False).agg(months=('month','size'),n=('n','sum'),first=('month','min'),last=('month','max'),ref=('ref','mean'),new=('new','mean'),simple=('simple','mean'),gain=('gain','mean'),vs_simple=('over_simple','mean'),omit3=('gain',lambda s:s.nsmallest(len(s)-3).mean() if len(s)>3 else np.nan),changed_score=('gain',lambda s:(abs(s)>1e-12).sum()),better=('gain',lambda s:(s>1e-12).sum()))
+    return df.groupby(K,as_index=False).agg(months=('month','size'),n=('n','sum'),first=('month','min'),last=('month','max'),ref=('ref','mean'),new=('new','mean'),simple=('simple','mean'),gain=('gain','mean'),vs_simple=('over_simple','mean'),omit3=('gain',lambda s:s.nsmallest(len(s)-3).mean() if len(s)>3 else np.nan),changed_score=('distinct','sum'),better=('better','sum'))
 tab=aggregate(mods)
 sync=mods[mods.groupby(['layer','month']).market.transform('size')==3]
 write(aggregate(sync),'comuni')
