@@ -15,3 +15,6 @@ Solo in caso di riapertura di phase1, conservare D su 24 nuovi piani per mercato
 
 
 **18 dicembre 2026.** [ET145](https://github.com/AM1975MA/Test/blob/f7cb2fe1106344614c31f4bd55ed8564c616cf30/research/perseo_20261124/et/et145/README.md) riesamina gli assi e gli ottanti sui panieri interi alla data dei piani. Il 7→8 non dà conferma robusta. Il controllo dedicato ai titolari di ET23D resta distinto.
+
+
+**18 dicembre 2026.** [ET146](https://github.com/AM1975MA/Test/blob/ae78fded3839acc12fb0803c8c591b3aad0bb163/research/perseo_20261124/et/et146/README.md) approfondisce O4 su tutti gli idonei. TR 69,1% fra code opposte a rischio simile, senza prova di valore incrementale. La verifica titolari resta distinta.

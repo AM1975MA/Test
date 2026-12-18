@@ -20,6 +20,7 @@
 
 | ID | Stato documentato | Limite o controllo specifico | Responsabile |
 |---|---|---|---|
+| [ET146 A–E](esperimenti/2026-12-18_ET146ABCDE_v1.md) | [Risultati](https://github.com/AM1975MA/Test/blob/ae78fded3839acc12fb0803c8c591b3aad0bb163/research/perseo_20261124/et/et146/README.md) | O4 TR sopra caso sullo storico. USA 20 senza filtro sugli esiti a rischio simile 56,1% anche con velocità angolare. | Codex |
 | [ET145 A–E](esperimenti/2026-12-18_ET145ABCDE_v1.md) | [Risultati](https://github.com/AM1975MA/Test/blob/f7cb2fe1106344614c31f4bd55ed8564c616cf30/research/perseo_20261124/et/et145/README.md) | D supera il caso su TR intero. Primi 20 USA da verificare. Nessuna promozione. | Codex |
 | [ET144 A–E](esperimenti/2026-12-18_ET144ABCDE_v1.md) | [Risultati](https://github.com/AM1975MA/Test/blob/7b57e2eed05c88322fe5d75da532f67d3ddc67dc/research/perseo_20261124/et/et144/README.md) | AUC estremo in calo già nei primi 50. Segno nei dieci sotto 24 mesi. Nessuna modifica. | Codex |
 | [ET143 A–E](esperimenti/2026-12-18_ET143ABCDE_v1.md) e [F](esperimenti/2026-12-18_ET143F_v1.md) | [Indicatori e panieri interi](https://github.com/AM1975MA/Test/blob/565c00efc1e005ab695582dbb7223897f3cfd969/research/perseo_20261124/et/et143/README.md) | Tenere separati mesi dei dieci e singoli ETF. Nessun vantaggio robusto delle coppie sul singolo. | Codex |

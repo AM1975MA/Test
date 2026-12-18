@@ -1,5 +1,7 @@
 # Perseo · Registro delle ricerche ET
 
+[ET146 A–E · O4 e primi 20 USA](et146/README.md) · 18 dicembre 2026
+
 [ET145 A–E · Coppie a rischio simile e ottanti](et145/README.md) · 18 dicembre 2026
 
 [ET144 A–E · Dal paniere alla testa della graduatoria](et144/README.md) · 18 dicembre 2026
