@@ -1,6 +1,8 @@
-# Perseo · Linea di ricerca per componenti · ET140 A/B/C
+# Perseo · Linea di ricerca per componenti · ET141
 
 **18 dicembre 2026 · USA, Europa (EU) e Trade Republic (TR).** UNICA resta il riferimento per il conto. E14 resta candidata. F7 fornisce i titolari e il confronto storico. ORIG ordina i fondi prima delle correzioni. V01 è ferma, phase1 e i confronti con portafogli casuali sono sospesi.
+
+**[ET141](https://github.com/AM1975MA/Test/blob/784702efaec962707c43fac981faeb53c68bfd6e/research/perseo_20261124/et/et141/README.md) · 18 dicembre 2026 · Mandato dopo ET140 completato 7/7.** Velocità, accelerazione, variazione della dispersione, asimmetria, HHI, Wasserstein e correlazione valutati singolarmente. Altri layer congelati. Nessun vantaggio robusto su 39 contrasti. Dal 2024 a ottobre 2026 Wasserstein aggiunge +4,86 / +10,05 / +12,05 punti di accuratezza bilanciata in USA, EU e TR senza velocità. Su ET140B completo −4,17 / +2,94 / +2,95 punti, maggioranze negative riconosciute da 4 a 2, da 8 a 8 e da 4 a 3. Nessuna promozione. Diagnosi successiva EU, spostamento assoluto della media non ponderata al 61,03%, da verificare su nuovi mesi.
 
 **[ET140 A/B/C](https://github.com/AM1975MA/Test/blob/7809bb0309f23aaa2e9c3b11b68d0752d4b3adc8/research/perseo_20261124/et/et140/README.md) · 18 dicembre 2026 · Mandato dopo ET139 completato 3/3 e indicatori valutati.** Dieci R e altri layer congelati. Dal 2024 a ottobre 2026 accuratezza bilanciata A sotto P in USA, EU e TR. B completo sulle maggioranze 55,56%, 48,04%, 43,18%. C non supera P sugli stessi cinque. Nessuno dei 36 contrasti robusto a tutte le durate. EU dispersione e disaccordo 75% su 29 mesi. Analisi aggiuntiva USA variazione mensile 74,31% su 26 mesi ma nel 2026 prevede solo ribassi. Nessuna promozione. Proposta su mesi nuovi, verificare dispersione e variazione separatamente contro base e costante mantenendo P.
 

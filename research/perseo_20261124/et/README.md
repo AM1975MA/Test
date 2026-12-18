@@ -1,5 +1,7 @@
 # Perseo · Registro delle ricerche ET
 
+[ET141 · Sette indicatori e contributi marginali](et141/README.md) · 18 dicembre 2026
+
 [ET140 A/B/C · Bilanciamento, indicatori e astensione](et140/README.md) · 18 dicembre 2026
 
 [ET139 A/B/C · Direzione comune, ordine individuale e ricombinazione](et139/README.md) · 18 dicembre 2026

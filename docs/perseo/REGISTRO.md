@@ -20,6 +20,7 @@
 
 | ID | Stato documentato | Limite o controllo specifico | Responsabile |
 |---|---|---|---|
+| [ET141](esperimenti/2026-12-18_ET141_v1.md) | [Sette indicatori e contributi marginali](https://github.com/AM1975MA/Test/blob/784702efaec962707c43fac981faeb53c68bfd6e/research/perseo_20261124/et/et141/README.md) | Nessun guadagno robusto. W1 non recupera maggioranze negative su ET140B. | Codex |
 | [ET140 A/B/C](esperimenti/2026-12-18_ET140ABC_v1.md) | [Bilanciamento, maggioranza, astensione e indicatori](https://github.com/AM1975MA/Test/blob/7809bb0309f23aaa2e9c3b11b68d0752d4b3adc8/research/perseo_20261124/et/et140/README.md) | Nessun vantaggio robusto. Verificare su nuove date dispersione e variazione. | Codex |
 | [ET139 A/B/C](esperimenti/2026-12-18_ET139ABC_v1.md) | [Direzione, ordine e ricombinazione](https://github.com/AM1975MA/Test/blob/8f220188481e9dd1f774713f4c58d1a3d56a4bb4/research/perseo_20261124/et/et139/README.md) | C respinta, 0/105 ribassi TR alla soglia del 50%. Tre componenti verificate. | Codex |
 | [ET138](esperimenti/2026-12-18_ET138_v1.md) | [Segno fra i dieci di R](https://github.com/AM1975MA/Test/blob/875a33fdb037b833a87c43643b36d1cf65724656/research/perseo_20261124/et/et138/README.md) | Indizio TR, solo 16 mesi misti. Nessun vantaggio robusto. Conferma su date nuove aperta. | Codex |
