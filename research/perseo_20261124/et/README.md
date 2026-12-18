@@ -1,5 +1,7 @@
 # Perseo · Registro delle ricerche ET
 
+[ET136 e ET136B · L07, ordine futuro nei dieci di R](et136/README.md) · 18 dicembre 2026 · [Rapporto](et136/Perseo_ET136.html) · [Confronti](et136/Perseo_ET136_risultati.csv) · [Replica](et136/revisione.md) · [Estremi](et136/b/revisione.md)
+
 [ET135 e ET135B · L07, profondità della graduatoria](et135/README.md) · 18 dicembre 2026 · [Rapporto](et135/Perseo_ET135.html) · [Confronti](et135/Perseo_ET135_risultati.csv) · [Replica](et135/revisione.md) · [Esiti mancanti](et135/b/revisione.md)
 
 [ET134 e ET134B · L07, i primi due posti](et134/README.md) · 18 dicembre 2026 · [Rapporto](et134/Perseo_ET134.html) · [Confronti](et134/Perseo_ET134_risultati.csv) · [Replica H](et134/revisione.md) · [Replica I](et134/b/revisione.md)

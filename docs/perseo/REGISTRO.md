@@ -20,7 +20,7 @@
 
 | ID | Stato documentato | Limite o controllo specifico | Responsabile |
 |---|---|---|---|
-| [ET136B](esperimenti/2026-12-18_ET136B_v1.md) | Diagnosi dei due estremi interni e confronto con il caso. | Dopo ET136. In corso. | Codex |
+| [ET136B](esperimenti/2026-12-18_ET136B_v1.md) | [Protocollo](https://github.com/AM1975MA/Test/commit/e033abe7a2dc68c1c749ca36665411565de7659d) · [Estremi e caso](https://github.com/AM1975MA/Test/blob/aace4092baa372fde4ccaeb821a5d9467bd96f8d/research/perseo_20261124/et/et136/b/revisione.md). | Nessun saldo tra primi e ultimi due ha bande simultanee che escludono zero. | Codex |
 | [ET136](esperimenti/2026-12-18_ET136_v1.md) | [Misure](https://github.com/AM1975MA/Test/commit/dea868fc8ec6a63866fd3c140f597cb6f3cd2ea6) · L07, ordine interno. | A resta sotto I per correlazione media in ciascun paniere. Nessun avanzamento. | Codex |
 | [ET135B](esperimenti/2026-12-18_ET135B_v1.md) | [Protocollo](https://github.com/AM1975MA/Test/commit/b88e76041d50a17736bd199117e7cec0b0cb542f) · [Esiti mancanti e ordine](https://github.com/AM1975MA/Test/blob/f0f2fe36cb6c0093225219ab4b491a1fb25673d9/research/perseo_20261124/et/et135/b/revisione.md). | TR, D sotto R anche agli estremi dei mancanti. Lo scarto NDCG@10 si concentra ai posti 3–10 nei tre panieri. | Codex |
 | [ET135](esperimenti/2026-12-18_ET135_v1.md) | [Misure](https://github.com/AM1975MA/Test/commit/539b3dc221e5878fea54d9cb131fdc17f6539ddd) · L07, profondità dinamica. | D non supera R con vantaggio robusto in nessun paniere. | Codex |
