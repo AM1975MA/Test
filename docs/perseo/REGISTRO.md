@@ -20,6 +20,7 @@
 
 | ID | Stato documentato | Limite o controllo specifico | Responsabile |
 |---|---|---|---|
+| [ET134](esperimenti/2026-12-18_ET134_v1.md) | L07. Primi due posti fra i dieci di R. | Registrato prima delle nuove misure. | Codex |
 | [ET133B](esperimenti/2026-12-18_ET133B_v1.md) | [Protocollo](https://github.com/AM1975MA/Test/commit/c68ba2bc9a5fb365d9ab6a9c6cb6acc5a7468933) · [Diagnosi di R](https://github.com/AM1975MA/Test/blob/aeb87057ccddc65ec068924af6e75bfb87c0512e/research/perseo_20261124/et/et132/README.md) · [84 confronti](https://github.com/AM1975MA/Test/commit/41deacd15db5a07dccb81806320f8bbf6d90c4c7). | R primo in media. Vantaggio fragile in EU e TR, quattro ribassi EU in più rispetto a L07. Nessuna promozione. | Codex |
 | [ET133](esperimenti/2026-12-18_ET133_v1.md) | [Protocollo](https://github.com/AM1975MA/Test/commit/1fdad970e080c18bbf36a9d4d5fc39a20ce08fef) · [Misure rettificate](https://github.com/AM1975MA/Test/commit/41deacd15db5a07dccb81806320f8bbf6d90c4c7) · L07, coppie e liste. | M resta sotto il controllo R nei tre panieri. [Spareggio](esperimenti/2026-12-18_ET133_rettifica.md). | Codex |
 | [ET132](esperimenti/2026-12-18_ET132_v1.md) | [Misure](https://github.com/AM1975MA/Test/commit/35179a0128edad3efd7de29eed647e717bf86c36) · L07. | Nessun vantaggio simultaneo su ORIG, VOL ed ET90. | Codex |
