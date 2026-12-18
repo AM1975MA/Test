@@ -20,7 +20,8 @@
 
 | ID | Stato documentato | Limite o controllo specifico | Responsabile |
 |---|---|---|---|
-| [ET133](esperimenti/2026-12-18_ET133_v1.md) | Ottimizzazione dopo ET132. | L07 per coppie e liste. In corso. | Codex |
+| [ET133B](esperimenti/2026-12-18_ET133B_v1.md) | Diagnosi dopo aver osservato R in ET133. | Confronti multipli fra otto ordini invariati. In corso. | Codex |
+| [ET133](esperimenti/2026-12-18_ET133_v1.md) | [Misure](https://github.com/AM1975MA/Test/commit/911e0f4e7a2893990e75fc57f473526d44a06ea3) · L07, coppie e liste. | Il candidato M non supera il controllo semplice R. | Codex |
 | [ET132](esperimenti/2026-12-18_ET132_v1.md) | [Misure](https://github.com/AM1975MA/Test/commit/35179a0128edad3efd7de29eed647e717bf86c36) · L07. | Nessun vantaggio simultaneo su ORIG, VOL ed ET90. | Codex |
 | [ET131B](esperimenti/2026-12-18_ET131B_v1.md) | [Registrazione](https://github.com/AM1975MA/Test/commit/b71a7b512aaa2a7ed1ed0d28fce65ceaae382515) · [Verificato](https://github.com/AM1975MA/Test/blob/8a660281a885e20fed0194f2206ce54b73f5f39c/research/perseo_20261124/et/et131/b/verifica.md). Esplorazione successiva a ET131. | L04, livello comune. Nessuna inversione nelle coppie, vantaggio sul tasso storico incerto. | Codex |
 | [ET131](esperimenti/2026-12-18_ET131_v1.md) | [Registrazione](https://github.com/AM1975MA/Test/commit/146ad79b55ca933f5a88427861d1882d3f676907) · [Verificato](https://github.com/AM1975MA/Test/blob/8a660281a885e20fed0194f2206ce54b73f5f39c/research/perseo_20261124/et/et131/README.md). L04, estremi di segno opposto a rischio simile. | P − N in punti USA +0,25, EU −17,56, TR +6,29. Bande inconcludenti. Altri 14 layer congelati. | Codex |
