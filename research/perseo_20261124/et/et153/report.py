@@ -1,4 +1,8 @@
-from core import *
+from pathlib import Path
+import pandas as pd,numpy as np
+Z=Path("et153")
+M=["USA","EU","TR"]
+def rd(p):return pd.read_csv(p,float_precision="round_trip")
 x=rd(Z/'comparison.csv');u=rd(Z/'scaled.csv');g=rd(Z/'alerts.csv');s=rd(Z/'scores.csv')
 def fmt(a):return ('%.2f%%'%a).replace('.',',') if pd.notna(a) else '—'
 def table(d):return '<section>'+d.to_html(index=False,border=0)+'</section>'
