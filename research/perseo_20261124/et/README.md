@@ -1,5 +1,7 @@
 # Perseo · Registro delle ricerche ET
 
+[ET151 A–E · Direzione e CAGR ET137C–151](et151/README.md) · 18 dicembre 2026
+
 [ET150 A–E · Anticipo e falsi positivi](et150/README.md) · 18 dicembre 2026
 
 [ET149 A–E · Falsi positivi e copertura](et149/README.md) · 18 dicembre 2026
