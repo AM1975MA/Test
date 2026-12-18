@@ -1,6 +1,8 @@
-# Perseo · Linea di ricerca per componenti · ET118B ed ET121B
+# Perseo · Linea di ricerca per componenti · ET130
 
-**17 dicembre 2026 · USA, Europa (EU) e Trade Republic (TR).** UNICA resta il riferimento per il conto. E14 resta candidata. F7 fornisce i titolari e il confronto storico. ORIG ordina i fondi prima delle correzioni. V01 è ferma, phase1 e i confronti con portafogli casuali sono sospesi.
+**18 dicembre 2026 · USA, Europa (EU) e Trade Republic (TR).** UNICA resta il riferimento per il conto. E14 resta candidata. F7 fornisce i titolari e il confronto storico. ORIG ordina i fondi prima delle correzioni. V01 è ferma, phase1 e i confronti con portafogli casuali sono sospesi.
+
+**[ET130](https://github.com/AM1975MA/Test/blob/6780e51ac35045037bd461ef4269eb9b26ef2db2/research/perseo_20261124/et/et130/README.md) · 18 dicembre 2026 · una domanda per ciascuno dei 15 layer.** Sulle 52.270 previsioni dal 2024, la calibrazione di L03 riduce l’errore di Brier dell’estremo del 3,18% in USA, 2,02% in EU e 3,35% in TR rispetto a ET90. Regge all’omissione dei tre mesi migliori. Nessuna nuova variante predittiva supera tutte le bande simultanee nei tre panieri. L04 non risolve il segno. In EU migliora la graduatoria L07, mentre L08 perde due rialzi su 340 posti. Scarti di sostituzione L09 e covarianza L11 migliorano in media ma il vantaggio si inverte nelle omissioni. Su 170 coppie dimezzare ET99 al rinnovo F7 non supera entrambi i riferimenti in alcun mercato. L12 centra il budget nominale in 6.722 giornate-piano aumentando i movimenti richiesti. L15 corregge cinque piani con dieci ordini. Conservare L03 per verifica su mesi nuovi a segno fisso. [Controverifica](https://github.com/AM1975MA/Test/blob/6780e51ac35045037bd461ef4269eb9b26ef2db2/research/perseo_20261124/et/et130/revisione.md). Nessun nuovo conto. UNICA invariata.
 
 **17 dicembre 2026 · [Valutazione per layer](https://github.com/AM1975MA/Test/blob/99766a535e8dbe4563cad1e20c913ad033ff891f/docs/perseo/LAYER.md).** Ogni componente risponde a una domanda. La strategia combina risposte compatibili per data, orizzonte e unità. Ogni prova conserva tre verdetti distinti su risposta, scelta e conto. Un esito economico negativo riguarda l’abbinamento provato. Non basta per scartare il componente.
 
@@ -10,7 +12,7 @@
 
 **[ET121B](https://github.com/AM1975MA/Test/blob/99766a535e8dbe4563cad1e20c913ad033ff891f/research/perseo_20261124/et/et121b/README.md) · nove combinazioni.** Sui 50 mesi comuni TR, usando il criterio del segno per scegliere i due, le rose ORIG, ET90 e volatilità catturano 11, 40 e 36 rialzi forti su 100 posti. Nessuna interazione di selezione conclusiva. Resta aperto il valore incrementale rispetto alla volatilità. UNICA, E14 e V01 invariate.
 
-**Prima domanda da verificare su mesi nuovi.** Quando conviene conservare il titolare? Prima di proporre altre sostituzioni, misurare quanto si perde lasciando uscire un buon ETF e quanto si rinuncia a guadagnare respingendo uno sfidante valido. Il vantaggio deve sopravvivere ai costi e alla verifica sui tre panieri.
+**Domanda sulle sostituzioni da verificare su mesi nuovi.** Quando conviene conservare il titolare? Prima di proporre altre sostituzioni, misurare quanto si perde lasciando uscire un buon ETF e quanto si rinuncia a guadagnare respingendo uno sfidante valido. Il vantaggio deve sopravvivere ai costi e alla verifica sui tre panieri.
 
 [Rapporto ET79–82](https://github.com/AM1975MA/Test/blob/b0717e3fe81f307209a25e7606aa6d1005527875/research/perseo_20261124/et/et79/README.md) · [Scheda iniziale](https://github.com/AM1975MA/Test/commit/fa5f5463bb5d914beb60190af508f3731679a59e) · [Stime prima della misura](https://github.com/AM1975MA/Test/commit/61f1c4138c9a086c05bc671273780e606215f92b) · [Risultati e codice](https://github.com/AM1975MA/Test/commit/3632fd63cf983b91d4c08951a4bfb9e4950dd5d1)
 

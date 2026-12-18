@@ -2,6 +2,8 @@
 
 **Decisione metodologica del 17 dicembre 2026.** Il verdetto sul conto vale per la combinazione provata. Una previsione può meritare di essere conservata anche se la strategia che la utilizza viene respinta. Vale anche l’inverso. Un conto migliore non convalida da solo una previsione.
 
+**18 dicembre 2026 · [ET130, schede dei 15 layer](https://github.com/AM1975MA/Test/blob/6780e51ac35045037bd461ef4269eb9b26ef2db2/research/perseo_20261124/et/et130/README.md).** Usare la [tabella per mercato](https://github.com/AM1975MA/Test/blob/6780e51ac35045037bd461ef4269eb9b26ef2db2/research/perseo_20261124/et/et130/Perseo_ET130_layer.csv) per recuperare domanda, metrica, riferimento, alternativa, campione e decisione. La correzione della probabilità di estremo merita una prova su nuove scadenze. Il calcolo giornaliero del budget e la correzione dello scarto dei pesi richiedono una verifica dei costi prima di un uso operativo.
+
 ## Le domande
 
 | Modulo | Unica domanda | Misura primaria o verifica |

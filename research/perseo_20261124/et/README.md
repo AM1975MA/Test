@@ -1,5 +1,7 @@
 # Perseo · Registro delle ricerche ET
 
+[ET130 · Una domanda per ognuno dei 15 layer](et130/README.md) · 18 dicembre 2026 · [Schede](et130/Perseo_ET130.html) · [Confronti](et130/Perseo_ET130_layer.csv) · [Revisione](et130/revisione.md)
+
 [ET129 · Pesi e liquidità](et129/README.md) · 18 dicembre 2026 · [150 conti](et129/Perseo_ET129_conti.csv)
 
 [ET128 · Stop adattivi](et128/README.md) · 18 dicembre 2026 · [147 conti](et128/Perseo_ET128_conti.csv)
