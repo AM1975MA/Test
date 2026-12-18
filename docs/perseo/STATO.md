@@ -2,6 +2,10 @@
 
 [Linea di ricerca](LINEA_RICERCA.md) · [Registro](REGISTRO.md) · [Base e vincoli](../../research/perseo_20261124/BASE_PROGETTO_ETF.md) · [Salvataggio permanente](../../AGENTS.md)
 
+**Default di ogni chat del progetto ETF.** Usare Smart Wiki all’apertura e aggiornarla prima di chiudere ogni chat, anche senza promemoria. Registrare le novità, le decisioni, i limiti e il punto di ripresa. Se nulla cambia, verificare l’allineamento senza duplicare lo storico. Mantenere sincronizzati Spazio, Markdown unico e ramo di ricerca Test.
+
+**ET147S in corso.** [Protocollo](esperimenti/2026-12-18_ET147S_v1.md) registrato prima delle misure.
+
 ## Ultimo ciclo verificato
 
 **Ripresa · 18 dicembre 2026 · Chat ETF dopo [ET146 A–E](https://github.com/AM1975MA/Test/blob/ae78fded3839acc12fb0803c8c591b3aad0bb163/research/perseo_20261124/et/et146/README.md).** Ultimo ciclo verificato ET146. ET147 A–E proposto, non avviato. L’utente propone apprendimento supervisionato walk-forward su tutti gli ETF idonei. [ET144](https://github.com/AM1975MA/Test/blob/822823ca8326b0f41946a66fe8c115ea7bb95d49/research/perseo_20261124/et/et144/fit.py) già riaddestrava ogni mese su tutti gli esiti maturi per estremo, segno assoluto e percentile. [ET145D ed ET146](https://github.com/AM1975MA/Test/blob/822823ca8326b0f41946a66fe8c115ea7bb95d49/research/perseo_20261124/et/et146/models.py) assegnavano punteggi a tutti ma apprendevano dalle sole coppie di code opposte a rischio simile. Primi 20 USA, D con velocità angolare 74,5% su 184 coppie estreme in 26 mesi, 56,1% su 2.623 coppie includendo i movimenti ordinari in 33 mesi. O4 TR 69,1% condizionato, 55,6% nel 2026 parziale. Nessuna promozione.
