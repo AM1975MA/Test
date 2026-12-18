@@ -1,0 +1,5 @@
+m,monthly,n,dates,won,lost,flat,serious,no_signal
+EU,True,67,34,44,23,0,11,1
+TR,False,18,9,11,7,0,3,0
+TR,True,67,34,39,28,0,16,3
+USA,True,67,34,44,23,0,17,9

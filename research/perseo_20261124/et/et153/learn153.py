@@ -6,7 +6,7 @@ def estimate(x,y,z):
     if len(np.unique(y))<2:return np.repeat((y.sum()+1)/(len(y)+2),len(z))
     mu=x.mean().fillna(0);sd=x.std(ddof=0).replace(0,1).fillna(1)
     def scale(u):return ((u.fillna(mu)-mu)/sd).clip(-4,4).values
-    return LogisticRegression(C=.25,max_iter=500,tol=1e-10).fit(scale(x),y).predict_proba(scale(z))[:,1]
+    return LogisticRegression(C=.25,solver='newton-cholesky',max_iter=500,tol=1e-8).fit(scale(x),y).predict_proba(scale(z))[:,1]
 def fit(m,g):
     rows=[];past=[]
     for date,z in g.groupby('date'):
