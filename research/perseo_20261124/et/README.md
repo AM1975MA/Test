@@ -1,5 +1,7 @@
 # Perseo · Registro delle ricerche ET
 
+[ET143 A–F · Segnali indipendenti e panieri interi](et143/README.md) · 18 dicembre 2026
+
 [ET142 A–E · Direzione e quantili](et142/README.md) · 18 dicembre 2026
 
 [ET141 · Sette indicatori e contributi marginali](et141/README.md) · 18 dicembre 2026

@@ -20,6 +20,7 @@
 
 | ID | Stato documentato | Limite o controllo specifico | Responsabile |
 |---|---|---|---|
+| [ET143 A–E](esperimenti/2026-12-18_ET143ABCDE_v1.md) e [F](esperimenti/2026-12-18_ET143F_v1.md) | [Indicatori e panieri interi](https://github.com/AM1975MA/Test/blob/565c00efc1e005ab695582dbb7223897f3cfd969/research/perseo_20261124/et/et143/README.md) | Tenere separati mesi dei dieci e singoli ETF. Nessun vantaggio robusto delle coppie sul singolo. | Codex |
 | [ET142 A–E](esperimenti/2026-12-18_ET142ABCDE_v1.md) | [Interazione, normalizzazione, Wasserstein con segno e quantili](https://github.com/AM1975MA/Test/blob/3451d60b3fbae683a536d411cdbee217b7102419/research/perseo_20261124/et/et142/README.md) | Nessun guadagno robusto. Q90 USA da verificare su nuovi mesi. | Codex |
 | [ET141](esperimenti/2026-12-18_ET141_v1.md) | [Sette indicatori e contributi marginali](https://github.com/AM1975MA/Test/blob/784702efaec962707c43fac981faeb53c68bfd6e/research/perseo_20261124/et/et141/README.md) | Nessun guadagno robusto. W1 non recupera maggioranze negative su ET140B. | Codex |
 | [ET140 A/B/C](esperimenti/2026-12-18_ET140ABC_v1.md) | [Bilanciamento, maggioranza, astensione e indicatori](https://github.com/AM1975MA/Test/blob/7809bb0309f23aaa2e9c3b11b68d0752d4b3adc8/research/perseo_20261124/et/et140/README.md) | Nessun vantaggio robusto. Verificare su nuove date dispersione e variazione. | Codex |
