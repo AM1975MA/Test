@@ -77,7 +77,7 @@ for m in markets:
             cost=sub.dcagr.cost>=0,lag=sub.dcagr.lag>=0,joint=sub.dcagr.joint>=0,dd=(sub.dmaxdd>=-.01).all(),
             f7=X[(X.m==m)&(X.arm=='R')&(X.ref=='F7')&(X.sc=='base')].dcagr.iloc[0]>=0,
             minus_top3=sub.ex_top3_log.base>1.e-10,omission_min=w.without_vs_unica.min(),no_single_flip=w.without_vs_unica.min()>1.e-10,
-            superior=(f.lo>0).sum(),inferior=(f.hi<0).sum(),orders_changed=w.bought.sum(),switches=len(w)))
+            superior=(f.lo>0).sum(),inferior=(f.hi<0).sum(),with_purchase=w.bought.sum(),with_trade=(w.orders>0).sum(),switches=len(w)))
 T=pd.DataFrame(stability);write(T,'gates')
 print(T.to_string(index=False))
 print(allbands[allbands.block==6][['family','m','ref','estimate','lo','hi']].round(6).to_string(index=False))
