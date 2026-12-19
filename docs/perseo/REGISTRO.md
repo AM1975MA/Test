@@ -6,9 +6,15 @@
 
 **Versione documentale del 19 dicembre 2026.** La data di questo documento non è la data di registrazione di un futuro esperimento. Le righe di progetto non rappresentano test avviati.
 
+**[ET168 A–E](https://github.com/AM1975MA/Test/blob/68059d547c6c0c8d6f44d6c6452f61fd86cc3e29/research/perseo_20261124/et/et168/README.md) · 19 dicembre 2026.** Mandato chat ETF dopo ET167. Tutti gli 84.278 ETF-piano idonei, 1.080.013 esiti validi a cinque sedute. A–B. Rispetto alla volatilità, riduzione Brier del modello completo USA / EU / TR +0,091 / +0,029 / +0,004%, intervalli comprendenti zero. C–D. Fra il 20% scartato finisce entro ±0,30% il 47,77 / 45,30 / 53,17%. Persi 85 su 5.410, 137 su 6.816 e 108 su 60.773 rialzi ≥3%.
+
+**Ripresa dopo ET168.** ET169 proposto per distinguere una pausa insolita dalla bassa volatilità abituale a rischio simile su tutti gli idonei. Verifica separata sui candidati UNICA e conferma su nuovi piani P01. Storico riusato fino a ottobre 2026, UNICA e altri layer congelati.
+
+E. Il filtro del 20% non esclude nessuna delle 199 aperture UNICA e lascia passare tutte le 18 stagnazioni osservate su 198 esiti validi. Differenziale nullo sui 34 / 33 / 34 rinnovi completi. I 1.000 controlli coincidono con UNICA. Nessun vantaggio dimostrato.
+
 **[ET167 A–E](https://github.com/AM1975MA/Test/blob/2c900c1125401b74219e82cac4474b313f7e56fb/research/perseo_20261124/et/et167/README.md) · 19 dicembre 2026.** Tutti gli 84.278 ETF-piano idonei, 1.080.013 esiti validi. Classificatore dinamico PCA a tre classi USA / EU / TR 32,98 / 33,98 / 33,88% di accuratezza bilanciata. Con contesto 34,45 / 39,41 / 38,98%, soprattutto grazie a HOLD. Segno fuori fascia neutra con contesto 50,00 / 49,81 / 49,30%. Il rientro nello scostamento normale dopo cinque sedute (66,6 / 67,7 / 68,8%) non implica un guadagno. [Perseo_ET167.zip](https://chatgpt.com/library?file_id=libfile_fde3_f-ea7054517b848191bb2ddd3cf91da74f_549d1bce98388191a0aeb13709c4eff9&account_id=personal)
 
-**Ripresa dopo ET167.** ET168 proposto per verificare se il riconoscimento della fascia neutra supera la sola volatilità e riduce i costi senza perdere i forti rialzi. Conferma su nuovi piani P01. Nessuna promozione, UNICA e layer congelati.
+**Piano storico dopo ET167.** ET168 proposto per verificare se il riconoscimento della fascia neutra supera la sola volatilità e riduce i costi senza perdere i forti rialzi. Conferma su nuovi piani P01. Nessuna promozione, UNICA e layer congelati.
 
 Sostituzione dinamica contro i titolari a cinque sedute sui soli rinnovi completi −36,67 / −117,84 / −124,11 pb netti su 34 / 25 / 28 piani. Il vantaggio della regola del più debole in TR scende da +5,42 a −10,72 pb togliendo il miglior rinnovo.
 
