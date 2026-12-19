@@ -17,7 +17,7 @@ def run(m):
  modes=['risk','group']
  if 'catalog' in sys.argv:
   from categories import classify
-  tags=classify(m,O.columns);modes.append('catalog')
+  mapping=pd.Series(classify(m,O.columns),index=O.columns);modes.append('catalog')
  rng=np.random.default_rng(163);catrng=np.random.default_rng(1631)
  paths={k:np.tile(actual[:,None],(1,1000)) for k in modes}
  audit=[];legs=[];passive=actual.copy();wealth=d.nav.iloc[0];prev=None
@@ -26,6 +26,7 @@ def run(m):
   ids=list(g[g.date==dt].ticker)
   w=W.iloc[i:j];held=list(w.columns[w.sum()>1e-9])
   names=pd.Index(ids+sorted(set(held)-set(ids)));N=len(ids)
+  if "catalog" in modes:tags=mapping.loc[names].to_numpy();assert len(tags)==len(names)
   a=X.loc[X.index<pd.Timestamp(dt),names].to_numpy()
   h=np.isfinite(a);a=np.nan_to_num(a)
   assert len(a)>=63
@@ -86,7 +87,7 @@ def run(m):
     pool=ok[(abs(beta[ok]-beta[k])<=.25)&(vol[ok]>=.8*vol[k])&(vol[ok]<=1.25*vol[k])]
     if typ!='risk':
      if typ=='catalog':
-      record['sector']=tags[k]
+      record['sector']=tags[k];assert tags[k]==mapping[ticker]
       peers=ok[(tags[ok]==tags[k])&(tags[k]!='-')]
      pool=np.intersect1d(pool,peers)
      support=len(peers)>=2
