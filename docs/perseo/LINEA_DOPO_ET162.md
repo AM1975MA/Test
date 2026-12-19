@@ -1,0 +1,19 @@
+# Perseo · Priorità dopo ET162 · 19 dicembre 2026
+
+Proposta di ricerca. ET163 ed ET164 non eseguiti.
+
+**Ipotesi.** Un ETF può guadagnare perché sale il mercato, perché il suo settore lo supera o perché fa meglio di quanto giustifichino entrambe le esposizioni. Il residuo include rumore e fattori omessi. In ET162 il bersaglio era depurato dalla media del paniere, inclusiva dello stesso ETF. Gli indicatori individuali erano ancora calcolati sui prezzi originali. Accuratezza bilanciata del segno residuo USA 49,76%, EU 49,96%, TR 49,39%. Nessuna promozione. [Risultati ET162](https://github.com/AM1975MA/Test/tree/6c3b580e9681a315f235f5f9fae639d86dd004d1/research/perseo_20261124/et/et162) · [Blitz, Huij e Martens, 2011](https://doi.org/10.1016/j.jempfin.2011.01.003) studiano il momentum residuo sulle azioni. La trasferibilità agli ETF resta da verificare.
+
+**ET163A · Attribuzione.** Ricostruire il conto UNICA e i candidati P01 idonei a ogni data. Verificare quotazioni, dividendi, cambi e classificazioni disponibili allora. Scomporre i rendimenti giornalieri delle posizioni con pesi precedenti in beta mercato × mercato + beta settore × settore depurato dal mercato + residuo. Riconciliare con liquidità e costi prima di comporre i rendimenti. Non sommare i CAGR.
+
+**ET163B · Rischio.** Usare indici indipendenti coerenti per asset, area e valuta oppure aggregati che escludano il fondo e le repliche dello stesso indice. Stimare le esposizioni solo sul passato. Per fondi misti usare pesi storici verificabili. Riportare copertura e fondi non classificabili separatamente. Se mancano dati, eventuali fattori statistici stimati nel solo training restano esplorativi. Misurare quanto dipende da beta e volatilità.
+
+**ET163C · Uscite.** Con gli stessi ingressi misurare in simulazioni separate il contributo di stop e uscite rispetto alla detenzione fino al rinnovo. Mostrare anche esposizione, costi e opportunità perse. Nessuna modifica alle regole in uso.
+
+**ET163D · Concentrazione.** Ripetere per paniere, fase di mercato definita con informazioni passate e sottoperiodo. Dichiarare peso dei tre mesi migliori e sensibilità alla loro esclusione. Lo storico riutilizzato serve alla diagnosi.
+
+**ET163E · Controlli.** Confrontare con 1.000 portafogli casuali su stessi ingressi, vincoli, costi, esposizione, beta e volatilità ex ante, poi vincolare anche il settore. Misurare differenziale netto, CAGR e massimo drawdown. Dichiarare copertura e sbilanciamenti, senza concludere se il confronto è insufficiente. Fissare prima del calcolo tolleranze e criteri. Ricampionare blocchi di date mantenendo insieme i fondi. Riservare la verifica indipendente a date nuove per UNICA, E14 e solo Freno.
+
+**ET164 condizionale · Una domanda per volta.** Se il vantaggio resiste entro settore, prevedere quale ETF avrà il percorso relativo migliore. Confrontare, a parità di modello e date, bersaglio relativo al mercato e bersaglio relativo anche al settore, ciascuno con indicatori originali e con i sei indicatori ricalcolati sul percorso dei rendimenti giornalieri residui. Usare il percorso medio a cinque sedute di ET162, coefficienti fissati prima dell'ingresso e fattori realizzati futuri solo per etichette mature. Confrontare le varianti sullo stesso esito economico relativo, con correlazione di rango per data e vantaggio dei selezionati rispetto agli idonei comparabili. Il segno assoluto richiederebbe una verifica distinta con fattori comuni previsti.
+
+**Decisione.** Se il vantaggio si perde solo imponendo il settore, approfondire la rotazione settoriale. Se si perde già a rischio comparabile, verificare esposizione e uscite. Se nessuna componente regge la conferma, fermare questa linea. Tutti gli idonei P01, nessuna coppia, walk forward cumulativo senza dimenticare lo storico, normalizzazione sul training, UNICA e altri layer congelati.
