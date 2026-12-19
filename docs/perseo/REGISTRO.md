@@ -6,9 +6,15 @@
 
 **Versione documentale del 19 dicembre 2026.** La data di questo documento non è la data di registrazione di un futuro esperimento. Le righe di progetto non rappresentano test avviati.
 
+**[ET165 A–E](https://github.com/AM1975MA/Test/blob/2a2cc17f737428d42cd00c1b103bbd4319c53aa5/research/perseo_20261124/et/et165/README.md) · 19 dicembre 2026.** Tutti gli 84.278 ETF-piano idonei. 204 aggiornamenti cumulativi. Tra gruppi in ritardo, AUC diffusione USA / EU / TR 0,496 / 0,539 / 0,504, con PCA 0,483 / 0,545 / 0,482. Nessun vantaggio robusto della PCA e peggioramento TR. Dentro i gruppi AUC completa 0,499 / 0,493 / 0,492. [Perseo_ET165.zip](https://chatgpt.com/library?file_id=libfile_fde3_f-a2e0793e1564819189791a2e6fc3078d_549d1bce98388191a0aeb13709c4eff9&account_id=personal)
+
+**Ripresa dopo ET165.** ET166 proposto per verificare il primo gruppo europeo in recupero su nuovi P01, senza PCA, distinguendo diffusione, rischio, costi e scelta interna. Nessuna promozione. UNICA e layer congelati.
+
+In EU primo gruppo scelto con la diffusione, 55,57% di recuperi relativi su 718 date contro 50,04% atteso tra ritardatari, 19 su 34 ai rinnovi. Esplorativo. In TR il vantaggio ET164 al rinnovo passa da +7,26 a +1,26 punti base con controlli per rischio. Nessun nuovo CAGR.
+
 **[ET164 A–E](https://github.com/AM1975MA/Test/blob/35935659a0d676b86fc84a3c3b24a75d8243cd4d/research/perseo_20261124/et/et164/README.md) · 19 dicembre 2026.** Tutti gli 84.278 ETF-piano idonei, 1.080.013 esiti giornalieri validi, cinque sedute, 102 aggiornamenti cumulativi. USA / EU / TR. Mercato e due gruppi statistici riducono la somma dei quadrati del percorso osservato del 66,43 / 80,08 / 86,63%. Variazione della correlazione di rango con tutti gli indicatori rispetto agli originali −0,0059 / +0,0294 / +0,0041. Tutti gli intervalli simultanei includono zero. Attribuzione economica retrospettiva completa solo sul 7,42 / 15,94 / 30,94% del capitale-tempo. Nei semiconduttori TR 2,97 punti log annui di sottosettore, 0,85 residui, 2,76 indivisi. [Perseo_ET164.zip](https://chatgpt.com/library?file_id=libfile_fde3_f-a0da341d9b4481919a8f7dc634c95085_549d1bce98388191a0aeb13709c4eff9&account_id=personal)
 
-**Ripresa dopo ET164.** Nessuna promozione. ET165 proposto per verificare in TR le sole date di rinnovo e le sedute vicine con rischio e copertura comparabili. Cercare composizioni e indici datati, confermare su nuovi P01. UNICA e altri layer congelati.
+**Piano storico dopo ET164.** Nessuna promozione. ET165 proposto per verificare in TR le sole date di rinnovo e le sedute vicine con rischio e copertura comparabili. Cercare composizioni e indici datati, confermare su nuovi P01. UNICA e altri layer congelati.
 
 Il primo decile del modello completo supera la media del paniere di 0,95 / 4,89 / 3,04 punti base sul percorso giornaliero a cinque sedute. Ai soli rinnovi −9,52 / −3,98 / +7,26. Nessun nuovo CAGR.
 
