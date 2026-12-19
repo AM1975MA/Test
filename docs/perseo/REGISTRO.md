@@ -6,7 +6,7 @@
 
 **Versione documentale del 19 dicembre 2026.** La data di questo documento non è la data di registrazione di un futuro esperimento. Le righe di progetto non rappresentano test avviati.
 
-**Ripresa dopo ET159 A–E.** [Integrale mensile](STATO.md). ET147 A–E resta proposto.
+**Ripresa dopo ET160 A–E.** [Profilo temporale](STATO.md). ET147 A–E resta proposto.
 
 [Bilancio dopo ET155](BILANCIO_ET155.md) · Riesame storico senza nuovo ID.
 
@@ -26,6 +26,7 @@
 
 | ID | Stato documentato | Limite o controllo specifico | Responsabile |
 |---|---|---|---|
+| [ET160 A–E](esperimenti/2026-12-19_ET160ABCDE_v1.md) | [Risultati](https://github.com/AM1975MA/Test/blob/b4ff638c00e570898244a657bb94c1918d11f697/research/perseo_20261124/et/et160/README.md) | Integrale e volatilità. | Codex |
 | [ET159 A–E](esperimenti/2026-12-19_ET159ABCDE_v1.md) | [Risultati](https://github.com/AM1975MA/Test/blob/aa8acb679a0af4d0471aa207f626a6a231a0b50b/research/perseo_20261124/et/et159/README.md) | Integrale mensile. | Codex |
 | [ET158 A–E](esperimenti/2026-12-19_ET158ABCDE_v1.md) | [Risultati](https://github.com/AM1975MA/Test/blob/9120c360d6f83bc5a6a797e3e17af1aaafbec65d/research/perseo_20261124/et/et158/README.md) | Solo L04. | Codex |
 | [ET157 A–E](esperimenti/2026-12-19_ET157ABCDE_v1.md) | [Risultati](https://github.com/AM1975MA/Test/blob/87d64da204c6eb65101f8fcab79d15355abfa577/research/perseo_20261124/et/et157/README.md) | Solo L04. | Codex |
