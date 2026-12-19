@@ -1,0 +1,7 @@
+m,window,n,valid,months,tickers,minDays,maxDays,missingVol
+EU,main,3440,3214,33,124,18,23,197
+EU,oct,108,104,1,108,22,22,3
+TR,main,30466,25398,33,1302,18,23,3472
+TR,oct,1091,0,1,1091,,,0
+USA,main,2343,2343,33,72,19,23,0
+USA,oct,71,0,1,71,,,0
