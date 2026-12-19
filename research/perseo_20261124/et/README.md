@@ -1,5 +1,7 @@
 # Perseo · Registro delle ricerche ET
 
+[ET161 A–E · Decadimento giornaliero](et161/README.md) · 19 dicembre 2026
+
 [ET160 A–E · Profilo temporale](et160/README.md) · 19 dicembre 2026
 
 [ET159 A–E · Integrale mensile](et159/README.md) · 19 dicembre 2026
