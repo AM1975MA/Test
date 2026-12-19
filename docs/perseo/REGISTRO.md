@@ -6,9 +6,15 @@
 
 **Versione documentale del 19 dicembre 2026.** La data di questo documento non è la data di registrazione di un futuro esperimento. Le righe di progetto non rappresentano test avviati.
 
+**[ET170 A–E](https://github.com/AM1975MA/Test/blob/86a5233a547d4ba5c96b6941e79466349ec58778/research/perseo_20261124/et/et170/README.md) · 19 dicembre 2026.** Mandato chat ETF dopo ET169. Tutti gli 84.278 ETF-piano idonei, 1.054.935 esiti validi. A–C. Ampiezza ≥1,5 su σ60√5 ed efficienza ≥70%. Precisione primo 10% USA / EU / TR 27,48 / 9,17 / 10,42%. D. Accuratezza bilanciata direzionale dello specialista sugli allarmi 60,97 / 50,41 / 51,89%. Senza BIL e SHV USA 51,72%. Integrale a cinque sedute senza vantaggio uniforme.
+
+**Ripresa dopo ET170.** ET171 proposto per richiedere ampiezza economica assoluta e relativa, confrontare entro fasce di volatilità e controllare la concentrazione per ETF. Conferma aperta su nuovi piani P01. Storico riusato fino a ottobre 2026, UNICA e layer congelati.
+
+E. Nessuno dei 29 eventi intercettato sulle aperture UNICA dei rinnovi completi. Nove veti perdono tre rialzi ed evitano due cali di almeno il 3%. Differenziali −17,01 / +6,83 / −0,30 pb per rinnovo. Nessuna promozione.
+
 **[ET169 A–E](https://github.com/AM1975MA/Test/blob/fe4180e3d42910c71037fc3e3b9df8ffc344464c/research/perseo_20261124/et/et169/README.md) · 19 dicembre 2026.** Mandato chat ETF dopo ET168. Tutti gli 84.278 ETF-piano idonei, 1.049.543 esiti validi. A–B. Compressioni ed espansioni distinguibili, solo 2–3,4% di pause anomale intercettate nella metà più volatile. C. Primo 10% giornaliero, raddoppi a cinque sedute rispetto alle 20 precedenti USA / EU / TR 8,47 / 8,88 / 10,65% contro 4,31 / 4,45 / 5,08%. Vantaggio assente con riferimento 60 sedute.
 
-**Ripresa dopo ET169.** ET170 proposto per addestrare direttamente sui movimenti ampi rispetto a 60 sedute e separare salto notturno, movimento dall’apertura e oscillazione senza direzione. Conferma aperta su nuovi piani P01. Storico riusato fino a ottobre 2026, UNICA e layer congelati.
+**Piano storico dopo ET169.** ET170 proposto per addestrare direttamente sui movimenti ampi rispetto a 60 sedute e separare salto notturno, movimento dall’apertura e oscillazione senza direzione. Conferma aperta su nuovi piani P01. Storico riusato fino a ottobre 2026, UNICA e layer congelati.
 
 D. Ribassi nel 60,50 / 66,49 / 57,07% degli allarmi confermati a posteriori, solo 42,41 / 45,66 / 43,03% di tutti gli allarmi. Direzione non affidabile. E. Quattro veti per paniere, differenziale su UNICA −16,47 / +14,14 / +8,40 pb per rinnovo completo. Nessuna promozione.
 
