@@ -1,5 +1,7 @@
 # Perseo · Registro delle ricerche ET
 
+[ET158 A–E · Ricalibrazione L04](et158/README.md) · 19 dicembre 2026
+
 [ET157 A–E · Solo L04](et157/README.md) · 19 dicembre 2026
 
 [ET156 A–E · Direzione e normalizzazione](et156/README.md) · 19 dicembre 2026
