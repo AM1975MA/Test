@@ -1,12 +1,18 @@
-# Perseo · Linea di ricerca per componenti · ET172 A–E
+# Perseo · Linea di ricerca per componenti · ET173 A–F
 
 **19 dicembre 2026 · USA, Europa (EU) e Trade Republic (TR).** UNICA resta il riferimento per il conto. E14 resta candidata. F7 fornisce i titolari e il confronto storico. ORIG ordina i fondi prima delle correzioni. V01 è ferma, phase1 e i confronti con portafogli casuali sono sospesi.
+
+**[ET173 A–F](https://github.com/AM1975MA/Test/blob/5ec6bfd3306476728c0919fb348840adbbc1e8c8/research/perseo_20261124/et/et173/README.md) · 19 dicembre 2026.** Mandato chat ETF dopo ET172. A–B. Su 112.973 confronti osservati in 34 mesi, il rango del residuo a venti sedute ordina correttamente il 49,86 / 49,02 / 50,23% delle coppie USA / EU / TR. Ventitré sostituzioni. C–D. ΔCAGR netto su UNICA −5,05 / +0,77 / +0,74 punti. Tutto il guadagno europeo dipende da agosto 2025. In TR, omettendo il 3 gennaio 2025, lo scarto passa a −2,55 punti.
+
+E–F. [Quindici layer](https://github.com/AM1975MA/Test/blob/5ec6bfd3306476728c0919fb348840adbbc1e8c8/research/perseo_20261124/et/et173/layers.csv) riesaminati. Sui 58 mesi 2022–ottobre 2026, i pesi di UNICA superano il 50/50 di +8,72 / +3,28 / +4,68 punti di CAGR, con cali massimi più profondi di 1,58 / 3,27 / 1,63 punti. Il rafforzamento a 75/25 aggiunge +3,30 / +0,85 / +1,16 punti rispetto al peso di base. Tutte le bande simultanee comprendono zero. Replica dei 65 file riuscita. Storico riutilizzato.
+
+**Ripresa dopo ET173.** Conservare UNICA e i pesi attuali. Condizione per l’ottimizzazione congiunta non raggiunta. E14 resta candidata. Proposta ET174 per L03, verificare la calibrazione per fascia contro ET90 su nuovi piani P01, a universo e segno fissi. Distinguere il Brier dalle scelte modificate e dal conto. Nessuna raccolta nuova avviata.
 
 **[ET162 A–E](https://github.com/AM1975MA/Test/blob/f09910deba3f38d2e8ab900abe413d53e69ac189/research/perseo_20261124/et/et162/README.md) · 19 dicembre 2026 · Mercato e singolo ETF.** Domanda sul potenziale complessivo e verifica della scomposizione a 5 sedute. Tutti gli idonei P01, senza coppie, memoria dal 2022. 729.433 esiti su 765.633 segnali giornalieri. Quota di varianza fra date USA/EU/TR 22,11/46,74/31,57%. Accuratezza bilanciata ricomposta 49,42/47,68/49,12%. Nessun mercato supera ET161 e 50% insieme. Tutti i sei intervalli corretti includono zero. Errore quadratico maggiore della media storica ovunque. Nessuna promozione. [Perseo_ET162.md](https://chatgpt.com/library?file_id=libfile_fde3_f-1bcf6052911c81918da39bba8f8f0151_549d1bce98388191a0aeb13709c4eff9&account_id=personal) · [Perseo_ET162_risultati.zip](https://chatgpt.com/library?file_id=libfile_fde3_f-b380fa59ef308191853c3f48069b173c_549d1bce98388191a0aeb13709c4eff9&account_id=personal)
 
 **[ET172 A–E](https://github.com/AM1975MA/Test/blob/6f9b97b08d5e4fd568a5e427ba613c99193b4558/research/perseo_20261124/et/et172/README.md) · 19 dicembre 2026.** Mandato chat ETF dopo ET171. Tutti gli 84.278 ETF-piano idonei. A–C. A 20 sedute accuratezza bilanciata sul segno del residuo USA / EU / TR 52,56 / 51,68 / 53,49%. D. Ricomposizione sui movimenti ≥3%, nessun limite inferiore sopra 50% nei nove confronti a 5, 10 e 20 sedute.
 
-**Ripresa dopo ET172.** ET173 proposto per L07, rango del residuo a 20 sedute a pari data, rischio ed esposizione. Verifica su nuovi piani P01. Storico riusato fino a ottobre 2026. UNICA e layer invariati.
+**Piano storico dopo ET172.** ET173 proposto per L07, rango del residuo a 20 sedute a pari data, rischio ed esposizione. Verifica su nuovi piani P01. Storico riusato fino a ottobre 2026. UNICA e layer invariati.
 
 E. Conto D2 da gennaio 2024. CAGR UNICA 67,57 / 28,08 / 65,43% contro 42,17 / 19,40 / 49,27% del miglior filtro completo a 20 sedute. Nessun vantaggio con stress. 1.152 controlli casuali. Revisione dei 15 layer documentata. Condizione per ottimizzazione congiunta non raggiunta.
 

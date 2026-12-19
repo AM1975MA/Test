@@ -6,6 +6,12 @@
 
 ## Ultimo ciclo verificato
 
+**[ET173 A–F](https://github.com/AM1975MA/Test/blob/5ec6bfd3306476728c0919fb348840adbbc1e8c8/research/perseo_20261124/et/et173/README.md) · 19 dicembre 2026.** Mandato chat ETF dopo ET172. A–B. Su 112.973 confronti osservati in 34 mesi, il rango del residuo a venti sedute ordina correttamente il 49,86 / 49,02 / 50,23% delle coppie USA / EU / TR. Ventitré sostituzioni. C–D. ΔCAGR netto su UNICA −5,05 / +0,77 / +0,74 punti. Tutto il guadagno europeo dipende da agosto 2025. In TR, omettendo il 3 gennaio 2025, lo scarto passa a −2,55 punti.
+
+E–F. [Quindici layer](https://github.com/AM1975MA/Test/blob/5ec6bfd3306476728c0919fb348840adbbc1e8c8/research/perseo_20261124/et/et173/layers.csv) riesaminati. Sui 58 mesi 2022–ottobre 2026, i pesi di UNICA superano il 50/50 di +8,72 / +3,28 / +4,68 punti di CAGR, con cali massimi più profondi di 1,58 / 3,27 / 1,63 punti. Il rafforzamento a 75/25 aggiunge +3,30 / +0,85 / +1,16 punti rispetto al peso di base. Tutte le bande simultanee comprendono zero. Replica dei 65 file riuscita. Storico riutilizzato.
+
+**Ripresa dopo ET173.** Conservare UNICA e i pesi attuali. Condizione per l’ottimizzazione congiunta non raggiunta. E14 resta candidata. Proposta ET174 per L03, verificare la calibrazione per fascia contro ET90 su nuovi piani P01, a universo e segno fissi. Distinguere il Brier dalle scelte modificate e dal conto. Nessuna raccolta nuova avviata.
+
 **Bilancio dopo ET155 · 19 dicembre 2026.** [Perseo_Bilancio_ET155.md](https://chatgpt.com/library?file_id=libfile_fde3_f-3d6eca84c3f08191957a479bfd452899_549d1bce98388191a0aeb13709c4eff9&account_id=personal) · Riesame ET05–155 e filoni precedenti, ET01–04 non reperiti. UNICA D2 ricalcolata sui 58 mesi, CAGR USA/EU/TR 50,30/24,36/43,69%. Primi 24 mesi 28,79/19,27/17,63%, ultimi 34 mesi 67,57/28,08/65,43%. I tre migliori mesi spiegano il 31,6/30,9/45,1% della crescita logaritmica. ET63 favorisce la coppia soprattutto in EU, non dimostra l’ordine dei titolari. Ampiezza più prevedibile del segno. E14 candidata, 60 scenari favorevoli sullo stesso storico con bande simultanee che comprendono zero. Prima di promuovere servono P01 verificabile e confronto prospettico UNICA, E14 e solo Freno. ET156 proposto sulla calibrazione dei titolari. Nessun nuovo esperimento, V01 ferma. [Bilancio in Test](BILANCIO_ET155.md)
 
 **Chiarimento dopo ET156 · 19 dicembre 2026.** Studiare un solo layer e una sola domanda per volta. Per L04 la domanda registrata è «Dato un movimento estremo di questo ETF, quanto è probabile che sia positivo?». Produrre una probabilità per ETF idoneo e data, senza formare coppie. Valutare ciascun estremo maturo una volta con Brier condizionato e calibrazione. Predefinire orizzonte e soglia. La normalizzazione trasversale è ammessa come trasformazione di ingresso. Il segno incondizionato di ET156 è un bersaglio diverso. Confronti relativi, graduatorie e scelta dei titolari restano separati. Nessun nuovo test avviato.
@@ -14,7 +20,7 @@
 
 **[ET172 A–E](https://github.com/AM1975MA/Test/blob/6f9b97b08d5e4fd568a5e427ba613c99193b4558/research/perseo_20261124/et/et172/README.md) · 19 dicembre 2026.** Mandato chat ETF dopo ET171. Tutti gli 84.278 ETF-piano idonei. A–C. A 20 sedute accuratezza bilanciata sul segno del residuo USA / EU / TR 52,56 / 51,68 / 53,49%. D. Ricomposizione sui movimenti ≥3%, nessun limite inferiore sopra 50% nei nove confronti a 5, 10 e 20 sedute.
 
-**Ripresa dopo ET172.** ET173 proposto per L07, rango del residuo a 20 sedute a pari data, rischio ed esposizione. Verifica su nuovi piani P01. Storico riusato fino a ottobre 2026. UNICA e layer invariati.
+**Piano storico dopo ET172.** ET173 proposto per L07, rango del residuo a 20 sedute a pari data, rischio ed esposizione. Verifica su nuovi piani P01. Storico riusato fino a ottobre 2026. UNICA e layer invariati.
 
 E. Conto D2 da gennaio 2024. CAGR UNICA 67,57 / 28,08 / 65,43% contro 42,17 / 19,40 / 49,27% del miglior filtro completo a 20 sedute. Nessun vantaggio con stress. 1.152 controlli casuali. Revisione dei 15 layer documentata. Condizione per ottimizzazione congiunta non raggiunta.
 

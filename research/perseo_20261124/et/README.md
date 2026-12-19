@@ -1,5 +1,27 @@
 # Perseo · Registro delle ricerche ET
 
+[ET173 A–F · Rango del residuo e pesi di UNICA](et173/README.md) · 19 dicembre 2026
+
+[ET172 A–E · Componenti, ricomposizione e CAGR](et172/README.md) · 19 dicembre 2026
+
+[ET171 A–E · Vincolo assoluto sui movimenti](et171/README.md) · 19 dicembre 2026
+
+[ET170 A–E · Movimenti ampi e lineari](et170/README.md) · 19 dicembre 2026
+
+[ET169 A–E · Ripresa della volatilità](et169/README.md) · 19 dicembre 2026
+
+[ET168 A–E · Strumenti poco mobili](et168/README.md) · 19 dicembre 2026
+
+[ET167 A–E · Sostituzione per scostamento](et167/README.md) · 19 dicembre 2026
+
+[ET166 A–E · Scostamento dal gruppo](et166/README.md) · 19 dicembre 2026
+
+[ET165 A–E · Partecipazione e componenti principali](et165/README.md) · 19 dicembre 2026
+
+[ET164 A–E · Segnali depurati](et164/README.md) · 19 dicembre 2026
+
+[ET163 A–E · Attribuzione del rendimento](et163/README.md) · 19 dicembre 2026
+
 [ET162 A–E · Mercato e singolo ETF](et162/README.md) · 19 dicembre 2026
 
 [ET161 A–E · Decadimento giornaliero](et161/README.md) · 19 dicembre 2026
