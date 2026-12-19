@@ -6,9 +6,15 @@
 
 **Versione documentale del 19 dicembre 2026.** La data di questo documento non è la data di registrazione di un futuro esperimento. Le righe di progetto non rappresentano test avviati.
 
+**[ET167 A–E](https://github.com/AM1975MA/Test/blob/2c900c1125401b74219e82cac4474b313f7e56fb/research/perseo_20261124/et/et167/README.md) · 19 dicembre 2026.** Tutti gli 84.278 ETF-piano idonei, 1.080.013 esiti validi. Classificatore dinamico PCA a tre classi USA / EU / TR 32,98 / 33,98 / 33,88% di accuratezza bilanciata. Con contesto 34,45 / 39,41 / 38,98%, soprattutto grazie a HOLD. Segno fuori fascia neutra con contesto 50,00 / 49,81 / 49,30%. Il rientro nello scostamento normale dopo cinque sedute (66,6 / 67,7 / 68,8%) non implica un guadagno. [Perseo_ET167.zip](https://chatgpt.com/library?file_id=libfile_fde3_f-ea7054517b848191bb2ddd3cf91da74f_549d1bce98388191a0aeb13709c4eff9&account_id=personal)
+
+**Ripresa dopo ET167.** ET168 proposto per verificare se il riconoscimento della fascia neutra supera la sola volatilità e riduce i costi senza perdere i forti rialzi. Conferma su nuovi piani P01. Nessuna promozione, UNICA e layer congelati.
+
+Sostituzione dinamica contro i titolari a cinque sedute sui soli rinnovi completi −36,67 / −117,84 / −124,11 pb netti su 34 / 25 / 28 piani. Il vantaggio della regola del più debole in TR scende da +5,42 a −10,72 pb togliendo il miglior rinnovo.
+
 **[ET166 A–E](https://github.com/AM1975MA/Test/blob/a28866002588b7e9cace0284543c6fb9b971ced7/research/perseo_20261124/et/et166/README.md) · 19 dicembre 2026.** Tutti gli 84.278 ETF-piano idonei, 1.080.013 esiti validi a cinque sedute. Su storico riusato il primo gruppo EU recupera nel 55,57% con diffusione e nel 51,32% con struttura PCA completa. Forti meno deboli PCA a pari data e gruppo USA / EU / TR −19,84 / −7,49 / −6,52 pb log. Solo USA esclude zero, differenza rispetto alla media semplice incerta. [Perseo_ET166.zip](https://chatgpt.com/library?file_id=libfile_fde3_f-514ed565bb8481919f518560cc645002_549d1bce98388191a0aeb13709c4eff9&account_id=personal)
 
-**Ripresa dopo ET166.** ET167 proposto su nuovi piani P01. Distinguere la sostituzione a rinnovo dal nuovo acquisto. Verificare i deboli USA e la scelta interna ai gruppi EU in recupero, con confronto semplice e costi incrementali. Nessuna promozione, UNICA e layer congelati.
+**Piano storico dopo ET166.** ET167 proposto su nuovi piani P01. Distinguere la sostituzione a rinnovo dal nuovo acquisto. Verificare i deboli USA e la scelta interna ai gruppi EU in recupero, con confronto semplice e costi incrementali. Nessuna promozione, UNICA e layer congelati.
 
 Distacco inatteso di almeno una deviazione su cinque sedute. Al primo attraversamento il differenziale USA scende a −3,38 pb. Deboli USA +6,89 pb log rispetto a fondi simili per rischio, forti ancora positivi nel 54,35% dei casi. Nessun segnale autonomo di acquisto o vendita.
 
