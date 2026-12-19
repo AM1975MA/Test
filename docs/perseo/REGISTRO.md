@@ -6,7 +6,7 @@
 
 **Versione documentale del 19 dicembre 2026.** La data di questo documento non è la data di registrazione di un futuro esperimento. Le righe di progetto non rappresentano test avviati.
 
-**Ripresa dopo ET156 A–E.** [Direzione e normalizzazione](STATO.md). ET147 A–E resta proposto.
+**Ripresa dopo ET157 A–E.** [Segno degli estremi](STATO.md). ET147 A–E resta proposto.
 
 [Bilancio dopo ET155](BILANCIO_ET155.md) · Riesame storico senza nuovo ID.
 
@@ -26,6 +26,7 @@
 
 | ID | Stato documentato | Limite o controllo specifico | Responsabile |
 |---|---|---|---|
+| [ET157 A–E](esperimenti/2026-12-19_ET157ABCDE_v1.md) | [Risultati](https://github.com/AM1975MA/Test/blob/87d64da204c6eb65101f8fcab79d15355abfa577/research/perseo_20261124/et/et157/README.md) | Solo L04. | Codex |
 | [ET156 A–E](esperimenti/2026-12-19_ET156ABCDE_v1.md) | [Risultati](https://github.com/AM1975MA/Test/blob/54005e0eb269657f37bcfc2357b2ad6c55ef7c75/research/perseo_20261124/et/et156/README.md) | Calibrazione e selezione. | Codex |
 | [ET155 A–E](esperimenti/2026-12-19_ET155ABCDE_v1.md) | [Risultati](https://github.com/AM1975MA/Test/blob/94c87dc854a81704d5d58057ac7377259aa5eea7/research/perseo_20261124/et/et155/README.md) | Contributo al capitale e quantili. | Codex |
 | [ET154 A–E](esperimenti/2026-12-19_ET154ABCDE_v1.md) | [Risultati](https://github.com/AM1975MA/Test/blob/4db952d658f8a77a90e03658d80d41056afbf301/research/perseo_20261124/et/et154/README.md) | Costo delle opportunità perse. | Codex |
