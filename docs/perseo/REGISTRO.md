@@ -6,9 +6,15 @@
 
 **Versione documentale del 19 dicembre 2026.** La data di questo documento non è la data di registrazione di un futuro esperimento. Le righe di progetto non rappresentano test avviati.
 
+**[ET172 A–E](https://github.com/AM1975MA/Test/blob/6f9b97b08d5e4fd568a5e427ba613c99193b4558/research/perseo_20261124/et/et172/README.md) · 19 dicembre 2026.** Mandato chat ETF dopo ET171. Tutti gli 84.278 ETF-piano idonei. A–C. A 20 sedute accuratezza bilanciata sul segno del residuo USA / EU / TR 52,56 / 51,68 / 53,49%. D. Ricomposizione sui movimenti ≥3%, nessun limite inferiore sopra 50% nei nove confronti a 5, 10 e 20 sedute.
+
+**Ripresa dopo ET172.** ET173 proposto per L07, rango del residuo a 20 sedute a pari data, rischio ed esposizione. Verifica su nuovi piani P01. Storico riusato fino a ottobre 2026. UNICA e layer invariati.
+
+E. Conto D2 da gennaio 2024. CAGR UNICA 67,57 / 28,08 / 65,43% contro 42,17 / 19,40 / 49,27% del miglior filtro completo a 20 sedute. Nessun vantaggio con stress. 1.152 controlli casuali. Revisione dei 15 layer documentata. Condizione per ottimizzazione congiunta non raggiunta.
+
 **[ET171 A–E](https://github.com/AM1975MA/Test/blob/a4661e5cc1d354bdadad568d688ca3da6e7c174e/research/perseo_20261124/et/et171/README.md) · 19 dicembre 2026.** Mandato chat ETF dopo ET170. Tutti gli 84.278 ETF-piano idonei, 1.054.935 esiti validi. A–B. Soglia ±3%, ampiezza ≥1,5 su σ60√5 ed efficienza ≥70%. Precisione primo 10% USA / EU / TR 8,71 / 7,65 / 8,39%, inferiore alla sola volatilità. C–D. Accuratezza bilanciata direzionale 50,00 / 48,91 / 50,98%. BIL e SHV non dominano più. Nessun vantaggio robusto escludendo a turno i maggiori contributori.
 
-**Ripresa dopo ET171.** ET172 proposto per verificare il contributo incrementale di mercato, gruppo ed ETF al segno a parità di rischio e data. Conferma aperta su nuovi piani P01. Storico riusato fino a ottobre 2026, UNICA e layer congelati.
+**Piano storico dopo ET171.** ET172 proposto per verificare il contributo incrementale di mercato, gruppo ed ETF al segno a parità di rischio e data. Conferma aperta su nuovi piani P01. Storico riusato fino a ottobre 2026, UNICA e layer congelati.
 
 E. Intercettati 11 eventi su 28 nei rinnovi completi UNICA. I 41 veti perdono 12 rialzi ed evitano 5 cali di almeno il 3%. Differenziali −51,82 / −24,61 / −53,13 pb per rinnovo. Nessuna promozione.
 
