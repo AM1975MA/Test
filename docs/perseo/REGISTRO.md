@@ -6,9 +6,15 @@
 
 **Versione documentale del 19 dicembre 2026.** La data di questo documento non è la data di registrazione di un futuro esperimento. Le righe di progetto non rappresentano test avviati.
 
+**[ET166 A–E](https://github.com/AM1975MA/Test/blob/a28866002588b7e9cace0284543c6fb9b971ced7/research/perseo_20261124/et/et166/README.md) · 19 dicembre 2026.** Tutti gli 84.278 ETF-piano idonei, 1.080.013 esiti validi a cinque sedute. Su storico riusato il primo gruppo EU recupera nel 55,57% con diffusione e nel 51,32% con struttura PCA completa. Forti meno deboli PCA a pari data e gruppo USA / EU / TR −19,84 / −7,49 / −6,52 pb log. Solo USA esclude zero, differenza rispetto alla media semplice incerta. [Perseo_ET166.zip](https://chatgpt.com/library?file_id=libfile_fde3_f-514ed565bb8481919f518560cc645002_549d1bce98388191a0aeb13709c4eff9&account_id=personal)
+
+**Ripresa dopo ET166.** ET167 proposto su nuovi piani P01. Distinguere la sostituzione a rinnovo dal nuovo acquisto. Verificare i deboli USA e la scelta interna ai gruppi EU in recupero, con confronto semplice e costi incrementali. Nessuna promozione, UNICA e layer congelati.
+
+Distacco inatteso di almeno una deviazione su cinque sedute. Al primo attraversamento il differenziale USA scende a −3,38 pb. Deboli USA +6,89 pb log rispetto a fondi simili per rischio, forti ancora positivi nel 54,35% dei casi. Nessun segnale autonomo di acquisto o vendita.
+
 **[ET165 A–E](https://github.com/AM1975MA/Test/blob/2a2cc17f737428d42cd00c1b103bbd4319c53aa5/research/perseo_20261124/et/et165/README.md) · 19 dicembre 2026.** Tutti gli 84.278 ETF-piano idonei. 204 aggiornamenti cumulativi. Tra gruppi in ritardo, AUC diffusione USA / EU / TR 0,496 / 0,539 / 0,504, con PCA 0,483 / 0,545 / 0,482. Nessun vantaggio robusto della PCA e peggioramento TR. Dentro i gruppi AUC completa 0,499 / 0,493 / 0,492. [Perseo_ET165.zip](https://chatgpt.com/library?file_id=libfile_fde3_f-a2e0793e1564819189791a2e6fc3078d_549d1bce98388191a0aeb13709c4eff9&account_id=personal)
 
-**Ripresa dopo ET165.** ET166 proposto per verificare il primo gruppo europeo in recupero su nuovi P01, senza PCA, distinguendo diffusione, rischio, costi e scelta interna. Nessuna promozione. UNICA e layer congelati.
+**Piano storico dopo ET165.** ET166 proposto per verificare il primo gruppo europeo in recupero su nuovi P01, senza PCA, distinguendo diffusione, rischio, costi e scelta interna. Nessuna promozione. UNICA e layer congelati.
 
 In EU primo gruppo scelto con la diffusione, 55,57% di recuperi relativi su 718 date contro 50,04% atteso tra ritardatari, 19 su 34 ai rinnovi. Esplorativo. In TR il vantaggio ET164 al rinnovo passa da +7,26 a +1,26 punti base con controlli per rischio. Nessun nuovo CAGR.
 
