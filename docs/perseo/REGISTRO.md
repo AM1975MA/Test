@@ -10,6 +10,8 @@
 
 [Bilancio dopo ET155](BILANCIO_ET155.md) · Riesame storico senza nuovo ID.
 
+[Diagnosi delle scale](https://github.com/AM1975MA/Test/blob/b216a3b47b9a8354911bc28d5619007aabf7f4cf/research/perseo_20261124/et/direzione155/README.md) · [Protocollo](esperimenti/2026-12-19_audit_normalizzazione.md) · ET156 resta proposto.
+
 ## Lettura del registro
 
 [Priorità dopo ET79–82](LINEA_RICERCA.md) · [Ultimo stato verificato](STATO.md) · [Scheda prima degli esiti](#scheda-da-copiare-prima-degli-esiti)
