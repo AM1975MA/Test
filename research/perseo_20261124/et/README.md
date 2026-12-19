@@ -1,5 +1,7 @@
 # Perseo · Registro delle ricerche ET
 
+[Area mensile · Pilota](area_mese/README.md) · 19 dicembre 2026
+
 [ET158 A–E · Ricalibrazione L04](et158/README.md) · 19 dicembre 2026
 
 [ET157 A–E · Solo L04](et157/README.md) · 19 dicembre 2026
