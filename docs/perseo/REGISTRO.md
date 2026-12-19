@@ -6,9 +6,15 @@
 
 **Versione documentale del 19 dicembre 2026.** La data di questo documento non è la data di registrazione di un futuro esperimento. Le righe di progetto non rappresentano test avviati.
 
+**[ET169 A–E](https://github.com/AM1975MA/Test/blob/fe4180e3d42910c71037fc3e3b9df8ffc344464c/research/perseo_20261124/et/et169/README.md) · 19 dicembre 2026.** Mandato chat ETF dopo ET168. Tutti gli 84.278 ETF-piano idonei, 1.049.543 esiti validi. A–B. Compressioni ed espansioni distinguibili, solo 2–3,4% di pause anomale intercettate nella metà più volatile. C. Primo 10% giornaliero, raddoppi a cinque sedute rispetto alle 20 precedenti USA / EU / TR 8,47 / 8,88 / 10,65% contro 4,31 / 4,45 / 5,08%. Vantaggio assente con riferimento 60 sedute.
+
+**Ripresa dopo ET169.** ET170 proposto per addestrare direttamente sui movimenti ampi rispetto a 60 sedute e separare salto notturno, movimento dall’apertura e oscillazione senza direzione. Conferma aperta su nuovi piani P01. Storico riusato fino a ottobre 2026, UNICA e layer congelati.
+
+D. Ribassi nel 60,50 / 66,49 / 57,07% degli allarmi confermati a posteriori, solo 42,41 / 45,66 / 43,03% di tutti gli allarmi. Direzione non affidabile. E. Quattro veti per paniere, differenziale su UNICA −16,47 / +14,14 / +8,40 pb per rinnovo completo. Nessuna promozione.
+
 **[ET168 A–E](https://github.com/AM1975MA/Test/blob/68059d547c6c0c8d6f44d6c6452f61fd86cc3e29/research/perseo_20261124/et/et168/README.md) · 19 dicembre 2026.** Mandato chat ETF dopo ET167. Tutti gli 84.278 ETF-piano idonei, 1.080.013 esiti validi a cinque sedute. A–B. Rispetto alla volatilità, riduzione Brier del modello completo USA / EU / TR +0,091 / +0,029 / +0,004%, intervalli comprendenti zero. C–D. Fra il 20% scartato finisce entro ±0,30% il 47,77 / 45,30 / 53,17%. Persi 85 su 5.410, 137 su 6.816 e 108 su 60.773 rialzi ≥3%.
 
-**Ripresa dopo ET168.** ET169 proposto per distinguere una pausa insolita dalla bassa volatilità abituale a rischio simile su tutti gli idonei. Verifica separata sui candidati UNICA e conferma su nuovi piani P01. Storico riusato fino a ottobre 2026, UNICA e altri layer congelati.
+**Piano storico dopo ET168.** ET169 proposto per distinguere una pausa insolita dalla bassa volatilità abituale a rischio simile su tutti gli idonei. Verifica separata sui candidati UNICA e conferma su nuovi piani P01. Storico riusato fino a ottobre 2026, UNICA e altri layer congelati.
 
 E. Il filtro del 20% non esclude nessuna delle 199 aperture UNICA e lascia passare tutte le 18 stagnazioni osservate su 198 esiti validi. Differenziale nullo sui 34 / 33 / 34 rinnovi completi. I 1.000 controlli coincidono con UNICA. Nessun vantaggio dimostrato.
 
