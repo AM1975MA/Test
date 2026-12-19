@@ -25,7 +25,24 @@ I rendimenti tra aperture delle posizioni dopo il ribilanciamento e prima degli 
 
 Ogni rinnovo usa tutte le aperture anteriori disponibili, minimo 60 osservazioni, senza scartare storia. Nessun nuovo modello di selezione. Il gruppo comprende fino a cinque idonei esterni alla famiglia con correlazione positiva più elevata sui rendimenti depurati. Si stima il beta del gruppo insieme al mercato e si sottrae al gruppo la sua esposizione al mercato. Coefficienti fermi fino al rinnovo. I movimenti futuri entrano solo nella contabilità. La storia dei componenti correnti può precedere il loro ingresso nel paniere. Non è una verifica indipendente dell’idoneità storica.
 
-**Settori documentati.** Controllo separato usando solo il campo gruppo già presente in U91 e aggregazioni esplicite in categories.py. Nessuna inferenza dai nomi. Almeno due altri fondi, anche di famiglie coincidenti tra loro nel campione esteso. Il catalogo statico non certifica i pesi settoriali a ogni data. In TR 29 etichette compilate su 1.848, incluse voci non settoriali. Copertura capitale-tempo sul totale idonei 14,33% / 12,26% / 0%. Contributi settoriali osservabili −0,10 / −0,02 / non disponibile. Residui sulle sole quote coperte +11,00 / −0,01 / non disponibile. Restano indivisi +24,24 / +17,94 / +35,09. Gli zeri di archivio a copertura nulla indicano assenza di misura. Per chiudere servono composizioni o indici documentati alla data, con trattamento delle valute e delle classi coperte. Prezzi D2 e correzioni Q invariati, dividendi, cambi e disponibilità storica non certificati indipendentemente.
+**Settori documentati.** Controllo separato usando solo il campo gruppo già presente in U91 e aggregazioni esplicite in categories.py. Nessuna inferenza dai nomi. Almeno due altri fondi, anche di famiglie coincidenti tra loro nel campione esteso. Il catalogo statico non certifica i pesi settoriali a ogni data. In TR 29 etichette compilate su 1.848, incluse voci non settoriali. Copertura capitale-tempo sul totale idonei 28,54% / 39,86% / 0,47%. Contributi settoriali osservabili +1,67 / +1,77 / +0,11. Residui sulle sole quote coperte +10,73 / +6,96 / +0,13. Restano indivisi +22,75 / +9,18 / +34,86. Gli zeri di archivio a copertura nulla indicano assenza di misura. Per chiudere servono composizioni o indici documentati alla data, con trattamento delle valute e delle classi coperte. Prezzi D2 e correzioni Q invariati, dividendi, cambi e disponibilità storica non certificati indipendentemente.
+
+## Analisi aggiuntiva retrospettiva · Separata dal walk forward
+
+Classi economiche e temi ricavati dai ticker USA e dai nomi e indici TR del catalogo Q, oltre ai gruppi U91 EU. La mappa retro/tags è statica, non verificata alla data. Le materie prime USA sono famiglie di attività, non settori azionari. Sono necessarie due alternative esterne alla famiglia per l’attribuzione e una per il sorteggio a pari rischio. A parità di mercato e costi, le ultime tre righe di attribuzione sostituiscono gruppo e residuo statistici.
+
+|Tutti gli idonei|USA|EU|TR|
+|---|---:|---:|---:|
+|Copertura capitale-tempo %|59,89|39,86|63,81|
+|Settore, tema o attività, punti log annui|10,10|1,77|15,44|
+|Residuo dei soli fondi coperti|12,75|6,96|13,96|
+|Resto non separabile dopo il mercato|12,29|9,18|5,69|
+|CAGR mediano controlli di categoria %|42,12|16,11|28,72|
+|Copertura controlli %|29,95|57,12|59,04|
+
+In TR la componente comune dei minerari vale +13,93 punti log annui, blockchain +5,02 ed energia pulita −4,40. In USA petrolio +5,39 e metalli +2,50. I soli semiconduttori XSD in USA e due ETF in TR pesano +7,41 e +6,59 punti log residui rispetto alla tecnologia ampia. Una classificazione più fine potrebbe riattribuirne una parte al sottosettore. Nessuno di questi contributi identifica capacità predittiva autonoma. File retro/sectors per classe, days e covered espressi in percentuale del capitale-tempo, legs per piano.
+
+Correzione di qualità. Le prime tabelle settoriali anteriori al riallineamento per identificativo sono superate. Verificata la corrispondenza tra ogni ticker e la propria classe in tutte le versioni. Serie giornaliere non settoriali identiche prima e dopo la correzione. Usare solo questa versione e il pacchetto aggiornato.
 
 ## C · Gestione dopo l’ingresso
 

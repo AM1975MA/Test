@@ -7,3 +7,6 @@ python et163/run.py catalog
 python et163/run.py all catalog
 python et163/check.py
 sha256sum --quiet -c et163/results.sha256
+python et163/retro_run.py
+python et163/audit.py
+sha256sum --quiet -c et163/retro.sha256
