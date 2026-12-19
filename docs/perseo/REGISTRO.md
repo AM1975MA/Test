@@ -6,6 +6,8 @@
 
 **Versione documentale del 19 dicembre 2026.** La data di questo documento non è la data di registrazione di un futuro esperimento. Le righe di progetto non rappresentano test avviati.
 
+**[ET173 A–E](esperimenti/2026-12-19_ET173ABCDE_v1.md) · 19 dicembre 2026 · In corso.** Mandato chat ETF dopo ET172. Rango relativo del residuo a venti sedute, sostituzione di un titolare e misura dell’interazione con i pesi su D2. Ricomposizione subordinata allo schermo comune. UNICA vigente.
+
 **[ET172 A–E](https://github.com/AM1975MA/Test/blob/6f9b97b08d5e4fd568a5e427ba613c99193b4558/research/perseo_20261124/et/et172/README.md) · 19 dicembre 2026.** Mandato chat ETF dopo ET171. Tutti gli 84.278 ETF-piano idonei. A–C. A 20 sedute accuratezza bilanciata sul segno del residuo USA / EU / TR 52,56 / 51,68 / 53,49%. D. Ricomposizione sui movimenti ≥3%, nessun limite inferiore sopra 50% nei nove confronti a 5, 10 e 20 sedute.
 
 **Ripresa dopo ET172.** ET173 proposto per L07, rango del residuo a 20 sedute a pari data, rischio ed esposizione. Verifica su nuovi piani P01. Storico riusato fino a ottobre 2026. UNICA e layer invariati.
