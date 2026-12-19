@@ -8,6 +8,8 @@
 
 **Ripresa dopo ET155 A–E.** [Contributo al capitale](STATO.md). ET147 A–E resta proposto.
 
+[Bilancio dopo ET155](BILANCIO_ET155.md) · Riesame storico senza nuovo ID.
+
 ## Lettura del registro
 
 [Priorità dopo ET79–82](LINEA_RICERCA.md) · [Ultimo stato verificato](STATO.md) · [Scheda prima degli esiti](#scheda-da-copiare-prima-degli-esiti)
