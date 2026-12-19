@@ -1,0 +1,4 @@
+m,rank_vs_both,rank_lower,base_half,cost,lag,joint,dd,f7,minus_top3,omission_min,no_single_flip,superior,inferior,orders_changed,switches
+USA,False,0,False,False,False,False,True,True,False,-0.0545553975024331,False,0,0,7,7
+EU,False,0,True,True,True,True,True,True,True,0.0,False,0,0,1,1
+TR,False,0,True,True,False,True,True,True,False,-0.025548664387547215,False,0,0,13,15
