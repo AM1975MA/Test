@@ -1,5 +1,7 @@
 # Perseo · Registro delle ricerche ET
 
+[ET156 A–E · Direzione e normalizzazione](et156/README.md) · 19 dicembre 2026
+
 [ET155 A–E · Contributo al capitale](et155/README.md) · 19 dicembre 2026
 
 [ET154 A–E · Opportunità perse](et154/README.md) · 19 dicembre 2026
