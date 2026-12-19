@@ -1,5 +1,7 @@
 # Perseo · Registro delle ricerche ET
 
+[ET162 A–E · Mercato e singolo ETF](et162/README.md) · 19 dicembre 2026
+
 [ET161 A–E · Decadimento giornaliero](et161/README.md) · 19 dicembre 2026
 
 [ET160 A–E · Profilo temporale](et160/README.md) · 19 dicembre 2026

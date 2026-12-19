@@ -6,7 +6,7 @@
 
 **Versione documentale del 19 dicembre 2026.** La data di questo documento non è la data di registrazione di un futuro esperimento. Le righe di progetto non rappresentano test avviati.
 
-**Ripresa dopo ET161 A–E.** [Decadimento giornaliero](STATO.md). ET147 A–E resta proposto.
+**Ripresa dopo ET162 A–E.** [Mercato e singolo ETF](STATO.md). ET147 A–E resta proposto.
 
 [Bilancio dopo ET155](BILANCIO_ET155.md) · Riesame storico senza nuovo ID.
 
@@ -26,6 +26,7 @@
 
 | ID | Stato documentato | Limite o controllo specifico | Responsabile |
 |---|---|---|---|
+| [ET162 A–E](esperimenti/2026-12-19_ET162ABCDE_v1.md) | [Risultati](https://github.com/AM1975MA/Test/blob/f09910deba3f38d2e8ab900abe413d53e69ac189/research/perseo_20261124/et/et162/README.md) | Scomposizione a cinque sedute. | Codex |
 | [ET161 A–E](esperimenti/2026-12-19_ET161ABCDE_v1.md) | [Risultati](https://github.com/AM1975MA/Test/blob/5f6acaa4e8129c163a3494cc638c4d975bf5b685/research/perseo_20261124/et/et161/README.md) | Decadimento giornaliero. | Codex |
 | [ET160 A–E](esperimenti/2026-12-19_ET160ABCDE_v1.md) | [Risultati](https://github.com/AM1975MA/Test/blob/b4ff638c00e570898244a657bb94c1918d11f697/research/perseo_20261124/et/et160/README.md) | Integrale e volatilità. | Codex |
 | [ET159 A–E](esperimenti/2026-12-19_ET159ABCDE_v1.md) | [Risultati](https://github.com/AM1975MA/Test/blob/aa8acb679a0af4d0471aa207f626a6a231a0b50b/research/perseo_20261124/et/et159/README.md) | Integrale mensile. | Codex |
