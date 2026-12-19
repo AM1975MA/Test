@@ -6,7 +6,9 @@
 
 **Versione documentale del 19 dicembre 2026.** La data di questo documento non è la data di registrazione di un futuro esperimento. Le righe di progetto non rappresentano test avviati.
 
-**Ripresa dopo ET162 A–E.** [Mercato e singolo ETF](STATO.md). ET147 A–E resta proposto.
+**[ET163 A–E](https://github.com/AM1975MA/Test/blob/858f54457043162fdad7f3a772f13a0868103193/research/perseo_20261124/et/et163/README.md) · 19 dicembre 2026.** UNICA D2 riconciliata su 58 rinnovi. Tutti gli 84.278 ETF-piano idonei e controllo su 58.030 rappresentanti. USA / EU / TR in punti log annui prima dello scarto diretto degli stop e dei costi, mercato incluso beta 11,56 / 6,75 / 11,39, gruppo statistico 14,05 / 7,57 / 24,86, residuo 21,09 / 10,34 / 10,23. CAGR UNICA 50,30 / 24,36 / 43,69%, detenzione 49,53 / 23,18 / 30,75%. Mille controlli condizionali per rischio e gruppo, mediana 33,10 / 14,90 / 34,99%, copertura 60,1 / 91,5 / 83,1%. USA insufficiente. Etichette settoriali utilizzabili solo sul 14,33 / 12,26 / 0% del capitale-tempo. Separazione economica aperta. [Perseo_ET163.zip](https://chatgpt.com/library?file_id=libfile_fde3_f-f9effa9e403081919aef47627a69d7d3_549d1bce98388191a0aeb13709c4eff9&account_id=personal)
+
+**Ripresa dopo ET163.** Verificare composizioni e indici settoriali storici prima di ET164. In TR testare rotazione di gruppo e gestione delle uscite, in EU il residuo entro gruppo, in USA copertura e concentrazione. Confronti indipendenti su date nuove, ricalcolando le difese per ogni portafoglio. Storico esplorativo, nessuna promozione. UNICA e layer congelati.
 
 [Bilancio dopo ET155](BILANCIO_ET155.md) · Riesame storico senza nuovo ID.
 
