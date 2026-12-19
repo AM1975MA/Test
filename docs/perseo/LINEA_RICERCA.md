@@ -1,12 +1,18 @@
-# Perseo · Linea di ricerca per componenti · ET170 A–E
+# Perseo · Linea di ricerca per componenti · ET171 A–E
 
 **19 dicembre 2026 · USA, Europa (EU) e Trade Republic (TR).** UNICA resta il riferimento per il conto. E14 resta candidata. F7 fornisce i titolari e il confronto storico. ORIG ordina i fondi prima delle correzioni. V01 è ferma, phase1 e i confronti con portafogli casuali sono sospesi.
 
 **[ET162 A–E](https://github.com/AM1975MA/Test/blob/f09910deba3f38d2e8ab900abe413d53e69ac189/research/perseo_20261124/et/et162/README.md) · 19 dicembre 2026 · Mercato e singolo ETF.** Domanda sul potenziale complessivo e verifica della scomposizione a 5 sedute. Tutti gli idonei P01, senza coppie, memoria dal 2022. 729.433 esiti su 765.633 segnali giornalieri. Quota di varianza fra date USA/EU/TR 22,11/46,74/31,57%. Accuratezza bilanciata ricomposta 49,42/47,68/49,12%. Nessun mercato supera ET161 e 50% insieme. Tutti i sei intervalli corretti includono zero. Errore quadratico maggiore della media storica ovunque. Nessuna promozione. [Perseo_ET162.md](https://chatgpt.com/library?file_id=libfile_fde3_f-1bcf6052911c81918da39bba8f8f0151_549d1bce98388191a0aeb13709c4eff9&account_id=personal) · [Perseo_ET162_risultati.zip](https://chatgpt.com/library?file_id=libfile_fde3_f-b380fa59ef308191853c3f48069b173c_549d1bce98388191a0aeb13709c4eff9&account_id=personal)
 
+**[ET171 A–E](https://github.com/AM1975MA/Test/blob/a4661e5cc1d354bdadad568d688ca3da6e7c174e/research/perseo_20261124/et/et171/README.md) · 19 dicembre 2026.** Mandato chat ETF dopo ET170. Tutti gli 84.278 ETF-piano idonei, 1.054.935 esiti validi. A–B. Soglia ±3%, ampiezza ≥1,5 su σ60√5 ed efficienza ≥70%. Precisione primo 10% USA / EU / TR 8,71 / 7,65 / 8,39%, inferiore alla sola volatilità. C–D. Accuratezza bilanciata direzionale 50,00 / 48,91 / 50,98%. BIL e SHV non dominano più. Nessun vantaggio robusto escludendo a turno i maggiori contributori.
+
+**Ripresa dopo ET171.** ET172 proposto per verificare il contributo incrementale di mercato, gruppo ed ETF al segno a parità di rischio e data. Conferma aperta su nuovi piani P01. Storico riusato fino a ottobre 2026, UNICA e layer congelati.
+
+E. Intercettati 11 eventi su 28 nei rinnovi completi UNICA. I 41 veti perdono 12 rialzi ed evitano 5 cali di almeno il 3%. Differenziali −51,82 / −24,61 / −53,13 pb per rinnovo. Nessuna promozione.
+
 **[ET170 A–E](https://github.com/AM1975MA/Test/blob/86a5233a547d4ba5c96b6941e79466349ec58778/research/perseo_20261124/et/et170/README.md) · 19 dicembre 2026.** Mandato chat ETF dopo ET169. Tutti gli 84.278 ETF-piano idonei, 1.054.935 esiti validi. A–C. Ampiezza ≥1,5 su σ60√5 ed efficienza ≥70%. Precisione primo 10% USA / EU / TR 27,48 / 9,17 / 10,42%. D. Accuratezza bilanciata direzionale dello specialista sugli allarmi 60,97 / 50,41 / 51,89%. Senza BIL e SHV USA 51,72%. Integrale a cinque sedute senza vantaggio uniforme.
 
-**Ripresa dopo ET170.** ET171 proposto per richiedere ampiezza economica assoluta e relativa, confrontare entro fasce di volatilità e controllare la concentrazione per ETF. Conferma aperta su nuovi piani P01. Storico riusato fino a ottobre 2026, UNICA e layer congelati.
+**Piano storico dopo ET170.** ET171 proposto per richiedere ampiezza economica assoluta e relativa, confrontare entro fasce di volatilità e controllare la concentrazione per ETF. Conferma aperta su nuovi piani P01. Storico riusato fino a ottobre 2026, UNICA e layer congelati.
 
 E. Nessuno dei 29 eventi intercettato sulle aperture UNICA dei rinnovi completi. Nove veti perdono tre rialzi ed evitano due cali di almeno il 3%. Differenziali −17,01 / +6,83 / −0,30 pb per rinnovo. Nessuna promozione.
 

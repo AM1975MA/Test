@@ -6,9 +6,15 @@
 
 **Versione documentale del 19 dicembre 2026.** La data di questo documento non è la data di registrazione di un futuro esperimento. Le righe di progetto non rappresentano test avviati.
 
+**[ET171 A–E](https://github.com/AM1975MA/Test/blob/a4661e5cc1d354bdadad568d688ca3da6e7c174e/research/perseo_20261124/et/et171/README.md) · 19 dicembre 2026.** Mandato chat ETF dopo ET170. Tutti gli 84.278 ETF-piano idonei, 1.054.935 esiti validi. A–B. Soglia ±3%, ampiezza ≥1,5 su σ60√5 ed efficienza ≥70%. Precisione primo 10% USA / EU / TR 8,71 / 7,65 / 8,39%, inferiore alla sola volatilità. C–D. Accuratezza bilanciata direzionale 50,00 / 48,91 / 50,98%. BIL e SHV non dominano più. Nessun vantaggio robusto escludendo a turno i maggiori contributori.
+
+**Ripresa dopo ET171.** ET172 proposto per verificare il contributo incrementale di mercato, gruppo ed ETF al segno a parità di rischio e data. Conferma aperta su nuovi piani P01. Storico riusato fino a ottobre 2026, UNICA e layer congelati.
+
+E. Intercettati 11 eventi su 28 nei rinnovi completi UNICA. I 41 veti perdono 12 rialzi ed evitano 5 cali di almeno il 3%. Differenziali −51,82 / −24,61 / −53,13 pb per rinnovo. Nessuna promozione.
+
 **[ET170 A–E](https://github.com/AM1975MA/Test/blob/86a5233a547d4ba5c96b6941e79466349ec58778/research/perseo_20261124/et/et170/README.md) · 19 dicembre 2026.** Mandato chat ETF dopo ET169. Tutti gli 84.278 ETF-piano idonei, 1.054.935 esiti validi. A–C. Ampiezza ≥1,5 su σ60√5 ed efficienza ≥70%. Precisione primo 10% USA / EU / TR 27,48 / 9,17 / 10,42%. D. Accuratezza bilanciata direzionale dello specialista sugli allarmi 60,97 / 50,41 / 51,89%. Senza BIL e SHV USA 51,72%. Integrale a cinque sedute senza vantaggio uniforme.
 
-**Ripresa dopo ET170.** ET171 proposto per richiedere ampiezza economica assoluta e relativa, confrontare entro fasce di volatilità e controllare la concentrazione per ETF. Conferma aperta su nuovi piani P01. Storico riusato fino a ottobre 2026, UNICA e layer congelati.
+**Piano storico dopo ET170.** ET171 proposto per richiedere ampiezza economica assoluta e relativa, confrontare entro fasce di volatilità e controllare la concentrazione per ETF. Conferma aperta su nuovi piani P01. Storico riusato fino a ottobre 2026, UNICA e layer congelati.
 
 E. Nessuno dei 29 eventi intercettato sulle aperture UNICA dei rinnovi completi. Nove veti perdono tre rialzi ed evitano due cali di almeno il 3%. Differenziali −17,01 / +6,83 / −0,30 pb per rinnovo. Nessuna promozione.
 
