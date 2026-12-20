@@ -28,3 +28,4 @@ if __name__=='__main__':
     with ThreadPoolExecutor(3) as pool:list(pool.map(run_one,['USA','EU','TR']))
     for n in ('local','check','infer'):cmd('et177/'+n+'.py')
     check('outputs.sha256')
+    cmd('et177/split.py');check('outputsG.sha256')
