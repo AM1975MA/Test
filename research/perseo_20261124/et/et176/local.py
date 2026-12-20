@@ -22,6 +22,14 @@ def run():
         daylog=np.log(pts).diff().shift(-1).iloc[:-1]
         A=nav.query("arm=='A'").set_index('date').iloc[:-1].A_direction!=0
         B=nav.query("arm=='B'").set_index('date').iloc[:-1].B_cut
+        timeline=nav.query("arm=='UNICA'").set_index('date')
+        native=timeline.index[timeline.event.astype(bool)]
+        origin=pd.Series(native,index=native).reindex(A.index,method='ffill')
+        played=set(origin[A])
+        assert played.issubset(set(p[(p.m==m)&(p.A!=0)].date))
+        cap=nav.query("arm=='B'").set_index('date')
+        cut_on=(cap.before_cut>0)&((cap.A+cap.B)>0)&cap.B_cut
+        episodes=int((B&~B.shift(fill_value=False)).sum())
         mode=pd.Series(np.select([A&B,A,B],['AB','A','B'],'none'),index=A.index)
         for k,r in pts.items():
             f=orders[orders.arm==k];yrs=(pd.Timestamp(r.index[-1])-pd.Timestamp(r.index[0])).days/365.2425
@@ -46,18 +54,22 @@ def run():
             m2=-old.loc[m,r.date,r.fav,r.mate].spread2
             actual=b-f;ok=np.isfinite([r.pred,actual,m2]).all()
             pairs.append(dict(m=m,date=r.date,month=r.date[:7],fav=r.fav,mate=r.mate,end=t.end,
-                complete=t.complete,observed=ok,pred=r.pred,m2=m2,actual=actual,A=r.A,hurdle=r.hurdle,
+                complete=t.complete,observed=ok,played=r.date in played,pred=r.pred,m2=m2,actual=actual,A=r.A,hurdle=r.hurdle,
                 shift=.1*(r.A*actual-abs(r.A)*r.hurdle),rmse2=(r.pred-actual)**2,
                 null2=actual**2,m22=(m2-actual)**2))
         for r in w[w.m==m].itertuples():
             f,b=realized(d,r.date,r.end,r.a,r.b)
             h=pts.loc[r.end]/pts.loc[r.date]-1
             g=np.log1p(h)
-            alerts.append(dict(m=m,date=r.date,end=r.end,plan=r.plan,days=r.days,available=r.available,B=r.B,
+            idx=(A.index>=r.date)&(A.index<r.end)
+            assert idx.sum()==r.days
+            alerts.append(dict(played=bool(cut_on.iloc[:-1][idx].any()),effective_overlap=bool((A[idx]&B[idx]).any()),m=m,date=r.date,end=r.end,plan=r.plan,days=r.days,available=r.available,B=r.B,
                  has_A=r.plan in set(p[(p.m==m)&(p.A!=0)].date),unica=h.UNICA,cut=h.B,
                  diff=g.B-g.UNICA,valid=np.isfinite(b-f),both_down=(f<0 and b<0),both_up=(f>0 and b>0)))
         v=pd.DataFrame(pairs);v=v[v.m==m];g=v[v.observed];sel=g[g.A!=0];z=sel.A*sel.actual
-        metrics.append(dict(m=m,plans=len(v),forecast=v.pred.notna().sum(),valid=len(g),
+        real=sel[sel.played];u=real.A*real.actual
+        metrics.append(dict(played=len(played),mature=len(real),hits_real=(u>0).sum(),cover_real=(u>real.hurdle).sum(),
+                 predicted_real=(.1*(real.pred.abs()-real.hurdle)).mean(),net_real=real['shift'].mean(),m=m,plans=len(v),forecast=v.pred.notna().sum(),valid=len(g),
                  n_actions=v.A.ne(0).sum(),to_mate=v.A.eq(1).sum(),to_fav=v.A.eq(-1).sum(),
                  eligible=len(sel),correct=(z>0).sum(),cover=(z>sel.hurdle).sum(),
                  predicted_net=(.1*(sel.pred.abs()-sel.hurdle)).mean(),actual_net=sel['shift'].mean(),hit=(g.pred*g.actual>0).sum(),
@@ -65,7 +77,7 @@ def run():
         v=pd.DataFrame(alerts);v=v[v.m==m]
         for k,z in [('cut',v[v.B==1]),('normal',v[(v.B==0)&v.available]),('missing',v[~v.available]),('all',v)]:
             a=z[z.valid];h=z[z.unica>0];loss=z[z.unica<0]
-            stats.append(dict(m=m,segment=k,n=len(z),days=z.days.sum(),also_A=z.has_A.sum(),negative=len(loss),
+            stats.append(dict(episodes=episodes if k=='cut' else np.nan,playing=z.played.sum(),overlap=z.effective_overlap.sum(),m=m,segment=k,n=len(z),days=z.days.sum(),also_A=z.has_A.sum(),negative=len(loss),
                 positive=len(h),flat=z.unica.eq(0).sum(),avg=z.unica.mean(),valid=len(a),
                 down=a.both_down.sum(),up=a.both_up.sum(),saved=loss['diff'].sum(),missed=h['diff'].sum(),
                 total=z['diff'].sum(),winning=z['diff'].gt(1.e-10).sum()))

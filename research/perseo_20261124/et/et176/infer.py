@@ -51,8 +51,11 @@ def run():
     G=pd.DataFrame(margins);I=pd.DataFrame(balance)
     save(G,'gains.csv');save(I,'interaction.csv')
     base=G[G.sc=='base'].set_index(['m','arm'])
+    seen={'A':read('pairs').set_index(['m','date']).played, 'B':read('weekly').set_index(['m','date']).played}
+    om['played']=[seen[t.omit].loc[t.m,t.date] for t in om.itertuples()]
     om['over_U']=[t.cagr-base.loc[t.m,'UNICA'].cagr for t in om.itertuples()]
     om['impact']=[base.loc[t.m,t.arm].cagr-t.cagr for t in om.itertuples()]
+    assert om.loc[~om.played,'impact'].abs().max()<1.e-10 if (~om.played).any() else True
     save(om,'omissions.csv')
     data={n:{} for n in ('spread','account','marginal','interaction')}
     local=read('pairs');rec=[]
@@ -68,7 +71,7 @@ def run():
             g=om[om.m.eq(m)&om.arm.eq(k)]
             rec.append(dict(m=m,arm=k,positive=(series>1.e-10).sum(),negative=(series< -1.e-10).sum(),
                     without_best3=np.expm1(d.iloc[3:].mean()*12),without_worst3=np.expm1(d.iloc[:-3].mean()*12),
-                    omit_n=len(g),omit_min=g.over_U.min(),omit_max=g.over_U.max(),omit_wins=(g.over_U>0).sum(),
+                    omit_n=len(g),active_n=g.played.sum(),omit_min=g.over_U.min(),omit_max=g.over_U.max(),omit_wins=(g.over_U>0).sum(),
                     best=g.loc[g.impact.idxmax(),'date'],worst=g.loc[g.impact.idxmin(),'date']))
         data['marginal'][m,'AB-A']=12*(x.AB-x.A)
         data['marginal'][m,'AB-B']=12*(x.AB-x.B)
@@ -79,7 +82,8 @@ def run():
     for arm in ('A','B','AB'):
         z=G[G.arm.eq(arm)];b=z[z.sc.eq('base')];r=R[R.arm.eq(arm)]
         u=iv[iv.family.eq('account')&iv.ref.eq(arm)&iv.block.eq(6)]
-        tests=dict(active=(r.omit_n>0).all(),base=(b.gain>=.005).all(),f7=(b.over_f7>=0).all(),
+        fired=om[om.arm==arm].groupby(['m','omit']).played.sum()
+        tests=dict(active=len(fired)==len(M)*len(arm) and (fired>0).all(),base=(b.gain>=.005).all(),f7=(b.over_f7>=0).all(),
               stress=(z[~z.sc.eq('base')].gain>=0).all(),drawdown=(z.dd_change>=-.01).all(),omit=(r.omit_min>0).all(),
               top3=(r.without_best3>0).all(),evidence=(u.lo>0).any(),no_harm=not (u.hi<0).any(),
               both=bool((I.loc[I.sc.eq('base'),['over_A','over_B']]>0).all().all()) if arm=='AB' else True)
