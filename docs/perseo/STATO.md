@@ -6,6 +6,8 @@
 
 ## Ultimo ciclo verificato
 
+**[ET177 A–E](esperimenti/2026-12-20_ET177ABCDE_v1.md) · piano depositato.** Chat ETF del 20 dicembre dopo ET176. 1. Recupero e persistenza fino al rinnovo. 2. Stima dopo i costi per uno o due titolari. 3. Confronto delle riduzioni di esposizione e del CAGR. Esiti in attesa, UNICA invariata.
+
 **[ET176 A–E](https://github.com/AM1975MA/Test/blob/b6d2ad280f866c5616422093a5447f8d9ee8a9fe/research/perseo_20261124/et/et176/README.md) · 20 dicembre 2026.** Mandato della chat ETF dopo ET175. 1. Vantaggio relativo netto. In tutte le aree l’errore della stima diretta supera quello dello scarto previsto zero e di M2 ET174. Delle 51 proposte, 48 cambiano i pesi e 19 su 46 mature coprono il costo stimato. Previsione inconclusiva. 2. Deterioramento simultaneo. UNICA guadagna in 64 delle 98 finestre segnalate. Dimezzare l’esposizione migliora il calo massimo TR di 4,09 punti perdendo 7,60 punti di CAGR.
 
 **3. Confronto separato e combinato · Conservare UNICA.** Sui 34 mesi di sviluppo da gennaio 2024 a ottobre 2026, Δ CAGR netto degli attriti in punti su UNICA per USA / EU / TR. Pesi A −8,33 / +0,26 / −0,44. Taglio B −4,09 / −6,71 / −7,60. Insieme −10,73 / −6,62 / −7,52. Omettendo il 1° aprile 2025 il vantaggio di A in EU scende a −0,20. Con un’apertura di ritardo scende a −0,06. Respinte le tre varianti. Verificati 60 conti, 298 omissioni incluse sei senza effetto e 48 file di risultato.
