@@ -1,0 +1,5 @@
+family,common,positive,n,lower,damage,passed
+loss_all,33,6,9,0,0,False
+loss_start,29,7,9,1,0,False
+value_all,33,2,6,0,0,False
+value_start,29,4,6,0,0,False

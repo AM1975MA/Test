@@ -1,0 +1,5 @@
+# ET178 · Controllo tecnico successivo alla revisione A–E
+
+Gli esiti economici sono già noti e congelati. Nessun altro modello e nessun nuovo criterio. Su richiesta del revisore estendere i controlli di prefisso al motore dei conti, con gli stessi cinque confini della stima per paniere. Alterare i prezzi delle sole sedute successive all’ultima data ammessa e ripetere da zero il motore Q D2 per UNICA e V, scenario base. Ricreare il controllore dei rientri. Esigere fino al confine incluso identità del registro giornaliero e degli ordini, oltre a una differenza dopo il confine come controllo positivo. Mantenere fissi universo, piani, stati di mercato nativi e decisioni. Il controllo non ricostruisce la disponibilità storica a monte o le scelte F7.
+
+Registrare inoltre le sovrapposizioni di piano tra le due metà cronologiche di C e le scelte realmente attive nei dodici casi doppi di ET177. Lettura descrittiva, senza recuperare segnali saltati. Conservare separatamente tutte le uscite originali.
