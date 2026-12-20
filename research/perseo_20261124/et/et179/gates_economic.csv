@@ -1,0 +1,4 @@
+m,over_H11,over_H11_omit,base,f7,stress,drawdown,omission,top3,lower,no_harm
+USA,True,False,False,False,False,False,False,False,False,True
+EU,False,False,False,True,True,True,False,False,False,True
+TR,True,False,False,False,False,True,False,False,False,True

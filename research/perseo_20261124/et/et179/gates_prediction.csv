@@ -1,0 +1,5 @@
+group,ref,positive,lower,negative,passed
+all,ET90,3,3,0,True
+all,ET130,3,1,0,True
+F7,ET90,2,1,0,False
+F7,ET130,2,0,0,False

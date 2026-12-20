@@ -1,0 +1,29 @@
+test,expected,verified,source
+calcolo,accettato,True,sintetico
+chiave duplicata,rifiutato,True,sintetico
+titolari diversi,rifiutato,True,sintetico
+universo corto,rifiutato,True,sintetico
+universo diverso a pari numero,rifiutato,True,sintetico
+segno errato,rifiutato,True,sintetico
+probabilità negativa,rifiutato,True,sintetico
+campo futuro,rifiutato,True,sintetico
+osservazione tardiva,rifiutato,True,sintetico
+calendario difforme,rifiutato,True,sintetico
+trimestre non maturo,rifiutato,True,sintetico
+peso non ammesso,rifiutato,True,sintetico
+data senza fuso,rifiutato,True,sintetico
+stato tardivo,rifiutato,True,sintetico
+stato mancante,rifiutato,True,sintetico
+piano dopo apertura,rifiutato,True,sintetico
+deposito alla prima apertura,rifiutato,True,sintetico
+ricevuta diversa,rifiutato,True,sintetico
+ricevuta senza riscontro,rifiutato,True,sintetico
+esito anticipato,rifiutato,True,sintetico
+esito duplicato,rifiutato,True,sintetico
+esito incompleto,rifiutato,True,sintetico
+termine difforme,rifiutato,True,sintetico
+rendimento assente,rifiutato,True,sintetico
+gruppo non misurabile,conservato senza punteggio,True,sintetico
+sovrascrittura,rifiutato,True,sintetico
+percorso completo e soglia inclusa,accettato,True,sintetico
+piano modificato dopo deposito,rifiutato,True,sintetico
