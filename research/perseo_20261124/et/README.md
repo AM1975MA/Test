@@ -1,5 +1,7 @@
 # Perseo · Registro delle ricerche ET
 
+[ET176 A–E · Vantaggio relativo netto ed esposizione congiunta](et176/README.md) · 20 dicembre 2026
+
 [ET175 A–F · Volatilità, accelerazione e inversione](et175/README.md) · 20 dicembre 2026
 
 [ET174 A–F · Dalla probabilità di uno scarto ai pesi di UNICA](et174/README.md) · 20 dicembre 2026
