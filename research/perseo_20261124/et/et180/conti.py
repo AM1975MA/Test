@@ -93,5 +93,5 @@ if __name__=='__main__':
         save(join(fixed+W,name),file,'%.17g')
     for m in MARK:
         o=pd.concat([pd.read_csv(TEMP/(m+'_'+r+'_orders.csv'),float_precision='round_trip') for r in fixed+W],ignore_index=True)
-        save(o,'ordini_'+m+'.csv.gz','%.12g')
+        save(o,'ordini_'+m+'.csv.gz','%.17g')
     print('OK',flush=True)

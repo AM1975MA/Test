@@ -10,7 +10,7 @@ def stats180(m,r,sc,x):
     f=C.fills(x).drop(columns='price')
     f=f[f.date>=z.days[k[0]]].copy()
     f['date']=f.date.dt.strftime('%Y%m%d')
-    f.to_csv(TEMP/(m+'_'+r+'_'+sc+'.tr'),index=False,float_format='%.12g',header=False)
+    f.to_csv(TEMP/(m+'_'+r+'_'+sc+'.tr'),index=False,float_format='%.17g',header=False)
     return s,C.monthly(x)
 def jobext(job):
     m,r,sc_list,ss=job
