@@ -1,5 +1,7 @@
 # Perseo · Registro delle ricerche ET
 
+[ET179 A–E · Dal Brier alle decisioni effettive di L03](et179/README.md) · [Acquisizione P01](et179/AVANTI.md) · 20 dicembre 2026
+
 [ET178 A–E · Beneficio economico di cinque azioni](et178/README.md) · [Chat ETF da ET172 a ET178](et178/CHAT_ETF.md) · 20 dicembre 2026
 
 [ET177 A–G · Recupero e perdita persistente fino al rinnovo](et177/README.md) · 20 dicembre 2026
