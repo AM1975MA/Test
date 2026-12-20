@@ -1,0 +1,61 @@
+m,arm,through,preserve_next,days,orders,ledger_exact,forward_cols,state_exact,orders_exact,after_changed
+USA,UNICA,2024-06-14,False,1121,358,False,16 17 22 25,True,True,True
+USA,UNICA,2024-06-14,True,1121,358,True,,True,True,True
+USA,UNICA,2025-06-30,False,1380,438,False,16 17 22 24 25,True,True,True
+USA,UNICA,2025-06-30,True,1380,438,True,,True,True,True
+USA,UNICA,2024-01-03,False,1008,324,False,16 17 22 25,True,True,True
+USA,UNICA,2024-01-03,True,1008,324,True,,True,True,True
+USA,UNICA,2025-01-02,False,1259,396,False,16 17 22 25,True,True,True
+USA,UNICA,2025-01-02,True,1259,396,True,,True,True,True
+USA,UNICA,2026-01-05,False,1510,484,False,16 17 22 25,True,True,True
+USA,UNICA,2026-01-05,True,1510,484,True,,True,True,True
+USA,V,2024-06-14,False,1121,354,False,16 17 22 25,True,True,True
+USA,V,2024-06-14,True,1121,354,True,,True,True,True
+USA,V,2025-06-30,False,1380,439,False,16 17 22 24 25,True,True,True
+USA,V,2025-06-30,True,1380,439,True,,True,True,True
+USA,V,2024-01-03,False,1008,324,False,16 17 22 25,True,True,True
+USA,V,2024-01-03,True,1008,324,True,,True,True,True
+USA,V,2025-01-02,False,1259,398,False,16 17 22 25,True,True,True
+USA,V,2025-01-02,True,1259,398,True,,True,True,True
+USA,V,2026-01-05,False,1510,490,False,16 17 22 25,True,True,True
+USA,V,2026-01-05,True,1510,490,True,,True,True,True
+EU,UNICA,2024-06-14,False,1138,270,False,16 17 22 25,True,True,True
+EU,UNICA,2024-06-14,True,1138,270,True,,True,True,True
+EU,UNICA,2025-06-30,False,1401,331,False,16 17 22 25,True,True,True
+EU,UNICA,2025-06-30,True,1401,331,True,,True,True,True
+EU,UNICA,2024-01-02,False,1023,253,False,16 17 22 25,True,True,True
+EU,UNICA,2024-01-02,True,1023,253,True,,True,True,True
+EU,UNICA,2025-01-02,False,1277,307,False,16 17 22 25,True,True,True
+EU,UNICA,2025-01-02,True,1277,307,True,,True,True,True
+EU,UNICA,2026-01-02,False,1529,360,False,16 17 22 25,True,True,True
+EU,UNICA,2026-01-02,True,1529,360,True,,True,True,True
+EU,V,2024-06-14,False,1138,275,False,16 17 22 25,True,True,True
+EU,V,2024-06-14,True,1138,275,True,,True,True,True
+EU,V,2025-06-30,False,1401,352,True,,True,True,True
+EU,V,2025-06-30,True,1401,352,True,,True,True,True
+EU,V,2024-01-02,False,1023,253,False,16 17 22 25,True,True,True
+EU,V,2024-01-02,True,1023,253,True,,True,True,True
+EU,V,2025-01-02,False,1277,319,False,16 17 22 25,True,True,True
+EU,V,2025-01-02,True,1277,319,True,,True,True,True
+EU,V,2026-01-02,False,1529,384,False,16 17 22 25,True,True,True
+EU,V,2026-01-02,True,1529,384,True,,True,True,True
+TR,UNICA,2024-06-14,False,1137,346,False,16 17 22 25,True,True,True
+TR,UNICA,2024-06-14,True,1137,346,True,,True,True,True
+TR,UNICA,2025-06-30,False,1400,424,False,16 17 22 25,True,True,True
+TR,UNICA,2025-06-30,True,1400,424,True,,True,True,True
+TR,UNICA,2024-01-03,False,1023,319,False,16 17 22 25,True,True,True
+TR,UNICA,2024-01-03,True,1023,319,True,,True,True,True
+TR,UNICA,2025-01-03,False,1277,377,False,16 17 22 25,True,True,True
+TR,UNICA,2025-01-03,True,1277,377,True,,True,True,True
+TR,UNICA,2026-01-05,False,1530,452,False,16 17 22 25,True,True,True
+TR,UNICA,2026-01-05,True,1530,452,True,,True,True,True
+TR,V,2024-06-14,False,1137,340,False,16 17 22 25,True,True,True
+TR,V,2024-06-14,True,1137,340,True,,True,True,True
+TR,V,2025-06-30,False,1400,422,True,,True,True,True
+TR,V,2025-06-30,True,1400,422,True,,True,True,True
+TR,V,2024-01-03,False,1023,319,False,16 17 22 25,True,True,True
+TR,V,2024-01-03,True,1023,319,True,,True,True,True
+TR,V,2025-01-03,False,1277,377,False,16 17 22 25,True,True,True
+TR,V,2025-01-03,True,1277,377,True,,True,True,True
+TR,V,2026-01-05,False,1530,456,False,16 17 22 25,True,True,True
+TR,V,2026-01-05,True,1530,456,True,,True,True,True
