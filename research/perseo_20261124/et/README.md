@@ -1,5 +1,7 @@
 # Perseo · Registro delle ricerche ET
 
+[ET178 A–E · Beneficio economico di cinque azioni](et178/README.md) · [Chat ETF da ET172 a ET178](et178/CHAT_ETF.md) · 20 dicembre 2026
+
 [ET177 A–G · Recupero e perdita persistente fino al rinnovo](et177/README.md) · 20 dicembre 2026
 
 [ET176 A–E · Vantaggio relativo netto ed esposizione congiunta](et176/README.md) · 20 dicembre 2026
