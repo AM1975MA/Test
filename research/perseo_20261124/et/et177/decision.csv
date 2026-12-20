@@ -1,0 +1,7 @@
+arm,active,base,f7,stress,drawdown,omit,top3,evidence,no_harm,ahead,qualified
+S,False,False,False,False,True,False,False,False,True,True,False
+P,False,False,True,False,True,False,False,False,True,True,False
+J,False,False,False,False,True,False,False,False,True,False,False
+D,True,False,False,False,True,False,False,False,True,True,False
+H,True,False,False,False,True,False,False,False,False,True,False
+R,True,False,False,False,True,False,False,False,True,True,False
