@@ -6,7 +6,7 @@
 
 **Versione documentale del 19 dicembre 2026.** La data di questo documento non è la data di registrazione di un futuro esperimento. Le righe di progetto non rappresentano test avviati.
 
-**[ET174 A–E](esperimenti/2026-12-20_ET174ABCDE_v1.md) · 20 dicembre 2026.** Scheda depositata prima degli esiti. L03, L05 e L12 sullo storico. Primario H22, ripresa dal congelamento delle previsioni. Nuovi piani P01 ancora assenti.
+**ET174 A–E e [scheda F](esperimenti/2026-12-20_ET174F_v1.md) · 20 dicembre 2026.** [Protocollo](esperimenti/2026-12-20_ET174ABCDE_v1.md). L03 supera il controllo locale. L05 e L12 non lo superano. H22 rispetto a UNICA −8,63 / +0,34 / −2,29 punti di CAGR. F registrata dopo A–E per misurare il costo dei rialzi sacrificati, senza ricomporre i pesi operativi.
 
 **[ET173 A–F](https://github.com/AM1975MA/Test/blob/5ec6bfd3306476728c0919fb348840adbbc1e8c8/research/perseo_20261124/et/et173/README.md) · 19 dicembre 2026.** Mandato chat ETF dopo ET172. A–B. Su 112.973 confronti osservati in 34 mesi, il rango del residuo a venti sedute ordina correttamente il 49,86 / 49,02 / 50,23% delle coppie USA / EU / TR. Ventitré sostituzioni. C–D. ΔCAGR netto su UNICA −5,05 / +0,77 / +0,74 punti. Tutto il guadagno europeo dipende da agosto 2025. In TR, omettendo il 3 gennaio 2025, lo scarto passa a −2,55 punti.
 

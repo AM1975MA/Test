@@ -1,0 +1,9 @@
+# ET174 F · 20 dicembre 2026 · Il rialzo potenziale compensa il rischio?
+
+Estensione esplorativa decisa dopo aver visto ET174 A–E. Ipotesi motivata dai 26 casi su 39 in cui il favorito ha prevalso malgrado il rischio. La calibrazione L03 supera il filtro locale. L05 non lo supera. L12 perde occasioni. Nessuna modifica alle condizioni di A–E. F non può sostituire la verifica su piani futuri.
+
+Confronto dedicato alla nuova L03. A parità di coppie e delle tre stime di entità già selezionate in ET130, calcolare la media relativa E = A × [O × Spos − (1−O) × Sneg] + (1−A) × centro. Spos, Sneg e centro sono le previsioni ET122 scelte in anticipo secondo L050, L051 e L052 di ET130. Centro scalato limitato a ±5 punti prima della miscela. Unica differenza fra i tre modelli, probabilità A grezza (0), per fascia (1), continua (2). Segno invariato. E considera anche il guadagno sacrificato.
+
+Se il vantaggio atteso del compagno sul favorito supera 0,003, dimezzare il sovrappeso come in H (M2 primario). Confronti M0, M1, UNICA, F7 e H22. L'inversione completa su M2 (INV2) è solo diagnostica. Altri dettagli, dati, verifiche e soglie economiche di D–E invariati. Separare ordini, rendimento e rischio. Eliminare un singolo cambiamento di M2 alla volta.
+
+Locale sulla coppia, MSE differenziale in punti² contro zero e M1. Accuratezza della scelta del vincitore usando il favorito salvo il caso specificato sopra, contro UNICA e 50%. Stessa inferenza per famiglia, separate da A–E, blocchi 6 con sensibilità 3 e 12. Se M2 e M1 non cambiano la decisione, esplicitarlo. Per la sola candidatura su nuovi piani richiedere contemporaneamente entrambi i vantaggi locali secondo E e le condizioni economiche previste. Nessuna selezione dei singoli mercati, nessuna ulteriore taratura di soglie, nessuna modifica a UNICA.
