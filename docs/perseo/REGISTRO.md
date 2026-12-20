@@ -6,6 +6,8 @@
 
 **Versione documentale del 20 dicembre 2026.** La data di questo documento non è la data di registrazione di un futuro esperimento. Le righe di progetto non rappresentano test avviati.
 
+**[ET178 A–E](esperimenti/2026-12-20_ET178ABCDE_v1.md) · piano depositato.** Chat ETF del 20 dicembre dopo ET177. 1. Confrontare cinque azioni sul medesimo stato. 2. Prevedere il beneficio netto contro UNICA. 3. Valutare il CAGR totale. Esiti in attesa, UNICA invariata.
+
 **[ET177 A–G](https://github.com/AM1975MA/Test/blob/1fad836bd8b32d614e6f1fe0f91849fce7c8a10b/research/perseo_20261124/et/et177/README.md) · 20 dicembre 2026.** Mandato della chat ETF dopo ET176. 1. Recupero e persistenza. Su 96 allarmi con rinnovo, 52 dei 64 guadagni iniziali di UNICA restano positivi. Su 95 coppie con esito valido perdono in modo persistente entrambi i fondi in 12 casi, uno in 25, nessuno in 58. 2. Il taglio isolato migliora il saldo finale in 11 dei 12 casi doppi, ma il modello non ne segnala nessuno come congiunto. Le previsioni dei rendimenti riducono l’errore medio dello 0,90 / 4,22 / 5,45% contro la media storica, con incertezza compatibile con zero. La diagnosi G separa la componente comune EU e TR da quella relativa USA.
 
 **3. Esito economico · Conservare UNICA.** Su 34 mesi di sviluppo, Δ CAGR in punti per USA / EU / TR. Regola combinata J +0,09 / 0,00 / −3,28 con 1 / 0 / 4 cambi. J coincide con la riduzione selettiva del singolo fondo. Dimezzare entrambi dal primo allarme al rinnovo costa 4,58 / 9,38 / 16,25 punti. Su TR il calo massimo migliora da −26,31% a −16,66%. Il risultato di J su TR diventa +0,70 omettendo il 4 novembre 2024. L’episodio resta incluso. Nessuna candidatura. Riconciliati 108 conti e 36 controlli contro ET176.
