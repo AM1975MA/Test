@@ -1,5 +1,7 @@
 # Perseo · Registro delle ricerche ET
 
+[ET180 A–I · Ricomposizione per il CAGR](et180/README.md) · [15 layer](et180/layer.csv) · [1.308 combinazioni](et180/griglia.csv) · 20 dicembre 2026
+
 [ET179 A–E · Dal Brier alle decisioni effettive di L03](et179/README.md) · [Acquisizione P01](et179/AVANTI.md) · 20 dicembre 2026
 
 [ET178 A–E · Beneficio economico di cinque azioni](et178/README.md) · [Chat ETF da ET172 a ET178](et178/CHAT_ETF.md) · 20 dicembre 2026
