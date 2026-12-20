@@ -45,7 +45,7 @@ def massimo():
     for col in ['score','USA','EU','TR']:np.testing.assert_allclose(v[col].values,stat[col].values,atol=1.e-12,rtol=0.)
     h=bande(b)
     print('Bande',h.groupby(['n','block']).columns.first().to_dict(),flush=True)
-    g=a[a.period=='tot'].set_index(['rule','market','scenario']).sort_index()
+    g=a[a.period=='tot'].set_index(['rule','market','scenario']).sort_index()[['cagr','mdd']]
     y=h[(h.n==58)&(h.block==6)].set_index(['rule','market','ref'])
     long=[];summary=[]
     sel=v[v.stress].rule.tolist()+W+[WW]
