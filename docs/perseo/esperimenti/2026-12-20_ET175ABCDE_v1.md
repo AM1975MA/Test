@@ -1,0 +1,33 @@
+# ET175 A–E · 20 dicembre 2026 · Volatilità in aumento e direzione del trend
+
+Mandato della chat ETF dopo ET174, accettata la proposta di distinguere accelerazione e inversione. Base d7603765318a0ef2ac86a2a0d31269bb7ea89e72. ET169 prevedeva il raddoppio futuro della volatilità dopo la calma, ET141 la maggioranza delle code relative, ET174 il costo della riduzione del favorito. Qui il rialzo della volatilità è già osservato. Non riaprire phase1, V01 o portafogli casuali. Sviluppo su storico già studiato. Nessun aggiornamento operativo.
+
+## A · Quando aumenta la volatilità?
+
+Piani mensili P01 ET119, tutti gli idonei 2022–ottobre 2026, input et175/inputs.sha256. Tre panieri separati, stessa ricetta. Conto D2 e coppie F7 di UNICA. Usare le ultime 51 chiusure finite positive prima dell'apertura di piano, volume positivo all'ultima e per almeno 45 delle 51. Richiedere σ precedente positiva e trend a 20 sedute diverso da zero. Nessuna selezione per dati futuri. Aumento se la deviazione standard campionaria dei dieci ultimi rendimenti log supera quella dei quaranta immediatamente precedenti. Trend dato dalla somma log a venti sedute. Se mancano dati, nessun intervento. Dettagliare la copertura. Caso primario, trend positivo e volatilità in aumento. Descrivere anche rialzo senza aumento di volatilità, trend negativo, aumento di almeno il 25%, rappresentanti e titolari.
+
+## B · Si distinguono accelerazioni e inversioni?
+
+Esito della singola linea fra apertura del piano e apertura P01 successiva con prezzi e volumi validi, mese completo. Confrontare velocità giornaliera log con quella del trend precedente. Accelerazione se il rendimento futuro mantiene il verso e il ritmo giornaliero aumenta, inversione se cambia verso, altro altrimenti. Sul trend negativo accelerare significa perdere più rapidamente. Controllare separatamente i movimenti assoluti di almeno 1% in aritmetico. Non equiparare le inversioni a una perdita rispetto alla mediana.
+
+Formazione dal 2022 su tutte le linee ammesse, dal 2024 valutazione cronologica. Stima trimestrale espansiva per paniere, solo etichette con fine strettamente anteriore all'inizio del trimestre. Stesso peso per mese, uniforme al suo interno, tre classi, regressione logistica multinomiale con regressori standardizzati usando il solo passato e penalità L2 pari a 0,01 sulla perdita media (termine 0,005 per somma dei quadrati, intercette libere). Nessuna ricerca di iperparametri. Frequenze storiche come controllo semplice.
+
+T combina somme log a 5, 20, 50 sedute divise per σ40 precedente e radice della durata, limitate a ±5, valore assoluto e segno del rapporto a 20, log σ40. V aggiunge log del rapporto di volatilità limitato a ±2 e prodotto con valore assoluto del rapporto a 20. S aggiunge squilibrio dei quadrati fra sedute positive e negative negli ultimi dieci rendimenti, sua componente orientata secondo il trend e interazione della componente orientata con il log rapporto. Squilibrio zero se denominatore nullo. Confronti primari di S con V e T. Fissare prima di misurare tutte le previsioni, i piani e le impronte. L03, segno ET90 e restanti layer del conto non vengono ritarati.
+
+Metrica primaria, Brier a tre classi come somma degli errori quadratici per riga. Seconda primaria, Brier binario della probabilità di accelerazione condizionata a uno dei due esiti netti. Mese equiponderato dopo la media fra ETF. Riportare frequenze, accuratezza bilanciata e risultati per lato della volatilità. Controllo a segno fisso di ET174, separare entità assoluta e direzione. Diagnostiche descrittive per variazione di velocità, andamento dei primi cinque giorni e sensibilità a calendario e concentrazione.
+
+## C · Raggiunge il favorito?
+
+Punteggio per ETF = segno del trend × (probabilità di accelerazione − probabilità di inversione). In ogni coppia confrontare i due punteggi. Se il favorito è in trend positivo con volatilità in aumento ed entrambi i punteggi sono disponibili, indicare il compagno solo se ha punteggio maggiore. Altrimenti confermare il favorito. Primaria accuratezza della regola S sull'intera sequenza di coppie valutabili contro il favorito UNICA e V, pari merito a metà. Separare eventi e cambi, confronti con T e 50%, opportunità perdute e perdite evitate. Riprendere i 41 avvisi H22 del ciclo precedente come sottogruppo diagnostico.
+
+## D · Quale effetto su CAGR e calo massimo?
+
+Primario S, dimezzare lo scarto dal 50/50 se C indica il compagno, a parità di massa attiva e solo se entrambi gli slot sono attivi. Diagnostici T e V con la medesima azione, sempre dimezzare nell'evento (E), portare a parità nei conflitti S (P), agire solo se concordano H22 e S (G), in aggiunta alle riduzioni di S premiare la conferma stretta del favorito nell'evento portando 2/3 al 75% (B). Confronti UNICA, F7 e H22 originale. Nessuna scelta ex post. Mantenere il piano fino al successivo piano del motore. Sui piani extra TR scade la variazione.
+
+Motore originale Q D2 dal 2020, pesi di slot e riserve UNICA come ET174, difese e calendario invariati. Ricalcolo stop, rientri, ordini e cassa. 2 gennaio 2024–2 novembre 2026, 34 mesi, CAGR dopo attriti prima delle imposte su 365,2425 giorni, massimo calo alle aperture. Base 15 pb per lato più 1 per ordine, stress costo 30 pb, ritardo una apertura, congiunto entrambi più 10 pb sugli stop. Verifica giornaliera e ordini di controllo contro Q, tolleranze 1e−7 su conto e ordini e 1e−10 su pesi. Controllo H22 su ET174. Ricalcolo in base omettendo una alla volta le azioni S.
+
+## E · Robustezza e decisione
+
+Su ciascuna delle quattro famiglie primarie (Brier tre classi, Brier condizionato, scelta S, conto S contro UNICA e F7) differenze mensili appaiate. Vantaggio positivo se migliore, log rendimento annualizzato per il conto. Mesi comuni, bootstrap circolare sincronizzato, 12.000 repliche, seme 20261212, massimo standardizzato assoluto al 95% con blocchi di sei mesi e sensibilità a 3 e 12. Sotto 24 mesi o varianza nulla solo descrizione. Mostrare per anno ed escludendo i tre mesi più favorevoli.
+
+Per la candidatura richiedere per entrambe le misure di B e per C miglioramento su entrambi i controlli in tutti i panieri e almeno un limite inferiore simultaneo positivo per confronto. Inoltre, schermo ET174 sul conto. ΔCAGR ≥ +0,50 punti su UNICA in ciascun paniere, nessuna regressione su F7 in base o su UNICA negli stress, peggioramento MaxDD ≤1 punto in ogni caso, vantaggio positivo dopo ogni omissione e senza i tre mesi migliori, almeno un limite inferiore positivo su UNICA e nessun danno significativo. In assenza di cambi la regola non è qualificata. Nessuna promozione da questo storico. Mantenere separata la verifica di L03 su piani nuovi.
