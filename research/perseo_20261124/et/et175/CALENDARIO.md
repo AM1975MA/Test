@@ -1,0 +1,5 @@
+# ET175 · Precisazione del calendario prima di stimare
+
+Dopo la scheda iniziale, il controllo dei calendari ha evidenziato scarti fra l'ultima seduta europea e la data informativa known del piano. Per tutte le linee usare le 51 chiusure fino all'ultima seduta presente non successiva a known. Il 3 gennaio 2023, 3 settembre 2024 e 2 settembre 2025 si esclude una seduta locale successiva alla data informativa. Per i piani iniziali del 2022, 2025 e 2026 la data informativa non è seduta locale. Si usa il dato locale disponibile più recente. Nessun riempimento di prezzi mancanti. Verificare anche la stabilità escludendo dal punteggio le quattro origini EU interessate nel periodo di misura. Per la velocità realizzata contare le sedute del calendario locale tra le due aperture. La data di maturazione deve precedere il trimestre di stima.
+
+Si conservano anche le decisioni senza modifica se uno dei due titolari non ha dati sufficienti. Per la diagnostica su ET174, leggere le tre probabilità di ampiezza a segno ET90 congelato sui medesimi eventi, mantenendo le definizioni di rendimento relativo ET174 distinte dalla direzione assoluta di ET175.
