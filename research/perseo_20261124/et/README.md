@@ -1,5 +1,7 @@
 # Perseo · Registro delle ricerche ET
 
+[ET174 A–F · Dalla probabilità di uno scarto ai pesi di UNICA](et174/README.md) · 20 dicembre 2026
+
 [ET173 A–F · Rango del residuo e pesi di UNICA](et173/README.md) · 19 dicembre 2026
 
 [ET172 A–E · Componenti, ricomposizione e CAGR](et172/README.md) · 19 dicembre 2026
