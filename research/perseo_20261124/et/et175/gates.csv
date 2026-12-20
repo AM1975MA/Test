@@ -1,0 +1,45 @@
+family,m,ref,test,value,threshold,passed
+three,USA,T,vantaggio,0.008306919194843687,> 0,True
+three,EU,T,vantaggio,-0.018682035760754074,> 0,False
+three,TR,T,vantaggio,-0.005084995148783128,> 0,False
+three,tutti,T,almeno un limite inferiore positivo,-0.0233297832054445,> 0,False
+three,USA,V,vantaggio,0.00462012100758258,> 0,True
+three,EU,V,vantaggio,-0.019265850001665183,> 0,False
+three,TR,V,vantaggio,-0.005182898257173344,> 0,False
+three,tutti,V,almeno un limite inferiore positivo,-0.020692405655252995,> 0,False
+binary,USA,T,vantaggio,0.00952766019371835,> 0,True
+binary,EU,T,vantaggio,-0.00996445516294026,> 0,False
+binary,TR,T,vantaggio,0.005195693815839505,> 0,True
+binary,tutti,T,almeno un limite inferiore positivo,-0.008526956629064579,> 0,False
+binary,USA,V,vantaggio,0.0008080050761723156,> 0,True
+binary,EU,V,vantaggio,-0.013107301268574597,> 0,False
+binary,TR,V,vantaggio,-0.0013128926291073291,> 0,False
+binary,tutti,V,almeno un limite inferiore positivo,-0.013726233602318217,> 0,False
+choice,USA,UNICA,vantaggio,-0.06060606060606061,> 0,False
+choice,EU,UNICA,vantaggio,-0.029411764705882353,> 0,False
+choice,TR,UNICA,vantaggio,-0.030303030303030304,> 0,False
+choice,tutti,UNICA,almeno un limite inferiore positivo,-0.13506881575408589,> 0,False
+choice,USA,V,vantaggio,0.0,> 0,False
+choice,EU,V,vantaggio,0.029411764705882353,> 0,True
+choice,TR,V,vantaggio,0.0,> 0,False
+choice,tutti,V,almeno un limite inferiore positivo,-0.03353961724095862,> 0,False
+econ,USA,UNICA,CAGR base,-0.015607746042583304,>= 0.005,False
+econ,USA,F7,CAGR vs F7,0.04499754296707148,>= 0,True
+econ,USA,UNICA,min stress,-0.014385027356214275,>= 0,False
+econ,USA,UNICA,max danno DD,-0.010109019311301815,<= 0.01,True
+econ,USA,UNICA,omissioni,-0.030838773809231612,> 0,False
+econ,USA,UNICA,"senza tre mesi migliori, log annuo",-0.02573478959161438,> 0,False
+econ,EU,UNICA,CAGR base,-0.0071185968823677115,>= 0.005,False
+econ,EU,F7,CAGR vs F7,-0.0018213872472970238,>= 0,False
+econ,EU,UNICA,min stress,-0.0075623073393912554,>= 0,False
+econ,EU,UNICA,max danno DD,-8.904272996712592e-08,<= 0.01,True
+econ,EU,UNICA,omissioni,-0.007291879901639986,> 0,False
+econ,EU,UNICA,"senza tre mesi migliori, log annuo",-0.0063600872006534725,> 0,False
+econ,TR,UNICA,CAGR base,-0.0028996140648003266,>= 0.005,False
+econ,TR,F7,CAGR vs F7,0.016819757365892474,>= 0,True
+econ,TR,UNICA,min stress,-0.0018749051897587465,>= 0,False
+econ,TR,UNICA,max danno DD,6.562214432959124e-07,<= 0.01,True
+econ,TR,UNICA,omissioni,-0.005797122535436072,> 0,False
+econ,TR,UNICA,"senza tre mesi migliori, log annuo",-0.004295614639944928,> 0,False
+econ,tutti,UNICA,almeno un limite inferiore positivo,-0.008255195331065524,> 0,False
+econ,tutti,UNICA,nessun limite superiore negativo,0.004746035012960017,>= 0,True

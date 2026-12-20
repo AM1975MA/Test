@@ -6,7 +6,7 @@
 
 ## Ultimo ciclo verificato
 
-**[ET175 A–E](esperimenti/2026-12-20_ET175ABCDE_v1.md) · 20 dicembre 2026.** Mandato chat ETF dopo ET174. Scheda prima del calcolo. Volatilità già aumentata e direzione del trend. Ripresa dal congelamento di previsioni e scelte. UNICA invariata.
+**[ET175 A–E](esperimenti/2026-12-20_ET175ABCDE_v1.md) · 20 dicembre 2026.** S riduce il CAGR di 1,56 / 0,71 / 0,29 punti. [Estensione F](esperimenti/2026-12-20_ET175F_v1.md) registrata dopo A–E per isolare il rapporto di volatilità, abbinare trend simili e verificare la concentrazione di G. UNICA invariata.
 
 **[ET174 A–F](https://github.com/AM1975MA/Test/blob/711f05f81d40523776e4bbd5a5224cf2a9d30286/research/perseo_20261124/et/et174/README.md) · 20 dicembre 2026.** Mandato chat ETF dopo ET173. Su 52.270 esiti 2024–ottobre 2026, la calibrazione continua L03 riduce il Brier rispetto a ET130 dello 0,33 / 1,09 / 1,35% in USA / EU / TR. Solo TR ha una banda simultanea interamente favorevole. Sui soli titolari USA l’errore aumenta dello 0,46%. L05, entità della coda relativa negativa, riduce l’errore del 2,57 / 1,73% nei primi due panieri e lo aumenta del 3,54% in TR. Esito inconclusivo.
 
