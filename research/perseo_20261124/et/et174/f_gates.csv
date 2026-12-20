@@ -1,0 +1,37 @@
+family,m,ref,test,value,threshold,passed
+MSE,USA,M1,vantaggio,-0.26032753445180384,> 0,False
+MSE,EU,M1,vantaggio,-0.07410848762860303,> 0,False
+MSE,TR,M1,vantaggio,-0.18974016361307128,> 0,False
+MSE,tutti,M1,almeno un limite inferiore positivo,-0.23800899761239747,> 0,False
+MSE,USA,zero,vantaggio,-0.6927541751092753,> 0,False
+MSE,EU,zero,vantaggio,-0.10520263199186643,> 0,False
+MSE,TR,zero,vantaggio,2.5378872230905984,> 0,True
+MSE,tutti,zero,almeno un limite inferiore positivo,-0.643628525462697,> 0,False
+hit,USA,50,vantaggio,0.10606060606060606,> 0,True
+hit,EU,50,vantaggio,0.11764705882352941,> 0,True
+hit,TR,50,vantaggio,0.015151515151515152,> 0,True
+hit,tutti,50,almeno un limite inferiore positivo,-0.07669067364921402,> 0,False
+hit,USA,UNICA,vantaggio,-0.06060606060606061,> 0,False
+hit,EU,UNICA,vantaggio,-0.029411764705882353,> 0,False
+hit,TR,UNICA,vantaggio,0.030303030303030304,> 0,True
+hit,tutti,UNICA,almeno un limite inferiore positivo,-0.03751866485970279,> 0,False
+econ,USA,UNICA,CAGR base,-0.025946046733296257,>= 0.005,False
+econ,USA,F7,CAGR vs F7,0.034659242276358526,>= 0,True
+econ,USA,UNICA,min stress,-0.024471869156439174,>= 0,False
+econ,USA,UNICA,max danno DD,1.3973938170819267e-05,<= 0.01,True
+econ,USA,UNICA,omissioni,-0.030548520206336693,> 0,False
+econ,USA,UNICA,"senza tre mesi migliori, log annuo",-0.022738479306142728,> 0,False
+econ,EU,UNICA,CAGR base,-0.0031694496456198262,>= 0.005,False
+econ,EU,F7,CAGR vs F7,0.0021277599894508614,>= 0,True
+econ,EU,UNICA,min stress,-0.003177514248683899,>= 0,False
+econ,EU,UNICA,max danno DD,5.8884632150313365e-06,<= 0.01,True
+econ,EU,UNICA,omissioni,-0.004679612582440651,> 0,False
+econ,EU,UNICA,"senza tre mesi migliori, log annuo",-0.004013681508150474,> 0,False
+econ,TR,UNICA,CAGR base,-0.0016875210248371575,>= 0.005,False
+econ,TR,F7,CAGR vs F7,0.018031850405855643,>= 0,True
+econ,TR,UNICA,min stress,-0.001813586848655957,>= 0,False
+econ,TR,UNICA,max danno DD,5.888637910622663e-07,<= 0.01,True
+econ,TR,UNICA,omissioni,0.0,> 0,False
+econ,TR,UNICA,"senza tre mesi migliori, log annuo",-0.001119221182250385,> 0,False
+econ,tutti,UNICA,almeno un limite inferiore positivo,-0.0033774676222355984,> 0,False
+econ,tutti,UNICA,nessun limite superiore negativo,0.001335951018569219,>= 0,True
