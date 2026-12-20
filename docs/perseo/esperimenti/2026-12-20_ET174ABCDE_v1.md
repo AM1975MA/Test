@@ -1,0 +1,23 @@
+# ET174 A–E · 20 dicembre 2026 · Dal rischio relativo ai pesi
+
+Mandato chat ETF dopo ET173. Ricercare i miglioramenti L03, L05 e L12 prima di ricomporre la strategia. Base 82b7215ff27c992c93ae77a0452e029283824963. USA, EU, TR separati e regola unica. Storico di sviluppo già studiato. La verifica su nuovi piani P01 resta aperta. Al 20 dicembre ultimo piano archiviato ottobre 2026, nessun segnale ricreato per novembre o dicembre. Nessun aggiornamento operativo. Revisione alla fine del ciclo.
+
+## A · L03. La correzione continua migliora la probabilità di uno scarto estremo?
+
+Input in et174/inputs.sha256. Date P01 e universo ET119, coppie F7 di Q, parametri trimestrali ET122, archivio ET130. Almeno 5 punti percentuali di scarto assoluto dalla mediana dei rappresentanti fra due aperture di piano. Stesso segno condizionato O. Valutazione da gennaio 2024 a ottobre 2026, una media per piano poi mesi equiponderati, sole etichette valide e complete. Inizializzazione da gennaio 2022. Ogni trimestre ammettere in stima solo piani con fine strettamente precedente. Replicare le correzioni ET130 per decile, con sei mesi neutri, e la scelta storica del loro peso. Confrontare grezzo ET90 (0), per fasce ET130 (1) e continuo (2). Nella variante 2 stessi pesi e correzioni sui centri, proiezione isotonica a pesi uguali e interpolazione lineare con estremi (0,0) e (1,1). Brier primario, frequenze per fascia e titolari separati.
+
+## B · L05. Quanto è grande la coda negativa?
+
+MSE in punti al quadrato condizionato a scarto ≤ −5 punti. Magnitudine positiva. Confrontare scala ET122 S (0), selezione trimestrale ET130 fra S, media fissa F e loro semisomma (1), e F + λ(S−F) (2). Stimare λ come somma delle medie mensili di (S−F)(−y−F) divisa per somma delle medie di (S−F)². Aggiungere sei mesi della curvatura media con λ 0,5, limitare a [0,1], iniziare da 0,5. Medesima cronologia di A. Secondarie, errore sulla perdita relativa di coda inclusi gli zeri, sui titolari e ampiezza osservata dei ribassi assoluti. Nessun nuovo modello della coda positiva.
+
+## C · L12. Il favorito va ridimensionato?
+
+Costruire il danno atteso D = probabilità di estremo × (1−O) × entità condizionata. Per ogni piano, mantenere la coppia e il favorito di UNICA. Se D del favorito supera D del compagno di oltre 0,003, ridurre a metà lo scarto fra i pesi obiettivo attivi (H), a parità di somma e difese. 30 pb è una soglia di materialità, non un secondo costo. Primario H22. Incrociare tre versioni A × tre B × H o parità in caso di conflitto (P). Diagnostiche H sempre, inversione dei pesi nel conflitto 22 (I22). Nessuna modifica se manca un segnale o sui piani extra TR. Misurare localmente se scegliere il compagno nel conflitto identifica il vincitore mensile più spesso del favorito e del 50%, parità a metà. Misurare anche occasioni perse e perdita evitata. Depositare prima degli esiti le decisioni e le impronte delle previsioni.
+
+## D · Qual è l'effetto sul conto?
+
+Confronti UNICA e F7. Motore Q nativo D2 con stato ereditato dal 2020, pesi giornalieri e riserve UNICA congelati salvo C, stop e rientri ricalcolati. Controllare NAV, ordini e cassa originali entro 1e−7 e pesi 1e−10 in ogni scenario. Misura da inizio 2024 alla valorizzazione del 2 novembre 2026. CAGR dopo gli attriti e prima delle imposte su 365,2425 giorni, calo massimo alle aperture, operatività, esposizione, singola omissione di ogni intervento H22 in base. Base 15 pb per lato più 1 per ordine, costo 30 pb, ritardo una apertura, congiunto 30 pb con ritardo e altri 10 pb su stop. Interazioni a parità di regola, nessuna scelta del vincitore ex post.
+
+## E · Quale decisione resiste?
+
+Per A, B, C e D separatamente, differenze mensili rispetto ai due riferimenti, guadagno positivo se migliore, log rendimento annualizzato per D. Bande simultanee per famiglia sui mesi comuni con bootstrap circolare sincronizzato, 12.000 repliche, seme 20261212, massimo standardizzato assoluto al 95%, blocchi 6 e sensibilità 3 e 12. Sotto 24 mesi o varianza nulla solo descrizione. Mostrare senza i tre mesi più favorevoli e per anno. Ricomporre solo se A, B e C migliorano sui due confronti nei tre panieri con almeno un limite inferiore simultaneo positivo per confronto e se il conto supera lo schermo ET173. ΔCAGR base ≥ +0,50 punti su UNICA ovunque, nessuna regressione su F7 in base o su UNICA negli stress, peggioramento MaxDD ≤1 punto in ogni caso, vantaggio positivo dopo omissioni singole e senza i tre mesi migliori, almeno un limite inferiore economico positivo su UNICA e nessun danno significativo. Altrimenti conservare UNICA. Nessuna promozione senza conferma su nuovi piani.

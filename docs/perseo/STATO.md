@@ -6,6 +6,8 @@
 
 ## Ultimo ciclo verificato
 
+**[ET174 A–E](esperimenti/2026-12-20_ET174ABCDE_v1.md) · 20 dicembre 2026.** Scheda depositata prima degli esiti. L03, L05 e L12 sullo storico. Primario H22, ripresa dal congelamento delle previsioni. Nuovi piani P01 ancora assenti.
+
 **[ET173 A–F](https://github.com/AM1975MA/Test/blob/5ec6bfd3306476728c0919fb348840adbbc1e8c8/research/perseo_20261124/et/et173/README.md) · 19 dicembre 2026.** Mandato chat ETF dopo ET172. A–B. Su 112.973 confronti osservati in 34 mesi, il rango del residuo a venti sedute ordina correttamente il 49,86 / 49,02 / 50,23% delle coppie USA / EU / TR. Ventitré sostituzioni. C–D. ΔCAGR netto su UNICA −5,05 / +0,77 / +0,74 punti. Tutto il guadagno europeo dipende da agosto 2025. In TR, omettendo il 3 gennaio 2025, lo scarto passa a −2,55 punti.
 
 E–F. [Quindici layer](https://github.com/AM1975MA/Test/blob/5ec6bfd3306476728c0919fb348840adbbc1e8c8/research/perseo_20261124/et/et173/layers.csv) riesaminati. Sui 58 mesi 2022–ottobre 2026, i pesi di UNICA superano il 50/50 di +8,72 / +3,28 / +4,68 punti di CAGR, con cali massimi più profondi di 1,58 / 3,27 / 1,63 punti. Il rafforzamento a 75/25 aggiunge +3,30 / +0,85 / +1,16 punti rispetto al peso di base. Tutte le bande simultanee comprendono zero. Replica dei 65 file riuscita. Storico riutilizzato.
