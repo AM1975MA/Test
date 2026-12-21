@@ -1,0 +1,5 @@
+# ET190 · Quanto rappresentano i tre esempi TR?
+
+Controllo descrittivo aggiunto dopo la replica. I tre panieri TR 71, 171 e 271 erano stati fissati nel piano prima dell'esecuzione. Poiché O_7 supera i filtri in tutti e tre, misurare quanto questo risultato dipenda dagli esempi. Tenere fisse le strategie e contare tutte le 30 × 30 × 30 scelte possibili di un paniere al 40%, uno al 60% e uno all'80% fra quelli già simulati su TR. Riportare quante terne superano simultaneamente i filtri e quante battono UNICA per CAGR. Confrontare enumerazione e prodotto dei conteggi. Si tratta di una proprietà combinatoria della griglia, con riuso degli stessi 90 panieri. Nessun nuovo campione, nessun cambiamento ai criteri di ET190.
+
+Tenere separati i 90 abbinamenti fra USA, Europa e TR fissati in ET182–183 e le combinazioni all'interno di TR. Per i primi, verificare anche la media delle permutazioni con il calcolo esatto basato sulle frequenze marginali dei tre mercati entro dimensione. Mantenere i risultati dei 10.000 rimescolamenti come da piano.
