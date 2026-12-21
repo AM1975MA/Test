@@ -4,7 +4,7 @@
 
 ## Cosa osservare
 
-Mantenere selezione e rinnovi previsti dai piani, protezioni giornaliere e valutazione alla prima apertura locale della settimana. Se coincide con un piano si conta soltanto il piano. Sugli altri giorni registrare anche le astensioni, le stime mancanti e i motivi degli eventuali blocchi. In ogni confronto conservare due conti di ricerca con gli stessi prezzi e stop, DIN invariato e una simulazione con soli sovrappesi O tra titolari. P, RP e calendario restano diagnosi separate. Il piano operativo resta invariato. Nessun ordine automatico.
+Mantenere selezione e rinnovi previsti dai piani, protezioni giornaliere e valutazione alla prima apertura locale della settimana. Se coincide con un piano si conta soltanto il piano. Sugli altri giorni registrare anche le astensioni, le stime mancanti e i motivi degli eventuali blocchi. In ogni confronto conservare tre conti di ricerca con gli stessi prezzi e stop. Confrontare DIN invariato con i soli sovrappesi tra titolari ammessi dal calendario O_7. Conservare anche O senza calendario per isolare il contributo di questo vincolo. P, RP e combinazioni con la difesa restano diagnosi separate. Il registro conserva il segnale e il lato simulabile. Ogni conto necessita poi di un proprio stato dei vincoli e di una propria contabilità. Il piano operativo resta invariato. Nessun ordine automatico.
 
 ## Dati e controllo
 

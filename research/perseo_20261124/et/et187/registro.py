@@ -2,6 +2,13 @@
 from datetime import datetime,timezone
 from pathlib import Path
 import math,json,hashlib,sys,re
+from datetime import timedelta
+from zoneinfo import ZoneInfo
+
+def spazio(area,piano,apertura):
+ tz=ZoneInfo('America/New_York' if area=='USA' else 'Europe/Rome')
+ a=piano.astimezone(tz).date();u=apertura.astimezone(tz).date()
+ return a<u and (a.year,a.month)==(u.year,u.month) and (u+timedelta(days=7)).month==u.month
 def check(ok,why):
  if not ok:raise ValueError(why)
 def stamp(s):
@@ -35,7 +42,8 @@ def pre(data,now):
  p=risk and d['persistenza']>d['frequenza_condizionale']
  r=p and d['valore_difesa']>0
  eligible=0 if d['blocco20'] or not d['entrambi_attivi'] else tilt
- return dict(origine=d,registrazione_utc=now.isoformat(),segnale_R=risk,segnale_P=p,segnale_RP=r,segnale_O=tilt,lato_O_simulabile=eligible,decisione_reale='nessun ordine',stato='da verificare con ricevuta indipendente')
+ ammetti=spazio(d['area'],a,u)
+ return dict(origine=d,calendario7=ammetti,lato_O7_simulabile=eligible if ammetti else 0,registrazione_utc=now.isoformat(),segnale_R=risk,segnale_P=p,segnale_RP=r,segnale_O=tilt,lato_O_simulabile=eligible,decisione_reale='nessun ordine',stato='da verificare con ricevuta indipendente')
 def post(f,obs,now):
  before=json.loads(f.read_text());d=before['origine']
  check(set(obs)==set('pre_sha256 ricevuta_utc riferimento_ricevuta nav_DIN log_delta_difesa log_delta_peso costi_incrementali costi_seduta_ripristino esiti_sha256'.split()),'campi esito')

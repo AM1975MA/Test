@@ -10,6 +10,9 @@ def test():
  for k,v in zip('piano chiusura calcolo apertura quinta ripristino_piu_uno'.split(),['04T07','08T17','10T12','11T08','18T08','19T08']):d[k+'_utc']='2027-01-'+v+':00:00+00:00'
  now=stamp('2027-01-10T12:30:00+00:00');end=stamp('2027-01-20T10:00:00+00:00')
  r=pre(d,now);assert r['segnale_P'] and not r['segnale_RP'] and r['lato_O_simulabile']==1
+ assert r['lato_O7_simulabile']==1
+ assert not spazio('TR',stamp('2026-12-03T08:00:00+00:00'),stamp('2027-01-04T08:00:00+00:00'))
+ assert not spazio('TR',stamp(d['piano_utc']),stamp('2027-01-25T08:00:00+00:00'))
  assert pre(dict(d,blocco20=True),now)['lato_O_simulabile']==0
  assert pre(dict(d,entrambi_attivi=False),now)['lato_O_simulabile']==0
  assert pre(dict(d,opportunita2=.25),now)['segnale_O']==0
