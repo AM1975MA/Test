@@ -1,0 +1,47 @@
+"""Sintesi HTML autonoma con le bande simultanee ricavate dai CSV."""
+from pathlib import Path
+import sys,csv,subprocess,re
+D=Path(__file__).resolve().parent
+url='https://github.com/AM1975MA/Test/blob/2863c96caab8b0c4cd76f126743b8c758383e62f/research/perseo_20261124/et/et187/'
+main=subprocess.check_output(['pandoc','-f','gfm','-t','html5','--wrap=none',str(D/'README.md')],text=True)
+main=re.sub(r'^<h1.*?</h1>\s*','',main)
+main=main.replace('href="','href="'+url).replace('<table>','<div class="scroll" tabindex="0"><table>').replace('</table>','</table></div>')
+main=main.replace('<p><a href=', '<p class="foot"><a href=')
+parts=re.split(r'<h2 id="[^"]+">',main)
+assert len(parts)==7
+style="""*{box-sizing:border-box}body{margin:0;background:#f2f4f4;color:#163244;font:16px/1.53 system-ui,-apple-system,Arial,sans-serif;font-variant-numeric:tabular-nums}h1,h2,h3,p{margin:0 0 14px}h1,h2,h3{line-height:1.13;letter-spacing:-.03em}h1{font-size:clamp(34px,5vw,56px);max-width:880px}h2{font-size:clamp(23px,3vw,32px)}h3{font-size:21px;margin-top:24px}p{max-width:940px}a{color:#08665d;text-underline-offset:3px}header{background:#102e41;color:#fff;border-top:6px solid #31b79b}header>div,main,nav{max-width:1130px;margin:auto;padding:28px 25px}header>div{padding-top:40px;padding-bottom:38px}header p{font-size:18px;color:#d5e7ee}nav{display:flex;gap:22px;overflow:auto;white-space:nowrap;font-size:14px;padding-block:16px;font-weight:650}nav a{text-decoration:none}main{padding-top:0}section{border:1px solid #dce5e7;background:white;padding:28px 30px;border-radius:12px;margin-bottom:18px}.tag{font-weight:730;font-size:12px;letter-spacing:.11em;text-transform:uppercase;color:#0c7769;margin-bottom:11px}header .tag{color:#7fe4cf}small,.small{display:block;color:#506977;font-size:13px;font-weight:400;line-height:1.48}.cards,.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.cards>div{background:#204256;border-radius:9px;padding:14px 18px;font-size:14px;color:#dcebef}.cards b,.stats b{font-size:30px;line-height:1.3;letter-spacing:-.035em;display:block}.cards b{color:#fff}.stats>div{background:#edf5f4;padding:12px 16px;border-radius:9px}.stats b{color:#096858}strong{font-weight:700}.scroll,.chart{overflow:auto;margin:15px 0 12px}.scroll{border:1px solid #e1e9e9;border-radius:8px}table{width:100%;border-collapse:collapse;font-size:14px;white-space:nowrap}td,th{padding:10px 12px;text-align:right}th{background:#e8eef0;color:#365465;font-size:12px}td{border-top:1px solid #e7ebed}td:first-child,th:first-child{text-align:left;font-weight:620}tr.good{background:#e7f6ed}tr.warn{background:#fff3df}tr.light{background:#f1f5f7}.note{text-align:left;white-space:normal;min-width:255px;font-size:13px}td:first-child small{max-width:240px;white-space:normal}.hint{background:#edf5f4;padding:16px 19px;border-left:4px solid #128576;font-size:15px;margin-top:15px}.selector{display:grid;grid-template-columns:1fr 1.4fr;gap:15px;margin:17px 0}label{font-weight:650;font-size:14px}select{display:block;width:100%;background:#fff;color:#0d3545;border-radius:6px;border:1px solid #96b0ba;font:inherit;padding:12px 7px;margin-top:4px}svg{display:block;width:100%;min-width:620px}.legend{font-size:14px;font-weight:650;margin:15px 0 0}.legend b{color:#087b6b}.legend span{color:#627c94}.foot{color:#57727b;font-size:13px;margin:17px 0}details{margin-top:13px}summary{cursor:pointer;font-weight:680;color:#0c7163}
+@media(max-width:680px){header>div,main,nav{padding:18px 12px}main{padding-top:0}section{padding:18px 14px}.cards,.selector{grid-template-columns:1fr;gap:9px}.cards>div{padding:13px}.cards b{font-size:23px;float:right;margin-left:10px}.stats{gap:5px}.stats>div{padding:8px 6px;font-size:12px}.stats b{font-size:19px}.stats small{font-size:11px}body{font-size:15px}th,td{font-size:13px;padding:9px}.note{min-width:205px}}
+@media print{body{background:white}nav,.selector{display:none}.scroll,.chart{overflow:visible}section{border:0;padding:13px 0}table{font-size:10px}td,th{padding:6px;font-size:10px}td small,.note{font-size:10px}tr,h2,.cards{break-inside:avoid}h2,h3{break-after:avoid}}
+
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:14px 0 18px}.pair figure{margin:0;border:1px solid #d5e0e5;padding:12px 8px;border-radius:8px}.pair svg{width:100%;min-width:0}.key{display:flex;flex-wrap:wrap;gap:12px;font-size:14px;color:#496073}.key b{color:#00796a}.key span{color:#385478;font-weight:650}figcaption{text-align:center;font-weight:670}details{background:#f4f8f8;padding:16px;border-radius:8px}details[open] summary{margin-bottom:14px}.scroll:focus{outline:2px solid #0e7e6a}li{margin-bottom:.55em}ul{padding-left:22px}th{white-space:normal;vertical-align:bottom}tr:nth-of-type(even) td{background:#f5f8fa}#s6{border-top:5px solid #138676}.foot{line-height:1.75}section{scroll-margin:12px}nav{gap:16px}nav a{white-space:nowrap}strong{font-weight:680}
+@media(max-width:770px){.pair{grid-template-columns:1fr}.scroll{border-right:4px solid #a2c6c1}nav{flex-wrap:wrap;gap:7px 17px}li{margin-bottom:11px}thead th{min-width:95px}thead th:first-child{min-width:140px}td:first-child{min-width:145px;max-width:175px;white-space:normal}.cards b{font-size:21px}.cards>div{line-height:1.95}.cards>div:after{content:'';display:table;clear:both}}
+@media print{body{font-size:11px}header{color:#102e41;background:white}header p,.cards b,.cards>div,header .tag{color:#102e41}.cards>div{background:white;border:1px solid #d1dce0}.cards b{font-size:19px}section{margin-bottom:5px}.pair,figure{break-inside:avoid}h1{font-size:29px}h2{font-size:20px}h3{font-size:17px}th{white-space:normal}summary{display:none}.foot{display:none}.scroll{overflow:visible}td,th{font-size:9px}table{white-space:normal}}
+
+figure{margin:16px 0 19px;background:#f4f8fa;border-radius:8px;padding:15px 14px}figure figcaption{text-align:left;margin-bottom:12px}figure small{margin-top:12px}.bars{display:grid;grid-template-columns:58px 1fr 62px;gap:8px;align-items:center;font-size:14px}.bars>strong{text-align:right}.band{height:30px;position:relative;background:linear-gradient(to right,transparent 42.64%,#8d9fa8 42.64% 43.06%,transparent 43.06%)}.line{display:block;position:absolute;top:13px;border-radius:4px;height:4px}.dot{display:block;position:absolute;top:9px;width:12px;height:12px;transform:translateX(-50%);border-radius:100%;outline:2px solid white}.scale{display:flex;justify-content:space-between;font-size:12px;color:#57727b}figure{print-color-adjust:exact}#s1 tbody tr:nth-child(9) td,#s4 tbody tr:nth-child(1) td{background:#e2f5ef}#s0 p:first-child{font-size:1.12em}#s0 p:last-child{margin-bottom:0}#s0{border-top:5px solid #138676}.cards>div{line-height:1.55}.cards b{margin-bottom:4px}@media(max-width:680px){.cards>div{line-height:1.9}.bars{font-size:12px;grid-template-columns:43px 1fr 43px;gap:5px}figure{padding:10px}.scale{font-size:10px}.cards b{margin-bottom:0}td:first-child{min-width:120px}}
+"""
+def graph():
+ data={}
+ for name in ['out','tempo']:
+  with open(D/name/'bande_conto.csv') as f:
+   for row in csv.DictReader(f):
+    if row['area']=='TR' and row['blocco']=='6':data[row['contrasto']]=row
+ z='<figure><figcaption>Quanto è incerto il vantaggio su DIN?</figcaption><div class="bars">'
+ for tag in ['C','O_7','P_7','PO_7']:
+  r=data[tag+'/DIN'];a,x,b=[float(r[k])*100 for k in ('lo95','delta','hi95')]
+  assert -6<a<0<b<8
+  col='#395b78' if tag=='C' else '#097a6a'
+  fmt=lambda v:f'{v:+.2f}'.replace('.',',').replace('-','−')
+  label=f'Scarto {fmt(x)} punti. Banda da {fmt(a)} a {fmt(b)}.'
+  z+=f'<b>{tag}</b><div class="band" role="img" aria-label="{label}" title="{label}"><i class="line" style="left:{(a+6)/14*100:.3f}%;width:{(b-a)/14*100:.3f}%;background:{col}"></i><i class="dot" style="left:{(x+6)/14*100:.3f}%;background:{col}"></i></div><strong>{fmt(x)}</strong>'
+ return z+'<span></span><div class="scale"><span>−6</span><span>−4</span><span>−2</span><b>0</b><span>+2</span><span>+4</span><span>+6</span><span>+8</span></div></div><small>Punti di CAGR mediano. Il pallino indica lo scarto osservato, il segmento la banda simultanea al 95% della rispettiva famiglia. Tutte le bande attraversano lo zero. La prima riga mostra la prova principale, le altre tre il controllo successivo sul calendario.</small></figure>'
+parts[4]=parts[4].replace('</table></div>','</table></div>'+graph(),1)
+nav=['Sintesi','Prova principale','Rischio','Rientro','Calendario','Stress','Decisione']
+page=f"""<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Perseo ET187 · Il riesame settimanale su TR</title><style>{style}</style></head>
+<body><header><div><div class="tag">Perseo ETF &nbsp; / &nbsp; ET187 &nbsp; / &nbsp; 21 dicembre 2026</div><h1>Quando è utile intervenire tra due piani?</h1>
+<p>Riesame settimanale su Trade Republic · 90 panieri di verifica · 34 mesi di simulazione storica</p>
+<div class="cards"><div><b>−0,04 punti</b>Prova principale rispetto a DIN</div><div><b>+1,78 punti</b>Soli pesi con calendario, esplorativo</div><div><b>4 su 143</b>Modifiche mediane con O_7</div></div></div></header>"""
+page+='<nav>'+''.join(f'<a href="#s{i}">{s}</a>' for i,s in enumerate(nav))+'</nav><main>'
+for i,s in enumerate(parts):
+ page+=f'<section id="s{i}">'+(('<h2>'+s) if i else s)+'</section>'
+page+='</main></body></html>'
+Path(sys.argv[1]).write_text(page,encoding='utf-8')
