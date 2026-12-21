@@ -1,0 +1,3 @@
+# ET194 · Controllo descrittivo aggiuntivo
+
+Dopo aver visto le attribuzioni individuali, prima del calcolo congiunto. I tre massimi contributi relativi delle finaliste contro UNICA sul catalogo TR riguardano produttori minerari di metalli preziosi. Per distinguere l’effetto di un singolo strumento dalla loro esposizione comune, neutralizzare insieme quei tre codici su TR ai pesi osservati. Ripetere tutti i confronti e indicare rendimento annuo ricalcolato e residuo relativo. Nessun nuovo filtro, sostituzione o nuova strategia. La selezione è successiva agli esiti e non copre necessariamente il settore. Codici e fonti degli emittenti restano nel pacchetto privato. Diagnosi separata dal piano e senza variazione della graduatoria.
