@@ -1,5 +1,7 @@
 # Perseo · Registro delle ricerche ET
 
+[ET182 · 900 panieri e 15 componenti](https://github.com/AM1975MA/Test/blob/603995e27cfd3d6fa9c1a1ae979a65ef5c27d2e7/research/perseo_20261124/et/et182/README.md) · [Scelte](https://github.com/AM1975MA/Test/blob/603995e27cfd3d6fa9c1a1ae979a65ef5c27d2e7/research/perseo_20261124/et/et182/out/confronti.csv) · [Misti](https://github.com/AM1975MA/Test/blob/603995e27cfd3d6fa9c1a1ae979a65ef5c27d2e7/research/perseo_20261124/et/et182/out/misti_comuni.csv) · [Archivio](https://github.com/AM1975MA/Test/blob/603995e27cfd3d6fa9c1a1ae979a65ef5c27d2e7/research/perseo_20261124/et/et182/ARCHIVIO.md) · 21 dicembre 2026
+
 [ET181 A–G · Quale dei due ETF merita il peso maggiore?](et181/README.md) · [111 decisioni di sviluppo](et181/previsioni.csv) · [Controlli](et181/verdetto.csv) · 21 dicembre 2026
 
 [ET180 A–I · Ricomposizione per il CAGR](et180/README.md) · [15 layer](et180/layer.csv) · [1.308 combinazioni](et180/griglia.csv) · 20 dicembre 2026
