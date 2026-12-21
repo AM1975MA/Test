@@ -4,7 +4,9 @@
 
 **17 dicembre 2026.** Aprire [stato](../../docs/perseo/STATO.md), [linea di ricerca](../../docs/perseo/LINEA_RICERCA.md) e [registro](../../docs/perseo/REGISTRO.md) sul [ramo attivo](https://github.com/AM1975MA/Test/tree/research/perseo-et-20261214). Verificare il commit più recente. Per un risultato storico usare sempre il commit di quella prova.
 
-**Mandato.** Selezione mensile di ETF acquistabili, stima dei rendimenti e controllo del rischio su tre conti separati. USA in USD, EU e Trade Republic (TR) in EUR. Applicare una regola comune e riportare i risultati per conto. Nessuna autorizzazione a operare sui mercati.
+**Mandato dell’utente dal 21 dicembre 2026.** L’operatività futura interesserà esclusivamente Trade Republic (TR). USA ed Europa servono al confronto statistico. Valutare sui medesimi panieri e periodi la superiorità dei modelli, il contributo di ciascun componente e l’effetto dell’intera ricomposizione. Riportare separatamente i panieri TR e il catalogo TR completo, l’incertezza dopo confronti multipli, i costi e le perdite. I misti di ET182–183 restano studi storici. [Origine della decisione e verifica ET184](https://github.com/AM1975MA/Test/blob/7e0196e26b24b3de282f40b65f7e2ca538e76fe8/research/perseo_20261124/et/et184/README.md).
+
+**Metodo comune.** Selezione mensile di ETF acquistabili, stima dei rendimenti e controllo del rischio su tre conti separati. USA in USD, EU e TR in EUR. Applicare una regola comune e riportare i risultati per conto. Nessuna autorizzazione a operare sui mercati.
 
 **Segno.** [ET122–125](et/et122/README.md) conserva come ipotesi persistenza e accelerazione EU. Mancano evidenze conclusive rispetto a ORIG e al caso. Pesi UNICA invariati.
 
