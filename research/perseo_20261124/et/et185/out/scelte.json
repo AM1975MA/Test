@@ -1,0 +1,29 @@
+{
+  "finali": {
+    "TUTTI": "G1",
+    "MOBILE": "CH",
+    "TR": "DIRETTO",
+    "ESTERI": "DIRETTO"
+  },
+  "temporali": {
+    "2025": {
+      "TUTTI": "G1",
+      "TR": "DIN",
+      "ESTERI": "C0"
+    },
+    "2026": {
+      "TUTTI": "G1",
+      "TR": "DIN",
+      "ESTERI": "C0"
+    }
+  },
+  "sha256": {
+    "PIANO.md": "aee85d80387acdc96237b1ada30f1c8addc0065717a11fcbd490a5a8c05da493",
+    "motore.py": "b39d5b59ebcdfd4799b6af59d9b29e3e4c10dfef1c915bba95239a78a95debcb",
+    "metodi.py": "08f781a535b50f1a40815c148aa01aa275964d3e189b05fd2615143471008ca9",
+    "scelta.py": "58bdba080f3d347c8d7b024ade464afd6c46e624c98c5efba5637616867e48b3",
+    "out/cronologia.csv": "74f38857219972442b6c847742df859122c58b68213657ab91429bbc0e95b24d",
+    "out/selezione.csv": "15382d9ab4d9d79c472bdb65f165579f4f9242ed44e1d0c4be8aa9bbafbe8a93",
+    "out/mesi.json": "b82f170c864fcf6451f6fac8af9cc4f77fed0fb6dacf2f0b64d430914de542d0"
+  }
+}
