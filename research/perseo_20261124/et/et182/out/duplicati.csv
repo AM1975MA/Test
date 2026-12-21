@@ -1,0 +1,4 @@
+left,right,knownISIN1,knownISIN2,commonISIN,commonFamilyLabel
+USA,EU,4,159,0,0
+USA,TR,4,1848,0,0
+EU,TR,159,1848,139,105
