@@ -1,6 +1,7 @@
 // ET28 / D2, IMMEDIATE, azioni frazionarie. Unità contabili interne in decimillesimi.
 #include <algorithm>
 #include <cmath>
+#include <cstdio>
 #include <cstdint>
 #include <vector>
 
@@ -112,7 +113,21 @@ struct Budget {
             if (mid+charge(mid)>val) hi=mid; else lo=mid;
         }
         double fee=charge(lo);
-        return std::abs(val-lo-fee)<=std::max(1e-8,val*1e-10) ? val-fee : -1.;
+        if(std::abs(val-lo-fee)<=std::max(1e-8,val*1e-10))return val-fee;
+        // A una soglia di ticket la funzione discontinua può rendere inesatto
+        // il solo bisezionamento. Risolvere la stessa equazione per iterazione,
+        // partendo dal lato che addebita tutti i ticket. Mai ridurre le tariffe.
+        double net=val-n*ticket;
+        for(int iter=0;iter<50;++iter){
+            double next=val-charge(net);
+            if(next>0. && std::abs(next-net)<1e-14 && std::abs(val-next-charge(next))<1e-13){
+                std::fprintf(stderr,"budget_fixed_point %.16g %.16g %.16g %.16g\n",val,lo,fee,next);
+                return next;
+            }
+            net=next;
+        }
+        std::fprintf(stderr,"budget_failed %.16g %.16g %.16g\n",val,lo,fee);
+        return -1.;
     }
 };
 

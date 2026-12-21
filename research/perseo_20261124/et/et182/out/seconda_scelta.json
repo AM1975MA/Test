@@ -1,0 +1,23 @@
+{
+  "code": "BOTH|0|E0244",
+  "spec": {
+    "rule": "E0244",
+    "typ": "BOTH",
+    "pol": "REF",
+    "trail": 2,
+    "brake": true,
+    "reserve": true,
+    "cap": false,
+    "shock": true,
+    "reentry": true,
+    "down": false
+  },
+  "stats": {
+    "rule": "BOTH|0|E0244",
+    "med": 0.2758331849245398,
+    "p10": 0.12632571178931462,
+    "mean": 0.29107330982980195,
+    "dd90": 0.42470400153168897
+  },
+  "sha": "0ef38cd7c3bf44e72f8d990b0551b8944065fc9323e6bcefeb18574377ea520b"
+}
