@@ -8,10 +8,13 @@ In ogni chat ETF consultare Smart Wiki all’apertura. Cercare ID e domanda negl
 
 ## Esiti e limiti per ciclo
 
+Chat ETF «Verifica a che punto è arrivato l'ultimo test». ET192 del 21 dicembre 2026. **1.** Quattro varianti fissate nel [piano](https://github.com/AM1975MA/Test/blob/94cf78df1480e26998ab78f61cfc2ccee0326ddc/research/perseo_20261124/et/et192/PIANO.md). **2.** [Confronti](https://github.com/AM1975MA/Test/blob/4bd3e8282fabfe860f664ac0a000df201e386ab1/research/perseo_20261124/et/et192/out/principale.csv) su tre cataloghi e 90 panieri per area. **3.** [Verifica](https://github.com/AM1975MA/Test/blob/4bd3e8282fabfe860f664ac0a000df201e386ab1/research/perseo_20261124/et/et192/REVISIONE.md) del rischio, degli stress e dell'incertezza. Concluso sullo storico. Conferma su nuove date ancora aperta.
+
 Chat ETF «Verifica a che punto è arrivato l'ultimo test». ET191 del 21 dicembre 2026. **1.** Ridurre i testi attivi, conservando v174, pagine originali, note, schede e fonti. **2.** Confrontare otto strategie a parità di percorso D2 con Sharpe e Sortino. **3.** Stimare l'incertezza e verificare indipendentemente. [Piano](https://github.com/AM1975MA/Test/blob/0e33811f5dcc0bddc0f53b56bf76769bbba09b54/research/perseo_20261124/et/et191/PIANO.md) · [Programma](https://github.com/AM1975MA/Test/commit/411bc8efb266b9576669a7ef5aa9263f11a72a4b) · [Controlli](https://github.com/AM1975MA/Test/blob/976bba5700f01dcb2ca0670be11cab8333badaa3/research/perseo_20261124/et/et191/REVISIONE.md).
 
 | ID | Esecuzione | Riscontro | Limite e decisione | Fonte |
 |---|---|---|---|---|
+| ET192 | r1 | E0013 modulata passa i tre cataloghi. DIN con difese supera i filtri in 19/90 TR. | Quasi tutto il vantaggio cumulato mediano delle difese su DIN dipende da aprile 2025. | [Rapporto](https://github.com/AM1975MA/Test/blob/4bd3e8282fabfe860f664ac0a000df201e386ab1/research/perseo_20261124/et/et192/README.md) |
 | ET191 | r1 | DIN prima sui 90 TR per entrambi gli indici in 32 configurazioni. | Nessuna delle 96 bande esclude zero. Superiorità inconclusiva. | [Rapporto](https://github.com/AM1975MA/Test/blob/976bba5700f01dcb2ca0670be11cab8333badaa3/research/perseo_20261124/et/et191/README.md) |
 | ET190 | r1 | Solo E0013 passa su tutti i cataloghi a 34 e 58 mesi. | Appena 2/90 terne a 34 mesi. Su TR O_7 passa 32/90. | [Filtri](https://github.com/AM1975MA/Test/blob/7e4784b0765114f9d4f12dccff2c3537637c8670/research/perseo_20261124/et/et190/README.md) |
 | ET189 | r1 | La concentrazione accresce sia rendimento sia calo. | Dipendenza da temi e singoli episodi. | [Omissioni](https://github.com/AM1975MA/Test/blob/b401db62dbf96fb421ba0b23f65c039f134d47c3/research/perseo_20261124/et/et189/README.md) |
