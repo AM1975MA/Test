@@ -1,5 +1,7 @@
 # Perseo · Registro delle ricerche ET
 
+[ET193 · DIN con O_7 e difese di UNICA](https://github.com/AM1975MA/Test/blob/df686255ac7acdbfc1b315b4eeb16578ede1d902/research/perseo_20261124/et/et193/README.md) · [Piano](https://github.com/AM1975MA/Test/blob/197ac7826073c25eca98338bedef32abbbbe9494/research/perseo_20261124/et/et193/PIANO.md) · [Verifiche](https://github.com/AM1975MA/Test/blob/df686255ac7acdbfc1b315b4eeb16578ede1d902/research/perseo_20261124/et/et193/REVISIONE.md) · [Archivio](et193/ARCHIVIO.md) · 21 dicembre 2026
+
 [ET192 · Quattro varianti sui tre mercati](https://github.com/AM1975MA/Test/blob/4bd3e8282fabfe860f664ac0a000df201e386ab1/research/perseo_20261124/et/et192/README.md) · [Piano](https://github.com/AM1975MA/Test/blob/94cf78df1480e26998ab78f61cfc2ccee0326ddc/research/perseo_20261124/et/et192/PIANO.md) · [Verifiche](https://github.com/AM1975MA/Test/blob/4bd3e8282fabfe860f664ac0a000df201e386ab1/research/perseo_20261124/et/et192/REVISIONE.md) · [Archivio](et192/ARCHIVIO.md) · 21 dicembre 2026
 
 [ET191 · Sharpe e Sortino, otto strategie](https://github.com/AM1975MA/Test/blob/976bba5700f01dcb2ca0670be11cab8333badaa3/research/perseo_20261124/et/et191/README.md) · [Piano](https://github.com/AM1975MA/Test/blob/0e33811f5dcc0bddc0f53b56bf76769bbba09b54/research/perseo_20261124/et/et191/PIANO.md) · [Verifiche](https://github.com/AM1975MA/Test/blob/976bba5700f01dcb2ca0670be11cab8333badaa3/research/perseo_20261124/et/et191/REVISIONE.md) · [Archivio](et191/ARCHIVIO.md) · 21 dicembre 2026
