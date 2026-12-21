@@ -1,0 +1,7 @@
+# ET187 · Orizzonte dell'avviso e spazio disponibile nel mese
+
+21 dicembre 2026. Diagnosi successiva sia alla prova primaria sia alla [matrice delle combinazioni](https://github.com/AM1975MA/Test/commit/f6f21473e73f75ae55f58a7e8b1eaa8dc10c9819). La scomposizione delle mosse isolate suggerisce un effetto di calendario. A parità di orizzonte previsionale di cinque sedute il rinnovo può interrompere presto l'azione. La data effettiva del prossimo piano non è ammessa per decidere.
+
+Fissare una sola convenzione semplice prima di calcolare i nuovi conti. Si ammette l'avviso per una modifica simulata se, all'apertura settimanale extra, il primo piano del mese è già passato e tra sette giorni di calendario sarà ancora lo stesso mese. Sette giorni equivalgono a una settimana e non garantiscono cinque aperture in presenza di festività o piani straordinari. Non cambiare durata, ampiezza, preferenze, soglie o frequenza massima. Applicare separatamente a O, P e P+O. Contare date ammesse e interruzioni effettive prima della quinta seduta soltanto a posteriori.
+
+Confrontare ciascuna delle tre modalità con DIN e con la stessa senza filtro, su TR e su tutti i 270 panieri. Dodici differenze con bande simultanee secondo il piano iniziale. Ripetere stress, esclusioni, finestre e cataloghi. Anche in caso di esito favorevole, conservare come ipotesi nata dopo l'esame dello storico. Nessuna scansione di soglie né cambiamenti operativi.
