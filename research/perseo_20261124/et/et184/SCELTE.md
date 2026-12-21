@@ -1,0 +1,7 @@
+# ET184 · Scelte fissate prima del riscontro sulle repliche 71–100
+
+21 dicembre 2026. Chat ETF dopo ET183. [Piano iniziale](PIANO.md). Le 190 ricette distinte comprendono i 24 modelli, le 160 combinazioni e i controlli locali dopo rimozione dei duplicati. Intervengono sulle decisioni del singolo conto. Nessuna combinazione di capitali tra aree.
+
+- Nei 630 panieri di scelta la graduatoria per stabilità sulle 47 finestre seleziona V, ovvero E0444 standard con inversione sulla previsione positiva del vantaggio netto. Il CAGR dell'intero periodo seleziona S10, E0344 senza shock con scambio F7 finale, senza C, tetto di crisi o vincolo di cluster nel ripiego. Il filtro dei 12 vincoli sul P90 lascia due regole, UNICA e F7. La scelta vincolata è F7.
+- Dai soli 420 USA/EU sui risultati di conto la scelta a finestre è E0244_00000. Dai 210 TR è E0344_10000. Le cinque cifre indicano vincolo di cluster nel ripiego, scambio finale F7, C, tetto, shock. Uno significa acceso. I titolari F7 a monte rimangono in entrambe le alternative.
+- [Scelte statiche e annuali](out/scelte.json) con [impronta](out/sigillo.txt) e [punteggi completi](out/selezione.csv). 22, 34, 46 indicano i tagli fino al novembre precedente il 2024, 2025 e 2026. I dati dei vecchi test su tutte le composizioni erano già noti. Nessun nuovo punteggio ET184 sui 270 usato per scegliere. Il risultato di questo congelamento è una scelta da mettere alla prova, senza promozione.
