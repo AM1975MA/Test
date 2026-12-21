@@ -1,5 +1,7 @@
 # Perseo · Registro delle ricerche ET
 
+[ET181 A–G · Quale dei due ETF merita il peso maggiore?](et181/README.md) · [111 decisioni di sviluppo](et181/previsioni.csv) · [Controlli](et181/verdetto.csv) · 21 dicembre 2026
+
 [ET180 A–I · Ricomposizione per il CAGR](et180/README.md) · [15 layer](et180/layer.csv) · [1.308 combinazioni](et180/griglia.csv) · 20 dicembre 2026
 
 [ET179 A–E · Dal Brier alle decisioni effettive di L03](et179/README.md) · [Acquisizione P01](et179/AVANTI.md) · 20 dicembre 2026
