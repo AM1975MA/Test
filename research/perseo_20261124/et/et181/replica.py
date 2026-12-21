@@ -30,7 +30,7 @@ if __name__=='__main__':
                 if n.startswith('et12/'):
                     assert (root/n).resolve().is_relative_to(root.resolve())
                     archive.extract(n,root)
-        for mod in 'base coppie stime simula valuta sensibilita diagnosi'.split():
+        for mod in 'base coppie stime simula valuta sensibilita diagnosi verdetto'.split():
             print('Avvio',mod,flush=True)
             subprocess.run([sys.executable,d/(mod+'.py')],cwd=root,check=True,env=dict(os.environ,OPENBLAS_NUM_THREADS='1',MKL_NUM_THREADS='1',OMP_NUM_THREADS='1',PYTHONDONTWRITEBYTECODE='1'))
         check(d,'risultati.sha256')
