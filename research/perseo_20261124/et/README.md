@@ -1,5 +1,7 @@
 # Perseo · Registro delle ricerche ET
 
+[ET194 · Tre finaliste per TR](https://github.com/AM1975MA/Test/blob/81feefc31a12f2162c435bdf7acefcc9fd21914c/research/perseo_20261124/et/et194/README.md) · [Piano](https://github.com/AM1975MA/Test/blob/7d22884d6829dfe53faab873fcc4720b7367cd69/research/perseo_20261124/et/et194/PIANO.md) · [Verifiche](https://github.com/AM1975MA/Test/blob/81feefc31a12f2162c435bdf7acefcc9fd21914c/research/perseo_20261124/et/et194/REVISIONE.md) · [Archivio](et194/ARCHIVIO.md) · 21 dicembre 2026
+
 [ET193 · DIN con O_7 e difese di UNICA](https://github.com/AM1975MA/Test/blob/df686255ac7acdbfc1b315b4eeb16578ede1d902/research/perseo_20261124/et/et193/README.md) · [Piano](https://github.com/AM1975MA/Test/blob/197ac7826073c25eca98338bedef32abbbbe9494/research/perseo_20261124/et/et193/PIANO.md) · [Verifiche](https://github.com/AM1975MA/Test/blob/df686255ac7acdbfc1b315b4eeb16578ede1d902/research/perseo_20261124/et/et193/REVISIONE.md) · [Archivio](et193/ARCHIVIO.md) · 21 dicembre 2026
 
 [ET192 · Quattro varianti sui tre mercati](https://github.com/AM1975MA/Test/blob/4bd3e8282fabfe860f664ac0a000df201e386ab1/research/perseo_20261124/et/et192/README.md) · [Piano](https://github.com/AM1975MA/Test/blob/94cf78df1480e26998ab78f61cfc2ccee0326ddc/research/perseo_20261124/et/et192/PIANO.md) · [Verifiche](https://github.com/AM1975MA/Test/blob/4bd3e8282fabfe860f664ac0a000df201e386ab1/research/perseo_20261124/et/et192/REVISIONE.md) · [Archivio](et192/ARCHIVIO.md) · 21 dicembre 2026
