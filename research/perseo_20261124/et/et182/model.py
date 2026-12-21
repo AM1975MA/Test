@@ -105,6 +105,8 @@ def learn(t):
 def train(task):
  typ,r=task
  dat=np.concatenate([learn(path(m,r,typ)) for m in M])
+ return from_pairs(dat)
+def from_pairs(dat):
  pred=np.full((len(dat),2),np.nan); elig=np.isfinite(dat).all(1);month=dat[:,9].astype(int);region=dat[:,11].astype(int)
  for q in range(pd.Period('2024-01','M').ordinal,pd.Period('2026-11','M').ordinal,3):
   tr=elig&(dat[:,10]<q);te=np.isfinite(dat[:,:6]).all(1)&(month>=q)&(month<q+3)

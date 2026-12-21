@@ -1,0 +1,15 @@
+{
+  "code": "NO_CLUSTER|0|E0344",
+  "spec": {
+    "rule": "E0344",
+    "typ": "NO_CLUSTER",
+    "pol": "REF",
+    "trail": 2,
+    "brake": true,
+    "reserve": true,
+    "cap": false,
+    "shock": false,
+    "reentry": true,
+    "down": false
+  }
+}

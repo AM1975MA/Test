@@ -7,9 +7,13 @@ def data():
  x=pd.read_csv(OUT/'mesi.csv.gz');d=pd.read_csv(OUT/'conti.csv.gz')
  x=x[(x.scenario=='base')&(x.r>0)];d=d[(d.scenario=='base')&(d.r>0)]
  return d.merge(x,on=['r','name','market','scenario'],validate='1:1')
-def bootstrap(d):
+def bootstrap(d,secondary=False):
  rng=np.random.default_rng(20261221)
  diffs=[(n,'UNICA') for n in ['MAIN','EXTRA','MAX900','E0414','E0013','E14']]+[('E0414+C','E0414'),('E14+C','E14'),('C','base'),('MAIN','base'),('M_C','MAIN')]
+ if secondary:
+  u=pd.read_csv(OUT/'post_conti.csv.gz');v=pd.read_csv(OUT/'pareggio.csv.gz')
+  d=pd.concat([d,u[u.scenario=='base'],v[v.scenario=='base']],ignore_index=True)
+  diffs=[('POST','UNICA'),('POST','EXTRA'),('POST','MAIN'),('EXTRA','MAIN'),('EXTRA','E0244_F7'),('M_no_shock','MAIN'),('MAIN','M_cap'),('MAIN','M_cluster'),('E0013+C','E0013'),('EXTRA','E0414'),('M_no_shock','UNICA')]
  tables={n:d[d.name==n].sort_values(['market','r'])[MONTH].values for n in set(sum(([n,b] for n,b in diffs),[]))}
  out=[]
  for length in (6,3,12):
@@ -22,11 +26,11 @@ def bootstrap(d):
    proj={n:np.expm1(K@v.T/Y) for n,v in tables.items()}
    return np.array([np.median(proj[a]-proj[b],axis=1) for a,b in diffs]).T
   result=np.vstack([sim(k) for k in np.array_split(ks,30)])
-  sd=result.std(0,ddof=1);alpha=np.quantile(np.max(np.abs((result-original)/sd),axis=1),.95)
+  sd=result.std(0,ddof=1);alpha=np.quantile(np.max(np.abs((result-original)/np.where(sd>1.e-14,sd,np.inf)),axis=1),.95)
   for j,(a,b) in enumerate(diffs):
    v=tables[a]-tables[b];omit=np.sort(v,axis=1)[:,:-3].sum(1)*58/55/Y
    out.append([a,b,length,count,original[j],*np.percentile(result[:,j],[2.5,97.5]),original[j]-alpha*sd[j],original[j]+alpha*sd[j],np.median(omit),np.mean(omit>1e-10)])
- write(pd.DataFrame(out,columns='strategy vs block n medDelta p025 p975 lowerSim upperSim medianTrimLogPa winTrim'.split()),'blocchi.csv')
+ write(pd.DataFrame(out,columns='strategy vs block n medDelta p025 p975 lowerSim upperSim medianTrimLogPa winTrim'.split()),'blocchi_post.csv' if secondary else 'blocchi.csv')
 def ticks(d):
  out=[];extra=[];over=[]
  for m in M:
@@ -88,4 +92,6 @@ def mix(d):
  write(pd.DataFrame(raw,columns='strategy group usd_change turnover_cost r cagr dd_month vol'.split()),'misti_dettaglio.csv.gz')
  write(pd.DataFrame(co,columns='name a b p10 med p90'.split()),'correlazioni.csv')
 if __name__=='__main__':
- d=data();mix(d);ticks(d);bootstrap(d)
+ d=data()
+ if 'post' in sys.argv:bootstrap(d,True)
+ else:mix(d);ticks(d);bootstrap(d)
