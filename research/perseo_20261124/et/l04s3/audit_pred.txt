@@ -1,0 +1,6 @@
+USA MSR righe 87324 scarti massimi M S R 7.7715612e-16 7.6327833e-16 1.6237012e-15 campione a rotazione 83877 ingressi P01 2584
+USA calibrazioni P01 34 sistemi 2 sottoinsiemi 8 probabilità 82688 scarti massimi p q 7.7958051e-10 4.1303894e-10
+EU MSR righe 166567 scarti massimi M S R 6.4392935e-15 3.2959746e-16 3.2612801e-16 campione a rotazione 93360 ingressi P01 5054
+EU calibrazioni P01 34 sistemi 2 sottoinsiemi 8 probabilità 161728 scarti massimi p q 6.6441852e-12 3.0734854e-10
+TR MSR righe 1457149 scarti massimi M S R 7.5495166e-15 6.3837824e-16 1.0547119e-15 campione a rotazione 93360 ingressi P01 47450
+TR calibrazioni P01 34 sistemi 2 sottoinsiemi 8 probabilità 1518400 scarti massimi p q 3.8091752e-12 5.4095506e-10
