@@ -1,0 +1,3 @@
+# EQ04 · Diagnosi posteriore sulla variante di mercato
+
+Dopo aver visto che WM cambia soltanto sette Top 10 ed è il migliore per CAGR a dieci titoli, confrontare su 34 mesi di conto WM e W contro L e TCM. Quantificare quanti mesi favoriscono ciascuna variante, individuare i titoli diversi e rimuovere a turno un mese dai rendimenti già prodotti per verificare la fragilità del vantaggio. Misurare il rapporto tra patrimoni finali e la sua sensibilità in 10.000 ricampionamenti appaiati a blocchi circolari di tre mesi. Il confronto è esplorativo e non sostituisce i criteri del piano. Nessun altro addestramento.
