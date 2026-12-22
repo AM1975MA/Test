@@ -1,0 +1,5 @@
+area,checked_weights,checked_orders,delays,longest_extra_delay,unaltered_USA,n_accounts
+AZ,4998,74380,0,0,True,588
+TR,21658,319716,1238,13,False,2548
+EU,21658,288632,0,0,False,2548
+USA,21658,277376,0,0,True,2548
