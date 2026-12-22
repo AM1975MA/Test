@@ -1,0 +1,13 @@
+area,modello,gruppo,ingressiFasciaBassa,immediati,rinviati,sbloccatiDopo,maiSbloccatiNelPeriodo
+TR,UNICA/UO,catalogo,14,4,10,6,4
+TR,UNICA/UO,panieri,1182,471,711,432,279
+TR,X,catalogo,14,4,10,6,4
+TR,X,panieri,1118,445,673,416,257
+EU,UNICA/UO,catalogo,6,2,4,4,0
+EU,UNICA/UO,panieri,778,386,392,383,9
+EU,X,catalogo,6,2,4,4,0
+EU,X,panieri,803,375,428,419,9
+USA,UNICA/UO,catalogo,12,5,7,5,2
+USA,UNICA/UO,panieri,1028,401,627,530,97
+USA,X,catalogo,12,5,7,5,2
+USA,X,panieri,969,385,584,491,93
