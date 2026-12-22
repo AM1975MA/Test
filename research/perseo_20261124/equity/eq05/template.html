@@ -1,0 +1,68 @@
+<!doctype html><html lang="it"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EQ05 · Gestione del rischio sulle coppie di EQ02</title>
+<style>
+*{box-sizing:border-box}body{font:16px/1.48 system-ui,sans-serif;color:#142f3e;background:#edf2f2;max-width:970px;margin:auto;padding:20px}
+header,section{background:white;border-radius:15px;padding:clamp(14px,3vw,26px);margin-bottom:16px}
+header{background:#122f40;color:white}header small{color:#8ed8cc;letter-spacing:.1em}h1{font-size:clamp(26px,4.4vw,40px);line-height:1.13;letter-spacing:-.03em;margin:12px 0}
+h2{font-size:21px;margin:0 0 8px}h3{margin:14px 0 6px;font-size:17px}p{margin:7px 0}small,footer{font-size:13px;color:#405867}
+label{font-size:14px;display:inline-block;margin:8px 12px 8px 0}select{font:inherit;background:#f6fafb;border:1px solid #9cadb5;border-radius:6px;padding:6px;max-width:100%}
+.scroll{overflow:auto}table{width:100%;border-collapse:collapse;font-size:14px;white-space:nowrap;font-variant-numeric:tabular-nums}th,td{font-weight:400;text-align:right;padding:8px 5px;border-bottom:1px solid #e4eaed}th{color:#476171;font-size:13px}th:first-child,td:first-child{text-align:left}
+.tag{display:inline-block;border-radius:5px;text-align:center;padding:2px 6px;min-width:24px;font-weight:650}
+.p1,.p8{background:#e2ebff;color:#21559c}.p2,.p3{background:#c9f0e2;color:#055945}.p4,.p5{background:#ffebc1;color:#755014}.p6,.p7{background:#ffd9d1;color:#902f24}
+.up{color:#007157}.dn{color:#ac402c}.legend{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:7px;font-size:13px;margin:15px 0}
+#heat td:last-child,#heat th:last-child{background:#eff4f6}.focus{background:#ecf7f3}svg{display:block;width:100%;margin:12px 0}.hint{background:#edf5f5;padding:12px;border-radius:6px;font-size:14px}
+@media(max-width:550px){body{padding:8px}td,th{font-size:12px;padding:6px 3px}.legend{grid-template-columns:1fr 1fr;font-size:12px}.tag{padding:2px;min-width:20px}}
+</style>
+
+<style>#cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:7px;margin:12px 0}#cards div{background:#edf5f5;padding:11px;border-radius:9px}#cards b{display:block;font-size:21px}b strong{font-weight:550}#history td:last-child{background:#e8f0f3}.legend{grid-template-columns:repeat(2,1fr)}.legend span{font-size:13px}</style>
+<header><small>PERSEO · EQ05 · AZIONI USA</small><h1>Quanto rischio tenere sulle coppie di EQ02?</h1>
+<p>34 decisioni mensili · 142 letture settimanali · 1.000 azioni</p></header>
+<section><h2>Confronto dei conti</h2>
+<p>La variante D riduce il calo massimo mantenendo i titoli scelti da EQ02. Nessuna variante supera tutti e cinque i criteri del piano.</p>
+<label>Variante in evidenza<br><select id="model"><option value="D">D · Esposizione complessiva</option><option value="A">A · Penalizzazione</option><option value="B">B · Pesi individuali</option><option value="C">C · Sostituzione</option></select></label>
+<label>Esecuzione<br><select id="sc"><option value="base">0,15% e 1 USD</option><option value="costo">0,30% e 1 USD</option><option value="ritardo">0,15% e 1 USD, ritardo 1 seduta</option><option value="insieme">0,30% e 1 USD, ritardo 1 seduta</option></select></label>
+<div id="cards" aria-live="polite"></div><small id="summary"></small>
+<div id="graph"></div>
+<div class="legend"><span style="color:#007661">━ Lettura settimanale</span><span style="color:#3f5994">━ Sola lettura mensile</span><span style="color:#9e591c">━ EQ02 al 50/50</span></div>
+<small>Patrimonio in USD alle aperture mensili, dopo gli attriti simulati. Il calo massimo è misurato su tutte le aperture giornaliere.</small>
+<div class="scroll"><table><thead><tr><th>Regola</th><th>CAGR</th><th>Calo max</th><th>Sharpe</th><th>Sortino</th><th>2026*</th><th>Investito¹</th></tr></thead><tbody id="metrics"></tbody></table></div>
+<p><small>* Dal 2 gennaio al 2 novembre. ¹ Media dei pesi obiettivo investiti ai piani. Il suffisso m indica la variante con sole osservazioni mensili. Il controllo EQ02 conserva i titoli finali, compreso F7, con pesi uguali.</small></p>
+<p class="hint">A penalizza i titoli più a rischio. B riduce separatamente i due pesi. C sostituisce al massimo un titolo se il deterioramento persiste e la riserva è meno rischiosa. D mantiene la coppia e riduce l’investimento in base al mercato e ai due gruppi.</p></section>
+<section><h2>Dentro la decisione</h2>
+<label>Piano alla seconda apertura del mese<br><select id="date"></select></label>
+<div class="scroll"><table><thead><tr><th>Regola</th><th>Primo titolo</th><th>Secondo titolo</th><th>Liquidità</th></tr></thead><tbody id="choices"></tbody></table></div>
+<h3>Le fasi dei due titoli originari</h3>
+<p>Le colonne S mostrano le settimane dalla più lontana alla più recente. La colonna finale mostra il segnale della vigilia. Il rischio va da 0 a 1 ed è un punteggio, non una probabilità.</p>
+<div id="history"></div><div class="legend" id="legend"></div>
+</section>
+<section><h2>Liquidità e rischio</h2><p>Nello scenario base, D ha investito in media il 70,53% e ha subito un calo massimo del 35,47%. Con il 70% fisso, scelto come controllo dopo aver osservato i risultati, il calo è stato del 41,99%. La riduzione del rischio dipende in parte dalla liquidità.</p>
+<p>Il confronto su 20 sottocampioni di 800 titoli favorisce D sul calo massimo in tutti i casi, sul CAGR solo in 4. I campioni si sovrappongono.</p></section>
+<footer>Simulazione con patrimonio iniziale di 10.000 USD, quote frazionarie e liquidità infruttifera. Nessuno stop, imposta o cambio. Universo IWV ricostruito a dicembre 2026 dopo la fine del periodo. Nessun ordine reale.</footer>
+<script>
+const acc=__ACC__,mo=__MO__,de=__DE__,path=__PATH__,el=x=>document.getElementById(x);
+const titles=['Accumulazione','Inizio rialzo','Accelerazione rialzista','Rialzo maturo','Distribuzione','Inizio ribasso','Accelerazione ribassista','Esaurimento ribassista'];
+const num=x=>x.toFixed(2).replace('.',','),pct=x=>num(100*x)+'%',money=x=>Math.round(x).toLocaleString('it-IT')+' USD';
+const chip=x=>'<span class="tag p'+x+'" title="'+titles[x-1]+'">'+x+'</span>';
+el('legend').innerHTML=titles.map((z,i)=>'<div>'+chip(i+1)+' '+z+'</div>').join('');
+el('date').innerHTML=de.filter(r=>r[0]==='EQ02').reverse().map(r=>'<option value="'+r[1]+'">'+r[1].split('-').reverse().join('/')+'</option>').join('');
+const row=(s,a)=>'<tr class="'+(s===el('model').value?'focus':'')+'"><td><b>'+s.replace('_',' ')+'</b></td>'+a.map(x=>'<td>'+x+'</td>').join('')+'</tr>';
+function plan(){
+ const d=el('date').value;
+ el('choices').innerHTML=de.filter(r=>r[1]===d).map(r=>row(r[0],[r[2]+' '+pct(r[4]),r[3]+' '+pct(r[5]),pct(r[6])])).join('');
+ el('history').innerHTML=path.filter(r=>r[0]===d).map(r=>'<h3>'+r[1]+' · rischio '+num(r[5])+'</h3><div class="scroll"><table><thead><tr><th>Livello</th>'+r[2].split('>')[0].split('-').map((v,i)=>'<th>S'+(i+1)+'</th>').join('')+'<th>Vigilia</th></tr></thead><tbody>'+['Titolo','Gruppo','SPY'].map((l,i)=>'<tr><td>'+l+'</td>'+r[2+i].split(/[->]/).map(s=>'<td>'+chip(s)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>').join('');
+}
+function draw(){
+ const m=el('model').value,sc=el('sc').value,all=acc.filter(r=>r[1]===sc),r=all.find(x=>x[0]===m);
+ el('cards').innerHTML=[['Capitale finale',money(r[6])],['CAGR',pct(r[2])],['Calo massimo',pct(r[3])],['Sharpe',num(r[4])]].map(([k,v])=>'<div><small>'+k+'</small><b>'+v+'</b></div>').join('');
+ el('summary').textContent='Variante '+m+' con memoria settimanale · '+r[9]+' ordini simulati';
+ el('metrics').innerHTML=all.map(r=>row(r[0],[pct(r[2]),pct(r[3]),num(r[4]),num(r[5]),pct(r[7]),pct(r[8])])).join('');
+ const curves=['EQ02',m+'_m',m].map(s=>[10000,...mo.filter(q=>q[0]===s&&q[1]===sc).map(q=>q[3])]);
+ const hi=Math.ceil(Math.max(...curves.flat())/5000)*5000,y=v=>235-215*v/hi;
+ let z='<svg viewBox="0 0 660 270" role="img" aria-label="Patrimonio alle aperture mensili">';
+ for(let i=0;i<5;i++){let v=hi*i/4;z+='<path stroke="#d4dfe2" d="M75 '+y(v)+'H640"/><text fill="#526775" font-size="16" text-anchor="end" x="68" y="'+(y(v)+5)+'">'+Math.round(v).toLocaleString('it-IT')+'</text>'}
+ curves.forEach((v,j)=>{z+='<polyline stroke="'+['#9e591c','#3f5994','#007661'][j]+'" points="'+v.map((q,i)=>(75+i*565/34)+','+y(q)).join(' ')+'" fill="none" stroke-width="3"/>'});
+ el('graph').innerHTML=z+'<g font-size="16" fill="#446170"><text x="75" y="257">gen 24</text><text x="260" y="257">gen 25</text><text x="460" y="257">gen 26</text><text x="580" y="257">nov 26</text></g></svg>';
+ plan();
+}
+el('date').onchange=plan;el('model').onchange=el('sc').onchange=draw;draw();
+</script></html>
