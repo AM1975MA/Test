@@ -1,0 +1,9 @@
+# Replica di ET198 ed ET199
+
+Il pacchetto contiene il rapporto, et198 con sorgenti e aggregati e tmp198 con piani, maschere, tagli, sostituzioni, patrimoni, distribuzioni ed eseguiti. Nessun programma binario è necessario nell’archivio. I dati privati restano nella Library del progetto.
+
+1. Per leggere e controllare il pacchetto dopo l’estrazione eseguire `sha256sum -c et198/SHA256SUMS` dalla radice estratta. Aprire Perseo_ET198_ET199.html in un browser.
+2. Per ripetere da zero predisporre due cartelle affiancate, lab e input. Copiare in lab la sola cartella et198. Disporre i cinque ZIP di [FONTI.txt](FONTI.txt) nei percorsi indicati relativamente a lab. I quattro pacchetti Perseo sono in input/ETF e OLC108 in input.
+3. Da lab eseguire `bash et198/replica.sh`. Le 21 tabelle pubbliche vengono confrontate con [RISULTATI.txt](RISULTATI.txt). Il motore viene compilato a partire da ET196. Il filtro, la selezione e gli avvisi riutilizzano i moduli precedenti. I dati ET197 servono anche alla verifica dell'ordinamento di riferimento. Per generare il rapporto eseguire `python et198/rapporto.py` e `sha256sum -c et198/RAPPORTO.txt`.
+
+Ambiente verificato con Linux, Bash, unzip, sha256sum, g++, Python 3.12.16, NumPy 2.3.5, pandas 2.2.3 e SciPy 1.17.0. I file gzip di lavoro possono avere marcature temporali diverse. I rendimenti e i cali nei CSV sono espressi in frazioni. Nel confronto ET199 le prime 90 righe sono i panieri TR originali filtrati, la riga di indice 90 il catalogo filtrato, da 91 a 180 i controlli casuali e 181 la replica di verifica del catalogo integrale. I codici A199 e L199 indicano rispettivamente prezzi nominali senza limite e con limite. Qd e Sd sono diagnosi successive. Il controvalore tagliato somma quantità finanziabili eccedenti il limite per il prezzo di apertura, anche su interventi ripetuti. Non è una perdita di patrimonio.
