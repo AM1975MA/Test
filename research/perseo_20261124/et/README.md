@@ -1,5 +1,7 @@
 # Perseo · Registro delle ricerche ET
 
+[ET195 · Dipendenza dai settori](https://github.com/AM1975MA/Test/blob/0ea4890fd3334370a047590c5134a2322ebd0701/research/perseo_20261124/et/et195/README.md) · [Piano](https://github.com/AM1975MA/Test/blob/184fb8b8d78c5ff89b5f77e61dfd5a3c8deb4bcd/research/perseo_20261124/et/et195/PIANO.md) · [Verifiche](https://github.com/AM1975MA/Test/blob/0ea4890fd3334370a047590c5134a2322ebd0701/research/perseo_20261124/et/et195/REVISIONE.md) · [Archivio](et195/ARCHIVIO.md) · 22 dicembre 2026
+
 [ET194 · Tre finaliste per TR](https://github.com/AM1975MA/Test/blob/81feefc31a12f2162c435bdf7acefcc9fd21914c/research/perseo_20261124/et/et194/README.md) · [Piano](https://github.com/AM1975MA/Test/blob/7d22884d6829dfe53faab873fcc4720b7367cd69/research/perseo_20261124/et/et194/PIANO.md) · [Verifiche](https://github.com/AM1975MA/Test/blob/81feefc31a12f2162c435bdf7acefcc9fd21914c/research/perseo_20261124/et/et194/REVISIONE.md) · [Archivio](et194/ARCHIVIO.md) · 21 dicembre 2026
 
 [ET193 · DIN con O_7 e difese di UNICA](https://github.com/AM1975MA/Test/blob/df686255ac7acdbfc1b315b4eeb16578ede1d902/research/perseo_20261124/et/et193/README.md) · [Piano](https://github.com/AM1975MA/Test/blob/197ac7826073c25eca98338bedef32abbbbe9494/research/perseo_20261124/et/et193/PIANO.md) · [Verifiche](https://github.com/AM1975MA/Test/blob/df686255ac7acdbfc1b315b4eeb16578ede1d902/research/perseo_20261124/et/et193/REVISIONE.md) · [Archivio](et193/ARCHIVIO.md) · 21 dicembre 2026
