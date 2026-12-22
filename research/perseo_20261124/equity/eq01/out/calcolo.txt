@@ -1,0 +1,6 @@
+Prefisso verificato: 1382 sedute, 19 decisioni, 21 universi
+Eventi 34 piani 21 F7 attivi su universo completo 1 D e N discordi 9
+Corrispondenza fino al 2025-07-02 incluse perturbazioni dell'ultima barra
+Pesi e dati pronti (21, 4, 1718, 2) O_7 [   0 1409 1415    0]
+Conti riconciliati 336 135848 ordini
+Completate 16 combinazioni e 36 confronti ricampionati
