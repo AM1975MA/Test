@@ -4,6 +4,8 @@
 
 ## Priorità ed esiti dello storico
 
+[EQ09](https://github.com/AM1975MA/Test/blob/33ce619d645d8762bfb9a0cb8e7536429f17ea7e/research/perseo_20261124/equity/eq09/README.md) · Con le stesse coppie, mantenere il taglio pieno di EQ08-B sulle azioni. E legata alla volatilità passa i criteri in tutte le aree ETF. TR E 30,34% contro D3 23,90% di CAGR mediano, ma calo minore solo in 32/90 e vantaggio su B al 50% invertito dal ritardo. EU D agli estremi, ETF USA B al 50%. Validare su nuovi dati TR.
+
 [EQ08](https://github.com/AM1975MA/Test/blob/ec848c5c39179dcf79f1ce7f735d260211103e03/research/perseo_20261124/equity/eq08/README.md) · Con le stesse coppie e quota D3, B migliora il CAGR mediano da 32,20% a 51,42% sulle azioni e da 25,03% a 26,70% sugli ETF USA. Su TR scende da 23,90% a 18,63%. A difende meglio in 78/90 TR. C–E non superano i criteri in alcuna area. Prima elaborazione EU/TR invalidata per la maschera delle chiusure. Verificare B negli USA e il costo della protezione su TR.
 
 [EQ07](https://github.com/AM1975MA/Test/blob/6e23ac3866e89e8b4250d0a55a7cb8f9b44cc187/research/perseo_20261124/equity/eq07/README.md) · Sul catalogo D3 batte le sei varianti per CAGR, Sharpe e Sortino in base. A sacrifica 9,42 punti di CAGR per ridurre il calo di 2,95. Aggiungere il titolo (E) porta il CAGR al 52,25% e il calo al 34,25%. F aiuta in tre rientri del 2025 e peggiora tutti e quattro nel 2026. A e D3 da verificare su date nuove.

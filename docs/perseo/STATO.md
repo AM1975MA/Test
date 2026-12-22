@@ -1,10 +1,12 @@
 # Perseo ETF · Ripresa del 22 dicembre 2026
 
-Ultime prove verificate · ET205 per ETF ed EQ08 per azioni ed ETF
+Ultime prove verificate · ET205 per ETF ed EQ09 per azioni ed ETF
 
 **Ogni chat ETF** apre Smart Wiki, verifica il ramo [research/perseo-et-20261214](https://github.com/AM1975MA/Test/tree/research/perseo-et-20261214) e aggiorna solo le novità in Space, Markdown unico e Test prima di chiudere. Conservare le note manuali.
 
 **Mandato.** Solo TR per la futura operatività. USA ed EU come controlli separati. UNICA riferimento, ORIG graduatoria, F7 titolari, E14 candidata. V01 ferma, phase1 e confronti casuali sospesi. Nessun ordine.
+
+**[EQ09 · Intensità](https://github.com/AM1975MA/Test/blob/33ce619d645d8762bfb9a0cb8e7536429f17ea7e/research/perseo_20261124/equity/eq09/README.md)** · Azioni, conservare EQ08-B con protezione piena. ETF, E per volatilità supera i criteri in tutte le aree. Fra le ammesse guida E su TR, D in EU e B negli USA. TR E migliora il rendimento in 90/90 contro D3 e il calo in 32/90. Con una seduta di ritardo B al 50% supera E per scarto mediano. Verificare entrambe su TR con D3, EQ08-A e UNICA su dati nuovi. Nessuna promozione.
 
 **[EQ08 · Azioni ed ETF](https://github.com/AM1975MA/Test/blob/ec848c5c39179dcf79f1ce7f735d260211103e03/research/perseo_20261124/equity/eq08/README.md)** · B conserva la quota complessiva di D3 e cambia la ripartizione. Supera i criteri di ricerca su azioni ed ETF USA. Su TR migliora il CAGR in 2 panieri su 90. Tenere A come confronto difensivo su TR, con D3 e il controllo 50/50. Nessuna sostituzione di UNICA. ET206 resta sospeso.
 
