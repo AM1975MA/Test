@@ -1,0 +1,10 @@
+m,first,other,n,positive,median
+TR,O_dec,A2_dec,90,90,4.0856501
+TR,O_dec,AO_dec,90,88,1.9444642
+TR,O_dec,common,90,11,-0.95264925
+EU,O_dec,A2_dec,90,30,-1.52791
+EU,O_dec,AO_dec,90,19,-1.6756252
+EU,O_dec,common,90,13,-2.1510579
+USA,O_dec,A2_dec,90,77,6.783989
+USA,O_dec,AO_dec,90,62,2.730408
+USA,O_dec,common,90,78,4.8379072
