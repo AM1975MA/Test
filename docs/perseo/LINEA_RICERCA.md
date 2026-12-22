@@ -4,6 +4,8 @@
 
 ## Priorità ed esiti dello storico
 
+[EQ07](https://github.com/AM1975MA/Test/blob/6e23ac3866e89e8b4250d0a55a7cb8f9b44cc187/research/perseo_20261124/equity/eq07/README.md) · Sul catalogo D3 batte le sei varianti per CAGR, Sharpe e Sortino in base. A sacrifica 9,42 punti di CAGR per ridurre il calo di 2,95. Aggiungere il titolo (E) porta il CAGR al 52,25% e il calo al 34,25%. F aiuta in tre rientri del 2025 e peggiora tutti e quattro nel 2026. A e D3 da verificare su date nuove.
+
 [EQ06](https://github.com/AM1975MA/Test/blob/d8151541471f403e3fcdf71d952fe583e3df515b/research/perseo_20261124/equity/eq06/README.md) · D3 riduce l’esposizione in 18/34 piani. CAGR 63,17% e calo 31,57%, contro 42,84% e 42,79% con lo stesso peso medio fisso del 71,71% stimato ex post. Il vantaggio di rendimento su EQ02 si inverte escludendo marzo 2025. Nelle 20 maschere CAGR mediano 32,20% e calo mediano 37,88%. Da validare fuori campione.
 
 [EQ05](https://github.com/AM1975MA/Test/blob/0f18e3108019af78fb2bc7892a00a278fcd33fef/research/perseo_20261124/equity/eq05/README.md) · Con ranking EQ02, ridurre l'esposizione (D) abbassa il calo di 19,25 punti e il CAGR di 12,18. Contro l'esposizione media dei piani precedenti, D riduce il calo di 5,92 punti e il CAGR di 1,83. La memoria settimanale non migliora in modo stabile la sola lettura mensile. C peggiora il CAGR in tutte le 20 maschere.
