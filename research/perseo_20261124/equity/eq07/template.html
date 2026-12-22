@@ -1,0 +1,65 @@
+<!doctype html><html lang="it"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EQ07 · Quali segnali proteggono la coppia?</title>
+<style>.ref{background:#e8f0fa}select{font-size:16px}td:first-child,th:first-child{position:sticky;left:0;background:#f6f9fa}tr.ref td:first-child{background:#d6e5f6}tr.focus td:first-child{background:#d8f2e7}
+b{font-weight:650}summary{cursor:pointer;color:#004e59}.bar{position:relative;background:#edf3f4;height:14px;min-width:76px;border-radius:4px}.bar div{background:#087567;height:100%;border-radius:4px}.ref .bar div{background:#285590}
+#chart{max-height:335px}label{max-width:100%}h2{letter-spacing:-.02em}a{color:#006c61}small{display:block;margin:10px 0}</style>
+<header><small>PERSEO &nbsp; / &nbsp; AZIONI USA &nbsp; / &nbsp; EQ07</small><h1>Quali segnali proteggono la coppia?</h1>
+<p>Dal 2 gennaio 2024 al 2 novembre 2026 · 1.000 azioni · 34 piani</p></header>
+<section><h2>D3 resta il riferimento per la ricerca</h2>
+<p>Nello scenario base, D3 combina mercato e cluster e registra il miglior CAGR (63,17%), Sharpe (1,27) e Sortino (3,65). A, basata sul solo mercato, limita il calo al 28,62% contro il 31,57% di D3. La protezione in più costa 9,42 punti di CAGR.</p>
+<p class="hint">F ha aumentato l’esposizione rispetto a D3 in sette piani. Tutti e tre gli interventi del 2025 hanno aiutato, tutti e quattro quelli del 2026 hanno peggiorato il risultato tra un ordine e il successivo.</p>
+<label>Scenario<br><select id="sc"><option value="base">Base · 15 pb</option><option value="costo">Costo · 30 pb</option><option value="ritardo">15 pb · una seduta dopo</option><option value="insieme">30 pb · una seduta dopo</option></select></label>
+<label>Confronto con D3<br><select id="v"><option value="A">A · Mercato</option><option value="B">B · Cluster</option><option value="C">C · Titolo</option><option value="D">D · Titolo e cluster</option><option value="E">E · Tutti i livelli</option><option value="F" selected>F · Rientro parziale</option></select></label>
+<div class="scroll" id="all"></div><small>Capitale iniziale di 10.000 USD. Calo massimo sulle aperture giornaliere espresso in valore assoluto. 2026 fino al 2 novembre. Sharpe e Sortino annualizzati dai mesi, riferimento zero. Il peso è la quota media investita al piano.</small>
+<noscript>Attiva JavaScript per esplorare i piani e i confronti.</noscript></section>
+<section><h2>Capitale alla prima apertura del mese</h2>
+<div id="legend"></div>
+<svg id="chart" role="img" aria-label="Valore dei due portafogli in dollari alle prime aperture mensili" viewBox="0 0 760 280"></svg>
+<p id="stat" class="hint"></p>
+<h3>Dal segnale alla decisione</h3>
+<label>Piano <select id="month"></select></label><p id="plan"></p>
+<div id="inspect" class="scroll"></div><small>Rischi istantanei da 0 a 1. L’ultima riga è la chiusura prima del piano. Le due serie coincidono per F, che modifica solo il peso finale.</small>
+<div id="weights" class="scroll"></div><p id="why"></p>
+<details><summary id="count"></summary><div id="effects" class="scroll"></div></details>
+<small>I rendimenti tra ordini includono i costi e terminano appena prima dell’ordine successivo o alla fine del test. Il grafico usa i mesi di calendario. L’area evidenziata indica il mese del piano selezionato.</small></section>
+<section><h2>Robustezza su 20 sottopanieri</h2><div id="masks" class="scroll"></div>
+<p id="diff" class="hint"></p><small>Vittorie rispetto a D3 su 20 sottopanieri da 800 azioni sovrapposti. La mediana dei singoli risultati può differire dalla mediana dei vantaggi appaiati. I quattro obiettivi di EQ06 sono CAGR sopra 50%, calo sotto 40%, Sharpe e Sortino sopra EQ02. Intervalli dal ricampionamento del catalogo completo, con 10.000 estrazioni appaiate a blocchi circolari di tre mesi.</small>
+<p id="cash"></p></section>
+<section><h2>Come leggere la prova</h2>
+<p>Ogni settimana si misurano il rischio di ciascun titolo, quello del suo gruppo e quello di SPY. Al piano mensile si recuperano le serie dei due titoli appena selezionati da EQ02. Ogni livello pesa uguale nella combinazione scelta. D3 usa la media tra rischio di cluster e di mercato.</p>
+<p>Su tre letture consecutive il rischio deve salire, raggiungere almeno 0,50 e l’aumento deve superare la variazione precedente di almeno 0,20. Si riduce l’esposizione complessiva del 75% del livello massimo segnalato. F dimezza la riduzione se l’ultima lettura è sotto 0,50. L’investito si divide a metà.</p>
+<p>Ranking a finestra crescente con esiti maturati, 142 letture settimanali e 34 chiusure finali. Piani alla seconda apertura mensile nello scenario base, 1 USD per ordine oltre al costo in punti base. Frazioni e liquidità infruttifera. Nessuno stop, imposta, cambio o vendita conclusiva.</p>
+<p>Catalogo IWV del 18 dicembre 2026, successivo al campione. Possibili titoli usciti assenti e prezzi rettificati rivedibili. Lo storico era già stato analizzato. Nessun cambio operativo per TR.</p>
+<a href="__PLAN__">Piano registrato</a> · <a href="__DATA__">Calcoli e tabelle</a></section>
+<script>
+const data=__JSON__,el=id=>document.getElementById(id),fmt=(n,d=2)=>Number(n).toLocaleString('it-IT',{minimumFractionDigits:d,maximumFractionDigits:d}),pct=n=>fmt(100*n)+'%',pp=n=>fmt(100*n),name=k=>({D3:'D3 · Cluster + mercato',A:'A · Mercato',B:'B · Cluster',C:'C · Titolo',D:'D · Titolo + cluster',E:'E · Tutti i livelli',F:'F · Rientro parziale'})[k]||k;
+function tab(id,heads,rows){el(id).innerHTML='<table><thead><tr>'+heads.map(h=>'<th>'+h+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr class="'+(r[0]==name(el('v').value)?'focus':r[0]==name('D3')?'ref':'')+'">'+r.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table>'}
+const bar=x=>'<div class="bar"><div style="width:'+100*x+'%"></div></div>',plans=data.piani.filter(x=>x.model==='D3');
+el('month').innerHTML=plans.map((p,j)=>'<option value="'+j+'" '+(j==26?'selected':'')+'>'+p.plan.slice(0,7)+'</option>').join('');
+function render(){
+let v=el('v').value,s=el('sc').value,j=Number(el('month').value),p=plans[j],b=data.piani.find(x=>x.model==v&&x.plan==p.plan);
+const filter=k=>data[k].filter(x=>x.scenario==s),row=k=>filter(k).find(x=>x.model==v),tags=['D3',v],colors=['#285590','#087567'];
+tab('all',['Strategia','USD finali','CAGR','Calo max','Sharpe','Sortino','2026','Peso'],filter('conti').map(x=>[name(x.model),fmt(x.final,0),pct(x.cagr),pct(x.dd),fmt(x.sharpe),fmt(x.sortino),pct(x.y26),pct(x.exposure)]));
+const val=tags.map(k=>[10000,...filter('mesi').filter(x=>x.model==k).map(x=>x.nav)]),scale=Math.ceil(Math.max(...val.flat())/10000)*10000;
+el('legend').innerHTML=tags.map((k,h)=>'<b style="color:'+colors[h]+'">━ '+name(k)+'</b>').join(' &nbsp; ');
+let X=i=>54+19.8*i,Y=a=>240-220*a/scale,svg='';
+for(let q=0;q<=scale;q+=10000)svg+='<path stroke="#e0e8eb" d="M53 '+Y(q)+'H736"/><text font-size="16" x="46" text-anchor="end" y="'+(Y(q)+5)+'">'+q/1000+'k</text>';
+for(let i of [0,6,12,18,24,30,34])svg+='<text x="'+X(i)+'" y="266" text-anchor="middle" font-size="15">'+(i===34?'11/26':(i%12?'07':'01')+'/'+(24+Math.floor(i/12)))+'</text>';
+svg+='<rect fill="#cadeda" opacity=".6" x="'+X(j)+'" y="15" width="19.8" height="225"/>';
+val.forEach((a,h)=>svg+='<polyline fill="none" stroke="'+colors[h]+'" stroke-width="3.3" stroke-linejoin="round" points="'+a.map((y,i)=>X(i)+','+Y(y)).join(' ')+'"/>');
+el('chart').innerHTML=svg;
+const f=row('liquidita'),c=row('criteri'),d=row('differenze'),effects=filter('effetti').filter(x=>x.model==v),e=effects[j];
+el('stat').textContent=v+' rispetto a D3 varia il CAGR di '+pp(d.delta_cagr)+' punti e la perdita massima di '+pp(d.delta_dd)+' punti. Escludendo un mese di calendario per volta, '+v+' chiude davanti in '+d.loo_wins+' casi su 34.';
+el('plan').textContent='Coppia '+p.a+' e '+p.b+' · dati fino al '+p.known+' · ordine simulato il '+e.order+'.';
+tab('inspect',['Chiusura','Titolo','Cluster','Mercato','D3',v],data.percorso.filter(x=>x.plan==p.plan).map((x,i)=>[x.read,...[x.T,x.C,x.M,x.G,b.series.split(' ')[i]].map(y=>fmt(y,4))]));
+tab('weights',['Piano','Investito','Quota',p.a,p.b,'Liquidità','Tra ordini'],[p,b].map((x,i)=>[name(x.model),bar(x.exposure),pct(x.exposure),pct(x.wa),pct(x.wb),pct(x.cash),pct(i?e.net:e.d3_net)]));
+el('why').textContent='Picco che soddisfa la regola per '+v+' pari a '+fmt(b.peak,4)+'. '+(v=='F'&&e.changed?'Rischio finale sotto 0,50. Taglio dimezzato. ':'')+'Dal '+e.order+' al '+e.end+' la differenza di rendimento è di '+pp(e.delta)+' punti.';
+el('count').textContent='Vedi i '+c.changes+' piani diversi da D3. Risultato migliore in '+d.helps+' casi.';
+tab('effects',['Ordine','Peso D3','Peso '+v,'Rend. D3','Rend. '+v,'Δ punti'],effects.filter(x=>x.changed).map(x=>[x.order,pct(x.d3_exposure),pct(x.exposure),pct(x.d3_net),pct(x.net),pp(x.delta)]));
+tab('masks',['Strategia','CAGR med.','Calo med.','4 obiettivi','CAGR migliore','Calo minore','Sharpe migliore','Sortino migliore'],filter('criteri').map(x=>{let q=filter('differenze').find(y=>y.model==x.model);return [name(x.model),pct(x.med_cagr),pct(x.med_dd),x.pass20+'/20',...['cagr','dd','sharpe','sortino'].map(y=>q?q['wins_'+y]+'/20':'—')]}));
+el('diff').textContent='Δ CAGR di '+v+' rispetto a D3 in punti percentuali. Mediana appaiata '+pp(d.med_cagr)+'. Intervallo sul catalogo al 95% da '+pp(d.low)+' a '+pp(d.high)+', con correzione per sei confronti da '+pp(d.low6)+' a '+pp(d.high6)+'.';
+el('cash').textContent='Mantenendo a ogni piano il peso medio di '+v+' ('+pct(f.exposure)+'), il CAGR sarebbe '+pct(f.static_cagr)+' e il calo '+pct(f.static_dd)+'. È un confronto a posteriori che richiede la media di tutto il periodo.';
+}
+for(let id of ['v','sc','month'])el(id).onchange=render;
+render()
+</script></html>
