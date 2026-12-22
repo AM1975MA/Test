@@ -1,10 +1,12 @@
 # Perseo ETF · Ripresa del 23 dicembre 2026
 
-Ultime prove verificate · EQ10 su TR, EQ09 su azioni ed ETF, ET205 per il ramo dinamico
+Ultime prove verificate · L04S2 sul segno, EQ10 su TR, EQ09 su azioni ed ETF, ET205 per il ramo dinamico
 
 **Ogni chat ETF** apre Smart Wiki, verifica il ramo [research/perseo-et-20261214](https://github.com/AM1975MA/Test/tree/research/perseo-et-20261214) e aggiorna solo le novità in Space, Markdown unico e Test prima di chiudere. Conservare le note manuali.
 
 **Mandato.** Solo TR per la futura operatività. USA ed EU come controlli separati. UNICA riferimento, ORIG graduatoria, F7 titolari, E14 candidata. V01 ferma, phase1 e confronti casuali sospesi. Nessun ordine.
+
+**[L04S2](https://github.com/AM1975MA/Test/blob/780a0d3c457323e79001f04bce6ac45ef0733ff9/research/perseo_20261124/et/l04s2/README.md) · Segno sui candidati.** TR a 20 sedute, accuratezza bilanciata fra estremi 55,57% sugli idonei con rango, 50,78% nel decile A2, 54,73% nel decile ORIG e 48,48% su F7. Nessun contrasto primario stabile. Tenere separati ampiezza e segno. Osservare le due code su nuove date con ORIG e F7 congelati.
 
 **[L04S1 · Segno ETF](https://github.com/AM1975MA/Test/blob/5064dd503227bdef6260739ad1ca41536729dbfd/research/perseo_20261124/et/l04s1/README.md)** · B respinta. R a 20 sedute 54,93% bilanciato sugli estremi TR, 27/34 mesi sopra il 50%, 48,48% sui 46 casi F7. Diagnosi storica. Riesaminare il trasferimento su nuove date, senza cambio operativo.
 
