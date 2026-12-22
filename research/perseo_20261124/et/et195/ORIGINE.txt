@@ -1,0 +1,10 @@
+92c942cc27f8af6139c50cfe3df42c60389c2f8a22ae471e4fc3bbe3c0f4e226  ../input/ETF/Perseo_ET173.zip
+1a005967b5351e78f7b1d04093d687a77c98aae37d0068999012a9b2ff216305  ../input/ETF/Perseo_ET181.zip
+2d629d0adb38453f28640f5c111bc6bf7b3b8d00c9ba01e9244d4f5f34faabf8  ../input/ETF/Perseo_ET182.zip
+9c3e4863b2104789e83bc9f0e5efd1fbedcafd3c0ff1ee77e16add4a8d4fe5a5  ../input/ETF/Perseo_ET184.zip
+b39795ea4cc828a4ac49eed60bfb81479aca534919e82b2e2bc6bd37d2f71599  ../input/ETF/Perseo_ET185.zip
+c361d982f373292a4f70873cbbff460a76a871774e361af15aa6a9c892b62f64  ../input/ETF/Perseo_ET186.zip
+7c1b22a2638391c8a0b756705cbff96d6a040dca5dd0b4b6ba043470b15aa990  ../input/ETF/Perseo_ET188.zip
+8d7f48fd1654e4026df86123038a99da12ea0ec7dd3023b182cb8d13ba4186d8  ../input/ETF/Perseo_ET192.zip
+d01cea37d95871aaac4a12e695c225b5632259c5e11ecf84bcc30435653bdffe  ../input/ETF/Perseo_ET193.zip
+806249904e7422fa923fcbdf8f696272914647921dfed71f1206c92eb5bdacd1  ../input/ETF/Perseo_ET187.zip
