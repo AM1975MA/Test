@@ -1,0 +1,3 @@
+# EQ04 · Diagnosi degli avvisi intermedi
+
+Prima della lettura degli esiti di EQ04, fissare una misura accessoria della capacità di anticipare le perdite dei precedenti titolari EQ02. Confrontare lo stato di fine periodo con le settimane interne sui tre livelli. Segnale di deterioramento se emerge distribuzione, inizio ribasso oppure accelerazione ribassista. Distinguere gli allarmi presenti già alla lettura finale da quelli visibili solo in precedenza. Riportare anche gli esiti positivi che sarebbero stati scartati. Usare le scelte precedenti solo per attribuzione retrospettiva. Nessun segnale attiva un ordine. Controllo aggiuntivo sulle 34.000 osservazioni per evitare di generalizzare da 68 casi.
