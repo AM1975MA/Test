@@ -1,0 +1,69 @@
+<!doctype html><html lang="it"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Perseo · EQ06 | Protezione selettiva</title><style>
+*{box-sizing:border-box}body{font:16px/1.48 system-ui,sans-serif;color:#142f3e;background:#edf2f2;max-width:970px;margin:auto;padding:20px}
+header,section{background:white;border-radius:15px;padding:clamp(14px,3vw,26px);margin-bottom:16px}
+header{background:#122f40;color:white}header small{color:#8ed8cc;letter-spacing:.1em}h1{font-size:clamp(26px,4.4vw,40px);line-height:1.13;letter-spacing:-.03em;margin:12px 0}
+h2{font-size:21px;margin:0 0 8px}h3{margin:14px 0 6px;font-size:17px}p{margin:7px 0}small,footer{font-size:13px;color:#405867}
+label{font-size:14px;display:inline-block;margin:8px 12px 8px 0}select{font:inherit;background:#f6fafb;border:1px solid #9cadb5;border-radius:6px;padding:6px;max-width:100%}
+.scroll{overflow:auto}table{width:100%;border-collapse:collapse;font-size:14px;white-space:nowrap;font-variant-numeric:tabular-nums}th,td{font-weight:400;text-align:right;padding:8px 5px;border-bottom:1px solid #e4eaed}th{color:#476171;font-size:13px}th:first-child,td:first-child{text-align:left}
+.tag{display:inline-block;border-radius:5px;text-align:center;padding:2px 6px;min-width:24px;font-weight:650}
+.p1,.p8{background:#e2ebff;color:#21559c}.p2,.p3{background:#c9f0e2;color:#055945}.p4,.p5{background:#ffebc1;color:#755014}.p6,.p7{background:#ffd9d1;color:#902f24}
+.up{color:#007157}.dn{color:#ac402c}.legend{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:7px;font-size:13px;margin:15px 0}
+#heat td:last-child,#heat th:last-child{background:#eff4f6}.focus{background:#ecf7f3}svg{display:block;width:100%;margin:12px 0}.hint{background:#edf5f5;padding:12px;border-radius:6px;font-size:14px}
+@media(max-width:550px){body{padding:8px}td,th{font-size:12px;padding:6px 3px}.legend{grid-template-columns:1fr 1fr;font-size:12px}.tag{padding:2px;min-width:20px}}
+</style>
+
+<header><small>PERSEO &nbsp; / &nbsp; RICERCA AZIONARIA &nbsp; / &nbsp; EQ06</small>
+<h1>Quando conviene ridurre il rischio?</h1>
+<p>Dal 2 gennaio 2024 al 2 novembre 2026 · 1.000 azioni USA · 34 piani</p></header>
+<section><h2>D3 merita una verifica su date nuove</h2><p>Nello scenario base, D3 è l’unica variante che supera i quattro criteri sul catalogo completo. Riduce l’esposizione quando accelera il rischio di gruppo e mercato. D5 ha il CAGR più alto, D4 contiene meglio le perdite.</p>
+<p class="hint">D3 supera EQ02 per rendimento in 12 sottopanieri su 20 e riduce il calo in 20 su 20. Solo 3 soddisfano insieme i quattro criteri. Il vantaggio di rendimento rimane incerto.</p>
+<label>Scenario<br><select id="sc"><option value="base">Base · 15 pb</option><option value="costo">Costo · 30 pb</option><option value="ritardo">15 pb · una seduta dopo</option><option value="insieme">30 pb · una seduta dopo</option></select></label>
+<label>Variante<br><select id="model"><option>D1</option><option>D2</option><option selected>D3</option><option>D4</option><option>D5</option></select></label>
+<div id="all" class="scroll"></div>
+<small>Capitale iniziale di 10.000 USD. Calo massimo sulle aperture giornaliere. 2026 fino al 2 novembre. Sharpe e Sortino annualizzati dai mesi, riferimento zero. Gli ordini includono gli stop.</small>
+<noscript>Attiva JavaScript per esplorare i conti. Nel caso base D3 ottiene CAGR 63,17%, calo 31,57%, Sharpe 1,27 e Sortino 3,65.</noscript></section>
+<section><h2>Capitale alle aperture di inizio mese</h2><div id="legend" class="legend"></div>
+<svg id="chart" role="img" aria-label="Capitale mensile in dollari della variante e dei quattro riferimenti" viewBox="0 0 820 305"></svg>
+<p id="note" class="hint"></p>
+<h3>Come si è formato il risultato</h3>
+<label>Mese del piano <select id="month"></select></label><p id="plan"></p><div id="inspect" class="scroll"></div>
+<small>La variazione mensile va dalla prima apertura alla prima del mese successivo. Comprende anche la posizione precedente fino al nuovo piano. I pesi indicano gli obiettivi al ribilanciamento. UNICA opera anche fra i piani.</small></section>
+<section><h2>Quanto regge il confronto?</h2><p id="robust"></p><div id="pairs" class="scroll"></div><small>Le vittorie contano i 20 sottopanieri sovrapposti di 800 azioni. Δ e intervallo centrale al 95% riguardano il CAGR del paniere completo, in punti percentuali, con 10.000 ricampionamenti appaiati a blocchi di tre mesi. Un intervallo che attraversa zero lascia incerto il segno del vantaggio.</small>
+<p id="stat" class="hint"></p></section>
+<section><h2>Regole e limiti</h2>
+<p>EQ02 investe metà su ciascun titolo. B mensile riduce separatamente i due pesi. D settimanale regola l’intera esposizione sul rischio medio di gruppo e mercato. UNICA A mantiene gli stop al 5,5% e gli adeguamenti inframensili.</p>
+<p>D1 interviene se il rischio medio raggiunge 0,60. D2 richiede due livelli su tre a 0,50. D3 cerca una crescita positiva con accelerazione almeno 0,20 e livello almeno 0,50. D4 riduce sul picco e rientra di massimo 20 punti al mese. D5 combina B e D oltre soglia.</p>
+<p>Ranking EQ02 in espansione con esiti già maturati. 142 letture settimanali più le chiusure precedenti i piani. Le cinque varianti agiscono alla seconda apertura mensile nello scenario base. Costo fisso 1 USD per ordine oltre ai punti base indicati. Lo stress combinato aggiunge 10 pb agli stop di UNICA. Frazioni, liquidità infruttifera, senza imposte, cambio né liquidazione finale.</p>
+<p>Campione IWV ricostruito dal 18 dicembre 2026, possibili società uscite assenti e prezzi rettificati rivedibili. Storico già studiato. Nessuna promozione operativa per TR.</p>
+<a href="__PLAN__">Piano registrato</a> · <a href="__DATA__">Dati aggregati e codice</a></section>
+<script>
+const data=__DATA_JSON__;
+const el=id=>document.getElementById(id),fmt=(n,d=2)=>Number(n).toLocaleString('it-IT',{minimumFractionDigits:d,maximumFractionDigits:d}),pct=n=>fmt(100*n)+'%',pp=n=>fmt(100*n),name=k=>({B_m:'B mensile',D:'D settimanale',UNICA:'UNICA A',D1:'D1 · Soglia',D2:'D2 · Conferma',D3:'D3 · Accelerazione',D4:'D4 · Rientro lento',D5:'D5 · B + D'})[k]||k;
+const tab=(id,heads,rows)=>el(id).innerHTML='<table><thead><tr>'+heads.map(h=>'<th>'+h+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr class="'+(r[0]==name(el('model').value)?'focus':'')+'">'+r.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
+const colors=['#708296','#ae5b13','#6064be','#a8436f','#007b6f'];
+el('month').innerHTML=data.piani.map((p,j)=>'<option value="'+j+'" '+(j==14?'selected':'')+'>'+p.date.slice(0,7)+'</option>').join('');
+function render(){
+let v=el('model').value,s=el('sc').value,j=Number(el('month').value),p=data.piani[j];
+const subset=k=>data[k].filter(x=>x.scenario==s),row=k=>subset(k).find(x=>x.model==v),line=['EQ02','B_m','D','UNICA',v];
+tab('all',['Strategia','USD finali','CAGR','Calo max','Sharpe','Sortino','2026','Ordini'],subset('conti').map(x=>[name(x.model),fmt(x.final,0),pct(x.cagr),pct(x.dd),fmt(x.sharpe),fmt(x.sortino),pct(x.y26),x.orders]));
+let hist=line.map(k=>subset('mesi').filter(x=>x.model==k)),val=hist.map(a=>[10000,...a.map(x=>x.nav)]),scale=Math.ceil(Math.max(...val.flat())/10000)*10000;
+el('legend').innerHTML=line.map((k,h)=>'<b style="color:'+colors[h]+'">━ '+name(k)+'</b>').join('');
+let X=i=>61+21.4*i,Y=a=>263-242*a/scale,svg='';
+for(let q=0;q<=scale;q+=10000)svg+='<path stroke="#e0e8eb" d="M58 '+Y(q)+'H795"/><text font-size="15" x="48" text-anchor="end" y="'+(Y(q)+5)+'">'+q/1000+'k</text>';
+for(let i of [0,6,12,18,24,30,34])svg+='<text x="'+X(i)+'" y="289" text-anchor="middle" font-size="14">'+(i===34?'11/26':(i%12?'07':'01')+'/'+(24+Math.floor(i/12)))+'</text>';
+svg+='<rect fill="#cadeda" opacity=".6" x="'+X(j)+'" y="15" width="21.4" height="248"/>';
+val.forEach((a,h)=>svg+='<polyline fill="none" stroke="'+colors[h]+'" stroke-width="'+(h===4?4:2)+'" points="'+a.map((y,i)=>X(i)+','+Y(y)).join(' ')+'"/>');
+el('chart').innerHTML=svg;
+let f=row('liquidita'),c=row('criteri');
+el('note').textContent=name(v)+' riduce il peso in '+f.cuts+' piani su 34. Esposizione media obiettivo '+pct(f.exposure)+'. Con questa quota mantenuta fissa a ogni piano, il CAGR sarebbe '+pct(f.static_cagr)+' e il calo '+pct(f.static_dd)+'. Controllo a posteriori basato sulla media di tutto il periodo.';
+el('plan').textContent='Dati fino al '+p.known+' · '+p.weeks+' letture settimanali più quella finale. Rischio istantaneo di gruppo e mercato, da 0 a 1, in ordine temporale — '+p.path.split(' ').map(a=>fmt(a,3)).join(' → ')+'.';
+tab('inspect',['Piano '+p.date,p.a,p.b,'Liquidità','Rendimento mese'],line.map((k,h)=>[name(k),...(k=='UNICA'?['—','—','—']:[pct(p[k+'_a']),pct(p[k+'_b']),pct(1-p[k])]),pct(hist[h][j].net)]));
+el('robust').textContent='Sui 20 sottopanieri '+v+' ha CAGR mediano '+pct(c.med_cagr)+' e calo mediano '+pct(c.med_dd)+'. Supera i quattro criteri in '+c.pass20+' casi. Obiettivi sul paniere completo — CAGR sopra 50%, calo sotto 40%, Sharpe e Sortino superiori a EQ02.';
+let d=subset('differenze').filter(x=>x.model==v);
+tab('pairs',['Rispetto a','Δ CAGR','Intervallo 95%','CAGR migliore','Calo inferiore','Sharpe migliore','Sortino migliore'],d.map(x=>[name(x.ref),pp(x.delta_cagr),pp(x.low)+' / '+pp(x.high),...[x.wins_cagr,x.wins_dd,x.wins_sharpe,x.wins_sortino].map(y=>y+'/20')]));
+el('stat').textContent='Rispetto a EQ02, il mese più favorevole al capitale relativo è '+d[0].best+', il meno favorevole è '+d[0].worst+'. Escludendo un mese per volta, '+v+' finisce davanti in '+d[0].loo_wins+' casi su 34.';
+}
+for(let id of ['model','sc','month'])el(id).onchange=render;
+render()
+</script></html>
