@@ -1,0 +1,17 @@
+ritardo,variante,gruppo,sedute,shock,nuoviVsC,assentiVsC
+0,A,catalogo,720,3,2,0
+0,A,panieri,64800,366,13,60
+0,C,catalogo,720,1,0,0
+0,C,panieri,64800,413,0,0
+0,V,catalogo,720,0,0,1
+0,V,panieri,64800,55,0,358
+0,F,catalogo,720,0,0,1
+0,F,panieri,64800,55,0,358
+1,A,catalogo,720,3,2,0
+1,A,panieri,64800,366,13,60
+1,C,catalogo,720,1,0,0
+1,C,panieri,64800,413,0,0
+1,V,catalogo,720,0,0,1
+1,V,panieri,64800,55,0,358
+1,F,catalogo,720,0,0,1
+1,F,panieri,64800,55,0,358
