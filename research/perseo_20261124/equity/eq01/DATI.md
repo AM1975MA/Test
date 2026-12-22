@@ -8,4 +8,4 @@
 
 ## Ricostruzione delle serie
 
-Copiare questa cartella come stock dentro lab. Con Python 3.12, pandas, numpy, duckdb e httpx con supporto SOCKS, eseguire da lab `python stock/ripristina.py`. Usa il manifesto bloccato e il calendario USA già disponibile in tmp/prices_USA.npz di Perseo. Verificare che la revisione e le impronte coincidano prima di analizzare i dati. I file grezzi restano locali. Per la sola selezione iniziale sono disponibili scarica.py, copertura.py e universo.py con la fotografia privata IWV e i metadati della fonte.
+Copiare questa cartella come stock dentro lab. Con Python 3.12, pandas, numpy, duckdb e httpx con supporto SOCKS, eseguire da lab `python stock/ripristina.py`. Usa il manifesto bloccato e il calendario USA incluso in stock/out/calendario.csv, estratto da tmp/prices_USA.npz di Perseo. Verificare che la revisione e le impronte coincidano prima di analizzare i dati. I file grezzi restano locali. Per la sola selezione iniziale sono disponibili scarica.py, copertura.py e universo.py con la fotografia privata IWV e i metadati della fonte.

@@ -1,0 +1,12 @@
+settore,bacino,idonei_dopo_esclusioni,campione,barre_valide,barre_fattore_diverso_da_uno,barre_mancanti
+Communication,106,67,67,115106,52128,0
+Consumer Discretionary,165,134,102,175236,109490,0
+Consumer Staples,100,85,85,146030,105401,0
+Energy,109,87,87,149466,107777,0
+Financials,165,134,102,175236,155271,0
+Health Care,165,105,102,175235,32373,1
+Industrials,165,133,102,175236,130998,0
+Information Technology,165,121,102,175236,69579,0
+Materials,114,91,91,156338,126859,0
+Real Estate,142,122,101,173518,160842,0
+Utilities,64,59,59,101361,98613,1

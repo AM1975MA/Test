@@ -3,7 +3,8 @@ from scarica import pool,P,folder,revision
 from pathlib import Path
 import numpy as np,pandas as pd,duckdb,hashlib
 def read(ticks=None):
- d=pd.DatetimeIndex(np.load('tmp/prices_USA.npz')['dates'])
+ d=pd.DatetimeIndex(pd.read_csv('stock/out/calendario.csv',parse_dates=['data']).data)
+ assert len(d)==1718 and d.is_unique and d.is_monotonic_increasing
  paths=[str(folder/(t+'.parquet')) for t in ticks] if ticks is not None else sorted(str(x) for x in folder.glob('*.parquet'))
  db=duckdb.connect(config={'threads':4})
  df=db.read_parquet(paths,filename=True).filter("date>='2020-01-02' and date<='2026-11-02'").df()
