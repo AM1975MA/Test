@@ -4,7 +4,7 @@
 
 ## Priorità ed esiti dello storico
 
-[EQ01](https://github.com/AM1975MA/Test/blob/d591db1540c83aaa884ae1dc472ce042a9142363/research/perseo_20261124/equity/eq01/README.md) · Filone azionario separato da TR, 1.000 titoli USA con archivio privato e ripristino da Test. Lo sbilanciamento tra 59 e 102 titoli per settore cambia il CAGR passivo di 0,10 punti rispetto a settori equiponderati. U94 proposto per la selezione. Nessuna evidenza attiva sui titoli.
+[EQ01](https://github.com/AM1975MA/Test/blob/5399f2835b9f661d66e06ebd4e7b93b54afa090f/research/perseo_20261124/equity/eq01/README.md) · Stesse coppie 50/50 con costi, CAGR 57,19% e calo massimo 54,71%. UNICA 56,12% e 45,52%. Tolti i tre mesi più redditizi di UNICA il CAGR scende al 19,77% contro 17,68% di SPY sulle stesse date. Differenza UO meno UNICA incerta a blocchi di sei mesi. La selezione è adattata, l’universo retrospettivo.
 
 [ET205](https://github.com/AM1975MA/Test/blob/b0027fd51c0a204e1c3e7561eb66deac0be3999a/research/perseo_20261124/et/et205/README.md) · Con allarmi C fissi, ridurre i pesi costa 23,57 punti di CAGR su P. Cambiare anche il rilevatore ne costa altri 0,11. Effetto di protezione concentrato in aprile 2025, ripristino solo fuori dai tre piani selezionati a posteriori con scarto mediano di CAGR nullo. [Controllo](https://github.com/AM1975MA/Test/blob/b0027fd51c0a204e1c3e7561eb66deac0be3999a/research/perseo_20261124/et/et205/REVISIONE.md).
 

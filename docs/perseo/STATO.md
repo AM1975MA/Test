@@ -6,13 +6,13 @@ Ultima prova verificata · ET205
 
 **Mandato.** Solo TR per la futura operatività. USA ed EU come controlli separati. UNICA riferimento, ORIG graduatoria, F7 titolari, E14 candidata. V01 ferma, phase1 e confronti casuali sospesi. Nessun ordine.
 
-**[EQ01 · Azioni USA](https://github.com/AM1975MA/Test/blob/d591db1540c83aaa884ae1dc472ce042a9142363/research/perseo_20261124/equity/eq01/README.md)** · 1.000 azioni in 11 settori. Tra il 2 gennaio 2024 e il 2 novembre 2026 il CAGR passivo lordo è 13,34% a pari peso per azione, 13,24% a pari peso per settore e 19,61% per SPY. Campione retrospettivo. 258 titoli battono SPY. La simulazione attiva resta aperta. ET206 sospeso.
+**[EQ01 · Azioni USA](https://github.com/AM1975MA/Test/blob/5399f2835b9f661d66e06ebd4e7b93b54afa090f/research/perseo_20261124/equity/eq01/README.md)** · UNICA guida le quattro strategie nel caso base. Calo massimo 45,52%, Sharpe 1,13 e Sortino 2,58. CAGR 25,14% con una seduta di ritardo, 11,82% sotto stress combinato. Sanità +29.655 USD su +25.333 USD totali. Da gennaio al 2 novembre 2026 UNICA −39,25%, SPY +11,62%. La graduatoria non si trasferisce automaticamente a TR.
 
 **ET205 · TR, 34 mesi e 10.000 euro.** UNICA resta il riferimento di progetto. X è il controllo A, X+C la variante da osservare. S ripristina gli allarmi di C sui pesi ridotti di V. Recupera solo lo 0,46% del divario di CAGR fra C e V sul catalogo P. Il calo massimo migliora in 70/90 panieri contro V, ma S perde rendimento contro C in tutti i 90. Nessuna promozione operativa.
 
 **ET196 · TR, 34 mesi e 10.000 euro liquidi.** UO supera i filtri sul catalogo D2 e sui prezzi grezzi. X ha il CAGR più alto, ma senza febbraio 2026 perde il vantaggio su UNICA. Con acquisti limitati al 5% del volume mediano precedente, nessuna supera i filtri sul catalogo e ciascuna passa in 9/90 panieri. Simulazioni con attriti ipotetici, nessuna verifica sugli eseguiti reali.
 
-**Ripresa proposta.** ET206 sospeso per dare priorità a EQ01. Attendere la scelta sulla graduatoria azionaria U94 in sostituzione di ORIG e delle priorità U90/U109 specifiche ETF. Pesi e protezioni verificati sul controllo ETF, simulatore collaudato su dati sintetici. Il confronto attivo sulle azioni è aperto.
+**Ripresa proposta.** EQ01 concluso sullo storico. Verificare in futuro composizioni disponibili alle singole date, società uscite, dipendenza dalla sanità e prezzi effettivamente eseguibili prima di valutare il trasferimento. ET206 resta sospeso. Nessuna modifica operativa TR.
 
 **Verifica TR.** Su nuove date confrontare in simulazione X e UO con UNICA, registrando anche le letture senza operazioni. Verificare quotazioni, sede, profondità, negoziabilità, dismissioni, stop nella seduta d’acquisto e concentrazione dei risultati. Riesaminare il filtro solo se migliora anche i primi dieci e il conto. Protocollo futuro da approvare, V01 ferma. ET73–75B e AD04 separati.
 
