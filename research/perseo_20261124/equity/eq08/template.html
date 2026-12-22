@@ -1,0 +1,59 @@
+<!doctype html><html lang="it"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EQ08 · Azioni ed ETF</title>
+<style>.ref{background:#e8f0fa}select{font-size:16px}td:first-child,th:first-child{position:sticky;left:0;background:#f6f9fa}tr.ref td:first-child{background:#d6e5f6}tr.focus td:first-child{background:#d8f2e7}
+label{max-width:100%}h2{letter-spacing:-.02em}a{color:#006c61}small{display:block;margin:10px 0}
+#chart{max-height:300px}#legend{font-size:14px}#matrix td{padding:10px 8px}</style>
+<header><small>PERSEO &nbsp; / &nbsp; EQ08 &nbsp; / &nbsp; 22 DICEMBRE 2026</small><h1>Quanto investire in ciascun titolo?</h1>
+<p>Azioni USA e tre universi ETF · 34 mesi · 8.232 conti simulati</p></header>
+<section><h2>B funziona meglio negli Stati Uniti</h2>
+<p>B mantiene l’esposizione complessiva di D3 e assegna meno capitale allo strumento con rischio in accelerazione più forte. Supera i criteri di ricerca sulle azioni e sugli ETF USA. Su TR migliora il CAGR solo in 2 panieri su 90.</p>
+<h3>CAGR mediano dei sottopanieri · scenario base</h3>
+<div id="matrix" class="scroll"></div>
+<small>20 sottopanieri azionari e 90 per ciascun mercato ETF. Il controllo 50/50 mantiene le coppie e investe sempre tutto. Non partecipa alla selezione delle cinque varianti.</small>
+<noscript>Attiva JavaScript per esplorare i conti. Sulle azioni il CAGR mediano passa dal 32,20% di D3 al 51,42% di B. Su TR scende dal 23,90% al 18,63%.</noscript></section>
+<section><h2>Esplora una prova</h2>
+<label>Universo<br><select id="area"><option value="AZ">Azioni USA</option><option value="TR">ETF TR</option><option value="EU">ETF Europa</option><option value="USA">ETF USA</option></select></label>
+<label>Scenario<br><select id="sc"><option value="base">Base · 15 pb</option><option value="costo">Costo · 30 pb</option><option value="ritardo">15 pb · una seduta dopo</option><option value="insieme">30 pb · una seduta dopo</option></select></label>
+<label>Confronto con D3<br><select id="v"><option value="A">A · Limite di mercato</option><option value="B" selected>B · Pesi asimmetrici</option><option value="C">C · Spareggio</option><option value="D">D · Penalità</option><option value="E">E · Premio</option><option value="EQ">50/50 · Senza tagli</option></select></label>
+<h3>Catalogo completo</h3><div class="scroll" id="all"></div>
+<small>Calo massimo in valore assoluto alle aperture. Sharpe e Sortino annualizzati dai mesi, riferimento zero. 2026 fino al 2 novembre. Il peso medio indica la quota investita al piano. Capitale e costi in USD per gli universi USA, in EUR per TR ed Europa.</small>
+<h3>Risultati sui sottopanieri</h3><div class="scroll" id="masks"></div>
+<p class="hint" id="diff"></p>
+<small>Vittorie rispetto a D3 sui medesimi panieri. Variazione appaiata calcolata come mediana delle differenze di CAGR. I sottopanieri si sovrappongono.</small>
+<h3>Capitale alla prima apertura del mese · catalogo</h3>
+<div id="legend"></div>
+<svg id="chart" role="img" aria-label="Valore dei due portafogli alla prima apertura di ciascun mese" viewBox="0 0 760 280"></svg>
+<p id="stat"></p>
+<label>Piano mensile <select id="month"></select></label>
+<div id="weights" class="scroll"></div><small id="why"></small></section>
+<section><h2>Come sono costruite le varianti</h2>
+<p>D3 riduce l’investimento quando accelera il rischio combinato di mercato e cluster. A fissa un limite in base al mercato e lo riduce ulteriormente in base ai cluster. B varia i pesi relativi entro il 25–75%. C sceglie tra il secondo titolare e la prima riserva in base all’accelerazione del rischio. D penalizza un rischio superiore al gruppo, E premia un rischio inferiore. Le esposizioni di B–E restano quelle di D3.</p>
+<p>Il criterio per proseguire la ricerca richiede un CAGR mediano migliore, una maggioranza di vittorie, un calo mediano peggiore di al massimo un punto e un vantaggio mediano appaiato positivo in tutti e tre gli stress. Gli intervalli sul catalogo usano 10.000 ricampionamenti appaiati a blocchi circolari di tre mesi e correzione Bonferroni per i cinque confronti.</p>
+<p>Dal 2 gennaio 2024 al 2 novembre 2026. Segnali settimanali, decisioni mensili, frazioni, 1 per ordine oltre al costo in punti base. Nessuno stop, imposta, cambio o vendita conclusiva. Graduatoria azionaria ristimata con esiti maturati. Coppie ETF e graduatorie datate ET201. Cataloghi retrospettivi, possibili titoli usciti assenti e prezzi rettificati rivedibili.</p>
+<p>Per TR la simulazione usa i prezzi storici archiviati. Nessun eseguito reale. Il ricalcolo finale separa le osservazioni di chiusura dai prezzi di apertura. Nessuna promozione operativa.</p>
+<a href="__PLAN__">Piano registrato</a> · <a href="__DATA__">Sintesi CSV</a></section>
+<script>
+const data=__JSON__,el=id=>document.getElementById(id),fmt=(n,d=2)=>Number(n).toLocaleString('it-IT',{minimumFractionDigits:d,maximumFractionDigits:d}),pct=n=>fmt(100*n)+'%',pp=n=>fmt(100*n),name=k=>({D3:'D3',A:'A · Limite',B:'B · Pesi',C:'C · Spareggio',D:'D · Penalità',E:'E · Premio',EQ:'50/50'})[k]||k;
+function tab(id,heads,rows){el(id).innerHTML='<table><thead><tr>'+heads.map(h=>'<th>'+h+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr class="'+(r[0]==name(el('v').value)?'focus':r[0]=='D3'?'ref':'')+'">'+r.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table>'}
+el('month').innerHTML=data.AZ.piani.D3.map((p,j)=>'<option value="'+j+'" '+(j==2?'selected':'')+'>'+p[0].slice(0,7)+'</option>').join('');
+function render(){
+let v=el('v').value,s=el('sc').value,j=Number(el('month').value),a=el('area').value,D=data[a],r=data.rows.filter(x=>x.area==a&&x.scenario==s),d=r.find(x=>x.model==v),b=r[0];
+tab('matrix',['Regola','Azioni','ETF TR','ETF EU','ETF USA'],r.map(x=>[name(x.model),...['AZ','TR','EU','USA'].map(k=>pct(data.rows.find(y=>y.area==k&&y.scenario=='base'&&y.model==x.model).med_cagr))]));
+tab('all',['Regola','CAGR','Calo max','Sharpe','Sortino','2026','Peso medio','Finale','Ordini','Costi'],r.map(x=>[name(x.model),pct(x.cagr),pct(x.dd),fmt(x.sharpe),fmt(x.sortino),pct(x.y26),pct(x.exposure),fmt(x.final,0),x.orders,fmt(x.cost,0)]));
+tab('masks',['Regola','CAGR med.','Calo med.','Sharpe med.','Sortino med.','Δ appaiata (pt)','CAGR migliore','Calo minore'],r.map(x=>[name(x.model),pct(x.med_cagr),pct(x.med_dd),fmt(x.med_sharpe),fmt(x.med_sortino),...(x.model==='D3'?['—','—','—']:[pp(x.delta_cagr),x.wins_cagr+'/'+x.n,x.wins_dd+'/'+x.n])]));
+el('diff').textContent=name(v)+' supera D3 per rendimento in '+d.wins_cagr+' casi su '+d.n+', per Sharpe in '+d.wins_sharpe+' e per Sortino in '+d.wins_sortino+'. '+(v=='EQ'?'È il controllo senza tagli.':(d.pass_all?'Supera':'Non supera')+' i criteri di ricerca complessivi sui quattro scenari.');
+const tags=['D3',v],colors=['#285590','#087567'],val=tags.map(k=>D[s][k]),scale=Math.ceil(Math.max(...val.flat())/10000)*10000;
+el('legend').innerHTML=tags.map((k,h)=>'<b style="color:'+colors[h]+'">━ '+name(k)+'</b>').join(' &nbsp; ');
+let X=i=>54+19.8*i,Y=a=>240-220*a/scale,svg='';
+for(let q=0;q<=scale;q+=10000)svg+='<path stroke="#e0e8eb" d="M53 '+Y(q)+'H736"/><text font-size="16" x="46" text-anchor="end" y="'+(Y(q)+5)+'">'+q/1000+'k</text>';
+for(let i of [0,6,12,18,24,30,34])svg+='<text x="'+X(i)+'" y="266" text-anchor="middle" font-size="15">'+(i===34?'11/26':(i%12?'07':'01')+'/'+(24+Math.floor(i/12)))+'</text>';
+svg+='<rect fill="#cadeda" opacity=".6" x="'+X(j)+'" y="15" width="19.8" height="225"/>';
+val.forEach((a,h)=>svg+='<polyline fill="none" stroke="'+colors[h]+'" stroke-width="3.3" stroke-linejoin="round" points="'+a.map((y,i)=>X(i)+','+Y(y)).join(' ')+'"/>');
+el('chart').innerHTML=svg;
+el('stat').textContent='Differenza di CAGR sul catalogo rispetto a D3 di '+pp(d.cagr-b.cagr)+' punti.'+(v=='EQ'?'':' Intervallo corretto al 95% da '+pp(d.low)+' a '+pp(d.high)+' punti.')+' Escludendo un mese per volta, '+name(v)+' finisce davanti in '+d.loo_wins+' casi su 34.';
+tab('weights',['Piano','Primo','Peso','Secondo','Peso','Cassa','Mese'],tags.map((k,h)=>{let [dt,x,y,w,z]=D.piani[k][j];return [name(k),x,pct(w),y,pct(z),pct(Math.max(0,1-w-z)),pct(val[h][j+1]/val[h][j]-1)]}));
+el('why').textContent='Piano del '+D.piani[v][j][0]+'. Pesi obiettivo prima di eventuali rinvii. Il rendimento mensile comprende la posizione precedente fino al nuovo ordine. In totale '+d.changes+' piani diversi da D3 su 34.';
+}
+for(let id of ['v','sc','month','area'])el(id).onchange=render;
+render()
+</script></html>
