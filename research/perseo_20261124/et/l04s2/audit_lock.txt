@@ -1,0 +1,3 @@
+TR 47450 chiavi e stime verificate, 24 gruppi × 34 rinnovi × 91 universi identici
+EU 5054 chiavi e stime verificate, 24 gruppi × 34 rinnovi × 91 universi identici
+USA 2584 chiavi e stime verificate, 24 gruppi × 34 rinnovi × 91 universi identici
