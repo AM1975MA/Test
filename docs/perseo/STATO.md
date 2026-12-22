@@ -1,10 +1,12 @@
 # Perseo ETF · Ripresa del 23 dicembre 2026
 
-Ultime prove verificate · L04J1 e J1b, L04S2 sul segno, EQ10 su TR, EQ09 su azioni ed ETF, ET205 per il ramo dinamico
+Ultime prove verificate · L04S3, L04J1 e J1b, L04S2 sul segno, EQ10 su TR, EQ09 su azioni ed ETF, ET205 per il ramo dinamico
 
 **Ogni chat ETF** apre Smart Wiki, verifica il ramo [research/perseo-et-20261214](https://github.com/AM1975MA/Test/tree/research/perseo-et-20261214) e aggiorna solo le novità in Space, Markdown unico e Test prima di chiudere. Conservare le note manuali.
 
 **Mandato.** Solo TR per la futura operatività. USA ed EU come controlli separati. UNICA riferimento, ORIG graduatoria, F7 titolari, E14 candidata. V01 ferma, phase1 e confronti casuali sospesi. Nessun ordine.
+
+**[L04S3](https://github.com/AM1975MA/Test/blob/4686cbf39be72c79c8b90ea5514a8da9a4bbd6a0/research/perseo_20261124/et/l04s3/README.md) · Segno degli estremi.** TR a 20 sedute, contributi in punti di accuratezza bilanciata M −6,17, S +5,69, R −1,30. Nessun contrasto primario stabile. S nel decile A2 sale al 59,89% contro il 50,78% del residuo originale ma perde più ribassi. Confermare su date nuove, senza cambiare ORIG o F7.
 
 **[L04J1 e J1b](https://github.com/AM1975MA/Test/blob/690295250caed9bedfd13179676338d3eda7a99c/research/perseo_20261124/et/l04j1/README.md) · Estremi a 20 sedute.** Nessun confronto primario superato. J1 corregge quattro segni su F7 TR ma peggiora il Brier. La frequenza mensile del catalogo C riduce il Brier F7 nelle tre aree, con bande che includono zero. Confrontarla su date nuove, senza cambiare selezione o conto. L04S3 separata.
 
