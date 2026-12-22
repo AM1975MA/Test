@@ -1,0 +1,21 @@
+# ET198 ed ET199 · Revisione indipendente r1
+
+**Verdetto.** Sul catalogo TR nessuna variante nuova passa tutti i criteri del [piano](PIANO.md). Il filtro adattivo alza la correlazione media di rango, ma ne aumenta la dispersione. Il rapporto fra media e deviazione delle correlazioni scende da 0,3454 a 0,3399. L’ipotesi di una selezione più stabile resta aperta.
+
+## Riconciliazione
+
+Eseguire da lab con `python et198/revisore.py` a valle delle simulazioni. La verifica ricostruisce quantità, cassa, costi e patrimonio dai movimenti senza richiamare il motore contabile. Condivide gli archivi dei prezzi, i piani e la fonte ORIG, pertanto verifica l’implementazione sullo stesso campione.
+
+- [Quadratura](out/audit.csv) su 10.920 conti e 2.504.057 eseguiti simulati, compresi stress, controlli, diagnosi e ripetizioni. Verificati margine di cassa, quote intere, ordine delle vendite, prezzi osservati, stop, commissioni, limiti di acquisto, distribuzioni lorde separate e patrimonio a ogni apertura. Scarto massimo inferiore a 0,000001 euro. A e L riproducono esattamente ET196 sui tre modelli, nelle 91 configurazioni e nei quattro scenari, inclusi patrimonio, eseguiti e interventi. Anche la replica senza filtro in ET199 coincide sul catalogo.
+- [164.915 riduzioni](out/audit_tagli.csv) verificate contro capienza, quantità eseguite e controvalore residuo. [864 sostituzioni S](out/audit_cambi.csv) e [864 nella diagnosi Sd](out/audit_cambi_diag.csv) verificate per famiglia, copertura valutaria, ammissibilità, capacità sufficiente, scelta della maggiore capienza, assenza di quote iniziali e di stop recenti. Ogni cambio registrato trova un acquisto. L’importo effettivo può variare dopo il ricalcolo dei pesi e delle quote intere. Nel catalogo ordinario S le due sostituzioni di UNICA e UO si riferiscono alla stessa data, il 4 febbraio 2025. X non cambia. Questo limita la possibilità di generalizzare.
+- [Storia adattiva](out/audit_storia.csv) ricalcolata per le 102 date-area con i soli esiti maturi alla vigilia. Verificati punteggi, soglia minima di 12 esiti, famiglie escluse, numerosità per gruppo dei 9.180 elenchi casuali e 15.652 coppie di piano TR, incluse le varianti senza vincolo di cluster. Ricontrollati IC, primi dieci e decile perso per 510 graduatorie. Per EU è necessaria la correzione di calendario ET182, che in cinque mesi di gennaio ripristina la graduatoria locale. In TR le 6.452 esclusioni mensili riguardano 640 famiglie distinte. I 1.022 rientri contano le transizioni da esclusa a riammessa, anche senza una nuova posizione in portafoglio.
+
+## Conseguenze
+
+[Soglie ricalcolate](out/audit_soglie.csv) usando i rapporti mensili fra patrimoni e i cali dalle aperture. Le 54 righe comuni con l’analisi principale concordano. Per il confronto con le esclusioni casuali, il controllo nella tabella di revisione è lo stesso archivio, gruppo placebo. Le misure sono frazioni. Le mediane dei singoli criteri e il numero di panieri che li superano tutti sono distinti.
+
+1. Il limite L riduce i casi titolo-seduta superiori al volume giornaliero da nove a tre sul catalogo ordinario, sommando i tre modelli. Tre casi rimangono anche con S. Le vendite sono libere e il volume passato non garantisce quello disponibile al momento dell’ordine.
+2. Le due anomalie generali del 24 ottobre 2025 e 6 marzo 2026 incidono sul blocco degli acquisti alla seduta successiva. Nella diagnosi posteriore Qd il mantenimento del controllo sull’ultima finestra affidabile ripristina i CAGR del catalogo di L. Sd guadagna solo 0,29 e 0,34 punti per UNICA e UO e resta pari per X. La diagnosi non sostituisce la prova registrata.
+3. In ET199 con limite L, il filtro migliora il CAGR in 14, 13 e 33 panieri originali su 90 rispettivamente con UNICA, UO e X. Sul catalogo supera 35, 35 e 53 dei 90 controlli casuali. Sono due confronti diversi. X batte di 2,52 punti la mediana casuale, ma rimane sotto il catalogo senza filtro di 3,02 punti e il vantaggio contro i controlli si inverte togliendo i tre mesi più favorevoli.
+
+Le simulazioni restano esposte a classificazioni retrospettive, prezzi e volumi indicativi, dati mancanti e ripetuto impiego di 34 mesi di mercato. Una famiglia comune non garantisce equivalenza dei prodotti o negoziabilità storica sul conto.
