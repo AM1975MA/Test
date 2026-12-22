@@ -1,12 +1,14 @@
-# Perseo ETF · Ripresa del 22 dicembre 2026
+# Perseo ETF · Ripresa del 23 dicembre 2026
 
-Ultime prove verificate · ET205 per ETF ed EQ09 per azioni ed ETF
+Ultime prove verificate · EQ10 su TR, EQ09 su azioni ed ETF, ET205 per il ramo dinamico
 
 **Ogni chat ETF** apre Smart Wiki, verifica il ramo [research/perseo-et-20261214](https://github.com/AM1975MA/Test/tree/research/perseo-et-20261214) e aggiorna solo le novità in Space, Markdown unico e Test prima di chiudere. Conservare le note manuali.
 
 **Mandato.** Solo TR per la futura operatività. USA ed EU come controlli separati. UNICA riferimento, ORIG graduatoria, F7 titolari, E14 candidata. V01 ferma, phase1 e confronti casuali sospesi. Nessun ordine.
 
 **[L04S1 · Segno ETF](https://github.com/AM1975MA/Test/blob/5064dd503227bdef6260739ad1ca41536729dbfd/research/perseo_20261124/et/l04s1/README.md)** · B respinta. R a 20 sedute 54,93% bilanciato sugli estremi TR, 27/34 mesi sopra il 50%, 48,48% sui 46 casi F7. Diagnosi storica. Riesaminare il trasferimento su nuove date, senza cambio operativo.
+
+**[EQ10 · Sette strategie TR e due integrazioni E](https://github.com/AM1975MA/Test/blob/413602c4d457e7a96f434a7cea454e7a8a236bfc/research/perseo_20261124/equity/eq10/README.md)** · Nessuna promozione. X senza E resta la prima candidata, in P batte UNICA in 83/90 e 21/23 partenze, ma il saldo relativo diventa −6,99% senza febbraio 2026. Non integrare E in UNICA o X. Verificare X, UO e UNICA congelate su nuovi dati TR. EQ08-B resta il riferimento azionario.
 
 **[EQ09 · Intensità](https://github.com/AM1975MA/Test/blob/33ce619d645d8762bfb9a0cb8e7536429f17ea7e/research/perseo_20261124/equity/eq09/README.md)** · Azioni, conservare EQ08-B con protezione piena. ETF, E per volatilità supera i criteri in tutte le aree. Fra le ammesse guida E su TR, D in EU e B negli USA. TR E migliora il rendimento in 90/90 contro D3 e il calo in 32/90. Con una seduta di ritardo B al 50% supera E per scarto mediano. Verificare entrambe su TR con D3, EQ08-A e UNICA su dati nuovi. Nessuna promozione.
 

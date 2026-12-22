@@ -4,6 +4,8 @@
 
 ## Priorità ed esiti dello storico
 
+[EQ10](https://github.com/AM1975MA/Test/blob/413602c4d457e7a96f434a7cea454e7a8a236bfc/research/perseo_20261124/equity/eq10/README.md) · TR, quota modulata con volatilità all’inizio della difesa. Sul catalogo prudente E non cambia X in base e penalizza X e UNICA con ritardo. X guida per CAGR in 83/90 contro UNICA e perde il vantaggio omettendo febbraio 2026 sul catalogo. Mantenere UNICA e verificare X senza E e UO su dati nuovi. Nessuna promozione.
+
 [EQ09](https://github.com/AM1975MA/Test/blob/33ce619d645d8762bfb9a0cb8e7536429f17ea7e/research/perseo_20261124/equity/eq09/README.md) · Con le stesse coppie, mantenere il taglio pieno di EQ08-B sulle azioni. E legata alla volatilità passa i criteri in tutte le aree ETF. TR E 30,34% contro D3 23,90% di CAGR mediano, ma calo minore solo in 32/90 e vantaggio su B al 50% invertito dal ritardo. EU D agli estremi, ETF USA B al 50%. Validare su nuovi dati TR.
 
 [EQ08](https://github.com/AM1975MA/Test/blob/ec848c5c39179dcf79f1ce7f735d260211103e03/research/perseo_20261124/equity/eq08/README.md) · Con le stesse coppie e quota D3, B migliora il CAGR mediano da 32,20% a 51,42% sulle azioni e da 25,03% a 26,70% sugli ETF USA. Su TR scende da 23,90% a 18,63%. A difende meglio in 78/90 TR. C–E non superano i criteri in alcuna area. Prima elaborazione EU/TR invalidata per la maschera delle chiusure. Verificare B negli USA e il costo della protezione su TR.
