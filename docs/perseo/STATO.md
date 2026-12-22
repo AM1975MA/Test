@@ -1,6 +1,6 @@
 # Perseo ETF · Ripresa del 23 dicembre 2026
 
-Ultime prove verificate · L04S4, L04S3, L04J1 e J1b, L04S2 sul segno, EQ10 su TR, EQ09 su azioni ed ETF, ET205 per il ramo dinamico
+Ultime prove verificate · J15 e J15b, L04S4, L04S3, L04J1 e J1b, L04S2 sul segno, EQ10 su TR, EQ09 su azioni ed ETF, ET205 per il ramo dinamico
 
 **Ogni chat ETF** apre Smart Wiki, verifica il ramo [research/perseo-et-20261214](https://github.com/AM1975MA/Test/tree/research/perseo-et-20261214) e aggiorna solo le novità in Space, Markdown unico e Test prima di chiudere. Conservare le note manuali.
 
@@ -8,7 +8,7 @@ Ultime prove verificate · L04S4, L04S3, L04J1 e J1b, L04S2 sul segno, EQ10 su T
 
 **Mandato.** Solo TR per la futura operatività. USA ed EU come controlli separati. UNICA riferimento, ORIG graduatoria, F7 titolari, E14 candidata. V01 ferma, phase1 e confronti casuali sospesi. Nessun ordine.
 
-**[J15 · Piano](https://github.com/AM1975MA/Test/blob/dbc2d06123b1a0b8f10c62c543eb90748f685bd2/research/perseo_20261124/et/j15/PIANO.md)** · 23 dicembre 2026 · Chat ETF «Julius, sviluppa ogni singolo layer». In corso. **1.** Calibrazione, entità, intervalli e graduatoria L01–L08. **2.** Decisioni, contributi isolati e ricomposizione L09–L15. **3.** Costi e robustezza sui 90 panieri e catalogo TR, USA ed EU separati. UNICA invariata.
+**[J15 e J15b · Verifica dei 15 layer](https://github.com/AM1975MA/Test/blob/40384de148c71a93816140340e97292d8f7bd6be/research/perseo_20261124/et/j15/README.md)** · 23 dicembre 2026 · Chat ETF «Julius, sviluppa ogni singolo layer». [Piano](https://github.com/AM1975MA/Test/blob/dbc2d06123b1a0b8f10c62c543eb90748f685bd2/research/perseo_20261124/et/j15/PIANO.md) e [diagnosi](https://github.com/AM1975MA/Test/blob/40da5352fdb451f7590ee45d85ad103995b47c10/research/perseo_20261124/et/j15/PIANO_B.md). **1.** Su 34 rinnovi F7 TR il Brier a tre classi passa da 0,54897 a 0,58802 con J15 e a 0,52325 mantenendo B in J15b. Migliora in 87/90 contro base, accuratezza bilanciata 49,37%. **2.** TR P apertura, CAGR UNICA 49,71%, J15 59,26%, solo L13 62,49%, X 57,63%. Mediane dei 90 panieri rispettivamente 33,17%, 37,12%, 38,56%, 43,13%. J15 supera X in 17/90. L12 isolato migliora 72/90. **3.** Senza febbraio 2026 crescita relativa J15 −1,25% annua contro UNICA. Senza i tre mesi migliori restano avanti 2/90 panieri. Bande simultanee inconclusive. USA ed EU D2 separati. Julius ha verificato entrambe le serie aggregate. Conservare UNICA, ORIG e F7. Su date nuove verificare X, L12 e L13 isolati, stop in ingresso e J15b contro B × C. Nessuna promozione.
 
 **[L04S3](https://github.com/AM1975MA/Test/blob/4686cbf39be72c79c8b90ea5514a8da9a4bbd6a0/research/perseo_20261124/et/l04s3/README.md) · Segno degli estremi.** TR a 20 sedute, contributi in punti di accuratezza bilanciata M −6,17, S +5,69, R −1,30. Nessun contrasto primario stabile. S nel decile A2 sale al 59,89% contro il 50,78% del residuo originale ma perde più ribassi. Confermare su date nuove, senza cambiare ORIG o F7.
 
