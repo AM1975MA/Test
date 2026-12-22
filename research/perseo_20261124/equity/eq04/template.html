@@ -1,0 +1,60 @@
+<!doctype html><html lang="it"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EQ04 · Dalla lettura settimanale alla scelta mensile</title>
+<style>
+*{box-sizing:border-box}body{font:16px/1.48 system-ui,sans-serif;color:#142f3e;background:#edf2f2;max-width:970px;margin:auto;padding:20px}
+header,section{background:white;border-radius:15px;padding:clamp(14px,3vw,26px);margin-bottom:16px}
+header{background:#122f40;color:white}header small{color:#8ed8cc;letter-spacing:.1em}h1{font-size:clamp(26px,4.4vw,40px);line-height:1.13;letter-spacing:-.03em;margin:12px 0}
+h2{font-size:21px;margin:0 0 8px}h3{margin:14px 0 6px;font-size:17px}p{margin:7px 0}small,footer{font-size:13px;color:#405867}
+label{font-size:14px;display:inline-block;margin:8px 12px 8px 0}select{font:inherit;background:#f6fafb;border:1px solid #9cadb5;border-radius:6px;padding:6px;max-width:100%}
+.scroll{overflow:auto}table{width:100%;border-collapse:collapse;font-size:14px;white-space:nowrap;font-variant-numeric:tabular-nums}th,td{font-weight:400;text-align:right;padding:8px 5px;border-bottom:1px solid #e4eaed}th{color:#476171;font-size:13px}th:first-child,td:first-child{text-align:left}
+.tag{display:inline-block;border-radius:5px;text-align:center;padding:2px 6px;min-width:24px;font-weight:650}
+.p1,.p8{background:#e2ebff;color:#21559c}.p2,.p3{background:#c9f0e2;color:#055945}.p4,.p5{background:#ffebc1;color:#755014}.p6,.p7{background:#ffd9d1;color:#902f24}
+.up{color:#007157}.dn{color:#ac402c}.legend{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:7px;font-size:13px;margin:15px 0}
+#heat td:last-child,#heat th:last-child{background:#eff4f6}.focus{background:#ecf7f3}svg{display:block;width:100%;margin:12px 0}.hint{background:#edf5f5;padding:12px;border-radius:6px;font-size:14px}
+@media(max-width:550px){body{padding:8px}td,th{font-size:12px;padding:6px 3px}.legend{grid-template-columns:1fr 1fr;font-size:12px}.tag{padding:2px;min-width:20px}}
+</style>
+<header><small>PERSEO · EQ04 · AZIONI USA</small><h1>Leggere ogni settimana,<br>decidere una volta al mese</h1>
+<p>1.000 azioni · 142 letture intermedie · 34 piani mensili</p></header>
+<section><h2>Il percorso prima della scelta</h2>
+<p>Ogni colonna mostra le informazioni disponibili alla chiusura indicata. L’ultima è la vigilia del piano. Le settimane precedenti restano visibili anche per i modelli che le ignorano.</p>
+<label>Piano mensile<br><select id="date"></select></label>
+<label>Scelta dei due titoli<br><select id="model"><option value="W">W · Settimanale</option><option value="L">L · Mensile</option><option value="EQ02">EQ02 · Coppie precedenti</option></select></label>
+<div id="heat" aria-live="polite"></div><div class="legend" id="legend"></div>
+<small>Esiti lordi dall’apertura del piano all’apertura 21 sedute dopo. I gruppi sono ricalcolati a ogni lettura e il titolo è escluso dal rendimento dei suoi pari. I nomi delle fasi descrivono segnali stimati.</small></section>
+<section><h2>Il risultato sul capitale simulato</h2>
+<p>10.000 USD dal 2 gennaio 2024 al 2 novembre 2026. Posizioni equiponderate alla seconda apertura mensile, poi mantenute fino al piano successivo.</p>
+<label>Titoli<br><select id="k"><option value="2">Primi 2</option><option value="10">Primi 10</option></select></label>
+<label>Costo per ordine<br><select id="fee"><option value="15">1 USD + 0,15%</option><option value="30">1 USD + 0,30%</option></select></label>
+<div class="scroll"><table><thead><tr><th>Modello</th><th>CAGR</th><th>Calo max</th><th>Sharpe</th><th>Sortino</th><th>Ordini</th></tr></thead><tbody id="metrics"></tbody></table></div>
+<h3>Patrimonio alle aperture mensili in USD</h3>
+<div id="graph"></div><small><b style="color:#007661">━ W settimanale</b>　<b style="color:#3f5994">━ L mensile</b>　<b style="color:#9e591c">━ TCM statico</b></small>
+<h3>Rendimenti per periodo</h3>
+<div class="scroll"><table><thead><tr><th>Modello</th><th>2024</th><th>2025</th><th>2026 parziale</th></tr></thead><tbody id="years"></tbody></table></div>
+<p class="hint">L legge il ciclo mensilmente. W aggiunge i percorsi settimanali di tutti e tre i livelli. WT, WC e WM aggiungono a L solo le settimane del titolo, del gruppo o del mercato. TCM usa gli stati di EQ03. EQ02 conserva le vecchie coppie ribilanciate a metà.</p>
+<small>Il calo massimo usa le aperture giornaliere. Il grafico usa aperture mensili. Sharpe e Sortino sono annualizzati con riferimento zero. Nessuno stop, cambio o imposta.</small></section>
+<footer>Campione retrospettivo IWV del dicembre 2026. Le 34 finestre di previsione possono sovrapporsi. I conti seguono le date effettive dei piani mensili. Ricerca storica senza ordini reali.</footer>
+<script>
+const days=__DAYS__,detail=__DETAIL__,acc=__ACC__,months=__MONTHS__,el=x=>document.getElementById(x);
+const titles=['Accumulazione','Inizio rialzo','Accelerazione rialzista','Rialzo maturo','Distribuzione','Inizio ribasso','Accelerazione ribassista','Esaurimento ribassista'];
+const num=x=>x.toFixed(2).replace('.',','),pct=x=>'<span class="'+(x<0?'dn':'up')+'">'+(x>0?'+':'')+num(x*100)+'%</span>';
+const chip=x=>'<span class="tag p'+x+'" title="'+titles[x-1]+'">'+x+'</span>';
+el('legend').innerHTML=titles.map((z,i)=>'<div>'+chip(i+1)+' '+z+'</div>').join('');
+el('date').innerHTML=Object.keys(days).reverse().map(x=>'<option value="'+x+'">'+x.split('-').reverse().join('/')+'</option>').join('');
+function show(){
+ const d=el('date').value,m=el('model').value;
+ el('heat').innerHTML=detail.filter(r=>r[0]===d&&r[1]===m).map(r=>'<h3>'+r[2]+'　'+pct(r[6])+' a 21 sedute</h3><div class="scroll"><table><thead><tr><th>Livello</th>'+days[d].map(t=>'<th>'+t.slice(5).split('-').reverse().join('/')+'</th>').join('')+'</tr></thead><tbody>'+['Titolo','Gruppo','SPY'].map((l,i)=>'<tr><td>'+l+'</td>'+r[3+i].split(/[->]/).map(s=>'<td>'+chip(s)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>').join('');
+}
+function results(){
+ const valid=r=>r[1]===+el('k').value&&r[2]===+el('fee').value;
+ const a=acc.filter(valid),row=(r,cells)=>'<tr class="'+(['W','L'].includes(r[0])?'focus':'')+'"><td><b>'+r[0]+'</b></td>'+cells.map(z=>'<td>'+z+'</td>').join('')+'</tr>';
+ el('metrics').innerHTML=a.map(r=>row(r,[pct(r[3]),num(r[4]*100)+'%',num(r[5]),num(r[6]),r[10]])).join('');
+ el('years').innerHTML=a.map(r=>row(r,r.slice(7,10).map(pct))).join('');
+ const curves=['TCM','L','W'].map(m=>[10000,...months.filter(r=>valid(r)&&r[0]===m).map(r=>r[5])]);
+ const hi=Math.ceil(Math.max(...curves.flat())/5000)*5000,y=v=>235-215*v/hi;
+ let z='<svg viewBox="0 0 660 270" role="img" aria-label="Patrimonio per modello alle aperture mensili">';
+ for(let i=0;i<5;i++){let v=hi*i/4;z+='<path stroke="#d4dfe2" d="M75 '+y(v)+'H640"/><text fill="#526775" font-size="16" text-anchor="end" x="68" y="'+(y(v)+5)+'">'+Math.round(v).toLocaleString('it-IT')+'</text>'}
+ curves.forEach((v,j)=>{z+='<polyline stroke="'+['#9e591c','#3f5994','#007661'][j]+'" points="'+v.map((q,i)=>(75+i*565/34)+','+y(q)).join(' ')+'" fill="none" stroke-width="3"/>'});
+ el('graph').innerHTML=z+'<g font-size="16" fill="#446170"><text x="75" y="257">gen 24</text><text x="260" y="257">gen 25</text><text x="460" y="257">gen 26</text><text x="580" y="257">nov 26</text></g></svg>';
+}
+el('date').onchange=el('model').onchange=show;el('k').onchange=el('fee').onchange=results;show();results();
+</script></html>
