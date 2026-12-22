@@ -1,0 +1,3 @@
+TR | rinnovi 34/34 | ORIG identico a Q, righe 52774 | data ORIG anteriore / coincidente 34 / 0 | maschere ET182 90/90, D in maschera e idonei 3094/3094 | D catalogo = F7 34/34 | P01, U109, F7 e idonei ET172 verificati
+EU | rinnovi 34/34 | ORIG identico a Q, righe 5078 | data ORIG anteriore / coincidente 2 / 32 | maschere ET182 90/90, D in maschera e idonei 3094/3094 | D catalogo = F7 34/34 | P01, U109, F7 e idonei ET172 verificati
+USA | rinnovi 34/34 | ORIG identico a Q, righe 2516 | data ORIG anteriore / coincidente 34 / 0 | maschere ET182 90/90, D in maschera e idonei 3094/3094 | D catalogo = F7 34/34 | P01, U109, F7 e idonei ET172 verificati
