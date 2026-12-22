@@ -1,5 +1,7 @@
 # Perseo · Registro delle ricerche ET
 
+[ET205 · Allarmi e dimensionamento di X+C](https://github.com/AM1975MA/Test/blob/b0027fd51c0a204e1c3e7561eb66deac0be3999a/research/perseo_20261124/et/et205/README.md) · [Piano](https://github.com/AM1975MA/Test/blob/27453acd2dadada38f2d29ebc856319479577388/research/perseo_20261124/et/et205/PIANO.md) · [Verifiche](https://github.com/AM1975MA/Test/blob/b0027fd51c0a204e1c3e7561eb66deac0be3999a/research/perseo_20261124/et/et205/REVISIONE.md) · [Archivio](et205/ARCHIVIO.md) · 22 dicembre 2026
+
 [ET204 · Rischio dinamico di X+C](https://github.com/AM1975MA/Test/blob/ad5703d27da8c2dcebcb375ebfa843f5143b3d67/research/perseo_20261124/et/et204/README.md) · [Piano](https://github.com/AM1975MA/Test/blob/b6e8a648400cde3c759ef82656c0b3dd64af5f81/research/perseo_20261124/et/et204/PIANO.md) · [Verifiche](https://github.com/AM1975MA/Test/blob/ad5703d27da8c2dcebcb375ebfa843f5143b3d67/research/perseo_20261124/et/et204/REVISIONE.md) · [Archivio](et204/ARCHIVIO.md) · 22 dicembre 2026
 
 [ET203 · Sostituzioni e conferma con X](https://github.com/AM1975MA/Test/blob/998972eb1c8d83f026bd39f2a4e9343eff184ec8/research/perseo_20261124/et/et203/README.md) · [Piano](https://github.com/AM1975MA/Test/blob/846cea03b4016b1e8da7b04175dacf9a077b1aea/research/perseo_20261124/et/et203/PIANO.md) · [Verifiche](https://github.com/AM1975MA/Test/blob/998972eb1c8d83f026bd39f2a4e9343eff184ec8/research/perseo_20261124/et/et203/REVISIONE.md) · [Archivio](et203/ARCHIVIO.md) · 22 dicembre 2026
