@@ -1,0 +1,8 @@
+# ET198 ed ET199 · Ripristino privato
+
+[Risultati](https://github.com/AM1975MA/Test/blob/5f6a0d9f21770ee1accbc9edb63ac57ebd9e4576/research/perseo_20261124/et/et198/README.md) · [Piano](https://github.com/AM1975MA/Test/blob/b79412994794222adc1eb2a260b29802e2eda283/research/perseo_20261124/et/et198/PIANO.md) · [Revisione](https://github.com/AM1975MA/Test/blob/5f6a0d9f21770ee1accbc9edb63ac57ebd9e4576/research/perseo_20261124/et/et198/REVISIONE.md) · [Impronte](SHA256SUMS) · [Procedura di replica](RIPRISTINO.md). Test del 22 dicembre 2026.
+
+- [Perseo_ET198_ET199.html](https://chatgpt.com/library?file_id=libfile_fde3_f-9f8ea6e075a48191b3c0cf3f50827aac_549d1bce98388191a0aeb13709c4eff9&account_id=personal) · 27.746 byte · SHA-256 `93d5ab2dd4012caf37584c3112a51fbfd58be2439bcfbfbd69ebe6bc93b73204`
+- [Perseo_ET198_ET199.zip](https://chatgpt.com/library?file_id=libfile_fde3_f-112885a5f74081918f2fdf1a4f1dbe86_549d1bce98388191a0aeb13709c4eff9&account_id=personal) · 91.384.859 byte · SHA-256 `c33df85aac7d0db92634b6b5d6cf0e94349b89ed148271a5e92e42b6bf7d555c`
+
+Le cinque fonti private sono il [pacchetto ET197](https://chatgpt.com/library?file_id=libfile_fde3_f-b0f1148ad8208191846bab9f98f947aa_549d1bce98388191a0aeb13709c4eff9&account_id=personal) e i quattro archivi del [ripristino ET197](https://github.com/AM1975MA/Test/blob/bc79d57c8b39839f0cecf474a4b3d99183f13d9f/research/perseo_20261124/et/et197/ARCHIVIO.md). Impronte dei cinque ZIP in [FONTI.txt](FONTI.txt). Verificati 21 CSV e rapporto HTML rigenerati in una nuova cartella. Mantenere in privato dati di mercato, matrici, ordini e previsioni individuali.
