@@ -1,0 +1,3 @@
+# EQ02A · Approfondimento della selezione
+
+Dopo la prima diagnosi (15 scelte su 20 sotto la mediana nel 2026) e prima del calcolo seguente, verificare se il peggioramento colpisce la graduatoria U94 intera oppure soprattutto le posizioni estreme. Per A/B misurare ogni mese la correlazione di rango tra stima e risultato, il rendimento medio dei primi 100, 20 e 2 titoli e delle due scelte finali, rispetto alla media del catalogo. Confrontare ciascuna scelta anche con le dieci altre società del suo settore più vicine per volatilità storica a 63 sedute. Descrivere i risultati a livello annuale. La diagnosi usa le informazioni già viste per formulare la domanda, senza attivare alcuna nuova strategia.
