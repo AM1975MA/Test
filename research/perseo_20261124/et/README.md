@@ -1,5 +1,7 @@
 # Perseo · Registro delle ricerche ET
 
+[ET203 · Sostituzioni e conferma con X](https://github.com/AM1975MA/Test/blob/998972eb1c8d83f026bd39f2a4e9343eff184ec8/research/perseo_20261124/et/et203/README.md) · [Piano](https://github.com/AM1975MA/Test/blob/846cea03b4016b1e8da7b04175dacf9a077b1aea/research/perseo_20261124/et/et203/PIANO.md) · [Verifiche](https://github.com/AM1975MA/Test/blob/998972eb1c8d83f026bd39f2a4e9343eff184ec8/research/perseo_20261124/et/et203/REVISIONE.md) · [Archivio](et203/ARCHIVIO.md) · 22 dicembre 2026
+
 [ET202B · Prevedibilità per ticker e riselezione](https://github.com/AM1975MA/Test/blob/5cfa1886dd8d1fef71bb84ae0c9cc22555bc957a/research/perseo_20261124/et/et202b/README.md) · [Piano](https://github.com/AM1975MA/Test/blob/f7178e5e275cbc23c25308d1d71b60bcea679a35/research/perseo_20261124/et/et202b/PIANO.md) · [Verifiche](https://github.com/AM1975MA/Test/blob/5cfa1886dd8d1fef71bb84ae0c9cc22555bc957a/research/perseo_20261124/et/et202b/REVISIONE.md) · [Archivio](et202b/ARCHIVIO.md) · 22 dicembre 2026
 
 [ET202A · Lista di acquisto per ticker](https://github.com/AM1975MA/Test/blob/ac9c0903f55f5540614ee2f223e4b97a0ef9ecf5/research/perseo_20261124/et/et202/README.md) · [Piano](https://github.com/AM1975MA/Test/blob/5eadf26cc87ffc4d8e1740c01b1f55e2dd0eaa6f/research/perseo_20261124/et/et202/PIANO.md) · [Verifiche](https://github.com/AM1975MA/Test/blob/ac9c0903f55f5540614ee2f223e4b97a0ef9ecf5/research/perseo_20261124/et/et202/REVISIONE.md) · [Archivio](et202/ARCHIVIO.md) · 22 dicembre 2026
