@@ -4,6 +4,8 @@
 
 ## Priorità ed esiti dello storico
 
+[EQ04](https://github.com/AM1975MA/Test/blob/ad7545c2b86844fabdfd36391b00ba1af5bc4136/research/perseo_20261124/equity/eq04/README.md) · Il ciclo mensile L con tutte le settimane W migliora di 0,606 punti la media Top 10 a 21 sedute, perde 0,061 punti sulla coppia. Tutti gli intervalli principali includono zero. WM modifica 7 Top 10 su 34, WC ne modifica 22 e riduce il calo massimo al 47,86%. Il veto su qualunque avviso eliminerebbe 66/68 selezioni di EQ02. Nessuna azione settimanale.
+
 [EQ03](https://github.com/AM1975MA/Test/blob/c564fd3990d0c31852848548e0b26ebb6c4fb737/research/perseo_20261124/equity/eq03/README.md) · Azioni, 21 sedute. T titolo, C gruppo dinamico, M SPY, H affidabilità storica. C da solo dà il Brier direzionale minimo a ±10%, 0,24081 contro 0,24239 della base. TCM 0,24201, TCMH 0,24205. Nessun vantaggio robusto su tutte le dimensioni. Non usare il regime come veto automatico. Separare tendenza e transizione.
 
 [EQ02A](https://github.com/AM1975MA/Test/blob/eb4953d5855e88f6af866450543b91bb6a67ab57/research/perseo_20261124/equity/eq02a/README.md) · U94 su mille azioni. Correlazione media mensile dei ranghi −0,011, −0,037 e −0,034 nel 2024, 2025 e 2026 parziale. Le coppie finali superano la media dell'universo di 10,80 e 5,13 punti al mese nei primi due anni, poi perdono 4,64 punti. Verificare la stabilità delle prime posizioni separatamente dalla gestione.

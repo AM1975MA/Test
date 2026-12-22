@@ -1,10 +1,12 @@
 # Perseo ETF · Ripresa del 22 dicembre 2026
 
-Ultime prove verificate · ET205 per ETF ed EQ03 per azioni
+Ultime prove verificate · ET205 per ETF ed EQ04 per azioni
 
 **Ogni chat ETF** apre Smart Wiki, verifica il ramo [research/perseo-et-20261214](https://github.com/AM1975MA/Test/tree/research/perseo-et-20261214) e aggiorna solo le novità in Space, Markdown unico e Test prima di chiudere. Conservare le note manuali.
 
 **Mandato.** Solo TR per la futura operatività. USA ed EU come controlli separati. UNICA riferimento, ORIG graduatoria, F7 titolari, E14 candidata. V01 ferma, phase1 e confronti casuali sospesi. Nessun ordine.
+
+**[EQ04 · Ciclo settimanale](https://github.com/AM1975MA/Test/blob/ad7545c2b86844fabdfd36391b00ba1af5bc4136/research/perseo_20261124/equity/eq04/README.md)** · Nessuna promozione. Osservare WM Top 10 contro TCM e L con decisioni mensili su composizioni storiche, società uscite e date nuove. La lettura settimanale dei tre livelli migliora il conto Top 10 rispetto a L, peggiora Top 2 e non supera TCM.
 
 **[EQ03 · Regimi azionari](https://github.com/AM1975MA/Test/blob/c564fd3990d0c31852848548e0b26ebb6c4fb737/research/perseo_20261124/equity/eq03/README.md)** · Il cluster è il candidato da approfondire. Il triplo regime non supera tutti i criteri. La media del 2026 dipende da aprile. Nessun filtro sul paniere. Servono composizioni storiche, società uscite e date inedite.
 
