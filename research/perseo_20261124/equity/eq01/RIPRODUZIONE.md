@@ -24,4 +24,10 @@ bash stock/replica.sh verifica
 
 Il controllo ETF ha riprodotto i pesi di riferimento su quattro configurazioni. Il collaudo sintetico è stato isolato dai dati azionari. Per ripeterlo in un'altra directory vuota, copiare stock, i moduli nella loro struttura originaria e i soli sei NPZ di progetto. Non copiare tmpstock. Generare la directory tmpstock vuota, eseguire la verifica per compilare il modulo C++, poi avviare in sequenza `stock/simulati.py`, `stock/ranking.py`, `stock/pesi.py --prefix`, `stock/conto.py` e `stock/confronto.py` con Python. I risultati simulati sostituiscono i CSV nella sola copia di collaudo. [Esito tecnico](out/collaudo.txt).
 
-La prova U94 sulle azioni reali è separata dai controlli. La sostituzione del selettore ETF richiede ancora una decisione.
+## Prova attiva confermata
+
+Per ripetere il confronto, estrarre l'archivio privato originale Perseo_EQ01.zip, sostituire la sua cartella stock con la versione attuale di eq01 e lanciare dalla radice `bash stock/replica.sh modello-u94`. Il programma ricostruisce anche i passivi necessari alla diagnosi degli anni. Per la sola consultazione basta [il rapporto autonomo](Perseo_EQ01_attivo.html). La cartella pubblica non contiene gli NPZ delle fonti. La consegna privata Perseo_EQ01_attivo.zip include la versione aggiornata di stock e i risultati numerici completi. I dati grezzi restano nell'archivio iniziale.
+
+Una seconda esecuzione isolata, usando le stesse sorgenti con controllo delle impronte, ha restituito rank.npz, q.npz, pesi.npz e conti.npz identici byte per byte. Gli ordini e le quote frazionarie sono simulati. Il pannello q viene rigenerato dai dati originali. [Impronte del calcolo](risultati.sha256). La verifica controlla la ripetibilità sulla medesima fonte, senza certificare date di quotazione storica o corretta esecuzione sul mercato.
+
+[Procedura e verifiche](AVVIO.md) · [Log](out/calcolo.txt) · [Segnali e titolari](out/piani.csv) · [Tempi di addestramento](out/pesi_tempi.csv) · [Coefficienti U94](out/rank_u94.csv) · [Proposte F7](out/rank_f7.csv) · [Ordini del caso principale](out/movimenti.csv) · [Saldi](out/quadratura.csv) · [Secondo calcolo dai flussi](out/audit.csv). I codici O_7 nei piani identificano le azioni secondo l'ordine del manifesto a partire da 1. Zero indica assenza di segnale.

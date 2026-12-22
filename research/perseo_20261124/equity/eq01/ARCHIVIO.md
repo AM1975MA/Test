@@ -1,4 +1,10 @@
-# EQ01 · Archivio della base azionaria
+# EQ01 · Archivio della prova attiva e dei dati
+
+22 dicembre 2026 · [Rapporto attivo](Perseo_EQ01_attivo.html) · [Conferma e diagnosi](https://github.com/AM1975MA/Test/blob/9565f81144a2dc1a3f4705d9b552d0fc24810ed1/research/perseo_20261124/equity/eq01/AVVIO.md) · [Risultati registrati](https://github.com/AM1975MA/Test/blob/eb56288fe1374939d3bc00b8bc2cba70463dd85f/research/perseo_20261124/equity/eq01/out/conti.csv) · [Riproduzione](RIPRODUZIONE.md)
+
+L'archivio privato Perseo_EQ01_attivo.zip integra il pacchetto della base azionaria con i piani, i pesi, le curve patrimoniali e tutti gli ordini simulati. Contiene anche tutti i materiali della cartella pubblica. Il file q.npz è generato con i dati già presenti nel pacchetto iniziale. [Impronte del calcolo](risultati.sha256). Il rapporto attivo ha SHA-256 48ce51a48c31cb2b737f7c0ce0a9c96215d9161989c01086cbe9f673374159ff.
+
+## Base azionaria e confronto passivo
 
 22 dicembre 2026 · [Piano](https://github.com/AM1975MA/Test/blob/e782445c16d9d9c64132828aa3586d0d7967198c/research/perseo_20261124/equity/eq01/PIANO.md) · [Preparazione e verifiche](https://github.com/AM1975MA/Test/blob/d591db1540c83aaa884ae1dc472ce042a9142363/research/perseo_20261124/equity/eq01/README.md) · [Rapporto interattivo](Perseo_EQ01.html) e [procedura di controllo](RIPRODUZIONE.md). Lo ZIP delle quotazioni resta nella Library privata.
 

@@ -20,7 +20,12 @@ if test "$1" = verifica; then
     exit 0
 fi
 python stock/audit_dati.py --matrici
+python stock/passivi.py
 python stock/ranking.py
 python stock/pesi.py --prefix
 python stock/conto.py
 python stock/confronto.py
+python stock/diagnosi.py
+python stock/periodi.py
+cp tmpstock/{pesi_tempi,rank_f7,rank_u94}.csv stock/out/
+python stock/attivo.py
