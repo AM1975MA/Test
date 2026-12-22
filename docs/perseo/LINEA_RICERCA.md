@@ -4,6 +4,8 @@
 
 ## Priorità ed esiti dello storico
 
+[EQ03](https://github.com/AM1975MA/Test/blob/c564fd3990d0c31852848548e0b26ebb6c4fb737/research/perseo_20261124/equity/eq03/README.md) · Azioni, 21 sedute. T titolo, C gruppo dinamico, M SPY, H affidabilità storica. C da solo dà il Brier direzionale minimo a ±10%, 0,24081 contro 0,24239 della base. TCM 0,24201, TCMH 0,24205. Nessun vantaggio robusto su tutte le dimensioni. Non usare il regime come veto automatico. Separare tendenza e transizione.
+
 [EQ02A](https://github.com/AM1975MA/Test/blob/eb4953d5855e88f6af866450543b91bb6a67ab57/research/perseo_20261124/equity/eq02a/README.md) · U94 su mille azioni. Correlazione media mensile dei ranghi −0,011, −0,037 e −0,034 nel 2024, 2025 e 2026 parziale. Le coppie finali superano la media dell'universo di 10,80 e 5,13 punti al mese nei primi due anni, poi perdono 4,64 punti. Verificare la stabilità delle prime posizioni separatamente dalla gestione.
 
 [EQ02](https://github.com/AM1975MA/Test/blob/570b9bab6eea965d98eb8720f967e732dde6fe75/research/perseo_20261124/equity/eq02/README.md) · Su X il contributo medio alle differenze di CAGR fra A e B è +13,68 punti per DIN, +3,93 per O_7, −10,36 per Freno e −6,24 per mercato. Sono effetti simulati su 16 combinazioni dei moduli già stimati. X con soli DIN e O_7 di B supera X A in 17/20 sottopanieri nella base, ma sotto stress ha mediana −2,69%. Versione esplorativa.
