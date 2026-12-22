@@ -4,6 +4,8 @@
 
 ## Priorità ed esiti dello storico
 
+[EQ01](https://github.com/AM1975MA/Test/blob/d591db1540c83aaa884ae1dc472ce042a9142363/research/perseo_20261124/equity/eq01/README.md) · Filone azionario separato da TR, 1.000 titoli USA con archivio privato e ripristino da Test. Lo sbilanciamento tra 59 e 102 titoli per settore cambia il CAGR passivo di 0,10 punti rispetto a settori equiponderati. U94 proposto per la selezione. Nessuna evidenza attiva sui titoli.
+
 [ET205](https://github.com/AM1975MA/Test/blob/b0027fd51c0a204e1c3e7561eb66deac0be3999a/research/perseo_20261124/et/et205/README.md) · Con allarmi C fissi, ridurre i pesi costa 23,57 punti di CAGR su P. Cambiare anche il rilevatore ne costa altri 0,11. Effetto di protezione concentrato in aprile 2025, ripristino solo fuori dai tre piani selezionati a posteriori con scarto mediano di CAGR nullo. [Controllo](https://github.com/AM1975MA/Test/blob/b0027fd51c0a204e1c3e7561eb66deac0be3999a/research/perseo_20261124/et/et205/REVISIONE.md).
 
 [ET204](https://github.com/AM1975MA/Test/blob/ad5703d27da8c2dcebcb375ebfa843f5143b3d67/research/perseo_20261124/et/et204/README.md) · Il limite al 20% riduce il peso proprio nei mesi di crescita di C. Nei 23 mesi positivi C guadagna in media 8,71% contro 5,94% di V. Negli 11 negativi perde 4,06% contro 2,96%. Separazione a posteriori. [Pesi e protezione sistemica](https://github.com/AM1975MA/Test/blob/ad5703d27da8c2dcebcb375ebfa843f5143b3d67/research/perseo_20261124/et/et204/REVISIONE.md).
