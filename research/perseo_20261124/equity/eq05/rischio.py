@@ -14,7 +14,7 @@ def choice(pair,order,cid,mode,signal):
     w=np.full(2,.5)
     if mode=='A':
         ranked=np.r_[p,order[(order!=p[0])&(order!=p[1])]]
-        points=np.arange(len(ranked))+8*r[ranked]
+        points=np.round(np.arange(len(ranked))+8*r[ranked],12)
         adjusted=ranked[np.argsort(points,kind='stable')]
         a=adjusted[0]
         if set(adjusted[:2])!=set(pair):
@@ -23,11 +23,12 @@ def choice(pair,order,cid,mode,signal):
     if mode=='B':
         w*=1-.75*r[p]
     if mode=='C':
-        eligible=[i for i in [0,1] if confirmed[p[i]] and r[p[i]]>=.45]
+        unit=np.rint(r*1e12).astype(np.int64)
+        eligible=[i for i in [0,1] if confirmed[p[i]] and unit[p[i]]>=450000000000]
         if eligible:
-            z=max(eligible,key=lambda i:r[p[i]])
+            z=max(eligible,key=lambda i:unit[p[i]])
             for j in order:
-                if j not in p and cid[j]!=cid[p[1-z]] and r[j]<=r[p[z]]-.20:
+                if j not in p and cid[j]!=cid[p[1-z]] and unit[p[z]]-unit[j]>=200000000000:
                     p[z]=j
                     break
     if mode=='D':
@@ -85,7 +86,7 @@ def run():
         for j in p0[0,t]:
             s,r,z=scores[0]
             tape_log.append(dict(plan=dates[k],ticker=names[j],rT=s[j,0],rC=s[j,1],rM=s[j,2],risk=r[j],confirm=z[j],
-                eligible_C=z[j] and r[j]>=.45,**{tag:'-'.join(str(1+v) for v in week[:-1,j,l])+'>'+str(week[-1,j,l]+1)
+                eligible_C=z[j] and round(r[j],12)>=.45,**{tag:'-'.join(str(1+v) for v in week[:-1,j,l])+'>'+str(week[-1,j,l]+1)
                 for l,tag in enumerate('TCM')}))
     save(tape_log,'memoria');save(records,'decisioni')
     np.savez_compressed(tmp/'plans.npz',picks=picks,weights=weights,risk=signals_all,models=models,names=names,plans=plans)

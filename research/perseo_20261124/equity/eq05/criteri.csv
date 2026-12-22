@@ -1,0 +1,9 @@
+model,dd,cagr,sharpe,y26,median_delta,count,passed
+A,False,False,False,False,False,0,False
+B,True,False,False,True,False,2,False
+C,False,False,False,False,False,0,False
+D,True,False,True,True,False,3,False
+A_m,False,False,False,False,False,0,False
+B_m,True,False,True,True,False,3,False
+C_m,False,False,False,False,False,0,False
+D_m,True,False,True,True,False,3,False
