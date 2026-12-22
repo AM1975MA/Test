@@ -4,6 +4,8 @@
 
 ## Priorità ed esiti dello storico
 
+[EQ08](https://github.com/AM1975MA/Test/blob/ec848c5c39179dcf79f1ce7f735d260211103e03/research/perseo_20261124/equity/eq08/README.md) · Con le stesse coppie e quota D3, B migliora il CAGR mediano da 32,20% a 51,42% sulle azioni e da 25,03% a 26,70% sugli ETF USA. Su TR scende da 23,90% a 18,63%. A difende meglio in 78/90 TR. C–E non superano i criteri in alcuna area. Prima elaborazione EU/TR invalidata per la maschera delle chiusure. Verificare B negli USA e il costo della protezione su TR.
+
 [EQ07](https://github.com/AM1975MA/Test/blob/6e23ac3866e89e8b4250d0a55a7cb8f9b44cc187/research/perseo_20261124/equity/eq07/README.md) · Sul catalogo D3 batte le sei varianti per CAGR, Sharpe e Sortino in base. A sacrifica 9,42 punti di CAGR per ridurre il calo di 2,95. Aggiungere il titolo (E) porta il CAGR al 52,25% e il calo al 34,25%. F aiuta in tre rientri del 2025 e peggiora tutti e quattro nel 2026. A e D3 da verificare su date nuove.
 
 [EQ06](https://github.com/AM1975MA/Test/blob/d8151541471f403e3fcdf71d952fe583e3df515b/research/perseo_20261124/equity/eq06/README.md) · D3 riduce l’esposizione in 18/34 piani. CAGR 63,17% e calo 31,57%, contro 42,84% e 42,79% con lo stesso peso medio fisso del 71,71% stimato ex post. Il vantaggio di rendimento su EQ02 si inverte escludendo marzo 2025. Nelle 20 maschere CAGR mediano 32,20% e calo mediano 37,88%. Da validare fuori campione.
