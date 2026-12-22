@@ -1,5 +1,5 @@
-"""ET196. Dalla radice lab: python -B ../helper/audit196/audit.py
-Sole griglie, metadati e piani. Nessun caricamento di risultati di conto.
+"""ET196. Dalla radice del pacchetto eseguire python -B et196/revisione/audit.py --out tmp196
+Copertura delle griglie, dei metadati, dei piani e degli eseguiti simulati.
 I file di diagnostica vengono generati accanto allo script o in --out.
 """
 import argparse

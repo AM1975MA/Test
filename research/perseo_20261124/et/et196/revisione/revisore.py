@@ -2,13 +2,22 @@
 Eseguire da lab con python -B et196/revisione/revisore.py
 """
 from indicatori import *
-def verify(data,days,months,valid,capital):
+from grezzi import olc,cashflows,check_volume
+def verify(data,days,months,valid,capital,case):
     source=np.load('tmp/prices_TR.npz')
     op,lo,pc,obs,lobs,dist=[source[x] for x in ('O','L','PC','observed','low_observed','dist')]
     p=np.load('tmp192/piani_TR.npz')
     alerts=p['alert'];ix=p['ix']
     sizes,nav,actions,orders=[data[k] for k in ('sizes','nav','azioni','fills')]
     first=int(data['start'])
+    nominal=case in ('grezzo','capienza')
+    if nominal:
+        raw=olc(days,obs,first)
+        raw.remaining=np.cumsum(raw.div[::-1],axis=0)[::-1]-raw.div
+        op[:,raw.ix]=raw.price;lo[:,raw.ix]=raw.lo;pc[:,raw.ix]=raw.pc
+        obs[:,raw.ix]=raw.execute;lobs[:,raw.ix]=raw.execute
+        credit=data['credit'];info=data['info'];volume_rows=[]
+        nav=nav-credit
     assert np.array_equal(data['models'],keys) and np.array_equal(data['r'],p['r'])
     assert np.array_equal(data['dates'],days.values) and np.array_equal(data['mesi'],months)
     assert np.array_equal(sizes.shape,(91,5,4)) and sizes.sum()==len(orders)
@@ -52,6 +61,11 @@ def verify(data,days,months,valid,capital):
         assert units.min()>=0 and np.all(units[t[stop],pos[stop]]==0)
         assert np.max((units!=0).sum(-1))<=2
         check=np.r_[capital,balances[:-1]+np.sum(units[:-1]*op[first+1:,ids],axis=1)]
+        if nominal:
+            summary=cashflows(raw,case,credit[j,b,s],k,a,q,first,days,units,ids,check)
+            if s==0:
+                cut=info[j,b,s,8] if case=='capienza' else 0
+                volume_rows.append(['catalogo' if j==90 else 'panieri',keys[b],*summary[:4],cut,*summary[4:]])
         err=np.max(abs(check-nav[j,b,s,first:]))
         assert err<1.e-6,(j,b,s,err)
         errors=np.maximum(errors,[err,errpx,errcost])
@@ -69,18 +83,19 @@ def verify(data,days,months,valid,capital):
         count[j,b,s]=[len(f),sum(stop),cost.sum(),len(active),len(np.unique(k)),np.isin(active,k).sum(),np.mean(balances[:-1]/check[:-1])]
     np.testing.assert_allclose(data['info'][...,[0,1,3,4,5,6]],count[...,[0,1,2,3,4,6]],atol=1.e-8,rtol=0)
     print('Ordini',i,'stop',orders['stop'].sum(),'massimi scarti NAV, prezzo, commissioni',errors,flush=True)
+    if nominal:check_volume(case,volume_rows)
     return count
 
 def check_csv(case,data,a,days,months):
     def assertrow(row,actual):
         np.testing.assert_allclose(row.to_numpy(float),actual,atol=2.e-11,rtol=6.e-11)
     tables={}
-    for name,nkeys,size in [('filtri',3,40),('metriche',4,400),('mesi',2,68),('confronti',4,60)]:
+    for name,nkeys,size in [('filtri',3,60),('metriche',4,600),('mesi',2,68),('confronti',4,90)]:
         df=pd.read_csv(f'et196/out/{name}.csv',index_col=list(range(nkeys)))
         assert len(df)==size and df.index.is_unique
         tables[name]=df
     priv=pd.read_csv('tmp196/appaiati.csv',index_col=[0,1,2])
-    assert len(priv)==728 and priv.index.is_unique
+    assert len(priv)==1092 and priv.index.is_unique
     metric=np.concatenate([np.stack([a['cagr'],a['dd'],a['sharpe'],a['sortino'],data['nav'][...,-1],np.expm1(a['logs'].min(-1))],axis=-1),data['info']],axis=-1)
     g=a['cagr'];dd=a['dd'];logs=a['logs']
     f7=g[:,:,0]-g[:,[3],0]
@@ -113,14 +128,14 @@ def check_csv(case,data,a,days,months):
 
 def main():
     days,months,valid=check_inputs()
-    for case,capital in [('base',10000),('lungo',10000),('piccolo',2500),('grande',50000)]:
+    for case,capital in [('grezzo',10000),('capienza',10000),('base',10000),('lungo',10000),('piccolo',2500),('grande',50000)]:
         data=np.load(f'tmp196/{case}.npz')
         first=0 if case=='lungo' else 24
         assert data['start']==months[first]
         a=diagnostics(data['nav'],days,months[first:])
         print(case,'catalogo',a['passed'][-1],'panieri',a['passed'][:-1].sum(0),flush=True)
         check_csv(case,data,a,days,months[first:])
-        count=verify(data,days,months,valid,capital)
+        count=verify(data,days,months,valid,capital,case)
         if case=='base':
             print('Catalogo ordini, stop, costi, azioni, giorni con ordini, azioni con ordini, cassa media',count[-1,:,0],flush=True)
 

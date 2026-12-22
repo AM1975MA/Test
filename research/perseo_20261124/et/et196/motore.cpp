@@ -151,7 +151,7 @@ struct Output {
 extern "C" int run_et196(const Market* market, const int64_t* ids, const double* weights,
                       const void* dist, int64_t row_stride, int64_t col_stride,
                       int compact, int single, const double* g, int scenario, int fast, int shock,
-                      double* data, int* counts, Fill* fills, const int* alert, const uint8_t* plan, int* action, int start, double capital, int whole, double ticketEUR, double margin, double impact, double friction, double* diag) {
+                      double* data, int* counts, Fill* fills, const int* alert, const uint8_t* plan, int* action, int start, double capital, int whole, double ticketEUR, double margin, double impact, double friction, double* diag, const double* limits) {
     const Market& m=*market;
     const int D=m.days, N=m.n, cash=N-2, lag=scenario>>1;
     const double ticket=ticketEUR/initial;
@@ -294,6 +294,11 @@ extern "C" int run_et196(const Market* market, const int64_t* ids, const double*
                     double req=wanted[i]-units[i];
                     double possible=std::max(0.,std::floor((money-ticket*initial)/(px[i]*(1.+impact+margin))));
                     double qty=std::min(possible,req);
+                    if (limits){
+                        double limit=limits[row+b.t[i].id];
+                        if(qty>limit)diag[3*k+1]+=1;
+                        qty=std::min(qty,limit);
+                    }
                     if(qty<req)diag[3*k]+=1;
                     if(qty>0)trade(i,qty);
                     wanted[i]=units[i];
@@ -307,7 +312,7 @@ extern "C" int run_et196(const Market* market, const int64_t* ids, const double*
                     if(gates[j].pending && held.x[i]>0){
                         gates[j].pending=false;++out.reentry[k];
                     }
-                    if(tar.x[i]*f>tol && held.x[i]==0)diag[3*k+1]+=1;
+                    if(!limits && tar.x[i]*f>tol && held.x[i]==0)diag[3*k+1]+=1;
                     main+=held.x[i]*quotes[j].open;
                 }
                 defensive=0.;

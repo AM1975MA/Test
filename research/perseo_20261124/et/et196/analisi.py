@@ -5,7 +5,7 @@ def export(name,cols,a):
  pd.DataFrame(a,columns=cols.split()).to_csv(O/(name+'.csv'),index=False,float_format='%.12g')
 def main():
  allv=[];filters=[];pairs=[];priv=[];mo=[]
- for name in ['base','lungo','piccolo','grande']:
+ for name in ['base','lungo','piccolo','grande','grezzo','capienza']:
   z=np.load(T/(name+'.npz'));n=z['nav'];d=pd.DatetimeIndex(z['dates']);start=int(z['start']);months=z['mesi'];m=months[months>=start]
   v=n[...,start:];ln=np.diff(np.log(n[...,m]),axis=-1);r=np.expm1(ln)
   g=(v[...,-1]/v[...,0])**(365.2425/(d[-1]-d[start]).days)-1
@@ -32,7 +32,7 @@ def main():
     filters.append([name,group,models[b],len(x),*ok.sum(0),ok.all(1).sum(),*np.median(np.column_stack([dg[:,0],ff,dr.max(-1),dg[:,1:].min(-1),net3,parent]),0)])
     if group in ('catalogo','panieri'):
      for j,u in enumerate(z['r'][sl]):priv.append([name,u,models[b],*dg[j],*dr[j],net1[j],net3[j],ff[j],parent[j],int(ok[j].all())])
- export('metriche','caso gruppo modello scenario cagr calo sharpe sortino finale mesePeggiore ordini stop rientri costi interventi giorniOrdini cassaMedia acquistiRidotti obiettiviVuoti rinvii erroreNAV',allv)
+ export('metriche','caso gruppo modello scenario cagr calo sharpe sortino finale mesePeggiore ordini stop rientri costi interventi giorniOrdini cassaMedia acquistiRidotti obiettiviVuotiOTagli rinvii erroreNAV',allv)
  export('filtri','caso gruppo modello n punto F7 rischio stress treMesi genitore passa deltaU deltaF7 caloExtraMinoreFavore minStress residuo deltaGenitore',filters)
  export('confronti','caso gruppo modello contro n diffMediane base costo ritardo congiunto calo peggiorDeltaCalo senza1 senza3 vince menoCalo entrambi vinceSempre positivoSenza3',pairs)
  export('mesi','modello mese UNICA candidato relativo',mo)
