@@ -1,0 +1,30 @@
+USA ticker 76 famiglie per piano 73 73 F7 110
+USA 5 replica matrici esatta, incrementi training verificati 53
+USA 10 replica matrici esatta, incrementi training verificati 53
+USA 20 replica matrici esatta, incrementi training verificati 53
+EU ticker 157 famiglie per piano 102 113 F7 110
+EU 5 replica matrici esatta, incrementi training verificati 53
+EU 10 replica matrici esatta, incrementi training verificati 53
+EU 20 replica matrici esatta, incrementi training verificati 53
+TR ticker 1748 famiglie per piano 710 1172 F7 110
+TR 5 replica matrici esatta, incrementi training verificati 53
+TR 10 replica matrici esatta, incrementi training verificati 53
+TR 20 replica matrici esatta, incrementi training verificati 53
+primo stadio USA 24 2024-01-03 5 304 scarto 0.0
+primo stadio USA 24 2024-01-03 10 304 scarto 0.0
+primo stadio USA 24 2024-01-03 20 304 scarto 0.0
+primo stadio EU 36 2025-01-13 5 608 scarto 0.0
+primo stadio EU 36 2025-01-13 10 608 scarto 0.0
+primo stadio EU 36 2025-01-13 20 608 scarto 0.0
+primo stadio TR 57 2026-10-19 5 6300 scarto 0.0
+primo stadio TR 57 2026-10-19 10 6300 scarto 0.0
+primo stadio TR 57 2026-10-19 20 6300 scarto 0.0
+secondo stadio USA 24 0 5 836 scarto 0.0
+secondo stadio USA 24 0 10 836 scarto 0.0
+secondo stadio USA 24 0 20 836 scarto 0.0
+secondo stadio EU 36 7 5 1672 scarto 0.0
+secondo stadio EU 36 7 10 1672 scarto 0.0
+secondo stadio EU 36 7 20 1672 scarto 0.0
+secondo stadio TR 57 11 5 17325 scarto 0.0
+secondo stadio TR 57 11 10 17325 scarto 0.0
+secondo stadio TR 57 11 20 17325 scarto 0.0
