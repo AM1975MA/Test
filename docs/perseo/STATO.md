@@ -6,6 +6,8 @@ Ultime prove verificate · L04S3, L04J1 e J1b, L04S2 sul segno, EQ10 su TR, EQ09
 
 **Mandato.** Solo TR per la futura operatività. USA ed EU come controlli separati. UNICA riferimento, ORIG graduatoria, F7 titolari, E14 candidata. V01 ferma, phase1 e confronti casuali sospesi. Nessun ordine.
 
+**[J15 · Piano](https://github.com/AM1975MA/Test/blob/dbc2d06123b1a0b8f10c62c543eb90748f685bd2/research/perseo_20261124/et/j15/PIANO.md)** · 23 dicembre 2026 · Chat ETF «Julius, sviluppa ogni singolo layer». In corso. **1.** Calibrazione, entità, intervalli e graduatoria L01–L08. **2.** Decisioni, contributi isolati e ricomposizione L09–L15. **3.** Costi e robustezza sui 90 panieri e catalogo TR, USA ed EU separati. UNICA invariata.
+
 **[L04S3](https://github.com/AM1975MA/Test/blob/4686cbf39be72c79c8b90ea5514a8da9a4bbd6a0/research/perseo_20261124/et/l04s3/README.md) · Segno degli estremi.** TR a 20 sedute, contributi in punti di accuratezza bilanciata M −6,17, S +5,69, R −1,30. Nessun contrasto primario stabile. S nel decile A2 sale al 59,89% contro il 50,78% del residuo originale ma perde più ribassi. Confermare su date nuove, senza cambiare ORIG o F7.
 
 **[L04J1 e J1b](https://github.com/AM1975MA/Test/blob/690295250caed9bedfd13179676338d3eda7a99c/research/perseo_20261124/et/l04j1/README.md) · Estremi a 20 sedute.** Nessun confronto primario superato. J1 corregge quattro segni su F7 TR ma peggiora il Brier. La frequenza mensile del catalogo C riduce il Brier F7 nelle tre aree, con bande che includono zero. Confrontarla su date nuove, senza cambiare selezione o conto. L04S3 separata.
