@@ -10,7 +10,7 @@ g++ -std=c++17 -O3 -ffp-contract=off -fPIC -shared et182/trail.cpp -o tmp/trail.
 sha256sum --quiet -c et201/SHA256SUMS
 sha256sum --quiet -c et202/SHA256SUMS
 python et202b/lista.py
-set -e;for k in coppie pesi piani;do python et202b/$k.py;done
+set -e;for k in coppie pesi piani prezzi;do python et202b/$k.py;done
 python et202b/conto.py & pid=$!
 python et202b/trasferimento.py
 wait "$pid"

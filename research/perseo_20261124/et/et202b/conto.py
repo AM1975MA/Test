@@ -23,7 +23,7 @@ def main():
       y=(days[-1]-days[months[0]]).days/365.2425,fixed=np.full((n,2),.055),nocap=np.ones(n))
  limits=None
  if nominal:
-  a=np.load(R/'tmp201/olc.npz');cols=a['ids'];r=a['raw']
+  a=np.load(T/'olc.npz');cols=a['ids'];r=a['raw']
   op,low,high,close,volume,div,split,obs=np.moveaxis(r,2,0)
   valid=(obs==1)&(volume>0)&(low>0)&(high>=low)&(close>0)&(op>0)&(op<=high+1e-6)&(op>=low-1e-6)
   pc=pd.DataFrame(np.where(valid,close,np.nan)).ffill().shift().to_numpy()
@@ -35,6 +35,8 @@ def main():
   tight=np.zeros(q['O'].shape);tight[:,cols]=np.floor(.01*hist)
   capvol=np.zeros(q['O'].shape);capvol[:,cols]=np.floor(.05*hist)
   location=np.full(len(q['tickers']),-1,int);location[cols]=np.arange(len(cols))
+  richiesti=np.unique(P['ids'][:,[0,4],first:])
+  assert (location[richiesti[richiesti<z.cash]]>=0).all()
   div=np.nan_to_num(div)
   print('dividendi',np.sum(div[first:]>0),flush=True)
  z.original=br.br.Broker(q,q['bm'].item());q2={**q}
