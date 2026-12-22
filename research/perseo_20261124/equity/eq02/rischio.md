@@ -1,0 +1,19 @@
+# EQ02 · Ampiezza di mercato e recupero
+
+La ricostruzione delle cinque serie esterne utilizzate dal conto USA riproduce esattamente il controllo ETF su 8.590 valori, cinque per ciascuna delle 1.718 sedute. Le regole sono fisse. Cambiano le osservazioni che alimentano i segnali.
+
+## Fonti
+
+- [ET182, griglia Q](https://github.com/AM1975MA/Test/blob/2331c77327be740b2ac1b9b56fddbff63bd0e795/research/perseo_20261124/et/et182/prices.py) importa le serie esterne di ET12. La griglia, il riferimento e i piani ETF sono quelli congelati in EQ01.
+- Archivio privato F29, cartella `inputs/Perseo_F29/frozen/project`. Per `u93/market.py` sono utilizzate le definizioni di `native_gross` e `prepare`, per `u24/core23.py` e `u24/core24.py` le funzioni `signals`. I rispettivi SHA-256 sono `e3c8a297b829b6bc878261aaff7eeb83293978e81ad64310f4448866def8b3f8`, `7790169175414f58715e0c17036d535220876f35156a02841cb0a1741b68d11d` e `020fff89e6a606012d3f4704a414aa6d1cff161c73f969a3f34a0777f2c8e9c2`.
+- La serie SPY in `inputs/Perseo_F29/frozen/corrette/USA.npz` fornisce lo storico prima del 2020 per ricostruire la media a 200 sedute fin dall'avvio. SHA-256 `25690866890e0c40a1b3ee0c9b2f8c79bf6751a4d840be3ac3b6c451ebbd28e6`. La lettura termina al 2 novembre 2026.
+
+## Costruzione
+
+1. **Ampiezza.** Per ciascuna seduta si contano la quota delle aperture inferiori dell'1% alla precedente chiusura disponibile e quella delle aperture inferiori alla precedente chiusura disponibile. Entrambe le soglie sono strette. Le aperture assenti non entrano nel denominatore. Il broker usa le quote della seduta precedente, applicando poi l'eventuale ritardo aggiuntivo. Un superamento delle soglie di ampiezza nel CSV è solo una condizione preliminare per lo shock. Occorre anche il divario negativo della coppia previsto dal broker.
+2. **Tetto di esposizione.** Il limite scende dal 100% al 66% se alla vigilia SPY è oltre l'8% sotto la propria media mobile a 200 sedute, la volatilità annualizzata a 20 sedute supera il 24% e due quote di partecipazione sono entrambe sotto il 32%. Si misura separatamente quanti titoli in chiusura superano il rispettivo prezzo di 21 sedute prima e quanti la propria media mobile a 63 sedute. Le osservazioni non valide per il singolo confronto sono escluse. Questa regola riproduce `g` di ET182. La variante a tre livelli `g7` non è usata dai quattro profili di EQ02.
+3. **Recupero.** Alle due precedenti chiusure SPY deve superare la sua media esponenziale a 21 sedute e avere un rendimento positivo a cinque sedute. Si richiede inoltre un rendimento medio positivo a cinque sedute della coppia di riferimento attiva, calcolato alla vigilia. La regola di rientro vale 2 in presenza del segnale e 0 altrimenti.
+4. **Domini.** A usa le serie ETF originarie. B usa i 1.000 titoli e la coppia del piano D sul catalogo intero del modello B. C usa metà di ogni quota azionaria e metà della corrispondente quota ETF storica e applica le soglie dopo la media. Anche il rendimento delle coppie di riferimento di C è mediato fra la coppia azionaria D del modello C e quella ETF di ET12. Il dominio ETF conserva tutti i 76 strumenti della griglia originaria per la misura della partecipazione. SPY è sempre il benchmark esterno. Nessun ETF è acquistabile. Il segnale è unico per dominio anche nei 20 sottocampioni di sensibilità, come in A. Gli stati B e C sono neutri prima del primo piano del 2022.
+5. **Verifica temporale.** La ripetizione del prefisso troncato al 2 luglio 2025, con variazioni dal 10% al 200% del livello dell'ultima chiusura azionaria, deve riprodurre le cinque serie fino a quella data inclusa. L'apertura dello stesso giorno resta invariata. Questo controllo è distinto dalla verifica della causalità delle coppie fornite a monte.
+
+Da lab, dopo la produzione dei piani B e C, eseguire `python -B eq02/rischio.py B C`. [Riepilogo B](out/rischio_B.csv) · [Riepilogo C](out/rischio_C.csv).

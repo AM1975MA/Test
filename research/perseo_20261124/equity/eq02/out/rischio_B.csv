@@ -1,0 +1,6 @@
+configurazione,anno,sedute,parita_ETF_celle,errori_ETF,errori_prefisso,giorni_g66,segnali_ud1,segnali_uneg,recuperi,g_diverso_A,ud1_diverso_A,uneg_diverso_A,recovery_diverso_A,cooldown_rule_diverso_A
+B,2022,251,8590,0,0,43,12,73,39,10,251,251,31,31
+B,2023,250,8590,0,0,0,1,57,68,0,250,250,49,49
+B,2024,252,8590,0,0,0,4,50,84,0,252,252,45,45
+B,2025,250,8590,0,0,5,6,43,89,0,250,250,47,47
+B,2026,210,8590,0,0,0,1,21,56,0,210,210,34,34
