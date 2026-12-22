@@ -1,5 +1,7 @@
 # Perseo · Registro delle ricerche ET
 
+[ET200 · Punteggio storico e decisioni](https://github.com/AM1975MA/Test/blob/36d7f5890317e46a1a2c4406943b9bc00bd5467e/research/perseo_20261124/et/et200/README.md) · [Piano](https://github.com/AM1975MA/Test/blob/08b21fece1e465aea1c6e7d1fadc51b8e453d544/research/perseo_20261124/et/et200/PIANO.md) · [Verifiche](https://github.com/AM1975MA/Test/blob/36d7f5890317e46a1a2c4406943b9bc00bd5467e/research/perseo_20261124/et/et200/REVISIONE.md) · [Archivio](et200/ARCHIVIO.md) · 22 dicembre 2026
+
 [ET198 · Liquidità ed ET199 · Prevedibilità storica adattiva](https://github.com/AM1975MA/Test/blob/5f6a0d9f21770ee1accbc9edb63ac57ebd9e4576/research/perseo_20261124/et/et198/README.md) · [Piano](https://github.com/AM1975MA/Test/blob/b79412994794222adc1eb2a260b29802e2eda283/research/perseo_20261124/et/et198/PIANO.md) · [Verifiche](https://github.com/AM1975MA/Test/blob/5f6a0d9f21770ee1accbc9edb63ac57ebd9e4576/research/perseo_20261124/et/et198/REVISIONE.md) · [Archivio](et198/ARCHIVIO.md) · 22 dicembre 2026
 
 [ET197 · Paniere dinamico TR](https://github.com/AM1975MA/Test/blob/d650c72f1a177c0e4b981adc71b7201c3e5f005f/research/perseo_20261124/et/et197/README.md) · [Piano](https://github.com/AM1975MA/Test/blob/6142b94bd2803e53b6a177f356a49c97d86acf33/research/perseo_20261124/et/et197/PIANO.md) · [Verifiche](https://github.com/AM1975MA/Test/blob/d650c72f1a177c0e4b981adc71b7201c3e5f005f/research/perseo_20261124/et/et197/REVISIONE.md) · [Archivio](et197/ARCHIVIO.md) · 22 dicembre 2026
