@@ -1,10 +1,12 @@
 # Perseo ETF · Ripresa del 22 dicembre 2026
 
-Ultima prova verificata · ET205
+Ultime prove verificate · ET205 per ETF ed EQ02 per azioni
 
 **Ogni chat ETF** apre Smart Wiki, verifica il ramo [research/perseo-et-20261214](https://github.com/AM1975MA/Test/tree/research/perseo-et-20261214) e aggiorna solo le novità in Space, Markdown unico e Test prima di chiudere. Conservare le note manuali.
 
 **Mandato.** Solo TR per la futura operatività. USA ed EU come controlli separati. UNICA riferimento, ORIG graduatoria, F7 titolari, E14 candidata. V01 ferma, phase1 e confronti casuali sospesi. Nessun ordine.
+
+**[EQ02 · Azioni USA](https://github.com/AM1975MA/Test/blob/570b9bab6eea965d98eb8720f967e732dde6fe75/research/perseo_20261124/equity/eq02/README.md)** · UNICA A resta il riferimento di ricerca. X azionaria migliora soprattutto sotto stress ma il calo massimo nella base resta 50,96%. Le società uscite potrebbero mancare. Nessuna modifica operativa TR.
 
 **[EQ01 · Azioni USA](https://github.com/AM1975MA/Test/blob/5399f2835b9f661d66e06ebd4e7b93b54afa090f/research/perseo_20261124/equity/eq01/README.md)** · UNICA guida le quattro strategie nel caso base. Calo massimo 45,52%, Sharpe 1,13 e Sortino 2,58. CAGR 25,14% con una seduta di ritardo, 11,82% sotto stress combinato. Sanità +29.655 USD su +25.333 USD totali. Da gennaio al 2 novembre 2026 UNICA −39,25%, SPY +11,62%. La graduatoria non si trasferisce automaticamente a TR.
 
@@ -12,7 +14,7 @@ Ultima prova verificata · ET205
 
 **ET196 · TR, 34 mesi e 10.000 euro liquidi.** UO supera i filtri sul catalogo D2 e sui prezzi grezzi. X ha il CAGR più alto, ma senza febbraio 2026 perde il vantaggio su UNICA. Con acquisti limitati al 5% del volume mediano precedente, nessuna supera i filtri sul catalogo e ciascuna passa in 9/90 panieri. Simulazioni con attriti ipotetici, nessuna verifica sugli eseguiti reali.
 
-**Ripresa proposta.** EQ01 concluso sullo storico. Verificare in futuro composizioni disponibili alle singole date, società uscite, dipendenza dalla sanità e prezzi effettivamente eseguibili prima di valutare il trasferimento. ET206 resta sospeso. Nessuna modifica operativa TR.
+**Ripresa proposta.** EQ02 chiuso sullo storico. Congelare per il confronto successivo UNICA A, X A, X B e X con soli DIN e O_7 azionari. Verificare su composizioni storiche, società uscite e date nuove. ET206 resta sospeso, nessun cambio operativo.
 
 **Verifica TR.** Su nuove date confrontare in simulazione X e UO con UNICA, registrando anche le letture senza operazioni. Verificare quotazioni, sede, profondità, negoziabilità, dismissioni, stop nella seduta d’acquisto e concentrazione dei risultati. Riesaminare il filtro solo se migliora anche i primi dieci e il conto. Protocollo futuro da approvare, V01 ferma. ET73–75B e AD04 separati.
 

@@ -4,6 +4,8 @@
 
 ## Priorità ed esiti dello storico
 
+[EQ02](https://github.com/AM1975MA/Test/blob/570b9bab6eea965d98eb8720f967e732dde6fe75/research/perseo_20261124/equity/eq02/README.md) · Su X il contributo medio alle differenze di CAGR fra A e B è +13,68 punti per DIN, +3,93 per O_7, −10,36 per Freno e −6,24 per mercato. Sono effetti simulati su 16 combinazioni dei moduli già stimati. X con soli DIN e O_7 di B supera X A in 17/20 sottopanieri nella base, ma sotto stress ha mediana −2,69%. Versione esplorativa.
+
 [EQ01](https://github.com/AM1975MA/Test/blob/5399f2835b9f661d66e06ebd4e7b93b54afa090f/research/perseo_20261124/equity/eq01/README.md) · Stesse coppie 50/50 con costi, CAGR 57,19% e calo massimo 54,71%. UNICA 56,12% e 45,52%. Tolti i tre mesi più redditizi di UNICA il CAGR scende al 19,77% contro 17,68% di SPY sulle stesse date. Differenza UO meno UNICA incerta a blocchi di sei mesi. La selezione è adattata, l’universo retrospettivo.
 
 [ET205](https://github.com/AM1975MA/Test/blob/b0027fd51c0a204e1c3e7561eb66deac0be3999a/research/perseo_20261124/et/et205/README.md) · Con allarmi C fissi, ridurre i pesi costa 23,57 punti di CAGR su P. Cambiare anche il rilevatore ne costa altri 0,11. Effetto di protezione concentrato in aprile 2025, ripristino solo fuori dai tre piani selezionati a posteriori con scarto mediano di CAGR nullo. [Controllo](https://github.com/AM1975MA/Test/blob/b0027fd51c0a204e1c3e7561eb66deac0be3999a/research/perseo_20261124/et/et205/REVISIONE.md).
