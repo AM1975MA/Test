@@ -1,0 +1,4 @@
+TR 47450 prefisso 7 e 34 frequenze verificate
+EU 5054 prefisso 7 e 34 frequenze verificate
+USA 2584 prefisso 7 e 34 frequenze verificate
+CAGR diagnostico, 20 confronti per lunghezza, intervalli simultanei
