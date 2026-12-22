@@ -1,0 +1,5 @@
+caso,conti,eseguiti,stop,maxErroreNAV,fuoriPiano,fuoriNuovaListaTutti,fuoriListaBCDBaseTreModelli,fuoriListaBCDStressTreModelli
+grezzo,1880,433708,50358,1.01863406599e-10,0,1213,0,8
+capienza,1880,434185,50358,7.63975549489e-11,0,1214,0,8
+chiusa,1880,431033,49298,1.01863406599e-10,0,0,0,0
+base,1880,427816,48066,9.45874489844e-11,0,1213,0,8
