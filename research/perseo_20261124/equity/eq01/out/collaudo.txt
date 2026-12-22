@@ -1,0 +1,12 @@
+Verifica ETF di riferimento e controllo sintetico su dati generati
+Parità ET201 su USA. Verifiche iniziali {'trimestre': '2024-01', 'area': 'USA', 'cutoff': '2023-12-29', 'ultimoEsito': '2023-12-05', 'n': 4830, 'mesi': 23, 'mesiCal': 11, 'ibP': 0.006327273136817914, 'slopeP': 0.2652590544544938, 'ibV': -0.0007365107770797103, 'slopeV': 0.0} {'mese': '2024-01', 'ultimo_O7': '2023-12-26', 'soglia_O7': 0.23916711818758152}
+Prefisso verificato: 1435 sedute, 19 decisioni, 21 universi
+M5 verificato sulle coppie esplicite, inclusa parità
+
+Collaudo su 55 serie artificiali, nessuna performance azionaria
+Prefisso verificato: 1382 sedute, 19 decisioni, 21 universi
+Eventi 34 piani 21 F7 attivi su universo completo 0 D e N discordi 0
+Corrispondenza fino al 2025-07-02 incluse perturbazioni dell'ultima barra
+Pesi e dati pronti (21, 4, 1718, 2) O_7 [ 0 15 15  0]
+Conti riconciliati 336 61670 ordini
+Completate 16 combinazioni e 36 confronti ricampionati

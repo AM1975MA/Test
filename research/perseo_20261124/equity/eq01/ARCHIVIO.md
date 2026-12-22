@@ -1,6 +1,6 @@
 # EQ01 · Archivio della base azionaria
 
-22 dicembre 2026 · [Piano](https://github.com/AM1975MA/Test/blob/e782445c16d9d9c64132828aa3586d0d7967198c/research/perseo_20261124/equity/eq01/PIANO.md) · [Preparazione e verifiche](https://github.com/AM1975MA/Test/blob/d591db1540c83aaa884ae1dc472ce042a9142363/research/perseo_20261124/equity/eq01/README.md) · Rapporto e ZIP conservati nella Library privata. I nomi e le impronte sono elencati sotto.
+22 dicembre 2026 · [Piano](https://github.com/AM1975MA/Test/blob/e782445c16d9d9c64132828aa3586d0d7967198c/research/perseo_20261124/equity/eq01/PIANO.md) · [Preparazione e verifiche](https://github.com/AM1975MA/Test/blob/d591db1540c83aaa884ae1dc472ce042a9142363/research/perseo_20261124/equity/eq01/README.md) · [Rapporto interattivo](Perseo_EQ01.html) e [procedura di controllo](RIPRODUZIONE.md). Lo ZIP delle quotazioni resta nella Library privata.
 
 Come confermato nella chat di progetto, Test contiene ticker, settori, impronte, codice e risultati. I dati restano nell'archivio privato. Verificate le impronte di tutti i mille file anche dopo la compressione. Questa prima consegna documenta i riferimenti passivi. Le eventuali simulazioni successive vanno consultate a parte.
 

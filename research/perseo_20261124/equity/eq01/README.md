@@ -4,6 +4,8 @@
 
 La preparazione dei dati e i confronti passivi sono completi. Resta aperto il confronto attivo. Il progetto ETF assegna a ORIG la graduatoria e a F7 i titolari. ORIG USA e le priorità U90/U109 contengono identità e stime su ETF. Usare U94 come selettore comune sulle azioni cambia la prima decisione delle strategie. Questa variante è predisposta e richiede conferma. Nessuna promozione o variazione alle regole TR.
 
+[Rapporto HTML](Perseo_EQ01.html) · [Archivio e impronte](ARCHIVIO.md) · [Verifica da Test](RIPRODUZIONE.md) · [File verificabili](SHA256SUMS)
+
 ## Che cosa è stato misurato
 
 Acquisto iniziale di 10.000 USD frazionabili e mantenimento senza ribilanciamenti dal 2 gennaio 2024 al 2 novembre 2026, alle aperture rettificate. Il primo conto assegna 10 USD a titolo. Il secondo ripartisce il capitale in undici parti uguali e poi in parti uguali tra le società del settore. SPY proviene dalla serie USA congelata in ET182. Sono riferimenti teorici lordi, senza costi, fiscalità o effetto del cambio.
