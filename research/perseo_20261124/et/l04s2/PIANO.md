@@ -1,0 +1,24 @@
+# L04S2 · Dove si perde il segno di R?
+
+23 dicembre 2026 · Chat ETF «Matematica predittiva causale». Mandato «Ok procedi» al confronto R, L03 e L07, altri layer congelati. Ramo distinto da EQ10, ET206 sospeso. Base 7df7e5d4f9cbb5370ab9ec9f73bb1738ed37172e. Studio diagnostico di sviluppo, storico già esaminato. Nessuna scelta di nuovi pesi, stop, operazioni o simulazioni di conto.
+
+## Domande e regole congelate
+
+1. Replicare sui 34 rinnovi P01 gennaio 2024–ottobre 2026 di ogni mercato il segno del rendimento totale fra apertura e ventesima chiusura usando R di ET172 ≥0. Primario fra gli estremi assoluti ≥3% inclusi. Mostrare anche tutti i non nulli e il movimento ampio come esito separato. Paniere TR principale, EU e USA distinti. Riprodurre il 55,49% e i 46 estremi F7 di L04S1 su TR. Le previsioni sono quelle walk-forward congelate. Verificare chiavi temporali, probabilità, ammissibilità, censura e famiglie prima degli esiti. Congelare le maschere e le previsioni prima di misurare.
+2. L03. Usare l’ampiezza A2 di ET179, ricostruita dalle sole informazioni precedenti al trimestre. Essa riguarda scarti mensili dalla mediana ≥5 punti, da usare come ordine e non da interpretare come probabilità assoluta a venti sedute. Separare il decile di ampiezza B di L04S1, allineato al bersaglio, e il decile di volatilità precedente a 60 sedute. Confrontare anche A0 grezza. 
+3. L07. ORIG completo ET201 in ordine ufficiale filtrato per idoneità ET172. Distinguere rango dei rappresentanti ET119, primi 10 ORIG scelti prima della maschera di idoneità, U109 e F7. Misurare dove R perde capacità sui candidati e sui titolari, senza supporre che F7 provenga linearmente dai primi dieci. Riportare sovrapposizioni.
+4. Interazione. Confronto fattoriale sul perimetro comune idoneo con ORIG, prima metà per ampiezza A2 sì/no × prima metà ORIG sì/no, quote arrotondate in alto. Confrontare a copertura uguale anche primi 10% e primi 10 per A2 e ORIG, combinazione con media dei due ranghi percentili, B e volatilità. A parità ordinare per codice. Primari sul catalogo TR a 20 sedute, quattro contrasti di accuratezza bilanciata di R fra estremi. Decile A2 meno universo comune, decile ORIG meno comune, differenza delle differenze nelle quattro metà (alto alto − alto basso − basso alto + basso basso), F7 meno catalogo idoneo. Bande simultanee a blocchi circolari di 3 e 6 rinnovi, 5000 repliche comuni, seme 17205, quantili 0,025/4 e 1−0,025/4 per lunghezza. Richiedere intervalli dello stesso segno che escludano zero a entrambe le lunghezze e segno conservato escludendo un anno per volta. Se una classe manca in oltre 1% dei ricampionamenti, giudizio aperto.
+5. Trasferimento. Stesse letture sui 90 panieri di verifica ET182 per area, riutilizzando le maschere e le coppie D ET201 per i rinnovi esatti. Modelli allenati su intero universo. Mediane dei confronti appaiati e conteggi a copertura disponibile. Piani e strumenti condivisi, non repliche indipendenti. Controllo descrittivo di ordinamento, fra i primi 20 ORIG riscegliere 10 per R e per R scalato per σ60, confrontare con i 10 originali per saldo di rialzi forti meno ribassi forti per 100 selezioni osservate, stessa data e sola storia completa dei due gruppi. Nessun aggiornamento automatico della strategia.
+
+## Misure e limiti
+
+Peso uguale per data, famiglia e linea fra i casi valutabili dello specifico sottogruppo. BA media del richiamo positivo e negativo. Contare separatamente idonei, esiti disponibili, movimenti estremi, direzioni riconosciute, prevalenza e date con entrambe le classi. Le date non entrano nella selezione in base all'esito. Le selezioni sono valutate anche prima di sapere se l’ETF sarà estremo. Nessun riempimento con osservazioni future. Copertura, accuratezza grezza, rischio e ranking hanno significato diverso. Nessuna inferenza di causalità economica da questa prova. Necessaria conferma prospettica su universo dell’epoca.
+
+## SciSpace
+
+I lavori sul momentum residuo motivano il controllo a volatilità comparabile, quelli sulla classificazione selettiva il confronto simultaneo di copertura ed errore. Il residuo previsto di Perseo è diverso dal momentum di rendimenti residui passati. Questi articoli non forniscono tassi di successo attesi sui nostri ETF.
+
+- [Residual Momentum](https://scispace.com/papers/residual-momentum-xwijn32uv4ib)
+- [Less pain, more gain: Volatility-adjusted residual momentum in international equity markets](https://scispace.com/papers/less-pain-more-gain-volatility-adjusted-residual-momentum-in-2v9rzfwj2h)
+- [Overcoming Common Flaws in the Evaluation of Selective Classification Systems](https://scispace.com/papers/overcoming-common-flaws-in-the-evaluation-of-selective-233l1ylsx0)
+- [Selective Classification Under Distribution Shifts](https://scispace.com/papers/selective-classification-under-distribution-shifts-4m8cxxj05m)
