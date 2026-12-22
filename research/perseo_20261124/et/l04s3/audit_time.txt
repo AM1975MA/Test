@@ -1,0 +1,12 @@
+SHA256 groups 174
+SHA256 forecasts 29
+SHA256 pred 3
+SHA256 input 3
+USA ET165 piani 58 assegnazioni esatte 4408 ET172 j24-57 righe identiche 53960
+USA primo stadio j3-57 rinnovi 55 giorni 1149 righe 87324 scarti massimi M G R sigma60 1.8041124e-16 6.1062266e-16 6.9388939e-17 0
+EU ET165 piani 58 assegnazioni esatte 8265 ET172 j24-57 righe identiche 106854
+EU primo stadio j3-57 rinnovi 55 giorni 1167 righe 166567 scarti massimi M G R sigma60 0 1.1241008e-15 1.099381e-16 0
+TR ET165 piani 58 assegnazioni esatte 71605 ET172 j24-57 righe identiche 1002926
+TR primo stadio j3-57 rinnovi 55 giorni 1167 righe 1457149 scarti massimi M G R sigma60 2.7755576e-16 7.7715612e-16 4.2327253e-16 0
+Audit su universo e famiglie ET119 congelati e storico Q corretto.
+Non certifica composizioni puntuali storiche o disponibilità originaria delle correzioni.
