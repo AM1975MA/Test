@@ -1,10 +1,12 @@
 # Perseo ETF · Ripresa del 23 dicembre 2026
 
-Ultime prove verificate · L04S2 sul segno, EQ10 su TR, EQ09 su azioni ed ETF, ET205 per il ramo dinamico
+Ultime prove verificate · L04J1 e J1b, L04S2 sul segno, EQ10 su TR, EQ09 su azioni ed ETF, ET205 per il ramo dinamico
 
 **Ogni chat ETF** apre Smart Wiki, verifica il ramo [research/perseo-et-20261214](https://github.com/AM1975MA/Test/tree/research/perseo-et-20261214) e aggiorna solo le novità in Space, Markdown unico e Test prima di chiudere. Conservare le note manuali.
 
 **Mandato.** Solo TR per la futura operatività. USA ed EU come controlli separati. UNICA riferimento, ORIG graduatoria, F7 titolari, E14 candidata. V01 ferma, phase1 e confronti casuali sospesi. Nessun ordine.
+
+**[L04J1 e J1b](https://github.com/AM1975MA/Test/blob/690295250caed9bedfd13179676338d3eda7a99c/research/perseo_20261124/et/l04j1/README.md) · Estremi a 20 sedute.** Nessun confronto primario superato. J1 corregge quattro segni su F7 TR ma peggiora il Brier. La frequenza mensile del catalogo C riduce il Brier F7 nelle tre aree, con bande che includono zero. Confrontarla su date nuove, senza cambiare selezione o conto. L04S3 separata.
 
 **[L04S2](https://github.com/AM1975MA/Test/blob/780a0d3c457323e79001f04bce6ac45ef0733ff9/research/perseo_20261124/et/l04s2/README.md) · Segno sui candidati.** TR a 20 sedute, accuratezza bilanciata fra estremi 55,57% sugli idonei con rango, 50,78% nel decile A2, 54,73% nel decile ORIG e 48,48% su F7. Nessun contrasto primario stabile. Tenere separati ampiezza e segno. Osservare le due code su nuove date con ORIG e F7 congelati.
 
