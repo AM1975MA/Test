@@ -4,6 +4,8 @@
 
 ## Priorità ed esiti dello storico
 
+[ET197](https://github.com/AM1975MA/Test/blob/d650c72f1a177c0e4b981adc71b7201c3e5f005f/research/perseo_20261124/et/et197/README.md) · **ET197 · TR, 34 mesi e 10.000 euro.** Conservare il catalogo A. D riduce gli scambi sproporzionati ai volumi osservati, ma perde da 23,04 a 30,59 punti di CAGR rispetto ad A. Il rapporto segnale/rumore scende da 0,345 a 0,318. C mantiene le famiglie dei 43 piani e può semplificare la lettura. Nessuna promozione.
+
 [ET196](https://github.com/AM1975MA/Test/blob/65fd127cbecb36c8b07925e203debeb0d82ae9d8/research/perseo_20261124/et/et196/README.md) · **ET196 · TR, 34 mesi e 10.000 euro liquidi.** UO supera i filtri sul catalogo D2 e sui prezzi grezzi. X ha il CAGR più alto, ma senza febbraio 2026 perde il vantaggio su UNICA. Con acquisti limitati al 5% del volume mediano precedente, nessuna supera i filtri sul catalogo e ciascuna passa in 9/90 panieri. Simulazioni con attriti ipotetici, nessuna verifica sugli eseguiti reali. [Prototipo del paniere](https://github.com/AM1975MA/Test/blob/65fd127cbecb36c8b07925e203debeb0d82ae9d8/research/perseo_20261124/et/et196/PANIERE.md).
 
 [ET195](https://github.com/AM1975MA/Test/blob/0ea4890fd3334370a047590c5134a2322ebd0701/research/perseo_20261124/et/et195/README.md) · **ET195 · 34 mesi di storico D2.** Senza gli otto ETF su miniere d’oro e d’argento nessuna finalista supera i filtri sul catalogo TR. X (DIN + O_7 + difese di UNICA) guida con CAGR 39,03% e calo 25,63%, batte UNICA in 75/90 panieri e passa in 21. Tolti i tre mesi più favorevoli, saldo relativo cumulato −2,38% sul catalogo. UO (UNICA + O_7) passa in 10/14 esclusioni sul catalogo, X in 2 ed E0013 in 5.
@@ -18,8 +20,8 @@ Sintesi della [matrice ET180](../../research/perseo_20261124/et/et180/layer.csv)
 
 | ID | Tema | Cosa conservare o verificare | Riscontro e limite | Quando riesaminare | Prove |
 |---|---|---|---|---|---|
-| L01 | Disponibilità | Piani D2 invariati | 31.776 confronti a 20 sedute mancanti nella verifica precedente, quasi tutti su TR. L'universo non è ricostruito ex novo. | Verificare prezzi eseguibili e versioni originarie prima di estendere il campione. | P01, ET173 |
-| L02 | Famiglie | Conservare la deduplicazione | In TR l'errore del rappresentante più centrale cala del 15,2%. Il miglioramento europeo dipende da pochi mesi. | Ripetere su nuove famiglie senza raddoppiare le esposizioni. | ET163, ET173 |
+| L01 | Disponibilità | Piani D2 invariati | 31.776 confronti a 20 sedute mancanti nella verifica precedente, quasi tutti su TR. In ET197 D aumenta la copertura ma riduce il segnale. | Verificare prezzi eseguibili e versioni originarie prima di estendere il campione. | P01, ET173, ET197 |
+| L02 | Famiglie | Conservare la deduplicazione | In TR l'errore del rappresentante più centrale cala del 15,2%. Il miglioramento europeo dipende da pochi mesi. In ET197 C conserva le famiglie in 43/43 piani TR. | Ripetere su nuove famiglie senza raddoppiare le esposizioni. | ET163, ET173, ET197 |
 | L03 | Ampiezza | Separare la calibrazione dai pesi | Il Brier migliora in tre aree, ma in ET179 cambiano solo 5 decisioni su 102 e il CAGR contro UNICA peggiora in due aree. | Confrontare previsioni depositate prima dell'apertura e decisioni effettivamente diverse. | ET119–121, ET130, ET144, ET179 |
 | L04 | Segno | Mantenere il favore storico | Alla prova sul residuo a 20 sedute il filtro applicato riduce il CAGR in tre conti. | Richiedere un vantaggio sul 50% nei movimenti rilevanti e sui piani finali. | ET156–172 |
 | L05 | Entità | Nessun nuovo taglio congiunto | In ET178 il solo dimezzamento riduce il CAGR di 0,72 / 2,07 / 7,65 pp. Prevedere un calo e intervenire in modo redditizio sono due prove distinte. | Misurare anche i rialzi persi sulla stessa data e sui casi doppi nuovi. | ET173–178 |
