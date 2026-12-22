@@ -38,8 +38,12 @@ def build(area):
         orders.append(np.pad(order,(0,n-len(order)),constant_values=-1))
         log.append([p.date[i],p.known[i],f.date.max(),f['last'].max()])
     print(area,n,names[bm],len(plans)-1,'piani',np.sum(plans[1:]>M[1:]),'rinvii calendario',flush=True)
+    index=pd.DatetimeIndex(q['calendar']).get_indexer(dd)
+    assert (index>=0).all()
+    raw=q['close'][index]
+    cl=pd.DataFrame(raw).ffill().to_numpy()
     np.savez_compressed(tmp/(area+'_input.npz'),dates=dd.to_numpy(),names=names.to_numpy(dtype='U'),bm=bm,
       fam=pd.factorize(fam.family)[0],masks=masks,plans=plans,pairs=pairs,orders=orders,log=np.asarray(log,dtype='U'),
-      O=q['O'][:,:n],C=q['C'][:,:n],observed=q['observed'][:,:n])
+      O=q['O'][:,:n],C=cl,closed=np.isfinite(raw),observed=q['observed'][:,:n])
 if __name__=='__main__':
     for a in ['TR','EU','USA']:build(a)

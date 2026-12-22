@@ -25,7 +25,7 @@ def snapshot(cl,obs,bm):
     ready=np.zeros(n,bool);ready[ids]=obs[-1,ids]
     return risk,cid,ready,n-len(ids),np.count_nonzero(num==0)
 def records(data,dates):
-    obs=data['observed'];bm=int(data['bm'])
+    obs=data['closed'];bm=int(data['bm'])
     cl=pd.DataFrame(np.where(obs,data['C'],np.nan)).ffill().to_numpy()
     plans=data['plans'];ranks=data['orders'];log=data['log']
     for j,k in enumerate(plans[1:]):

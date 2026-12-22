@@ -81,7 +81,9 @@ def run(area):
         dates=pd.DatetimeIndex(data['dates'])
         obs=data['observed']
         o=data['O']
-        op=np.where(obs,o,np.vstack([data['C'][0],data['C'][:-1]]))
+        # Per il tratto prima della quotazione non ci sono posizioni.
+        prev=np.vstack([data['C'][0],data['C'][:-1]])
+        op=np.where(obs,o,np.where(np.isfinite(prev),prev,0.))
         np.testing.assert_array_equal(z['names'],data['names'])
     m=np.flatnonzero((dates.year>=2024)&~dates.to_period('M').duplicated())
     assert len(m)==35 and m[-1]==len(dates)-1
