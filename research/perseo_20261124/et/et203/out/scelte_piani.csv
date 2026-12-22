@@ -1,0 +1,13 @@
+area,variante,gruppo,panieri,piani,nuovi,conferme,conservatiFuoriB,conservatiFuoriDisponibili,scambiLato,conflitti,deroghe,nessunAmmesso,ingressiFuoriB,ingressiModificati,riusoTitolare,diversoA,ricambio,ricambioA,medianaPianiDiversi
+TR,C,panieri,90,3870,5682,2058,48,0,834,28,0,0,0,1912,318,1941,3455,3585,21
+TR,D,panieri,90,3870,5682,2058,208,0,834,28,0,0,1011,904,130,1074,3508,3585,12
+TR,C,catalogo,1,43,64,22,0,0,8,0,0,0,0,19,1,20,41,41,20
+TR,D,catalogo,1,43,64,22,0,0,8,0,0,0,9,10,0,12,41,41,12
+EU,C,panieri,90,3060,4055,2065,510,1,875,58,0,0,0,2105,470,2162,2489,2780,23.5
+EU,D,panieri,90,3060,4055,2065,825,0,875,16,0,0,1393,683,177,826,2606,2780,9
+EU,C,catalogo,1,34,46,22,6,0,8,0,0,0,0,17,2,18,30,31,18
+EU,D,catalogo,1,34,46,22,7,0,8,0,0,0,12,5,1,6,30,31,6
+USA,C,panieri,90,3060,3678,2442,310,0,1381,131,0,0,0,1565,576,2046,2244,2707,23
+USA,D,panieri,90,3060,3678,2442,767,0,1381,83,0,0,601,943,342,1320,2432,2707,14.5
+USA,C,catalogo,1,34,48,20,3,0,13,3,0,0,0,23,5,25,29,32,25
+USA,D,catalogo,1,34,48,20,10,0,13,1,0,0,9,13,4,14,28,32,14
