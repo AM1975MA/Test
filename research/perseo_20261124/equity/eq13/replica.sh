@@ -15,3 +15,5 @@ python eq13/anomalie.py
 python eq13/verifica.py
 python eq13/misure.py
 python eq13/controlli.py
+python eq13/periodi.py
+python eq13/rapporto.py
