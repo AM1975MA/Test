@@ -1,0 +1,5 @@
+# Controllo di copertura prima dello scoring
+
+Il blocco di stima termina 60 giorni prima del taglio. Alcune linee idonee hanno meno di 100 rendimenti validi nei 120 di stima o volatilità trascurabile. Le righe di stima non attive nei 55 mesi sono 9.055 su TR, 367 su EU e zero in USA. Per il piano primario rimangono nel catalogo con proiezione nulla. Un vettore nullo può avere un rango centrale non nullo e una somiglianza con lo storico. 
+
+Prima di valutare i rendimenti si fissa una sensibilità descrittiva aggiuntiva. Misurare i segnali congelati su A2 e sul catalogo nelle sole linee con stima attiva e almeno 55 rendimenti osservabili nelle ultime 60 sedute. Mostrare il complemento e il risultato ritornando a S sulle altre linee. Le coppie ristrette richiedono due mesi consecutivi nella selezione. Nessuna riottimizzazione, nessuna promozione da questo controllo. Il file dei pesi di addestramento per data, replicabile da forecast.py e coperto da locked.sha256, rimane nell’archivio privato.
