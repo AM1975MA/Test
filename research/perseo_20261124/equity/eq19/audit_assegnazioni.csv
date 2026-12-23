@@ -1,0 +1,15 @@
+fonte,gruppo,posti,isin,inception_date_non_valida,listing_first_date_non_valida,first_price_non_valida,Xetra_senza_ammissione,senza_chiusura_pre_formazione,senza_chiusura_pre_piano,senza_apertura,senza_barra_completa,cap_acquisto_nullo
+HL,catalogo,164,118,0,0,0,0,0,3,0,9,12
+HL,90,14760,334,0,0,0,0,0,318,0,649,952
+H149,catalogo,164,85,0,0,0,0,0,0,0,1,4
+H149,90,14760,360,0,0,0,0,0,101,0,129,348
+R149,catalogo,164,89,0,0,0,0,0,1,0,4,5
+R149,90,14760,340,0,0,0,0,0,133,0,256,404
+R76,catalogo,164,98,0,0,0,0,0,1,0,6,10
+R76,90,14760,330,0,0,0,0,0,104,0,379,668
+U109,catalogo,164,89,0,0,0,0,1,1,0,0,0
+U109,90,14760,297,0,0,0,0,81,54,0,105,65
+C149,catalogo,164,119,0,0,0,0,0,2,0,8,11
+C149,90,14760,369,0,0,0,0,0,248,0,532,806
+C76,catalogo,164,120,0,0,0,0,0,2,0,8,12
+C76,90,14760,359,0,0,0,0,0,248,0,532,861
