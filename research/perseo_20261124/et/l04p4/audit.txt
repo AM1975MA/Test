@@ -1,0 +1,4 @@
+TR date 55 archi di arrivo 535758 probabilità 86544 scarto massimo 4.67e-12 gradiente 5.67e-12
+USA date 55 archi di arrivo 35256 probabilità 8384 scarto massimo 4.61e-12 gradiente 9.57e-12
+EU date 55 archi di arrivo 69180 probabilità 11112 scarto massimo 4.79e-12 gradiente 4.69e-12
+AUDIT_OK
