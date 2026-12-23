@@ -1,0 +1,5 @@
+# Controllo esplorativo a parità di interventi
+
+Dopo le misure principali e di concentrazione. RiskPR cambia solo 9 previsioni TR A2 in quattro mesi, con differenze dovute ad agosto e settembre 2025. Nelle altre due aree non si attiva su A2. Quanto differisce da un sottoinsieme casuale delle occasioni disponibili nello stesso mese e nello stesso verso iniziale?
+
+Per ogni area, su A2 e catalogo, bloccare il numero di cambi di ciascuna regola in ogni strato data × segno realizzato precedente. Estrarre senza reinserimento fra gli interventi di StopV3 lo stesso numero di casi, 10.000 volte con seed fisso. P, R, PR e RiskPR contro StopV3. Anche RiskPR contro PR. Non filtrare per disponibilità o dimensione dell'esito. Calcolare distribuzione di falsi, danni, inversioni esatte, inversioni già riconosciute da S e perse. Riportare la quota che uguaglia o migliora simultaneamente la regola su questi conteggi e quanti strati offrono una scelta. Controllo descrittivo di selettività, non test causale o conferma statistica. Nessun aggiornamento dei segnali.
