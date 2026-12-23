@@ -4,6 +4,8 @@
 
 ## Priorità ed esiti dello storico
 
+[EQ16 · F7 e andamento dei panieri](https://github.com/AM1975MA/Test/blob/414b902898c13e284f6617d6a4c4c851b1c40ef7/research/perseo_20261124/equity/eq16/README.md) · **Selezione.** F7 storico riprodotto su 91 universi. Tenere separati completezza M4, proposta M6 e calibrazione. La doppia conferma perde luglio e la stabilità all’omissione di una proposta non migliora H. Valutare il guadagno sul capitale acquistabile contro la sola uscita. **Mercato.** Il 2022 pesa sul confronto. Nel 2025–26 quasi il 45% delle scelte iniziali cade nel decile migliore successivo. Tre mesi concentrano il 54,6% del vantaggio logaritmico sul paniere dal 2024. Nessuna conferma indipendente.
+
 [EQ13](https://github.com/AM1975MA/Test/blob/ff867e3b151a29a6023eb60a49c9615c6bc4c14b/research/perseo_20261124/equity/eq13/README.md) · TR, 82 mesi. A pari date e 50/50 le coppie storiche di X guadagnano 12,87 punti sul catalogo P. Le revisioni aggiungono 3,09 punti con X ma il vantaggio scompare senza tre mesi. Nessuna promozione. Ricostruire il primo piano U109 distinguendo graduatoria, equivalenti e F7.
 
 [EQ12](https://github.com/AM1975MA/Test/blob/53927ad24f703425c2b11e805b9c56eab5182b98/research/perseo_20261124/equity/eq12/README.md) · TR dal 2020, stime progressive dal 2019. X autonoma su P 4,17%, DD 35,49%, 62 vittorie su 90 contro UNICA. Conservando i mandati U109 X 22,05%, DD 17,45%, 78/90. Nessuna promozione. Separare selezione e calendario prima di modificare le protezioni.
