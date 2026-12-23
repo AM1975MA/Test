@@ -6,7 +6,8 @@ t=pd.read_csv(D/'traccia.csv.gz')
 f=t[t.area=='TR']
 x=f[f.metodo=='R149'].set_index(['paniere','mese']).sort_index()
 g=np.load(D/'pairs.npz')
-ids=np.load('esecuzione/C/piani.npz')['r']
+ids=pd.read_csv(R/'conto.csv.gz')[['j','paniere']].drop_duplicates().sort_values('j').paniere.to_numpy()
+assert len(ids)==91 and ids[-1]==0
 rows=[]
 for b,p in enumerate(ids):
  for name in ['H149','R76','HL','U109']:
