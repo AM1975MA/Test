@@ -1,8 +1,10 @@
 # Perseo ETF · Ripresa del 23 dicembre 2026
 
-Ultime prove verificate · L04SC1, L04S5, J15 e J15b, L04S4, L04S3, L04J1 e J1b, L04S2 sul segno, EQ13 ed EQ12 su TR, EQ09 su azioni ed ETF, ET205 per il ramo dinamico
+Ultime prove verificate · EQ13T sui tre cataloghi, L04SC1, L04S5, J15 e J15b, L04S4, L04S3, L04J1 e J1b, L04S2 sul segno, EQ13 ed EQ12 su TR, EQ09 su azioni ed ETF, ET205 per il ramo dinamico
 
 **Ogni chat ETF** apre Smart Wiki, verifica il ramo [research/perseo-et-20261214](https://github.com/AM1975MA/Test/tree/research/perseo-et-20261214) e aggiorna solo le novità in Space, Markdown unico e Test prima di chiudere. Conservare le note manuali.
+
+[EQ13T · Tre cataloghi integrali](https://github.com/AM1975MA/Test/blob/026f3970e175728ba6ca6c67754a8a88860b70ee/research/perseo_20261124/equity/eq13t/README.md) · 23 dicembre 2026 · Chat ETF «E sui 3 interi panieri ETF». [Piano](https://github.com/AM1975MA/Test/blob/054e0fba57339b12fc59cb5a465a43faa71a43b8/research/perseo_20261124/equity/eq13t/PIANO.md). **1.** Su 82 mesi dal 02/01/2020 al 02/11/2026, 240 conti a prezzi rettificati e quote frazionarie. Con i piani storici C, CAGR di X contro UNICA rispettivamente USA 42,50% contro 45,75%, EU 21,29% contro 20,71%, TR 30,16% contro 26,05%. **2.** X autonoma A rende 1,72%, 8,46% e 10,04%. A pari date e pesi 50/50 le coppie storiche prevalgono nei tre cataloghi. Solo TR ha 23 revisioni aggiuntive. **3.** TR prudente separato, 88 controlli replicati. X A 4,17%, CM 18,96%, C 22,05%. Piani EQ12 congelati, storico riutilizzato. Mantenere UNICA, ricostruire la prima coppia U109 e verificare quotazioni e composizioni dell’epoca.
 
 **[L04SC1](https://github.com/AM1975MA/Test/blob/ed532346655763a66dc958d688bd20ef856565fa/research/perseo_20261124/et/l04sc1/README.md) · Segno a 20 sedute.** TR A2, 0/10 varianti sopra S. Sul catalogo TR osservare OR su nuove date, BA 58,51% contro R 55,49% sugli estremi. Vantaggio incerto e concentrato nel 2025. Nessun filtro sui titolari.
 
