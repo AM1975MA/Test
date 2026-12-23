@@ -4,6 +4,8 @@ Ultime prove verificate · L04P4, EQ18, L04P3, EQ17, L04P2, L04P1, EQ16 su F7 e 
 
 **Ogni chat ETF** apre Smart Wiki, verifica il ramo [research/perseo-et-20261214](https://github.com/AM1975MA/Test/tree/research/perseo-et-20261214) e aggiorna solo le novità in Space, Markdown unico e Test prima di chiudere. Conservare le note manuali.
 
+**[EQ19 · Piano](https://github.com/AM1975MA/Test/blob/6603592937ca840f1efdff0b5a1171b58ca62196/research/perseo_20261124/equity/eq19/PIANO.md)** · 24 dicembre 2026 · Chat ETF «Cosa suggerisci ora?» · In corso. **1.** Ricostruire il ranking USA 149 senza punteggi storici. **2.** Isolare l’effetto dell’universo e dei ripieghi TR. **3.** EQ20 solo se la ricostruzione rispetta i tempi e supera U109 sia sul catalogo TR sia nella mediana delle 90 differenze di CAGR, in base e sotto stress congiunto. UNICA e F7 invariati.
+
 [EQ18 · Dati residui e ordini](https://github.com/AM1975MA/Test/blob/b11635d41c632572ba2df943ed5e96be90adb45b/research/perseo_20261124/equity/eq18/README.md) · Verificati 1.411 disaccordi. 333 rettifiche nominali proposte senza effetti finali a selezioni ferme. Restano 931 vuoti interni TR. Verificare le rettifiche per distribuzioni e ricalcolare i segnali sulle sei linee. Mantenere F7 storico e UNICA.
 
 [EQ17 · Dati e calibrazione F7](https://github.com/AM1975MA/Test/blob/6093a32955b42aefc6d6bbabee19e77d6d6f82d2/research/perseo_20261124/equity/eq17/README.md) · Dati recuperati e 96 configurazioni attive a settembre 2025. Sul conto aggiornato G peggiora 34 panieri su 90 contro F7 storico e ne migliora 4. Restano divergenze di prezzo e limiti di liquidità. Mantenere F7 storico e UNICA.
