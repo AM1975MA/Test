@@ -1,0 +1,26 @@
+TR · 34 mesi e 90 panieri sovrapposti. La soglia è interna a ciascun piano e insieme di candidati. Selezione per |O| decrescente, arrotondamento per eccesso e parità in ordine originale, prima dei rendimenti futuri.
+Catalogo, metà superiore e copertura piena. OR applica O sulla metà superiore e R sull'altra.
+ basket scope  model     n  extreme       up     down       BA       dR       dO
+      0  full      R 47450    12957 48.91028 62.06650 55.48839  0.00000 -1.51750
+      0  full      O 47450    12957 56.16359 57.84819 57.00589  1.51750  0.00000
+      0  full      S 47450    12957 62.71398 46.86451 54.78924 -0.69914 -2.21665
+      0  full     OR 47450    12957 55.05062 61.96817 58.50939  3.02101  1.50350
+      0  full     OS 47450    12957 60.56322 54.82590 57.69456  2.20617  0.68867
+      0  full quotaR 47450    12957 30.65795 75.06092 52.85943 -2.62895 -4.14646
+      0  half      R 23736     6342 47.51988 61.05956 54.28972  0.00000 -5.50465
+      0  half      O 23736     6342 58.47087 61.11786 59.79437  5.50465  0.00000
+      0  half      S 23736     6342 62.17877 47.29900 54.73888  0.44916 -5.05548
+Panieri. Differenze appaiate e conteggi a favore rispetto a R e O.
+                    BA       dR       dO  winsR  winsO  plus3R
+scope model                                                   
+full  O       57.18180  1.33434  0.00000     84      0       0
+      OR      58.84125  2.97968  1.64604     90     90      42
+      OS      57.96584  2.08208  0.79601     90     89       9
+      R       55.80145  0.00000 -1.33434      0      6       0
+      S       54.91141 -0.89698 -2.25526      5      0       0
+      quotaR  53.18333 -2.62797 -3.94839      0      0       0
+half  O       60.02843  5.40447  0.00000     90      0      90
+      R       54.66882  0.00000 -5.40447      0      0       0
+      S       54.76572  0.08107 -5.27045     47      0       0
+Confermate tutte le 819 righe considerate e le otto bande con esclusione annuale. La correzione per quattro contrasti non corregge la scelta esplorativa della regola.
+Riaddestramento indipendente O con BFGS su TR. 47450 segni identici e medesima metà superiore del catalogo per 34 rinnovi. Massimo scarto assoluto di punteggio 6.19e-09.
