@@ -1,0 +1,23 @@
+Replica dalla radice con python -B p1/audit.py. Aggiungere --raw per gli archivi originali Q ed ET165.
+Verifica indipendente delle proiezioni, del voto G e del confronto A2. Selezioni, famiglie e riferimenti sono input storici.
+Tolleranze assolute. G 1e-11, SG da rango di G congelato 2e-13, statistiche CSV 2e-7.
+I quasi pareggi possono cambiare rango. Si contano separatamente i segni SG da G ricalcolato.
+TR 55 calendari ET165, 34 tagli S3/SC1, 47450 chiavi uniche, 4661 A2. OK
+TR SVD diretta su 55 date, 4 gruppi di ranghi. G e SG su 34 rinnovi. Errore massimo G 1.39e-16
+TR SG da G ricalcolato, differenze di segno 1 di cui A2 0 indici da zero [13050]
+TR S A2, estremi 2659 BA 59.8891551 H 148/852 E 146/584
+TR SG A2, estremi 2659 BA 59.1586251 H 171/852 E 136/584
+TR A2 sui 12 metodi, coppie complessive e disgiunte, 6 bande e omissioni annuali. OK
+USA 55 calendari ET165, 34 tagli S3/SC1, 2584 chiavi uniche, 272 A2. OK
+USA SVD diretta su 55 date, 4 gruppi di ranghi. G e SG su 34 rinnovi. Errore massimo G 1.42e-16
+USA SG da G ricalcolato, differenze di segno 0 di cui A2 0 indici da zero []
+USA S A2, estremi 197 BA 47.0123672 H 10/72 E 6/54
+USA SG A2, estremi 197 BA 52.2548004 H 15/72 E 12/54
+USA A2 sui 12 metodi, coppie complessive e disgiunte, 6 bande e omissioni annuali. OK
+EU 55 calendari ET165, 34 tagli S3/SC1, 5054 chiavi uniche, 505 A2. OK
+EU SVD diretta su 55 date, 4 gruppi di ranghi. G e SG su 34 rinnovi. Errore massimo G 1.87e-16
+EU SG da G ricalcolato, differenze di segno 0 di cui A2 0 indici da zero []
+EU S A2, estremi 280 BA 56.2513472 H 18/74 E 16/60
+EU SG A2, estremi 280 BA 55.2015562 H 17/74 E 15/60
+EU A2 sui 12 metodi, coppie complessive e disgiunte, 6 bande e omissioni annuali. OK
+AUDIT_OK
