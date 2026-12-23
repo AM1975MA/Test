@@ -4,6 +4,8 @@
 
 ## Priorità ed esiti dello storico
 
+[EQ13](https://github.com/AM1975MA/Test/blob/ff867e3b151a29a6023eb60a49c9615c6bc4c14b/research/perseo_20261124/equity/eq13/README.md) · TR, 82 mesi. A pari date e 50/50 le coppie storiche di X guadagnano 12,87 punti sul catalogo P. Le revisioni aggiungono 3,09 punti con X ma il vantaggio scompare senza tre mesi. Nessuna promozione. Ricostruire il primo piano U109 distinguendo graduatoria, equivalenti e F7.
+
 [EQ12](https://github.com/AM1975MA/Test/blob/53927ad24f703425c2b11e805b9c56eab5182b98/research/perseo_20261124/equity/eq12/README.md) · TR dal 2020, stime progressive dal 2019. X autonoma su P 4,17%, DD 35,49%, 62 vittorie su 90 contro UNICA. Conservando i mandati U109 X 22,05%, DD 17,45%, 78/90. Nessuna promozione. Separare selezione e calendario prima di modificare le protezioni.
 
 [EQ11](https://github.com/AM1975MA/Test/blob/293d2ae4f030f20de2d44d97c81fb0e75e525b8b/research/perseo_20261124/equity/eq11/README.md) · TR dal 2020. X e UNICA sul conto P, CAGR 23,73% e 20,58%, DD 18,04% e 17,56%. Solo 44 vittorie su 90 nel 2020–23, DIN e O_7 completi dal 2024. Il vantaggio dipende da febbraio 2026. Mantenere UNICA, seguire X senza E a regole congelate.
