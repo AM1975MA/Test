@@ -1,0 +1,14 @@
+simbolo,giorno,OHLC,volume,vicino_just,distanza_prima,distanza_dopo,scala
+EMNE,2025-10-24,False,False,True,,75,False
+XFNT,2023-12-04,False,False,True,,320,False
+XFNT,2023-12-05,False,True,True,,319,False
+XFNT,2023-12-06,False,False,True,,318,False
+XNGI,2023-12-04,False,False,True,,319,False
+XNGI,2023-12-05,False,False,True,,318,False
+XNNV,2023-12-04,False,False,True,,320,False
+XNNV,2023-12-05,False,False,True,,319,False
+XNNV,2023-12-06,False,True,True,,318,False
+XGEN,2023-12-04,False,False,True,,320,False
+XGEN,2023-12-05,False,False,True,,319,False
+XGEN,2023-12-06,False,False,True,,318,False
+8RMY,2025-10-24,False,False,True,,1,False
