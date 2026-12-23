@@ -1,7 +1,7 @@
 from pathlib import Path
 import pandas as pd,numpy as np
 R=Path('eq14');T=Path('tmp12')
-d=pd.concat([pd.read_csv(x) for x in [R/f'{t}{s}.csv' for t in ['P','F'] for s in ['base','auto']]],ignore_index=True)
+d=pd.concat([pd.read_csv(x) for x in [R/f'{t}{s}.csv' for t in ['P','F'] for s in ['base','auto']]+[R/'rose.csv']],ignore_index=True)
 g=d.query('paniere==0').copy()
 ref=pd.read_csv('eq13t/conti.csv');rp=pd.read_csv('eq13/sintesi.csv').query("conto=='P'")
 for lab,tag,model in [('AF','AM','PARI_X'),('AX','AM','X'),('F7','CM','PARI_X'),('XM','CM','X'),('X','C','X')]:

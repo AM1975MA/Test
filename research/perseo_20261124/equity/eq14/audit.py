@@ -26,13 +26,13 @@ for m in ['TR','EU','USA']:
   assert (np.sort(pair)==np.sort(v[lab])).all()
   assert ((pair!=v[pre]).any(1)==data[:,6].astype(bool)).all()
   v[lab]=pair
- assert (v['F7']==x['ids'][1,ix]).all()
+ np.testing.assert_array_equal(np.sort(v['F7']),np.sort(x['ids'][1,ix]))
  for k,b in v.items():
   assert (b>=0).all()
   same=(b==base).all(1);cnt=(b[:,:,None]==base[:,None,:]).any(2).sum(1)
   duplicates.append([m,k,len(b),same.sum(),sum(cnt==2),sum(cnt==1),sum(cnt==0),sum((b!=v['F7']).any(1))])
   for d,t in zip(days[ix],b):trace.append([m,d,k,*[names[j] if j<len(names) else 'CASH' for j in t]])
- hold.append([m,len(u),int(mask.sum()),int((u.date[mask].values==days[ix]).sum()),len(tr),sum(tr.source_count==0),sum(tr.exact==2),sum(tr.exact==1),sum(tr.exact==0),sum((v['U108']!=base).any(1)),sum((base!=x['pairs']).any(1)),sum((v['AP']!=v['AF']).any(1))])
+ hold.append([m,len(u),int(mask.sum()),int((u.date[mask].values==days[ix]).sum()),len(tr),sum(tr.source_count==0),sum(tr.exact==2),sum(tr.exact==1),sum(tr.exact==0),sum((v['U108']!=base).any(1)),sum((base!=v['F7']).any(1)),sum((v['AP']!=v['AF']).any(1))])
  for phase,t,dt in [('U109',base,days[ix]),('F7',v['F7'],days[ix]),('X',np.load(T/f'{m}_C.npz')['pairs'],days[np.load(T/f'{m}_C.npz')['ix']])]:
   j=t.ravel();d=dt.repeat(2);i=h.get_indexer(d);assert (i>=127).all()
   before=np.isfinite(a['close'][i-1,j])

@@ -8,4 +8,5 @@ python eq14/conti.py P auto
 python eq14/italia.py auto
 python eq14/volume.py auto
 wait "$audit"
+python eq14/rose.py auto
 python eq14/stat.py
