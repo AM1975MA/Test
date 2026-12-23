@@ -1,8 +1,10 @@
 # Perseo ETF · Ripresa del 23 dicembre 2026
 
-Ultime prove verificate · L04S5, J15 e J15b, L04S4, L04S3, L04J1 e J1b, L04S2 sul segno, EQ11 su TR, EQ09 su azioni ed ETF, ET205 per il ramo dinamico
+Ultime prove verificate · L04SC1, L04S5, J15 e J15b, L04S4, L04S3, L04J1 e J1b, L04S2 sul segno, EQ11 su TR, EQ09 su azioni ed ETF, ET205 per il ramo dinamico
 
 **Ogni chat ETF** apre Smart Wiki, verifica il ramo [research/perseo-et-20261214](https://github.com/AM1975MA/Test/tree/research/perseo-et-20261214) e aggiorna solo le novità in Space, Markdown unico e Test prima di chiudere. Conservare le note manuali.
+
+**[L04SC1](https://github.com/AM1975MA/Test/blob/ed532346655763a66dc958d688bd20ef856565fa/research/perseo_20261124/et/l04sc1/README.md) · Segno a 20 sedute.** TR A2, 0/10 varianti sopra S. Sul catalogo TR osservare OR su nuove date, BA 58,51% contro R 55,49% sugli estremi. Vantaggio incerto e concentrato nel 2025. Nessun filtro sui titolari.
 
 **[L04S5](https://github.com/AM1975MA/Test/blob/64bf0c0c319c6f6b2bbd443da4b5186fafbf17ec/research/perseo_20261124/et/l04s5/README.md)** · TR A2, 34 rinnovi. D riduce i cambi dannosi da 148 a 95 ma le inversioni esatte scendono da 146 a 86 e la BA da 59,89% a 56,97%. Nessun mercato supera tutte le verifiche. Scartare D. Tenere S come controllo su date nuove e distinguere recuperi da inversioni. Nessun aggiornamento operativo.
 
