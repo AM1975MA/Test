@@ -1,8 +1,10 @@
 # Perseo ETF · Ripresa del 23 dicembre 2026
 
-Ultime prove verificate · L04P3, EQ17, L04P2, L04P1, EQ16 su F7 e panieri, EQ15 sulla riconciliazione annuale, EQ14 su U109, EQ13T sui tre cataloghi, L04SC1, L04S5, J15 e J15b, L04S4, L04S3, L04J1 e J1b, L04S2 sul segno, EQ13 ed EQ12 su TR, EQ09 su azioni ed ETF, ET205 per il ramo dinamico
+Ultime prove verificate · EQ18, L04P3, EQ17, L04P2, L04P1, EQ16 su F7 e panieri, EQ15 sulla riconciliazione annuale, EQ14 su U109, EQ13T sui tre cataloghi, L04SC1, L04S5, J15 e J15b, L04S4, L04S3, L04J1 e J1b, L04S2 sul segno, EQ13 ed EQ12 su TR, EQ09 su azioni ed ETF, ET205 per il ramo dinamico
 
 **Ogni chat ETF** apre Smart Wiki, verifica il ramo [research/perseo-et-20261214](https://github.com/AM1975MA/Test/tree/research/perseo-et-20261214) e aggiorna solo le novità in Space, Markdown unico e Test prima di chiudere. Conservare le note manuali.
+
+[EQ18 · Dati residui e ordini](https://github.com/AM1975MA/Test/blob/b11635d41c632572ba2df943ed5e96be90adb45b/research/perseo_20261124/equity/eq18/README.md) · Verificati 1.411 disaccordi. 333 rettifiche nominali proposte senza effetti finali a selezioni ferme. Restano 931 vuoti interni TR. Verificare le rettifiche per distribuzioni e ricalcolare i segnali sulle sei linee. Mantenere F7 storico e UNICA.
 
 [EQ17 · Dati e calibrazione F7](https://github.com/AM1975MA/Test/blob/6093a32955b42aefc6d6bbabee19e77d6d6f82d2/research/perseo_20261124/equity/eq17/README.md) · Dati recuperati e 96 configurazioni attive a settembre 2025. Sul conto aggiornato G peggiora 34 panieri su 90 contro F7 storico e ne migliora 4. Restano divergenze di prezzo e limiti di liquidità. Mantenere F7 storico e UNICA.
 
