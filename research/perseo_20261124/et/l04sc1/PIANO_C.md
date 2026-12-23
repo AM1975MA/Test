@@ -1,0 +1,6 @@
+# L04SC1c · Segnale O e informazione relativa di R
+
+23 dicembre 2026. Dopo A e B emerge un risultato secondario. Sul catalogo TR, limitandosi alla metà più convinta di O, BA 59,79 contro S 54,74. Sul catalogo intero R ordina meglio entro mese secondo AUC, O ha BA superiore. Ipotesi selezionata sugli stessi dati. Nessuna conferma possibile su queste date.
+
+1. Controllare O contro R sulla stessa metà superiore in |O| per piano e rosa, arrotondando in alto. Confrontare anche il quarto superiore e il consenso O–R con astensione come sole diagnosi. Riportare copertura e richiami.
+2. Tre segnali completi. Usare O nella metà superiore e R nel resto, poi stessa regola con S nel resto. Terzo segnale, preservare quanti rialzi prevede O ma assegnarli per rango di R di L04S4 entro piano e rosa. Spareggio in ordine originale. Riutilizzare previsioni bloccate. Misurare i tre sul catalogo TR contro R, O e S. Per le bande confrontarli con R. Stesse metriche e controlli degli altri perimetri. Quattro contrasti inclusa la metà O contro R, 20.000 ricampionamenti circolari di 3 e 6 mesi, seme 230128, Bonferroni bilaterale 95% per lunghezza. Margine +3 punti e nessuna perdita superiore a 2 punti di richiamo. Controllare stabilità omettendo ciascun anno. Chiudere qui l'esplorazione su questo storico.
