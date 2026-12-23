@@ -1,0 +1,8 @@
+# EQ13T · Tre cataloghi integrali
+
+23 dicembre 2026 · Domanda di Alessandro, «e sui 3 interi panieri etf come si comportano nel periordo intero?». Estensione di EQ13, origine b1ada0de8e7fd8390f725b8f15fbd1ced321f407.
+
+1. Confrontare X, UNICA e UO sui cataloghi completi USA, EU, TR dal 02/01/2020 al 02/11/2026, 82 mesi. Un conto per area e strategia, capitale 10.000 in valuta locale. Nessuna media dei sottopanieri.
+2. Congelare piani e dati intermedi di EQ12 (archivio privato Perseo_EQ12.zip SHA-256 846c016e4ba5d579d7991d4373548564cdbf8ab8db0f4cffb0d5d3cba26e5111). Riapplicare stime progressive DIN e O_7, freno, regole EQ13. Confrontare selezione autonoma A, allineata AM, storica U109 solo mensile CM e storica completa C. Per AM e CM usare la più tarda delle prime due date valide del mese, senza anticipare dati. Controllo a metà capitale per titolo privo di protezioni. Separare effetto delle revisioni e dei nomi.
+3. Per il confronto uniforme usare il simulatore di EQ13 in modalità a quote frazionarie su barre corrette, senza limiti di volume, 15 pb per lato più 1 per ordine, altri 10 pb sugli stop. Costo 30 pb, ritardo di una seduta, entrambi con altri 10 pb sugli stop. Riportare a parte TR prudente di EQ13 con prezzi nominali e vincoli di volume. Non simulare la liquidità USA ed EU a partire da dati TR.
+4. CAGR, calo massimo alle aperture, capitale finale, Sharpe mensile annualizzato a tasso zero, ordini e sensibilità. Misurare separatamente 2020–23 e 2024–26 in continuità. Verificare calendario, costi, quadratura da eseguiti e replica dei segnali TR. Descrizione dello storico riutilizzato, nessuna ottimizzazione, inferenza di superiorità o promozione. Se le fonti archiviate non consentono il confronto, segnalarlo.
