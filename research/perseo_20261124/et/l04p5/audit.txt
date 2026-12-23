@@ -1,0 +1,4 @@
+TR 55 calendari, 68 bersagli, 340 stime. Massimo scarto geometria 1.42e-13, probabilità 8.95e-09
+USA 55 calendari, 68 bersagli, 340 stime. Massimo scarto geometria 7e-13, probabilità 7.59e-09
+EU 55 calendari, 68 bersagli, 340 stime. Massimo scarto geometria 1.1e-13, probabilità 1.25e-08
+AUDIT_OK
