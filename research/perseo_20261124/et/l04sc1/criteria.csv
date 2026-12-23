@@ -1,0 +1,11 @@
+model,BA,delta,up,down,gain3,recall,bands,omit,median,pass
+V,51.25378316,-8.635371891,44.33301084,58.17455548,False,False,False,False,False,False
+H,51.40054538,-8.488609672,44.43894885,58.36214191,False,False,False,False,False,False
+O,56.0170243,-3.872130749,55.26659486,56.76745374,False,False,False,False,False,False
+N,55.1189271,-4.770227952,57.1987077,53.0391465,False,False,False,False,False,False
+P,57.86349014,-2.025664912,57.23820645,58.48877383,False,False,False,False,False,False
+Logit,54.94345702,-4.94569803,50.55127261,59.33564143,False,False,False,False,False,False
+Boost,55.57941315,-4.309741897,51.39337433,59.76545198,False,False,False,False,False,False
+Mix,55.84751155,-4.041643496,54.1090943,57.58592881,False,False,False,False,False,False
+S2Mix,58.62409542,-1.265059633,69.96162396,47.28656688,False,False,False,False,False,False
+SMix,57.84608726,-2.043067788,66.79199938,48.90017514,False,False,False,False,False,False

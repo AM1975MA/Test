@@ -1,0 +1,20 @@
+L04SC1 · Revisione indipendente del primario TR A2
+Blocco 844a948c70d710a4b556a1a72eb6265d981fbcb6. Hash e chiavi verificati.
+Ispezione forecast.py e ricalcolo cronologia. Prezzi fino a ieri, solo uscite concluse prima della nuova apertura. I conteggi dei 34 aggiornamenti coincidono.
+Esiti ricalcolati sui prezzi Q rettificati, corrispondenza con ET172 e S4 per tutte le 47.450 righe. Controllati anche Mix, S2Mix e SMix. Stime di base lette dalle previsioni bloccate, senza riaddestramento indipendente.
+Ricalcolo da segnali congelati. Scarti in punti rispetto a S, bande simultanee sui dieci nuovi modelli, senza inferenza sui tre controlli.
+modello       BA       up     down    delta   omit24    omit25    omit26  med_delta  wins       lo3     hi3       lo6      hi6
+      S 59.88916 72.09294 47.68537  0.00000  0.00000   0.00000   0.00000    0.00000     0       NaN     NaN       NaN      NaN
+      R 50.78017 22.29552 79.26481 -9.10899 -8.94923 -10.85731  -7.61778   -8.80082     0       NaN     NaN       NaN      NaN
+   Conf 60.39918 70.75942 50.03895  0.51003  1.24430  -0.04908   0.36742    0.60830    87       NaN     NaN       NaN      NaN
+      V 51.25378 44.33301 58.17456 -8.63537 -5.74595  -8.66750 -11.67348   -8.29533     0 -21.82858 4.69331 -22.27415  6.59935
+      H 51.40055 44.43895 58.36214 -8.48861 -8.06975  -8.64149  -8.94208   -8.27975     0 -17.79949 0.50918 -16.55039 -0.50664
+      O 56.01702 55.26659 56.76745 -3.87213 -5.80305  -4.81586  -0.93412   -3.23883     1 -14.64885 9.06809 -12.99486  8.11194
+      N 55.11893 57.19871 53.03915 -4.77023 -1.28808  -5.43723  -7.78020   -4.38487     0 -15.38493 6.94337 -15.92640  7.25101
+      P 57.86349 57.23821 58.48877 -2.02566 -1.83893  -0.60653  -3.66084   -1.68697     4 -12.23680 9.61170 -12.38162  9.93323
+  Logit 54.94346 50.55127 59.33564 -4.94570 -5.72951  -4.03555  -4.76622   -4.53569     0 -15.66318 7.87825 -15.73359  7.98013
+  Boost 55.57941 51.39337 59.76545 -4.30974 -3.91484  -5.16266  -3.85774   -3.93479     0 -13.40820 5.14022 -11.37961  3.70596
+    Mix 55.84751 54.10909 57.58593 -4.04164 -3.17683  -3.33558  -5.24033   -3.51459     0 -15.42643 8.76989 -16.21222  9.00919
+  S2Mix 58.62410 69.96162 47.28657 -1.26506  0.33954  -1.57528  -2.32406   -1.14315     1  -4.84323 2.15401  -4.89339  2.26132
+   SMix 57.84609 66.79200 48.90018 -2.04307 -1.06144  -1.84109  -2.96330   -2.11899     1  -7.84384 3.68518  -7.40882  3.60719
+TR A2 ricostruito da Q, 34 piani, 4.661 selezioni, 3.961 osservabili, 2.659 estremi. Aggregazione indipendente per famiglia e mese.
