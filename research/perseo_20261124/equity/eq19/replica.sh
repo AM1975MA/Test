@@ -19,4 +19,5 @@ python eq19/conto_estero.py
 python eq19/conto_audit.py
 python eq19/stat.py
 python eq19/lettura.py
+python eq19/ordini_coppia.py
 python eq19/rapporto.py

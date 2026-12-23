@@ -1,7 +1,9 @@
 """Pacchetto privato. Include scelte, stime, conti e nastri. Esclude serie sorgente di terzi."""
 import zipfile,hashlib
 from pathlib import Path
-from importlib.metadata import version
+from importlib.metadata import version as dist_version
+import xgboost
+def version(k):return xgboost.__version__ if k=='xgboost' else dist_version(k)
 R=Path('eq19');D=Path('tmp19')
 (R/'ambiente.txt').write_text('\n'.join(k+'=='+version(k) for k in ['numpy','pandas','scipy','scikit-learn','xgboost'])+'\n')
 def checksum(p):

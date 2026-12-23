@@ -4,7 +4,7 @@ import pandas as pd,numpy as np,math,html,json
 R=Path('eq19');read=lambda k:pd.read_csv(R/(k+'.csv'))
 def num(v):return f'{v:.2f}'.replace('.',',')
 def pct(v):return num(v*100)+'%'
-def pt(v):return ('+' if v>0 else '')+num(v*100)
+def pt(v):return ('+' if v>0 else '')+(f'{v*100:.4f}'.replace('.',',') if 0<abs(v)<0.00005 else num(v*100))
 def euro(v):return f'{v:,.0f}'.replace(',','.')+' €'
 def table(head,rows):
  return '<div class="scroll"><table><thead><tr>'+''.join('<th>'+t+'</th>' for t in head.split('|'))+'</tr></thead><tbody>'+''.join('<tr>'+''.join('<td>'+str(c)+'</td>' for c in r)+'</tr>' for r in rows)+'</tbody></table></div>'
@@ -28,7 +28,7 @@ r=base.loc['R149'];u=base.loc['U109']
 meta=json.loads((R/'verdetto.json').read_text())
 ok=gate.differenza.gt(0).all() and meta['tempi']
 labels={'R149':'149 ricostruito','U109':'U109','H149':'149 storico','R76':'74 in comune','HL':'Locale','C149':'149 a copertura pari','C76':'74 a copertura pari'}
-names={'base':'Base','costo':'Costi doppi','ritardo':'Ritardo','congiunto':'Combinato'}
+names={'base':'Base','costo':'30 pb per lato','ritardo':'Ritardo','congiunto':'Combinato'}
 h="""<!doctype html><html lang="it"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Perseo | EQ19</title>
 <style>*{box-sizing:border-box}body{background:#edf1f3;color:#193248;font:16px/1.53 system-ui,sans-serif;margin:0}main{max-width:1020px;margin:auto;background:white;padding:clamp(16px,5vw,55px)}header{border-top:5px solid #08685f;padding-top:16px}h1{font-size:clamp(28px,4.7vw,46px);line-height:1.12;letter-spacing:-.04em;margin:15px 0}h2{font-size:23px;margin:32px 0 10px;line-height:1.27}small,.note{color:#53677b;font-size:14px}small{letter-spacing:.08em;font-weight:650}section{break-inside:avoid}aside{background:#e8f4f1;padding:20px;border-left:4px solid #08685f;margin:18px 0}.scroll{overflow:auto}table{border-collapse:collapse;min-width:100%;font-size:14px;font-variant-numeric:tabular-nums}th,td{text-align:right;white-space:nowrap;padding:10px 11px;border-bottom:1px solid #e1e8ed}th{background:#203d52;color:white;font-size:13px;font-weight:550}td:first-child,th:first-child{text-align:left}tbody tr:nth-child(even){background:#f4f7f9}svg{display:block;width:100%;font:13px system-ui;fill:#53677b;margin:14px 0}a{color:#08685f}footer{margin-top:30px;border-top:1px solid #cdd8dd;padding-top:13px} @media print{body{background:white}main{padding:0}td,th{padding:6px 5px;font-size:11px}.scroll{overflow:visible}h2{break-after:avoid}table{break-inside:avoid}}</style><main><header><small>PERSEO &nbsp; / &nbsp; EQ19 &nbsp; / &nbsp; 24 DIC 2026</small><h1>Quanto vale la graduatoria USA su Trade Republic?</h1>Simulazione mensile dal 2 gennaio 2020 al 2 novembre 2026 · 82 rinnovi · Due ETF al 50% senza protezioni</header>"""
 h+=f'<aside><b>{"Criterio per EQ20 superato" if ok else "EQ20 non avviato"}</b><br>'+meta['lettura']+'</aside>'
