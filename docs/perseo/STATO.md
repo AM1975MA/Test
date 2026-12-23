@@ -1,8 +1,10 @@
 # Perseo ETF · Ripresa del 23 dicembre 2026
 
-Ultime prove verificate · J15 e J15b, L04S4, L04S3, L04J1 e J1b, L04S2 sul segno, EQ11 su TR, EQ09 su azioni ed ETF, ET205 per il ramo dinamico
+Ultime prove verificate · L04S5, J15 e J15b, L04S4, L04S3, L04J1 e J1b, L04S2 sul segno, EQ11 su TR, EQ09 su azioni ed ETF, ET205 per il ramo dinamico
 
 **Ogni chat ETF** apre Smart Wiki, verifica il ramo [research/perseo-et-20261214](https://github.com/AM1975MA/Test/tree/research/perseo-et-20261214) e aggiorna solo le novità in Space, Markdown unico e Test prima di chiudere. Conservare le note manuali.
+
+**[L04S5](https://github.com/AM1975MA/Test/blob/64bf0c0c319c6f6b2bbd443da4b5186fafbf17ec/research/perseo_20261124/et/l04s5/README.md)** · TR A2, 34 rinnovi. D riduce i cambi dannosi da 148 a 95 ma le inversioni esatte scendono da 146 a 86 e la BA da 59,89% a 56,97%. Nessun mercato supera tutte le verifiche. Scartare D. Tenere S come controllo su date nuove e distinguere recuperi da inversioni. Nessun aggiornamento operativo.
 
 **[L04S4](https://github.com/AM1975MA/Test/blob/657cec100f7d3dc0bec91439765f53892a6c6603/research/perseo_20261124/et/l04s4/README.md) · Falsi cambi.** Sul decile A2 di TR, H20 riduce i falsi cambi da 290 a 173 rispetto alla media senza zona, ma anche le inversioni rilevate da 209 a 122. Nessuno dei 270 panieri A2 soddisfa i sei criteri puntuali. Non adottare. Verificare su nuove date solo la conferma del settore incerto.
 
