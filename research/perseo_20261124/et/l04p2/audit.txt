@@ -1,0 +1,22 @@
+Replica dalla radice con python -B p2/audit.py. Verifica di sequenze, archi, logistica X e frequenza B.
+Tolleranze assolute. Canali e D 2e-9, pesi archi 2e-10, stime 5e-8, statistiche CSV 2e-7.
+Metriche A2 su segnali congelati. Selezioni, famiglie e riferimenti sono input storici.
+TR 55 calendari ET165, 34 tagli S3/L04P1, 47450 chiavi uniche, 4661 A2. OK
+TR 55 ricostruzioni SVD/Pearson e cinque reti, 2982564 archi. Errore massimo canali e D 1.61e-13
+TR X e B su 34 rinnovi, 10818 probabilità per metodo, massimo errore 3.28e-11, segni coincidenti.
+TR S A2, estremi 2659 BA 59.8891551 F 325/852 H 148/852 E 146/584
+TR X A2, estremi 2659 BA 57.5443884 F 394/852 H 195/852 E 119/584
+TR A2, coppie complessive e disgiunte, 8 bande e omissioni annuali. OK
+USA 55 calendari ET165, 34 tagli S3/L04P1, 2584 chiavi uniche, 272 A2. OK
+USA 55 ricostruzioni SVD/Pearson e cinque reti, 207635 archi. Errore massimo canali e D 5.08e-14
+USA X e B su 34 rinnovi, 1048 probabilità per metodo, massimo errore 5.6e-11, segni coincidenti.
+USA S A2, estremi 197 BA 47.0123672 F 21/72 H 10/72 E 6/54
+USA X A2, estremi 197 BA 48.1914502 F 35/72 H 19/72 E 11/54
+USA A2, coppie complessive e disgiunte, 8 bande e omissioni annuali. OK
+EU 55 calendari ET165, 34 tagli S3/L04P1, 5054 chiavi uniche, 505 A2. OK
+EU 55 ricostruzioni SVD/Pearson e cinque reti, 374056 archi. Errore massimo canali e D 6.69e-14
+EU X e B su 34 rinnovi, 1389 probabilità per metodo, massimo errore 3.38e-12, segni coincidenti.
+EU S A2, estremi 280 BA 56.2513472 F 29/74 H 18/74 E 16/60
+EU X A2, estremi 280 BA 50.6039541 F 34/74 H 21/74 E 15/60
+EU A2, coppie complessive e disgiunte, 8 bande e omissioni annuali. OK
+AUDIT_OK
