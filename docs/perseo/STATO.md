@@ -1,6 +1,6 @@
 # Perseo ETF · Ripresa del 23 dicembre 2026
 
-Ultime prove verificate · L04SC1, L04S5, J15 e J15b, L04S4, L04S3, L04J1 e J1b, L04S2 sul segno, EQ11 su TR, EQ09 su azioni ed ETF, ET205 per il ramo dinamico
+Ultime prove verificate · L04SC1, L04S5, J15 e J15b, L04S4, L04S3, L04J1 e J1b, L04S2 sul segno, EQ12 su TR, EQ09 su azioni ed ETF, ET205 per il ramo dinamico
 
 **Ogni chat ETF** apre Smart Wiki, verifica il ramo [research/perseo-et-20261214](https://github.com/AM1975MA/Test/tree/research/perseo-et-20261214) e aggiorna solo le novità in Space, Markdown unico e Test prima di chiudere. Conservare le note manuali.
 
@@ -21,6 +21,8 @@ Ultime prove verificate · L04SC1, L04S5, J15 e J15b, L04S4, L04S3, L04J1 e J1b,
 **[L04S2](https://github.com/AM1975MA/Test/blob/780a0d3c457323e79001f04bce6ac45ef0733ff9/research/perseo_20261124/et/l04s2/README.md) · Segno sui candidati.** TR a 20 sedute, accuratezza bilanciata fra estremi 55,57% sugli idonei con rango, 50,78% nel decile A2, 54,73% nel decile ORIG e 48,48% su F7. Nessun contrasto primario stabile. Tenere separati ampiezza e segno. Osservare le due code su nuove date con ORIG e F7 congelati.
 
 **[L04S1 · Segno ETF](https://github.com/AM1975MA/Test/blob/5064dd503227bdef6260739ad1ca41536729dbfd/research/perseo_20261124/et/l04s1/README.md)** · B respinta. R a 20 sedute 54,93% bilanciato sugli estremi TR, 27/34 mesi sopra il 50%, 48,48% sui 46 casi F7. Diagnosi storica. Riesaminare il trasferimento su nuove date, senza cambio operativo.
+
+**[EQ12 · Riaddestramento TR](https://github.com/AM1975MA/Test/blob/53927ad24f703425c2b11e805b9c56eab5182b98/research/perseo_20261124/equity/eq12/README.md)** Sul conto prudente X rende il 4,17% annuo con selezione autonoma A e il 22,05% con mandati storici C. In A un giorno di ritardo porta X a −0,14%. La selezione autonoma è una variante con più fonti di ranking. Distinguere il contributo di U109 e delle date operative. UNICA resta il riferimento.
 
 **[EQ11 · Estensione TR](https://github.com/AM1975MA/Test/blob/293d2ae4f030f20de2d44d97c81fb0e75e525b8b/research/perseo_20261124/equity/eq11/README.md)** 82 mesi dal 2020. X su P rende il 23,73% annuo contro 20,58% di UNICA. Vince in 85 panieri su 90 ma in soli 44 nei 48 mesi aggiunti, con modello completo solo dal 2024. Vantaggio sensibile a febbraio 2026. Nessuna promozione. Priorità a date nuove, composizioni storiche e prezzi eseguibili.
 

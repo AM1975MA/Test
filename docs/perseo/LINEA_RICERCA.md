@@ -4,6 +4,8 @@
 
 ## Priorità ed esiti dello storico
 
+[EQ12](https://github.com/AM1975MA/Test/blob/53927ad24f703425c2b11e805b9c56eab5182b98/research/perseo_20261124/equity/eq12/README.md) · TR dal 2020, stime progressive dal 2019. X autonoma su P 4,17%, DD 35,49%, 62 vittorie su 90 contro UNICA. Conservando i mandati U109 X 22,05%, DD 17,45%, 78/90. Nessuna promozione. Separare selezione e calendario prima di modificare le protezioni.
+
 [EQ11](https://github.com/AM1975MA/Test/blob/293d2ae4f030f20de2d44d97c81fb0e75e525b8b/research/perseo_20261124/equity/eq11/README.md) · TR dal 2020. X e UNICA sul conto P, CAGR 23,73% e 20,58%, DD 18,04% e 17,56%. Solo 44 vittorie su 90 nel 2020–23, DIN e O_7 completi dal 2024. Il vantaggio dipende da febbraio 2026. Mantenere UNICA, seguire X senza E a regole congelate.
 
 [EQ10](https://github.com/AM1975MA/Test/blob/413602c4d457e7a96f434a7cea454e7a8a236bfc/research/perseo_20261124/equity/eq10/README.md) · TR, quota modulata con volatilità all’inizio della difesa. Sul catalogo prudente E non cambia X in base e penalizza X e UNICA con ritardo. X guida per CAGR in 83/90 contro UNICA e perde il vantaggio omettendo febbraio 2026 sul catalogo. Mantenere UNICA e verificare X senza E e UO su dati nuovi. Nessuna promozione.
