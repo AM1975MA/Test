@@ -11,7 +11,7 @@ def verify(m):
         if k in 'MC':x=ctx[:,:,:13 if k=='M' else 27]
         elif k=='D':x=raw
         else:x=T.cat([raw,ctx],2)
-        lag=lagged(x)
+        lag=lagged(x) if k in 'RP' else None
         for seed in [147,347]:
             net=make(N,k);file='priv11/'+m+'_'+k+str(seed)
             net.load_state_dict(T.load(file+'.pt',weights_only=True));net.eval()
