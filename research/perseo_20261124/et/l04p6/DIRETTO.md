@@ -1,0 +1,7 @@
+# L04P6 · Diagnosi aggiuntiva sul veto
+
+Il test primario è concluso. EXH4 TR e XLU USA mostrano a posteriori più inversioni individuali su poche date, pur senza conferma sulla maggioranza esterna. Il 4 agosto 2026 la maggioranza a cinque sedute aveva già cambiato verso. Questo motiva il seguente controllo esplorativo sulla medesima storia. Nessun aggiornamento del criterio di successo, nessuna selezione dei settori favorevoli, nessuna conferma indipendente.
+
+Usare solo input già congelati entro d−1. Conservare il segnale di settore S se la maggioranza dell'intero supporto negli ultimi cinque giorni è contraria al verso che il veto vuole mantenere (M), oppure se esiste una partenza di un gruppo esterno contro quel verso (A). Per A richiedere che l'ETF sia assegnato fuori dal gruppo e che nessun membro appartenga alla famiglia dell'ETF. Provare M, A e l'unione dei due su Prop e su StopV3. In assenza di tali condizioni conservare la decisione iniziale. Nessun altro intervento. Il confronto M contro M+A isola il contributo addizionale dei gruppi.
+
+Bloccare le decisioni prima di valutarle. Usare lo stesso punteggio su A2, cataloghi, F7 e panieri, con conteggi e perdite individuali. Valutare la dipendenza delle quote di inversione degli ETF esterni da composizione, direzione e rimozione di un singolo mese. Non usare la conoscenza delle inversioni future per selezionare ETF o stabilire quando bloccare il veto.
