@@ -4,6 +4,8 @@
 
 ## Priorità ed esiti dello storico
 
+[L04P11](https://github.com/AM1975MA/Test/blob/1501aae3c3fa210749d80979f6e622ef7a450d22/research/perseo_20261124/et/l04p11/README.md) · **Segno residuo a 20 sedute.** Il gruppo relativo ha BA TR 55,80%, il residuo 51,59%. Aggiungere R a mercato e gruppo recupera 0,63 punti di richiamo, ma il Brier assoluto peggiora e il sistema resta sotto P10. Separare il contributo della ricalibrazione nelle verifiche successive.
+
 [L04P15M](https://github.com/AM1975MA/Test/blob/2863f0f84d827fcc31da1ae8ef3aeb0a6678be7b/research/perseo_20261124/et/l04p15m/README.md) · **Mercato giornaliero.** Il modello congiunto perde contro la frequenza in tutte le aree. Il segnale settimanale di L04P16 non si trasferisce all’addestramento giornaliero neppure sulle stesse 53 settimane TR a partecipazione debole. Nessun filtro. Verificare su nuove date il contributo della volatilità e il modello settimanale.
 
 [L04P16](https://github.com/AM1975MA/Test/blob/67276586a2cbc1f2e11367f55c22438c5d5426d5/research/perseo_20261124/et/l04p16/README.md) · **Mercato a due sedute.** Il segnale settimanale TR con partecipazione debole resta da verificare su date nuove. Usarlo per il segno dei gruppi peggiora il Brier rispetto al diretto anche in questa fascia. Nessuna modifica alla graduatoria.
