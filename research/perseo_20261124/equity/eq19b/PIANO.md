@@ -1,0 +1,9 @@
+# EQ19B · Replica e trasferimento USA → TR
+
+24 dicembre 2026 · Chat ETF «Ok procedi con EQ19B su tutti e tre i punti» · Genitore EQ19 al commit e1eb1ce4f6e58e1a664433f9ef6e793cd8f21fe1. Rianalisi dello storico di sviluppo. Nessuna modifica a UNICA o F7.
+
+1. Ricostruire gli 82 ranking di 149 ETF con XGBoost CPU 3.1.3, a parità di metodo, matrici, semi, tagli temporali e altre versioni EQ19. Confrontare a valle con OLC14, H149 e 3.5.0 per famiglia, rango e coppia. Nessun punteggio storico per completare la stima.
+2. Rendere l'assegnazione indipendente dalla posizione USA. Conservare il miglior equivalente unico EQ19 per ogni leader. In caso di collisione una sola copia. Completare sempre con i primi locali distinti disponibili. Ordinare deterministicamente la coppia per l'esecuzione 50/50 e verificare ogni inversione. Controllare separatamente il vecchio ripiego sulla nuova graduatoria e la nuova regola sulla graduatoria EQ19.
+3. Quantificare il passaggio dalla coppia USA alla coppia TR lorda e al conto prudente EQ17. Separare mesi con 2, 1, 0 equivalenti, scarti di calendario, valuta e disponibilità ove identificabili. Riportare la quota di extra-rendimento rispetto ai rispettivi universi. Confronto con U109, HL e fonte ristretta. 82 rinnovi 2020–ottobre 2026, catalogo intero e 90 panieri TR. Stessi prezzi, volumi, 10.000 €, quote intere, dividendi, 15 pb per lato e 1 € per ordine, stress a 30 pb e/o un'apertura di ritardo. Controllare rischio, migliori uno e tre mesi e bande simultanee al 95% con 5.000 ricampionamenti sincronizzati a blocchi circolari di sei mesi.
+
+EQ20 solo con replica da input e date valide, invarianza verificata, e quattro scarti strettamente positivi della nuova coppia contro U109. CAGR catalogo e mediana degli scarti di CAGR sui 90 panieri, ordinario e stress congiunto. Un fallimento arresta il passaggio. Anche in caso positivo nessuna promozione operativa. Piano distinto prima dell'eventuale EQ20.
