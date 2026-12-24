@@ -1,0 +1,6 @@
+ref,band3,band6,omit24,omit25,omit26,USA,EU,ex,passed
+Freq,False,False,False,False,False,False,False,False,False
+R,False,False,True,False,True,True,False,False,False
+RVP,False,False,True,False,True,True,False,False,False
+RGP,False,False,True,True,True,True,True,True,False
+RGV,False,False,False,False,False,False,True,False,False
