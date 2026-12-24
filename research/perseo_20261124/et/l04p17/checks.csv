@@ -1,0 +1,13 @@
+area,ix,fit,n,max_error
+TR,all,D,720,0.0
+TR,all,W,720,0.0
+TR,ex,D,720,0.0
+TR,ex,W,720,0.0
+USA,all,D,711,0.0
+USA,all,W,711,0.0
+USA,ex,D,711,0.0
+USA,ex,W,711,0.0
+EU,all,D,719,0.0
+EU,all,W,719,0.0
+EU,ex,D,719,0.0
+EU,ex,W,719,0.0
