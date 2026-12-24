@@ -1,0 +1,6 @@
+test,bands,years,USA,EU,ex,BA,down,C,pass
+freq-full,False,True,False,False,True,,,,False
+no_ret-full,False,True,False,False,True,,,,False
+no_vol-full,False,True,False,True,True,,,,False
+no_breadth-full,False,False,False,False,False,,,,False
+D-onlyM,False,False,False,False,False,True,True,True,False
