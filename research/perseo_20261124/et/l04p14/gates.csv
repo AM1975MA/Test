@@ -1,0 +1,6 @@
+h,band3,band6,C,onlyM,onlyR,BA,down,omit,USA,EU,external,passed
+1,False,False,False,False,False,False,True,False,False,False,True,False
+2,False,False,True,False,True,False,False,False,False,False,False,False
+5,False,False,False,False,True,True,True,True,True,True,True,False
+10,False,False,False,False,True,True,True,True,False,False,True,False
+20,False,False,False,True,True,True,True,False,False,True,False,False
