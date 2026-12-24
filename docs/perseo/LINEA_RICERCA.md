@@ -4,6 +4,8 @@
 
 ## Priorità ed esiti dello storico
 
+[L04P17B](https://github.com/AM1975MA/Test/blob/5299933f90b3611ec02787cd628cc6250d6d9dd7/research/perseo_20261124/et/l04p17b/README.md) · **Partecipazione debole e rimbalzo.** Su TR 35 rialzi su 49 settimane deboli già in calo. R aiuta se aggiunto per ultimo, il completo peggiora W. La pressione in attenuazione non conferma il rimbalzo. Alta dispersione utile soprattutto per studiare la rotazione settoriale. Confrontare R sempre attivo e condizionato su nuove date, nessun filtro.
+
 [L04P17](https://github.com/AM1975MA/Test/blob/798d13b66b18e19f173cb21745bfe29b598cab64/research/perseo_20261124/et/l04p17/README.md) · **Campionamento a due sedute.** Su TR conta la chiusura settimanale scelta per il fit. Diradare da due a cinque sedute a penalità e calibrazione comuni peggiora il Brier nei tre cataloghi. BA TR 58,50% contro 47,05%, con 42 ribassi colti e 33 falsi allarmi in più. Il vantaggio Brier complessivo manca su USA ed EU. Solo verifica su date nuove, nessun filtro.
 
 [L04P11](https://github.com/AM1975MA/Test/blob/1501aae3c3fa210749d80979f6e622ef7a450d22/research/perseo_20261124/et/l04p11/README.md) · **Segno residuo a 20 sedute.** Il gruppo relativo ha BA TR 55,80%, il residuo 51,59%. Aggiungere R a mercato e gruppo recupera 0,63 punti di richiamo, ma il Brier assoluto peggiora e il sistema resta sotto P10. Separare il contributo della ricalibrazione nelle verifiche successive.

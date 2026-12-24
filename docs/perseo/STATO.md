@@ -1,8 +1,10 @@
 # Perseo ETF · Ripresa del 24 dicembre 2026
 
-Ultime prove verificate · L04P17, L04P11, L04P15M, L04P16, L04P15, L04P14, L04P13, L04P12, EQ19D, L04P10, L04P9, L04P8, EQ19C, L04P7, L04P6, EQ19B, EQ19, L04P5, L04P4, EQ18, L04P3, EQ17, L04P2, L04P1, EQ16 su F7 e panieri, EQ15 sulla riconciliazione annuale, EQ14 su U109, EQ13T sui tre cataloghi, L04SC1, L04S5, J15 e J15b, L04S4, L04S3, L04J1 e J1b, L04S2 sul segno, EQ13 ed EQ12 su TR, EQ09 su azioni ed ETF, ET205 per il ramo dinamico
+Ultime prove verificate · L04P17B, L04P17, L04P11, L04P15M, L04P16, L04P15, L04P14, L04P13, L04P12, EQ19D, L04P10, L04P9, L04P8, EQ19C, L04P7, L04P6, EQ19B, EQ19, L04P5, L04P4, EQ18, L04P3, EQ17, L04P2, L04P1, EQ16 su F7 e panieri, EQ15 sulla riconciliazione annuale, EQ14 su U109, EQ13T sui tre cataloghi, L04SC1, L04S5, J15 e J15b, L04S4, L04S3, L04J1 e J1b, L04S2 sul segno, EQ13 ed EQ12 su TR, EQ09 su azioni ed ETF, ET205 per il ramo dinamico
 
 **Ogni chat ETF** apre Smart Wiki, verifica il ramo [research/perseo-et-20261214](https://github.com/AM1975MA/Test/tree/research/perseo-et-20261214) e aggiorna solo le novità in Space, Markdown unico e Test prima di chiudere. Conservare le note manuali.
+
+[L04P17B](https://github.com/AM1975MA/Test/blob/5299933f90b3611ec02787cd628cc6250d6d9dd7/research/perseo_20261124/et/l04p17b/README.md) · **Partecipazione debole e rimbalzo.** Su TR 35 rialzi su 49 settimane deboli già in calo. R aiuta se aggiunto per ultimo, il completo peggiora W. La pressione in attenuazione non conferma il rimbalzo. Alta dispersione utile soprattutto per studiare la rotazione settoriale. Confrontare R sempre attivo e condizionato su nuove date, nessun filtro.
 
 [L04P17](https://github.com/AM1975MA/Test/blob/798d13b66b18e19f173cb21745bfe29b598cab64/research/perseo_20261124/et/l04p17/README.md) · **Campionamento a due sedute.** Su TR conta la chiusura settimanale scelta per il fit. Diradare da due a cinque sedute a penalità e calibrazione comuni peggiora il Brier nei tre cataloghi. BA TR 58,50% contro 47,05%, con 42 ribassi colti e 33 falsi allarmi in più. Il vantaggio Brier complessivo manca su USA ed EU. Solo verifica su date nuove, nessun filtro.
 
