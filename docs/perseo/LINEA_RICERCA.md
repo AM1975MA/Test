@@ -4,6 +4,8 @@
 
 ## Priorità ed esiti dello storico
 
+[L04P9](https://github.com/AM1975MA/Test/blob/2a5c9e6068f28e96f046162e2c3271f3d8becc77/research/perseo_20261124/et/l04p9/README.md) · **Rischio e segno per ETF.** Le finestre giornaliere estendono il campione a 2.296.942 esempi sovrapposti. La rete apprende nelle tre aree ma su TR l’AUC del segno è 0,531 e la BA3 perde 2,90 punti sulla media degli altri ETF. Verificare su nuove date il segno condizionato all’estremo, mantenendo i confronti con dati propri e media uniforme. Nessuna promozione.
+
 [L04P8](https://github.com/AM1975MA/Test/blob/9bde6e82cc0b2c56d6ae0d71e5e17e96f92b4caf/research/perseo_20261124/et/l04p8/README.md) · **Estremi con segno.** Il classificatore a tre classi sulle cross-correlazioni coglie il 36,58% degli estremi TR con il segno giusto. I dati propri ordinano meglio il rischio di estremo in tutte le aree. Distinguere il segno e sorvegliare il richiamo negativo. Resta S.
 
 [EQ16 · F7 e andamento dei panieri](https://github.com/AM1975MA/Test/blob/414b902898c13e284f6617d6a4c4c851b1c40ef7/research/perseo_20261124/equity/eq16/README.md) · **Selezione.** F7 storico riprodotto su 91 universi. Tenere separati completezza M4, proposta M6 e calibrazione. La doppia conferma perde luglio e la stabilità all’omissione di una proposta non migliora H. Valutare il guadagno sul capitale acquistabile contro la sola uscita. **Mercato.** Il 2022 pesa sul confronto. Nel 2025–26 quasi il 45% delle scelte iniziali cade nel decile migliore successivo. Tre mesi concentrano il 54,6% del vantaggio logaritmico sul paniere dal 2024. Nessuna conferma indipendente.
