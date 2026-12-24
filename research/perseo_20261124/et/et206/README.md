@@ -1,4 +1,6 @@
-# ET206 · Una regola comune dal 2020
+# ET206-R · Una regola comune dal 2020
+
+Identificativo di registro ET206-R per la ricomposizione. Il piano originale, la cartella e gli archivi mantengono la sigla di deposito ET206. La proposta omonima sospesa prima di questa prova resta separata e sospesa.
 
 24 dicembre 2026 · [Piano prima della simulazione](https://github.com/AM1975MA/Test/blob/2f3e0ab9b702ea8e1780bb1a1cbc6a05c6e977f1/research/perseo_20261124/et/et206/PIANO.md) · [Origine](https://github.com/AM1975MA/Test/blob/940e3e21061cf53d78089a1c1b856df70caf726b/docs/perseo/STATO.md) · [Indice](../../../../docs/perseo/INDICE_PROVE.csv) · [Riesame delle famiglie](../et118/RIESAME.md)
 
