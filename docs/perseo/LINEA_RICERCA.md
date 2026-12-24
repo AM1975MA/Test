@@ -4,6 +4,8 @@
 
 ## Priorità ed esiti dello storico
 
+[L04P15M](https://github.com/AM1975MA/Test/blob/2863f0f84d827fcc31da1ae8ef3aeb0a6678be7b/research/perseo_20261124/et/l04p15m/README.md) · **Mercato giornaliero.** Il modello congiunto perde contro la frequenza in tutte le aree. Il segnale settimanale di L04P16 non si trasferisce all’addestramento giornaliero neppure sulle stesse 53 settimane TR a partecipazione debole. Nessun filtro. Verificare su nuove date il contributo della volatilità e il modello settimanale.
+
 [L04P16](https://github.com/AM1975MA/Test/blob/67276586a2cbc1f2e11367f55c22438c5d5426d5/research/perseo_20261124/et/l04p16/README.md) · **Mercato a due sedute.** Il segnale settimanale TR con partecipazione debole resta da verificare su date nuove. Usarlo per il segno dei gruppi peggiora il Brier rispetto al diretto anche in questa fascia. Nessuna modifica alla graduatoria.
 
 [L04P14](https://github.com/AM1975MA/Test/blob/ec651111b82d7e6c0c39b4549e38e3f334b42ae2/research/perseo_20261124/et/l04p14/README.md) · **Separazione del mercato e del cluster.** La forza relativa non migliora stabilmente il segno assoluto. Su TR a cinque sedute la somma supera il diretto ma resta dietro al solo mercato dinamico. Nessuna modifica a L04. Verificare su nuove date il mercato a due sedute contro la frequenza dei rialzi e con indice esterno.
