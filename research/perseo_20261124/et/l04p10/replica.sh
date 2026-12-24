@@ -14,5 +14,6 @@ sha256sum --quiet -c p10/paths.sha256 p10/locked.sha256
 python -B p10/attention.py
 python -B p10/score10.py
 python -B p10/check10.py
+python -B p10/extra.py
 sha256sum --quiet -c p10/results.sha256
 echo REPLICA_OK
