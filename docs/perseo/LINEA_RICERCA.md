@@ -4,6 +4,8 @@
 
 ## Priorità ed esiti dello storico
 
+[L04P17](https://github.com/AM1975MA/Test/blob/798d13b66b18e19f173cb21745bfe29b598cab64/research/perseo_20261124/et/l04p17/README.md) · **Campionamento a due sedute.** Su TR conta la chiusura settimanale scelta per il fit. Diradare da due a cinque sedute a penalità e calibrazione comuni peggiora il Brier nei tre cataloghi. BA TR 58,50% contro 47,05%, con 42 ribassi colti e 33 falsi allarmi in più. Il vantaggio Brier complessivo manca su USA ed EU. Solo verifica su date nuove, nessun filtro.
+
 [L04P11](https://github.com/AM1975MA/Test/blob/1501aae3c3fa210749d80979f6e622ef7a450d22/research/perseo_20261124/et/l04p11/README.md) · **Segno residuo a 20 sedute.** Il gruppo relativo ha BA TR 55,80%, il residuo 51,59%. Aggiungere R a mercato e gruppo recupera 0,63 punti di richiamo, ma il Brier assoluto peggiora e il sistema resta sotto P10. Separare il contributo della ricalibrazione nelle verifiche successive.
 
 [L04P15M](https://github.com/AM1975MA/Test/blob/2863f0f84d827fcc31da1ae8ef3aeb0a6678be7b/research/perseo_20261124/et/l04p15m/README.md) · **Mercato giornaliero.** Il modello congiunto perde contro la frequenza in tutte le aree. Il segnale settimanale di L04P16 non si trasferisce all’addestramento giornaliero neppure sulle stesse 53 settimane TR a partecipazione debole. Nessun filtro. Verificare su nuove date il contributo della volatilità e il modello settimanale.
