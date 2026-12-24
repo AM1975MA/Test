@@ -1,0 +1,7 @@
+# EQ16 · Verifica supplementare della selezione
+
+24 dicembre 2026 · Chat ETF «Procedi» dopo EQ15. Replica tecnica e diagnosi su storico già esaminato. Collegamenti a EQ12, EQ16, EQ17 ed EQ19B. Nessuna promozione o riapertura di EQ20.
+
+1. Ricontrollare le due decisioni F7 dai conteggi e dai soli esiti maturi. Verificare che cosa cambia nelle due finestre dopo la revisione dei dati.
+2. Sulla griglia mensile comune, portafogli 50/50, conto P di EQ17, nessuna difesa. Confrontare U109, la coppia locale HL, la selezione locale autonoma di EQ12 senza vincoli di cluster e le tre traduzioni degli stessi leader USA ricostruiti di EQ19B. Mantenere gli equivalenti distinti. Posti scoperti completati con HL come in R149, con la coppia autonoma nell’ordine originario oppure in cassa senza riallocazione. Incrociare le due scelte locali con la presenza degli equivalenti per isolare il contributo di ciascuna a parità dell’altra. Controllo dell’ordine e dei piani datati. Separare mesi con e senza copertura piena.
+3. Catalogo e 90 panieri TR. Dal 2 gennaio 2020 al 2 novembre 2026, 82 intervalli, intero periodo e anni. Capitale 10.000 euro, base, costo, ritardo e stress congiunto. CAGR, calo, Sharpe, Sortino, mediana degli scarti, frequenza di superiorità, intervalli a blocchi sincronizzati di 6 mesi. Confronti principali R149 contro U109 e contributo degli equivalenti con ripiego autonomo. Separare i controlli dalle nuove simulazioni. Classifiche archiviate da stime progressive, disponibilità storica del broker non certificata.
