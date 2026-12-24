@@ -4,6 +4,8 @@
 
 Perseo ETF · 24 dicembre 2026 · Chat «Matematica predittiva causale». Studio storico del solo L04. [Piano registrato](https://github.com/AM1975MA/Test/blob/e45f683f22c02a35630a1b21aff42b2d8bec72e6/research/perseo_20261124/et/l04p7/PIANO.md) · [Previsioni congelate](https://github.com/AM1975MA/Test/commit/de94e6145a9d614efa2fa0baedab3f376be2b7e4).
 
+[Replica successiva su 0–24 epoch](https://github.com/AM1975MA/Test/blob/e0ed394e3c3a65a532f17dcda0ced00e0ce7ca26/research/perseo_20261124/et/l04p7/EPOCHS.md). A parità di rete e tasso, includendo i pesi iniziali lo stop interno sceglie zero epoch in tutti i rinnovi TR.
+
 ## 1. La rete sta imparando?
 
 Su TR la selezione interna ha scelto sempre **una convoluzione causale da 8 filtri, 157 parametri, uscita logistica senza Dense nascosta, un’epoca e learning rate 0,003**. Sui 34 rinnovi la perdita media di addestramento scende da 0,25567 alla prima epoca a 0,23306 alla ventiquattresima. Nello stesso intervallo l’errore interno di validazione sale da 0,24061 a 0,25265. Il Brier misura l’errore quadratico delle probabilità e valori minori sono migliori.
