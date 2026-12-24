@@ -15,5 +15,6 @@ python -B p11/check_weights.py
 python -B p11/score11.py
 python -B p11/check11.py
 python -B p11/sensitivity.py
+python -B p11/explore.py
 sha256sum --quiet -c p11/results.sha256
 echo REPLICA_OK

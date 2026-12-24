@@ -84,8 +84,8 @@ def per_ticker():
         for j,k in enumerate(components[2:6],2):
             rec[k+'_Brier']=((p[rr,j]-cy[rr,2])**2).mean() if rr.any() else np.nan
         for i,k in enumerate(modes):
-            pred=hh[:,i];rec[k+'_colti']=sum(ex&(pred==y));rec[k+'_opposti']=sum(ex&(pred!=y)&(pred!=1))
-            rec[k+'_persi']=sum(ex&(pred==1));rec[k+'_falsi']=sum(v&(y==1)&(pred!=1))
+            pred=hh[:,i];rec[k+'_colti']=np.sum(ex&(pred==y));rec[k+'_opposti']=np.sum(ex&(pred!=y)&(pred!=1))
+            rec[k+'_persi']=np.sum(ex&(pred==1));rec[k+'_falsi']=np.sum(v&(y==1)&(pred!=1))
             rec[k+'_Brier_assoluto']=((aa[ex,i]-(y[ex]==2))**2).mean() if ex.any() else np.nan
         individual.append(rec)
 if __name__=='__main__':
