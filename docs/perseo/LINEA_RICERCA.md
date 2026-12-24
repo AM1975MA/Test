@@ -4,6 +4,8 @@
 
 ## Priorità ed esiti dello storico
 
+[L04P16](https://github.com/AM1975MA/Test/blob/67276586a2cbc1f2e11367f55c22438c5d5426d5/research/perseo_20261124/et/l04p16/README.md) · **Mercato a due sedute.** Il segnale settimanale TR con partecipazione debole resta da verificare su date nuove. Usarlo per il segno dei gruppi peggiora il Brier rispetto al diretto anche in questa fascia. Nessuna modifica alla graduatoria.
+
 [L04P14](https://github.com/AM1975MA/Test/blob/ec651111b82d7e6c0c39b4549e38e3f334b42ae2/research/perseo_20261124/et/l04p14/README.md) · **Separazione del mercato e del cluster.** La forza relativa non migliora stabilmente il segno assoluto. Su TR a cinque sedute la somma supera il diretto ma resta dietro al solo mercato dinamico. Nessuna modifica a L04. Verificare su nuove date il mercato a due sedute contro la frequenza dei rialzi e con indice esterno.
 
 [EQ19D](https://github.com/AM1975MA/Test/blob/84b045b9ae02e6b60fd3ce0eb08826daadbc4b9b/research/perseo_20261124/equity/eq19d/README.md) · **Secondo ETF e rischio comune.** Il 50/50 riduce la volatilità lorda in 90/90 panieri ma i limiti di volume cambiano l’esposizione. Sul catalogo la volatilità annua effettiva sale dal 21,32% al 22,28% e il calo sotto stress dal 36,16% al 40,54%. Tenere distinti il rischio del tema già nel primo e quello aggiunto dal secondo. Riesaminare su nuove date a esposizione comparabile.
