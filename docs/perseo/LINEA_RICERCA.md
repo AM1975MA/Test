@@ -4,6 +4,8 @@
 
 ## Priorità ed esiti dello storico
 
+[L04P14](https://github.com/AM1975MA/Test/blob/ec651111b82d7e6c0c39b4549e38e3f334b42ae2/research/perseo_20261124/et/l04p14/README.md) · **Separazione del mercato e del cluster.** La forza relativa non migliora stabilmente il segno assoluto. Su TR a cinque sedute la somma supera il diretto ma resta dietro al solo mercato dinamico. Nessuna modifica a L04. Verificare su nuove date il mercato a due sedute contro la frequenza dei rialzi e con indice esterno.
+
 [EQ19D](https://github.com/AM1975MA/Test/blob/84b045b9ae02e6b60fd3ce0eb08826daadbc4b9b/research/perseo_20261124/equity/eq19d/README.md) · **Secondo ETF e rischio comune.** Il 50/50 riduce la volatilità lorda in 90/90 panieri ma i limiti di volume cambiano l’esposizione. Sul catalogo la volatilità annua effettiva sale dal 21,32% al 22,28% e il calo sotto stress dal 36,16% al 40,54%. Tenere distinti il rischio del tema già nel primo e quello aggiunto dal secondo. Riesaminare su nuove date a esposizione comparabile.
 
 [L04P10](https://github.com/AM1975MA/Test/blob/71ea407486a3cc3470668f7398d042a44768529f/research/perseo_20261124/et/l04p10/README.md) · **Segno condizionato all’estremo.** Su TR il Brier del segno scende da 0,2717 a 0,2213, ma con segni mescolati è 0,2182. A parità di allarmi P9 il richiamo con segno sale dal 27,71% al 38,09%. Verificare su nuove date il contributo individuale oltre la probabilità comune di area.
