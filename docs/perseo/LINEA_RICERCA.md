@@ -4,6 +4,8 @@
 
 ## Priorità ed esiti dello storico
 
+[EQ19D](https://github.com/AM1975MA/Test/blob/84b045b9ae02e6b60fd3ce0eb08826daadbc4b9b/research/perseo_20261124/equity/eq19d/README.md) · **Secondo ETF e rischio comune.** Il 50/50 riduce la volatilità lorda in 90/90 panieri ma i limiti di volume cambiano l’esposizione. Sul catalogo la volatilità annua effettiva sale dal 21,32% al 22,28% e il calo sotto stress dal 36,16% al 40,54%. Tenere distinti il rischio del tema già nel primo e quello aggiunto dal secondo. Riesaminare su nuove date a esposizione comparabile.
+
 [L04P10](https://github.com/AM1975MA/Test/blob/71ea407486a3cc3470668f7398d042a44768529f/research/perseo_20261124/et/l04p10/README.md) · **Segno condizionato all’estremo.** Su TR il Brier del segno scende da 0,2717 a 0,2213, ma con segni mescolati è 0,2182. A parità di allarmi P9 il richiamo con segno sale dal 27,71% al 38,09%. Verificare su nuove date il contributo individuale oltre la probabilità comune di area.
 
 [L04P9](https://github.com/AM1975MA/Test/blob/2a5c9e6068f28e96f046162e2c3271f3d8becc77/research/perseo_20261124/et/l04p9/README.md) · **Rischio e segno per ETF.** Le finestre giornaliere estendono il campione a 2.296.942 esempi sovrapposti. La rete apprende nelle tre aree ma su TR l’AUC del segno è 0,531 e la BA3 perde 2,90 punti sulla media degli altri ETF. Verificare su nuove date il segno condizionato all’estremo, mantenendo i confronti con dati propri e media uniforme. Nessuna promozione.
