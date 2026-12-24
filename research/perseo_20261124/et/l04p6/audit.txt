@@ -1,0 +1,4 @@
+TR 55 calendari, 40975 assegnazioni, 640 stime, scarto massimo 1.63e-08 , decisioni discordanti 0 , falsi / esatte / perse / nuove 323 127 32 13
+USA 55 calendari, 4180 assegnazioni, 642 stime, scarto massimo 8.35e-09 , decisioni discordanti 0 , falsi / esatte / perse / nuove 19 6 0 0
+EU 55 calendari, 5989 assegnazioni, 574 stime, scarto massimo 7.05e-09 , decisioni discordanti 0 , falsi / esatte / perse / nuove 27 13 3 0
+AUDIT_OK
