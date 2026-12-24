@@ -1,0 +1,20 @@
+from pathlib import Path
+import markdown2,pandas as pd
+w=Path('p17b')
+md=(w/'README.md').read_text()
+body=markdown2.markdown(md,extras=['tables','header-ids']).replace('<table>','<div class="scroll"><table>').replace('</table>','</table></div>')
+style="""*{box-sizing:border-box}body{margin:0;color:#142c3c;background:#f4f6f7;font:17px/1.58 system-ui,sans-serif}main{max-width:970px;margin:auto;background:white;padding:clamp(18px,5vw,68px)}header{color:#086a69;letter-spacing:2px;font:bold 12px system-ui;border-top:5px solid #087771;padding-top:18px}h1{font:700 clamp(32px,5vw,55px)/1.07 Georgia;letter-spacing:-.03em;margin:28px 0 20px;max-width:750px}h2{font-size:26px;line-height:1.23;letter-spacing:-.02em;margin:40px 0 18px;border-top:1px solid #b5c5cf;padding-top:24px}h3{font-size:20px;margin-top:30px}h1+p{font-size:19px;color:#294a59}h1+p strong{display:none}h1+p br{display:none}p,li{max-width:78ch}li{margin:10px 0}a{color:#006e69}.scroll{overflow-x:auto;margin:22px 0}table{width:100%;border-collapse:collapse;font:14px/1.45 system-ui;font-variant-numeric:tabular-nums}th{color:white;background:#19394c}td,th{padding:11px 9px;text-align:right}td{border-bottom:1px solid #d9e3e5;white-space:nowrap}td:first-child,th:first-child{text-align:left;white-space:normal;min-width:100px}tbody tr:nth-child(odd){background:#f0f6f5}tbody tr:first-child td{font-weight:650}figure{padding:20px;background:#f2f6f7;margin:24px 0;border-radius:6px;break-inside:avoid}figcaption{font-size:14px;color:#426270}figure b{font-size:16px}article{display:grid;grid-template-columns:26% auto 20%;align-items:center;margin:15px 0;gap:6px;font-size:14px}article div{height:25px;position:relative;background:linear-gradient(to right,transparent 59.6%,#6b8291 59.6% 60%,transparent 60%)}i,em.dot{position:absolute;height:3px;top:11px;background:#57768a}em.dot{width:11px;height:11px;border-radius:50%;top:7px;transform:translateX(-50%)}article strong{text-align:right;font-variant-numeric:tabular-nums}nav{display:flex;flex-wrap:wrap;gap:15px;font-size:14px}nav a{text-decoration:none;border-bottom:1px solid #7ab8b0}@media(max-width:550px){body{font-size:16px}h2{font-size:22px}figure{padding:12px}article{grid-template-columns:32% auto 22%;font-size:12px}td,th{padding:9px 7px}table{font-size:13px}}@media print{body{background:white;font-size:11pt}main{padding:0}table{font-size:9pt}.scroll{overflow:visible;break-inside:avoid}h2,h3{break-after:avoid}*{print-color-adjust:exact}nav{display:none}}"""
+d=pd.read_csv(w/'bands.csv').query("area=='TR' and ix=='all' and group=='low' and L==3").set_index('contrast')
+graph='<figure><b>Guadagno Brier su TR · 53 settimane deboli</b><figcaption>La linea verticale indica zero. A destra le probabilità migliorano.</figcaption>'
+for k,label in zip(['B','joint','R','E','D'],['Partecipazione','Tre blocchi','Rimbalzo','Esaurimento','Divergenze']):
+ r=d.loc[k];gain=f'{r.gain:+.5f}'.replace('.',',').replace('-','−')
+ col='#08766a' if r.lo99>0 else '#57768a'
+ graph+=f'<article><span>{label}</span><div><i style="left:{60+2000*r.lo99:.3f}%;width:{2000*(r.hi99-r.lo99):.3f}%;background:{col}"></i><em class="dot" style="left:{60+2000*r.gain:.3f}%;background:{col}"></em></div><strong>{gain}</strong></article>'
+graph+='<figcaption>Bande al 99% con blocchi di tre mesi. Per le ultime tre righe ogni componente entra per ultimo.</figcaption></figure>'
+body=body.replace('<p>La banda TR al 99%',graph+'<p>La banda TR al 99%')
+import re
+links=re.findall(r'<h2 id="([^"]+)"',body)
+nav='<nav>'+''.join(f'<a href="#{u}">{l}</a>' for u,l in zip(links,['Frequenze','Rimbalzo','Pressione','Settori','Confronti','Decisione']))+'</nav>'
+body=body.replace('<h2 ',nav+'<h2 ',1)
+out='<!doctype html><html lang="it"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Perseo · L04P17B · Partecipazione debole</title><style>'+style+'</style><main><header>PERSEO ETF　/　L04P17B　·　24 DIC 2026</header>'+body+'</main></html>'
+Path('Perseo_L04P17B.html').write_text(out)
