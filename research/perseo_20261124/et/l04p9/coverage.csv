@@ -1,0 +1,4 @@
+area,tickers,evaluated,rows,valid,train_final,median_fit,without_history,median_down,median_up,both5
+TR,1740,1632,47450,37456,1568299,767,62,1,5,259
+USA,76,76,2584,2584,375944,5125.5,0,5,12,41
+EU,157,155,5054,4660,352699,2144,0,2,8,35

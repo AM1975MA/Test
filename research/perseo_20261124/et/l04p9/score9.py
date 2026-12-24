@@ -48,8 +48,8 @@ def evaluate(mask,basket):
         b=((P-Z)**2).sum(1);ll=-np.log(P[np.arange(len(t)),target].clip(1e-12))
         eb=(P[:,1]-(target==1))**2
         a=np.column_stack([daily,group(t,b),group(t,ll),group(t,eb),group(t,(target==0)&(P[:,0]>=P[:,2])),group(t,(target==2)&(P[:,2]>P[:,0]))])/den.clip(1)[:,None]
-        matrix.append(a);q={key:float(v) for key,v in metrics(a.sum(0)).items()}
-        rec=dict(area=m,scope=g,basket=basket,model=k,n=len(ix),months=sum(den>0),**q)
+        matrix.append(a);vals={key:float(v) for key,v in metrics(a.sum(0)).items()}
+        rec=dict(area=m,scope=g,basket=basket,model=k,n=len(ix),months=sum(den>0),**vals)
         if basket!=90:
             baskets.append(rec);continue
         summary.append(dict(**rec,eligible=mask.sum(),missing=mask.sum()-len(ix)))
