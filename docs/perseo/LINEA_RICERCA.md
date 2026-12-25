@@ -4,6 +4,8 @@
 
 ## Priorità ed esiti dello storico
 
+**[ET206-L · LEAN e Python su TR](https://github.com/AM1975MA/Test/blob/3f2a8b3f3c254d9185b66dd749065633f26abcb8/research/perseo_20261124/et/et206l/README.md).** L’esecuzione sul catalogo C riproduce 66/66 casi principali. Per misurare il conto usare la curva prima degli ordini più la riserva dei dividendi. Ordinare in modo stabile le richieste di uguale controvalore nelle diagnosi frazionarie. In U-A i 15 pb per lato incidono per −5,62 punti rispetto al caso senza tale attrito. Il tetto dell’1% riduce l’esposizione media da 92,00% a 59,48% a parità del resto. Solo stress. Restano da verificare la selezione datata e i costi per quantità.
+
 **[ET207 · Liquidità e CAGR TR](https://github.com/AM1975MA/Test/blob/e6022bc2014c94ac30fb5f4a2ddc0d7d7a876c82/research/perseo_20261124/et/et207/README.md).** Limite 1% solo stress per decisione dell’utente. Base TR 10.000 € senza tetto di volume. U-A C 33,00%, mensile storico 24,66%, autonomo A 10,32%. Il costo di un ordine reale resta da misurare. U-A candidata, UNICA riferimento. Verificare prima le coppie U109 e le revisioni datate. Nessuna previsione di CAGR convalidata. In L10 tenere separati 1% sul volume, margine temporaneo di cassa e spread effettivo. In L07–09 verificare C contro CM e AM contro A. In L13–14 confermare lo stop adattivo su date nuove anche fuori dai tre mesi determinanti.
 
 [ET206-R](https://github.com/AM1975MA/Test/blob/e3a2962a83a77fc60dbb6d9d454c93df8122215f/research/perseo_20261124/et/et206/README.md) · **L13 a parità di pesi.** Freno ET08 su UNICA, 37 stop contro 58 su TR P, +3,96 punti annui ma solo +0,27 a stop fisso nel febbraio 2026. U-A primo fra gli ammessi, X più stabile sui sottopanieri. Solo verifica futura. Nessuna modifica operativa.
