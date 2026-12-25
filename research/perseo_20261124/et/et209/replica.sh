@@ -13,4 +13,4 @@ unzip -qo src/ETF/Perseo_W03.zip 'W03/*'
 mkdir -p tmp12
 PYTHONPATH=eq12 python -c "from mercati import mercato; [mercato(z) for z in ('TR','USA','EU')]"
 sha256sum --quiet -c et209/input.sha256
-for s in prepara selezione conti statistica diagnosi trasferimento verifica;do python "et209/$s.py";done
+for s in prepara selezione conti statistica diagnosi controllo trasferimento verifica;do python "et209/$s.py";done
