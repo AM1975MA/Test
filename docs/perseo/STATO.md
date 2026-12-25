@@ -1,8 +1,10 @@
 # Perseo ETF · Ripresa del 25 dicembre 2026
 
-Ultime prove verificate · W01, ET206-L, ET207, ET206-R, L04P18, L04P17B, L04P17, L04P11, L04P15M, L04P16, L04P15, L04P14, L04P13, L04P12, EQ19D, L04P10, L04P9, L04P8, EQ19C, L04P7, L04P6, EQ19B, EQ19, L04P5, L04P4, EQ18, L04P3, EQ17, L04P2, L04P1, EQ16 su F7 e panieri, EQ15 sulla riconciliazione annuale, EQ14 su U109, EQ13T sui tre cataloghi, L04SC1, L04S5, J15 e J15b, L04S4, L04S3, L04J1 e J1b, L04S2 sul segno, EQ13 ed EQ12 su TR, EQ09 su azioni ed ETF, ET205 per il ramo dinamico
+Ultime prove verificate · ET208, W01, ET206-L, ET207, ET206-R, L04P18, L04P17B, L04P17, L04P11, L04P15M, L04P16, L04P15, L04P14, L04P13, L04P12, EQ19D, L04P10, L04P9, L04P8, EQ19C, L04P7, L04P6, EQ19B, EQ19, L04P5, L04P4, EQ18, L04P3, EQ17, L04P2, L04P1, EQ16 su F7 e panieri, EQ15 sulla riconciliazione annuale, EQ14 su U109, EQ13T sui tre cataloghi, L04SC1, L04S5, J15 e J15b, L04S4, L04S3, L04J1 e J1b, L04S2 sul segno, EQ13 ed EQ12 su TR, EQ09 su azioni ed ETF, ET205 per il ramo dinamico
 
 **Ogni chat ETF** apre Smart Wiki, verifica il ramo [research/perseo-et-20261214](https://github.com/AM1975MA/Test/tree/research/perseo-et-20261214) e aggiorna solo le novità in Space, Markdown unico e Test prima di chiudere. Conservare le note manuali.
+
+**[ET208 · Selezione U109 e ranking autonomo TR](https://github.com/AM1975MA/Test/blob/7709d898da52ad41f81b2199d6c96dde61fd7cba/research/perseo_20261124/et/et208/README.md)** · 56 mesi esterni su TR. NE1 con U-A 3,68% annuo, A 12,67%, locale NL1 21,68%. NL1 batte A in 52/90 ma il vantaggio si perde togliendo i tre mesi migliori. UNICA invariata. U109 replicato da movimenti archiviati, origine U44 ancora condizionata. Controllare ranking locale e costo a rischio comune su nuove date.
 
 **[W01 · Audit Wolfram di U-A](https://github.com/AM1975MA/Test/blob/74f08f768a0dfaeef68000b8b517b633dd614b6d/research/perseo_20261124/et/w01/README.md)** · TR C 33,00% replicato, A 10,32%. Su cinque modelli p corretto del vantaggio contro UNICA 0,0734. UNICA resta riferimento. Verificare su nuove date selezione U109 e prezzi TR.
 
