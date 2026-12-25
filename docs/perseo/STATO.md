@@ -1,8 +1,10 @@
-# Perseo ETF · Ripresa del 24 dicembre 2026
+# Perseo ETF · Ripresa del 25 dicembre 2026
 
-Ultime prove verificate · ET206-R, L04P18, L04P17B, L04P17, L04P11, L04P15M, L04P16, L04P15, L04P14, L04P13, L04P12, EQ19D, L04P10, L04P9, L04P8, EQ19C, L04P7, L04P6, EQ19B, EQ19, L04P5, L04P4, EQ18, L04P3, EQ17, L04P2, L04P1, EQ16 su F7 e panieri, EQ15 sulla riconciliazione annuale, EQ14 su U109, EQ13T sui tre cataloghi, L04SC1, L04S5, J15 e J15b, L04S4, L04S3, L04J1 e J1b, L04S2 sul segno, EQ13 ed EQ12 su TR, EQ09 su azioni ed ETF, ET205 per il ramo dinamico
+Ultime prove verificate · ET207, ET206-R, L04P18, L04P17B, L04P17, L04P11, L04P15M, L04P16, L04P15, L04P14, L04P13, L04P12, EQ19D, L04P10, L04P9, L04P8, EQ19C, L04P7, L04P6, EQ19B, EQ19, L04P5, L04P4, EQ18, L04P3, EQ17, L04P2, L04P1, EQ16 su F7 e panieri, EQ15 sulla riconciliazione annuale, EQ14 su U109, EQ13T sui tre cataloghi, L04SC1, L04S5, J15 e J15b, L04S4, L04S3, L04J1 e J1b, L04S2 sul segno, EQ13 ed EQ12 su TR, EQ09 su azioni ed ETF, ET205 per il ramo dinamico
 
 **Ogni chat ETF** apre Smart Wiki, verifica il ramo [research/perseo-et-20261214](https://github.com/AM1975MA/Test/tree/research/perseo-et-20261214) e aggiorna solo le novità in Space, Markdown unico e Test prima di chiudere. Conservare le note manuali.
+
+**[ET207 · Liquidità e CAGR TR](https://github.com/AM1975MA/Test/blob/e6022bc2014c94ac30fb5f4a2ddc0d7d7a876c82/research/perseo_20261124/et/et207/README.md).** Limite 1% solo stress per decisione dell’utente. Base TR 10.000 € senza tetto di volume. U-A C 33,00%, mensile storico 24,66%, autonomo A 10,32%. Il costo di un ordine reale resta da misurare. U-A candidata, UNICA riferimento. Verificare prima le coppie U109 e le revisioni datate. Nessuna previsione di CAGR convalidata.
 
 **[ET206-R · Conto dal 2020](https://github.com/AM1975MA/Test/blob/e3a2962a83a77fc60dbb6d9d454c93df8122215f/research/perseo_20261124/et/et206/README.md).** U-A cambia solo lo stop di UNICA. TR P 23,65% contro 19,69%, ma 19,96% ripristinando lo stop fisso nel solo febbraio 2026. Nessun superamento completo. X rimane il confronto nei sottopanieri e sotto stress. UNICA resta il riferimento.
 
