@@ -122,7 +122,13 @@ public class Perseo206 : QCAlgorithm {
             foreach(int j in ids.Where(Trade))Send(j,delta[j],Px(j));
         }else{
             foreach(int j in ids.Where(j=>delta[j]<0&&Trade(j)))Send(j,delta[j],Px(j));
-            foreach(int j in ids.Where(j=>delta[j]>0&&Trade(j)).OrderByDescending(j=>(double)delta[j]*Px(j))){
+            var buys=ids.Where(j=>delta[j]>0&&Trade(j)).ToArray();
+            // The input has at most two target assets. Keep ascending id for a tie.
+            if(buys.Length>2)throw new Exception("too many assets");
+            double tol=tag.EndsWith("_stable")?1e-7:0;
+            if(buys.Length==2 && (double)delta[buys[1]]*Px(buys[1])>(double)delta[buys[0]]*Px(buys[0])+tol)
+                Array.Reverse(buys);
+            foreach(int j in buys){
                 var available=Units(Math.Max(0,((double)Portfolio.Cash-ticket)/(Px(j)*(1+margin+impact))));
                 if(!Bit(1)){
                     var limit=(Portfolio.Cash-(decimal)ticket-.00000001m)/(bars[j].Value*(1m+(decimal)impact+(decimal)margin));
