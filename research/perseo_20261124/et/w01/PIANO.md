@@ -1,0 +1,6 @@
+# W01 · Audit retrospettivo con Wolfram
+25 dicembre 2026 · Chat ETF «W01 utilizzando Wolfram su TR, USA ed EU». Padre ET207 e ET206-R. Risultati aggregati già esaminati. Piano prima delle nuove inferenze, nessun campione vergine.
+
+1. Riprodurre il conto TR base ET207, 10.000 €, 1% solo stress. Confrontare UNICA, U-A, U-M, X e UO su C e A, estendendo le serie mancanti se replicabili. USA ed EU come controlli ET206-R in valuta locale. Separare selezione, calendario e gestione.
+2. Ricampionare in modo appaiato 82 mesi, blocchi circolari di 6 mesi, sensibilità 3 e 12. Intervalli bilaterali 95% e test unilaterali centrati su crescita log contro zero e contro UNICA. Correzione max-t per la famiglia confrontabile. Wolfram indipendente sui rendimenti e sulla significatività, Python per controprova e dettaglio. Diagnosi di selezione con CSCV e Sharpe deflazionato, controlli per famiglia. Nessuna interpretazione delle maschere come campioni indipendenti.
+3. Separare 2020–25, 2026 parziale, mesi migliori, finestre e riavvii, stress di costi e ritardo. Nessuna ottimizzazione. Nessuna promozione con intervalli simultanei che includano zero o senza replicabilità della selezione e riscontro prospettico.
