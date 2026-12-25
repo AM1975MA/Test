@@ -11,6 +11,7 @@ python eq13/prepara.py
 sha256sum --quiet -c gap206/fonti.sha256
 python gap206/prep.py
 python lean206/export.py
+python lean206/ties.py
 mkdir -p Data/equity/usa/{map_files,factor_files}
 while read -r hash path; do
  mkdir -p "$(dirname "$path")"
@@ -19,5 +20,5 @@ while read -r hash path; do
  fi
 done < lean206/metadata.sha256
 bash lean206/build.sh
-tail -n +2 results206/python.csv | cut -d, -f1 | xargs -n1 -P "${JOBS:-2}" bash lean206/one.sh
+tail -n +2 results206/python.csv | cut -d, -f1 | xargs -n1 -P "${JOBS:-2}" bash -c 'bash lean206/one.sh "$1" || bash lean206/one.sh "$1"' _
 python lean206/check.py
