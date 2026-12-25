@@ -1,0 +1,27 @@
+# ET208 · Origine delle 105 coppie TR prima di F7
+
+## 1. Fino a dove arriva la replica
+
+L'archivio privato conserva una riga per decisione in traccia105.csv. Il primo passaggio usa la graduatoria U76 e i gruppi U87 alla formazione mensile. Se manca la partizione, rigenera i gruppi U46 sui prezzi anteriori. Il veto di gruppo e la deduplicazione per famiglia riproducono U91 in 82/82 mesi, inclusa la scelta vuota di gennaio 2023. Il secondo passaggio ricostruisce il portafoglio U90 dopo le operazioni della seduta nota, valorizzato alle aperture del nastro U87. U108 trasferisce le esposizioni in ordine di valore, con rappresentanti ammissibili per famiglia e gruppo calcolati dai prezzi antecedenti alla formazione. Le posizioni coincidono per entrambi i codici in 39 mesi, uno in 32 e nessuno in 11. U109 esamina gli acquisti nuovi durante il mese. Su 29 proposte diverse dalla coppia corrente, 6 veti e 23 revisioni accettate. In 14 revisioni coincidono due nomi con U90, in 9 uno solo.
+
+| Punto di ingresso | Piani datati | Coppie, ordine incluso | Coppie, ordine libero |
+|---|---:|---:|---:|
+| Ordini U90 archiviati, versione 2 | 105 | 105 | 105 |
+| Ordini rigenerati e riscritti a 14 cifre significative, versione 1 | 105 | 104 | 105 |
+| Ordini e prezzi in memoria a precisione piena, versione 0 | 105 | 95 | 104 |
+
+Ricostruzione tecnica dei movimenti del donatore da U75, nastro U87 di U44 e prezzi F29. Il segnale momentum prima di ogni rotazione usa notte e seduta limitate separatamente a ±10% logaritmico e almeno 50 rendimenti comuni su 63. Ritrovati segno o astensione e numero di osservazioni su tutte le 83 righe fino al 2 novembre 2026. Si applicano i pesi 2/3 e 1/3 alle gambe attive, tenendo conto degli stop già scattati, e la riserva U75. Il primo tentativo applicava il cambio solo alle gambe entrambe attive e alle date di ribilanciamento U44. Prima differenza il 28 febbraio 2020, dopo uno stop. Una seconda versione variava il peso di ogni gamba isolata e divergeva il 26 agosto 2020. La ricostruzione finale tiene separato il caso della gamba assente per stop e include i rinnovi che modificano i pesi a coppia invariata. Le correzioni sono retrospettive. Verificati uno per uno 659 ordini U90, inclusi 51 stop, fino al 2 novembre, con scarto massimo di controvalore sotto 6 × 10⁻¹⁰ €. Il controllo esteso del solo registro sorgente fino al 13 novembre comprende altri quattro movimenti fuori dal test.
+
+**Limite numerico.** In 27 decisioni i primi due valori del donatore differiscono di meno di 10⁻⁷ €. Nel passaggio tramite CSV rigenerato si inverte il 6 agosto 2024 una coppia con differenza storica di circa 6,2 × 10⁻¹¹ €. A precisione piena il primo scambio di ordine risale al 6 aprile 2020. L'11 febbraio 2025 cambia anche un componente per il veto sul gruppo. Nessuna correzione di comodo delle priorità. Per una prova futura va fissato uno spareggio deterministico prima di osservare gli esiti.
+
+**Limite temporale.** I tagli alla prima seduta di ciascun anno e al 14 giugno 2024 e 30 giugno 2025 mantengono gli ordini e le decisioni della versione rigenerata a 14 cifre fino al taglio. Nelle ultime due prove anche con prezzi e volumi successivi estremi. La colonna ordered in verifica_selezione.csv confronta ogni prefisso con l'archivio originale, perciò l'inversione di agosto ricompare. Le date dichiarate di U75 e U76 precedono le operazioni. Restano esterni i punteggi U76, le informazioni U75, il calendario, i gruppi storici U87 quando presenti, il nastro di U44 con pesi e stop, l'universo e i metadati retrospettivi. La conoscibilità effettiva di questi archivi e le versioni storiche dei dati non sono certificate. La prova è diagnostica, esclusa da ogni stima del selettore ET208.
+
+## 2. Prima divergenza fra selezioni
+
+Il 3 gennaio 2020 C trasferisce le due posizioni U90 dopo il 2 gennaio. A ordina 496 titoli su 63 sedute e sostituisce le due posizioni con gli equivalenti dei leader USA XBI e XSD, ricalcolati sul prefisso di entrambe le piazze. Nessun titolo comune già nella coppia finale prima di F7. Nel pacchetto privato primo.csv conserva i codici. La graduatoria locale prima degli equivalenti era già diversa.
+
+Nei mesi successivi A è la serie EQ14 archiviata e verificata contro i piani pre F7. A calendario comune, prima delle protezioni, i due processi condividono un solo nome 17 mesi su 82 e nessuno negli altri 65. Rispetto alla coppia mensile A ancora valida, 2 revisioni condividono un nome e 21 nessuno. Le date dei rinnovi coincidono 79 volte. Prima divergenza di calendario mensile fra il 3 e il 4 gennaio 2023. Le altre riguardano settembre 2024 e settembre 2025. Prima revisione aggiuntiva di C il 3 aprile 2020.
+
+## Ripristino
+
+Dalla radice privata di ET207, dopo estrai.py del controllo F7, collocare l'archivio EQ14 in inputs208/ETF e gli originali F29 e F7 in workhist/archivio/ETF secondo fonti.sha256. Eseguire `bash et208/storia/replica.sh PERCORSO_CHECKOUT` con un checkout [9306d9bb](https://github.com/AM1975MA/Test/tree/9306d9bbfdd1d68ec49eec23cc27c2075a713bdc/research/perseo_20261124) completo degli ingressi indicati nello script. Le sei colonne a, b, csv_a, csv_b, full_a e full_b conservano le tre varianti. gap è la differenza assoluta di controvalore delle prime due posizioni rilevanti. AP1 e AP2 sono i codici della coppia A prima di F7 e dopo gli equivalenti. Versione 2 di verifica_selezione.csv per la parità storica, 1 per la replica a partire dai segnali condizionati, 0 per il controllo numerico.
