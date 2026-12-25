@@ -1,5 +1,7 @@
 # Perseo · Registro delle ricerche ET
 
+[ET206-L · LEAN e Python su TR](https://github.com/AM1975MA/Test/blob/3f2a8b3f3c254d9185b66dd749065633f26abcb8/research/perseo_20261124/et/et206l/README.md) · Replica dei conti di ET206-R con base ET207 e stress P · [Piano](https://github.com/AM1975MA/Test/blob/2b771e27f0d21c32a1a4c57c9f4ec4e90c187e88/research/perseo_20261124/et/et206l/PIANO.md) · [Confronti](https://github.com/AM1975MA/Test/blob/3f2a8b3f3c254d9185b66dd749065633f26abcb8/research/perseo_20261124/et/et206l/confronto.csv) · 25 dicembre 2026
+
 [ET205 · Allarmi e dimensionamento di X+C](https://github.com/AM1975MA/Test/blob/b0027fd51c0a204e1c3e7561eb66deac0be3999a/research/perseo_20261124/et/et205/README.md) · [Piano](https://github.com/AM1975MA/Test/blob/27453acd2dadada38f2d29ebc856319479577388/research/perseo_20261124/et/et205/PIANO.md) · [Verifiche](https://github.com/AM1975MA/Test/blob/b0027fd51c0a204e1c3e7561eb66deac0be3999a/research/perseo_20261124/et/et205/REVISIONE.md) · [Archivio](et205/ARCHIVIO.md) · 22 dicembre 2026
 
 [ET204 · Rischio dinamico di X+C](https://github.com/AM1975MA/Test/blob/ad5703d27da8c2dcebcb375ebfa843f5143b3d67/research/perseo_20261124/et/et204/README.md) · [Piano](https://github.com/AM1975MA/Test/blob/b6e8a648400cde3c759ef82656c0b3dd64af5f81/research/perseo_20261124/et/et204/PIANO.md) · [Verifiche](https://github.com/AM1975MA/Test/blob/ad5703d27da8c2dcebcb375ebfa843f5143b3d67/research/perseo_20261124/et/et204/REVISIONE.md) · [Archivio](et204/ARCHIVIO.md) · 22 dicembre 2026
