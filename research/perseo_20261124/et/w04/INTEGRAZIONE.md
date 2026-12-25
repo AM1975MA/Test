@@ -1,0 +1,3 @@
+# W04 · Verifica supplementare del punto 6
+
+La prima esecuzione mostra che su TR la riserva dimezza l'obiettivo in 26 mesi per R e in 2 per C. A riserva disattivata il divario di CAGR fra le due regole scende a 0,17 punti. Prima della lettura supplementare fissiamo il confronto inverso. Mantenere i nomi e pesi di R ma applicare le date di riserva C, e viceversa. Replicare su TR, USA, EU anche con ritardo e maggiori costi. Completare il confronto a riserva disattivata e calcolare l'incertezza su questi effetti a calendario identico. È una diagnosi contabile successiva, esclusa dalle 15 prove principali. Nessuna ottimizzazione.
