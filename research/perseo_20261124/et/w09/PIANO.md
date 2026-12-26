@@ -1,0 +1,9 @@
+# W09 · Dalle decisioni al conto
+26 dicembre 2026 · Chat ETF «Ok procedi con W09». Base 9f99bbc56d60a39bec03be8492f63cfd96b90ae5. Verifica retrospettiva su storico già esaminato. Nessuna ricerca di parametri o selezione sui rendimenti.
+
+1. Ricostruire U87 da sorgenti anteriori e confrontare chiavi, date, stati e valori col nastro. Separare storia e coda.
+2. Ricostruire MOMENTUM_2020 USA ed EU con controllo TR. Localizzare il primo scarto rispetto a U90, verificare segnali, ordini e impatto sulle coppie.
+3. Risalire a F7 e alle protezioni usate da E0414 e S11. Distinguere calcolo da dati, riproduzione da checkpoint e dipendenze congelate. Verificare che gli esiti di addestramento siano già maturi, che le caratteristiche precedano gli ordini e che le regole intraday siano eseguibili. Confrontare ricalcoli con futuro troncato o alterato, dove ricostruibili. Controllare calendario, disponibilità degli strumenti e revisioni dei dati separatamente. Documentare eventuali violazioni senza correggere per massimizzare il rendimento.
+4. Confrontare con W08 per TR, USA ed EU a parità di regole, 10.000 in valuta locale dal 2020, E dal 2022, quote frazionarie, 15 pb per lato più 1 per ordine, senza tetto ai volumi. CAGR e massimo calo alle aperture da gennaio 2024 e da gennaio 2020 fino all’apertura del 2 novembre 2026. Controllo di sensibilità a una seduta di ritardo. Tolleranza di replica 0,01 punti percentuali per misura, oltre al confronto di piani e ordini. Se emerge un problema temporale, quantificare la variante corretta dove identificabile. Separare i risultati condizionati da quelli riprodotti integralmente.
+
+Ridge 0,1 + UNICA resta separata. Nessuna promozione. Se manca una dipendenza, indicare il confine esatto della verifica. Versioni disponibili all’epoca, eseguiti TR e conferma su date nuove richiedono prove autonome.
