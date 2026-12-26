@@ -1,0 +1,4 @@
+# W07 · Sensibilità supplementare al calendario
+26 dicembre 2026, dopo aver esaminato la composizione regionale. In TR ed EU a gennaio 2023, settembre 2024 e settembre 2025 la prima seduta della graduatoria precede di un giorno quella comune. U87 cerca una corrispondenza esatta. La diversa composizione regionale è già nota. Il 3 settembre 2025 la coppia TR usa il ripiego su U91.
+
+Prima di misurare il conto aggiuntivo, fissare una sola variante. Sostituire in U91 i due nomi ottenuti con gruppi per mese dove la formazione precedente è disponibile. Propagare attraverso U109 con gli ordini rigenerati alla precisione CSV. Mantenere inalterati i segnali U75, i passaggi degli omologhi EU, le decisioni F7 condizionate e il calendario di esecuzione. Ricalcolare il conto ET190 come nel piano. Verificare anche la combinazione con lo spareggio stabile. Sensibilità diagnostica, senza usarla per scegliere ex post la regola del calendario.
