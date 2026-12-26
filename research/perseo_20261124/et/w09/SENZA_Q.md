@@ -1,0 +1,3 @@
+# W09 · Esclusione delle 112 integrazioni
+
+Dopo aver trovato un controllo di coerenza basato anche sulla quotazione successiva, escludere tutte le integrazioni Q dal pannello di esecuzione. Ricalcolare ET08 sul pannello storico, ammissibilità, conferme, pesi, trailing, addestramento S11 ed esecuzione con e senza ritardo, includendo il costo aggiuntivo di 50 pb sugli stop. Manteniamo U109, F7, liste candidate, famiglie, calendario e fonti esterne invariati. Controllare che la proiezione sui titoli della calibrazione coincida con le matrici storiche. Diagnosi successiva all'analisi di una singola data senza scelta della variante più favorevole.
