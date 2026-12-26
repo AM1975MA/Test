@@ -1,0 +1,9 @@
+# W08 · Origine dei segnali e costo del ritardo
+
+26 dicembre 2026 · Chat ETF «Ok procedi», seguito di W07. Base 71ce33b9fe8f32ed0c0e166947a1b2b129d09a79. Verifica retrospettiva. Nessuna selezione di varianti o modifica operativa.
+
+1. Ricostruire segnali, stati e proposte U44 e U47 prima degli stop. Confrontare con registri e ordini, individuare il primo scarto e distinguere le dipendenze da file congelati. Non usare il portafoglio dopo gli stop come prova dello stato precedente.
+2. Ricostruire i segnali U75 che alimentano U90 e U91. Verificare date di conoscenza precedenti all’azione, coppia, correlazione, conferma delle famiglie, trend e riserva, copertura e prime differenze. Controllare prefissi temporali dove possibile. Un input archiviato lascia la replica condizionata.
+3. Isolare la sensibilità al ritardo di E0414 e S11 con gestione, piani ET190 e prezzi invariati. TR, USA, EU completi. Riprodurre base e ritardo di una seduta W07 (15 pb per lato e 1 per ordine, frazioni, capitale iniziale 10.000 in valuta locale). Misurare CAGR, massimo calo alle aperture e contributi temporali appaiati per gennaio 2024–ottobre 2026 e intero percorso 2020–ottobre 2026 con gestione E dal 2022. Distinguere gli ordini effettivamente ritardati dagli stop. Dove il simulatore lo consente separare ribilanciamenti mensili e interventi intermedi, estendere a due sedute. Controllare se il divario è concentrato nelle tre maggiori perdite relative mensili. Soglia di replica 0,01 punti sulle metriche, tolleranza contabile 1e-6. Nessuna inferenza intraday da sole aperture.
+
+Input privati identificati nei manifesti W07 e W08. Rispettare calendario e maturazione del percorso congelato. Nessun aggiornamento di Ridge 0,1 + UNICA. Storico già utilizzato, segnali F7 e protezioni condizionati, versioni storiche e prezzi eseguiti TR da documentare. Conservare anche gli esiti parziali.
