@@ -1,0 +1,5 @@
+area,versione,piani,ordine,coppie,prefisso
+TR,csv,105,104,105,71
+TR,stabile,105,93,104,71
+TR,piena,105,95,104,0
+TR,archivio,105,105,105,0
