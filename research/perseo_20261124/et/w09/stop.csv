@@ -1,0 +1,13 @@
+area,modello,scenario,stop,gap,acquisto_stesso_giorno,acquisto_gia_sotto
+TR,E0414,base,36,7,11,2
+TR,E0414,lag,33,8,9,4
+TR,S11,base,32,4,10,1
+TR,S11,lag,29,5,7,2
+USA,E0414,base,49,11,8,5
+USA,E0414,lag,48,10,9,6
+USA,S11,base,47,11,7,5
+USA,S11,lag,46,10,9,7
+EU,E0414,base,20,4,5,1
+EU,E0414,lag,19,3,5,1
+EU,S11,base,20,4,5,1
+EU,S11,lag,19,3,3,0

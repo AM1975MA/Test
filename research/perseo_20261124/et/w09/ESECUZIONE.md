@@ -1,0 +1,3 @@
+# W09 · Limite di esecuzione
+
+Estensione esplorativa del 26 dicembre 2026 dopo la verifica di 398 stop, con 35 acquisti o incrementi nella stessa apertura già sotto soglia. Nessuna nuova selezione dei parametri. Su tutte le aree e i due modelli ripetere il conto base e il ritardo di una seduta, applicando 50 pb di slittamento agli stop oppure attribuendo a tutte le uscite per stop il minore tra prezzo ipotizzato e minimo giornaliero. Mantenere invariati regola di attivazione, posizione desiderata e regola di rientro. Il minimo giornaliero serve solo a stressare l'incasso ex post. Non entra nel segnale e non rappresenta una previsione di esecuzione. Documentare separatamente il costo di 50 pb sui soli casi di acquisto o incremento già sotto soglia.
