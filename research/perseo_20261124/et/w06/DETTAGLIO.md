@@ -1,0 +1,6 @@
+# W06 · Dettaglio dei confronti e verifiche supplementari
+26 dicembre 2026. Dopo la replica e una prima lettura del periodo comune. Valgono le ipotesi e il piano già depositato. Nessuna nuova ottimizzazione.
+
+Per ET190 la mappa E e lo stop ET08 entrano nel 2022. Nella verifica primaria della volatilità storica imporre dodici mesi effettivamente differenziati nella finestra, anche se il conto esiste dal 2020. Fino a febbraio 2023 mantenere la riserva originale. La regola scelta nel mese si applica al primo piano del mese e alle sue revisioni. Nel primo calcolo esplorativo il conteggio comprendeva anche mesi anteriori all'attivazione, e la scala poteva cambiare prima del rinnovo. Conservare il confronto esplorativo separato. Nei confronti al 21% e negli altri livelli fissi nessuna selezione.
+
+Per il ramo autonomo mantenere lo stop comune al 5,5% per isolare i pesi. Come verifica supplementare ristimare il freno ET08 per le mappe E sugli strumenti già proposti dal solo Ridge locale 0,1. Escludere dal fit ogni evento non maturo. Stessa griglia di volatilità e scelta mensile interna. Rendicontare il periodo dal gennaio 2020 anche con saldo fermo durante il riscaldamento. Tenere separati 82, 58, 55 e 34 mesi e mostrare il 2020–23. Controllare anche la sensibilità dei confronti alla data di partenza e agli estremi.
