@@ -1,0 +1,13 @@
+versione,area,ramo,ordine_diverso,coppia_diversa,riserva_diversa,giorni_modo_diverso
+mese,TR,D,2,1,0,21
+mese,TR,NO_CLUSTER,2,1,0,21
+mese,USA,D,0,0,0,0
+mese,USA,NO_CLUSTER,0,0,0,0
+mese,EU,D,0,0,0,0
+mese,EU,NO_CLUSTER,0,0,0,0
+doppio,TR,D,13,2,0,21
+doppio,TR,NO_CLUSTER,13,2,0,21
+doppio,USA,D,0,0,0,0
+doppio,USA,NO_CLUSTER,0,0,0,0
+doppio,EU,D,0,0,0,0
+doppio,EU,NO_CLUSTER,0,0,0,0
