@@ -1,0 +1,3 @@
+# W09 · Controlli aggiuntivi dopo la riconciliazione U87 e F7
+
+Dopo aver visto che le serie di rischio F7 e D2 differiscono in EU e TR, controllare la dipendenza dalle rettifiche. A decisioni di portafoglio fissate, ripetere l'esecuzione con barre anteriori alle integrazioni Q e segnali di mercato originari. È una sensibilità parziale, non la ricostruzione delle versioni storiche dei dati. Misurare inoltre gli ordini senza conferma di volume e il costo di 10 e 50 punti base aggiuntivi sulle sole vendite per stop a regole invariate. Nessuna selezione sui risultati. La misura del ritardo di una seduta resta quella del piano W09.
