@@ -1,0 +1,23 @@
+               pieno  meta_scelte_pieno  meta_scelte_proprie  effetto_universo  effetto_selettore  mesi_diversi  selettore_meglio
+area modello                                                                                                                     
+EU   G         22.93              17.26                11.23             -5.66              -3.49          30.5                 8
+     L         22.00              10.48                10.97            -11.52               3.07          27.0                20
+     M          2.21               4.92                 5.39              2.72              -0.03          30.5                15
+TR   G         79.25              41.76                20.96            -37.49             -18.90          33.0                 2
+     L         79.60              41.49                21.17            -38.11             -16.66          32.5                 3
+     M         35.22              17.84                 9.38            -17.38              -7.60          33.0                 5
+USA  G         87.74              36.34                22.54            -51.40             -11.05          30.5                 6
+     L        100.77              36.59                27.14            -64.18              -8.42          27.0                 8
+     M          1.80               3.53                -0.23              1.73              -2.70          30.5                10
+TR nuovi Xetra presenti U76, eleggibili almeno una volta, entro i primi dieci, entro i primi due [233, 233, 17, 5]
+2025 fino a ottobre 2026, mesi consecutivi. Annualizzazione per giorni effettivi
+           G       L       M     G_M     L_M
+area                                        
+EU    17.383  17.475  12.595   4.868   5.619
+TR    23.573  27.327  32.145 -10.405  -3.347
+USA   35.120  41.490   3.054  32.462  31.203
+   area gruppo        G        L       M      G_M      L_M
+0    TR   FULL   96.886   92.752  60.468   36.418   32.285
+31  USA   FULL  152.848  153.434   3.789  149.060  149.645
+62   EU   FULL   31.845   36.611   4.095   27.749   32.516
+Verifica esatta del selettore 6324 decisioni. Conti 279 di cui 9 repliche. Ordini nelle due metà 43403
