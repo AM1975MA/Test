@@ -1,0 +1,19 @@
+W20 | Riscontro separato di calendari e selettore W11, da input W17–W19
+94 pannelli inclusa la diagnosi T123, 3196 scelte riprodotte, anticipo minimo in sedute per esiti Ridge 17, per tagli conto 18.
+T123 isolato. Verificati 13 saldi giornalieri dai movimenti, errore massimo 2.55e-11 EUR. CAGR dal 0.6286% al 41.4098%.
+Simulatore riscritto per TR. Identici tutti gli ordini dei 12 singoli senza S11 e di G (302 ordini, saldo 9395.78 EUR). Per S11 solo verifica contabile. Altri mercati invariati, tre scelte diverse dallo stress simultaneo.
+mese     precedente  nuovo        G_pct  resta_pct  G_meno_resta_pp
+2024-06  R100_UNICA  R10_UNICA     3.876     -6.573          10.450
+2024-07  R10_UNICA   R100_UNICA   -2.896     -0.474          -2.422
+2024-08  R100_UNICA  R10_UNICA    -0.462      2.849          -3.311
+2025-01  R10_UNICA   H_UNICA      -4.207      4.744          -8.951
+2025-04  H_UNICA     R10_UNICA     3.174      3.620          -0.446
+2026-01  R10_UNICA   H_UNICA      -7.028     12.041         -19.069
+2026-03  H_UNICA     R10_UNICA    -4.151     -6.719           2.568
+2026-06  R10_UNICA   R01_E0414   -11.758     -9.498          -2.260
+2026-07  R01_E0414   H_E0013       0.407    -10.423          10.830
+Cambio favorevole 3/9. Scarti locali non sommabili. Rinvio continuo di un mese, saldo 10326.56 EUR e CAGR 1.1404%.
+Il controfattuale ritarda la scelta del modello. Ogni modello continua ad aggiornare i titoli.
+Controllo condizionato ai bersagli e ai segnali W19. L'ingresso degli ordini usa la stessa apertura per dimensionare ed eseguire.
+La verifica non certifica l'origine storica dei punteggi, le intestazioni del catalogo, la liquidità o la disponibilità reale dei prezzi.
+Le tre esclusioni individuate a posteriori servono a diagnosticare un caso noto.
