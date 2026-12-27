@@ -1,0 +1,11 @@
+Pannelli inclusa T123 94 decisioni per taratura 3196 prefissi 7520
+Errore massimo coordinate 3.33e-16 e moltiplicatori 1.89e-15
+conti 5264 errore massimo 3.27e-11 cassa minima 301.82
+supplemento 4324 errore massimo 3.27e-11 cassa minima 289.12
+rischio 4230 errore massimo 3.64e-11 cassa minima 289.12
+Intervalli intervalli 96 escludono lo zero 1
+USA panieri A P11 -0.4883 -0.0092
+Intervalli intervalli_rischio 48 escludono lo zero 0
+FULL saldo da rendimenti di G 52270.6795
+T123 saldo da rendimenti di G 9395.7757
+Controlli W20 conclusi. Input storici e prezzi effettivamente ottenibili restano da certificare.

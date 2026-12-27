@@ -1,0 +1,13 @@
+W20 D | Ricostruzione indipendente delle proposte e dei bersagli su W19
+Zona  conti  sedute  una_coppia  cassa  primi_pari  soglia_2_3  soglia_full  almeno_tre_pari  diversa_da_ID  diversa_full  ordine_inverso
+TR 31 22320 0 0 893 1900 27 515 681 0 75
+USA 31 22041 187 0 869 1976 46 715 682 25 226
+EU 31 22289 44 0 630 1882 60 298 601 41 148
+Tot 93 66650 231 0 2392 5758 133 1528 1964 66 449
+Scarto massimo sui pesi e sul budget 6.66e-16. Tolleranza 1e-12.
+Il denominatore è costituito da sedute per conto, non da eventi indipendenti. T123 escluso.
+Primi pari indica un pareggio fra primo e secondo. Soglia 2–3 indica che più nomi possono occupare il secondo posto.
+Le colonne full si riferiscono ai soli cataloghi interi. Almeno tre pari richiede tre o più nomi allo stesso livello del secondo.
+Diversa da ID misura una coppia diversa applicando l'indice numerico minore agli ex aequo entro tolleranza.
+Ordine inverso indica stessi due titoli con ordine diverso dal calcolo con somma compensata.
+I piani, i bersagli dopo le uscite e le date di disponibilità sono quelli di W19, senza certificazione delle fonti a monte.
