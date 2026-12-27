@@ -23,6 +23,8 @@ pat={
 'agricoltura':'agriculture|agribusiness|agricultural'}
 def sector(r):
  if r.market=='USA':return next((k for k,v in us.items() if r.ticker in v.split()),'')
+ if re.search(r'goldman sachs|intermediate|ex financials|ex reits|dow jones industrial average|infrastructure capital preferred',r.indice):return ''
+ if 'biotech' in r.indice:return 'salute'
  return next((k for k,v in pat.items() if re.search(v,r.indice)),'')
 a['settore']=a.apply(sector,axis=1)
 a[['market','ticker','indice','gruppo17','settore']].to_csv(W/'settori.csv',index=False)
