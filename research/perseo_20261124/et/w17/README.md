@@ -49,7 +49,7 @@ Su TR il CAGR di G varia dall'1,22% al 65,87% e il peggiore calo raggiunge il 47
 | 2024 | +36,12 punti | 30/30 | +33,95 punti | 29/30 |
 | 2025 | +14,72 punti | 20/30 | +13,20 punti | 20/30 |
 | Gennaio–ottobre 2026 | −30,20 punti | 10/30 | −24,74 punti | 9/30 |
-| Gennaio 2025–ottobre 2026, annualizzato | −10,41 punti | 11/30 | −3,35 punti | 14/30 |
+| Gennaio 2025–ottobre 2026, annualizzato | −10,40 punti | 11/30 | −3,35 punti | 14/30 |
 
 Gli anni singoli usano i rendimenti del periodo. Il taglio da gennaio 2025 conserva posizioni, capitale e stime già formate. Annualizzazione per giorni effettivi. Sul catalogo TR intero nello stesso tratto G resta avanti di 36,42 punti annui. Il segno cambia tra il catalogo intero e la mediana delle metà. [Confronti](confronti.csv) · [Rischio](rischio.csv) · [Conti](conti.csv) · [Dal 2025](dal_2025.csv) · [Mesi](mesi.csv) · [Esclusione di un anno, scala mensile](senza_anno.csv).
 
