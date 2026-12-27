@@ -2,7 +2,7 @@ from pathlib import Path
 import numpy as np,pandas as pd,sys,os,json,re,hashlib
 R=Path.cwd();B=R/'W18';P=B/'privato'
 raw=R/'D2/inputs/Perseo_F29/frozen/corrette'
-a=pd.DataFrame([json.loads(l) for l in open(P/'linee.jsonl')],columns='area id descrizione famiglia ticker quotazione n sha256'.split())
+a=pd.DataFrame([json.loads(l) for l in open(P/'tutte.jsonl')],columns='area id descrizione famiglia ticker quotazione n sha256'.split())
 old=pd.read_csv(R/'W17/privato/universo.csv',keep_default_na=False)
 assert not set(a.ticker.dropna())&set(old.symbol)
 assert not set(a.id)&set(old['isin'])

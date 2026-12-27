@@ -1,0 +1,5 @@
+area,serie,casi,assegnati,corr_mediana,errore_mediano,accettati,stretti,unici,selezionabili_una_volta,min_mese,max_mese
+TR,Nuovi,70,70,0.7713808727,0.6517495626,40,18,34,118,30,83
+USA,Nuovi,57,57,0.9259209688,0.3998445872,39,31,30,168,168,168
+USA,Ponte,70,70,0.9583354986,0.3008255354,68,55,36,168,168,168
+EU,Nuovi,52,52,0.8668927408,0.509887785,44,20,25,146,73,133

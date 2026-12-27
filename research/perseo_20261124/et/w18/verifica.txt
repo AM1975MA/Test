@@ -1,0 +1,10 @@
+W18 e W18B. Verifiche interne, esito positivo.
+Conti e prefissi W18 105 1155 W18B 48 528
+Massimo scarto di cassa e posizioni 2.9103830456730004e-11
+Conti base ricostruiti da 34 rendimenti mensili 51 scarto massimo 6.233312888070941e-08
+Curve verificate su 8 pagine 27
+W18B. Gruppo, stime Ridge con dati maturi, minimo e massimo ETF ammissibili mensili nel periodo esterno
+TR 69 30 84
+IND 69 15 37
+USA 69 168 168
+EU 68 73 134
