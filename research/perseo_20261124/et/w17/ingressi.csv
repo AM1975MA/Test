@@ -1,0 +1,10 @@
+area,modello,criterio,distinti,distinti_recenti,acquisti_recenti,panieri_con_recenti,panieri_con_prima_chiusura_dal_2024
+TR,G,quotati_Xetra_dal_2024,264,21,308,29,29
+TR,L,quotati_Xetra_dal_2024,260,20,270,30,30
+TR,M,quotati_Xetra_dal_2024,88,7,260,27,28
+USA,G,prima_chiusura_dal_2024,66,0,0,0,0
+USA,L,prima_chiusura_dal_2024,64,0,0,0,0
+USA,M,prima_chiusura_dal_2024,40,0,0,0,0
+EU,G,prima_chiusura_dal_2024,92,8,174,30,30
+EU,L,prima_chiusura_dal_2024,91,8,156,30,30
+EU,M,prima_chiusura_dal_2024,63,10,219,30,30
