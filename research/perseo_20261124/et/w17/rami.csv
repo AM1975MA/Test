@@ -1,0 +1,10 @@
+area,modello,mesi_storico,mesi_totali,mediana_mesi_storico,solo_ridge,solo_storico
+TR,G,379,1020,9,4,2
+TR,L,437,1020,11.5,4,3
+TR,M,379,1020,9,4,2
+USA,G,590,1020,21.5,2,2
+USA,L,636,1020,22,2,3
+USA,M,590,1020,21.5,2,2
+EU,G,426,1020,13,8,4
+EU,L,621,1020,24,3,7
+EU,M,426,1020,13,8,4
