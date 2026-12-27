@@ -61,7 +61,7 @@ def trail(raw,monthly=False):
    if k<mo[27]:continue
    for t in range(k,clock[clock>k][0] if (clock>k).any() else n):
     x=lr[t-63:t,dst[t]];x=x[np.isfinite(x).all(1)]
-    mode[t]=len(x)>=45 and np.corrcoef(x.T)[0,1]<.7
+    mode[t]=len(x)>=45 and (np.ptp(x,axis=0)>0).all() and np.corrcoef(x.T)[0,1]<.7
  return dst,wg,mode,clock
 def sostituisci(ids,clock,log,label):
  out=ids.copy()

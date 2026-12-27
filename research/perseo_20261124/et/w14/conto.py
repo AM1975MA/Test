@@ -1,7 +1,7 @@
 import segnali as s
 import numpy as np
 from math import floor,sqrt
-def sim(g,start,end,scenario,liquid_exit=True):
+def sim(g,start,end,scenario,liquid_exit=True,prudent=False):
  ids,w,mode,fixed,thresh,size=g
  lag,bp,slip,frac,real=s.scen[scenario]
  q,op,lo,pc,obs,conf,med,div,vol=s.q,s.op,s.lo,s.pc,s.obs,s.conf,s.med,s.div,s.vol
@@ -38,6 +38,7 @@ def sim(g,start,end,scenario,liquid_exit=True):
    nonlocal cash,limited,miss
    if not request:return
    lim=max(0,floor(frac*med[k,j])) if np.isfinite(med[k,j]) else 0
+   if prudent and request>0:lim=min(lim,floor(.05*s.decile[k,j]))
    if real:lim=min(lim,floor(frac*vol[k,j]) if np.isfinite(vol[k,j]) and vol[k,j]>0 else 0)
    room=max(0,lim-used.get(j,0))
    num=min(abs(request),room) if request>0 or liquid_exit else abs(request)
