@@ -1,0 +1,15 @@
+ISIN TR/EU condivisi 139
+TR inizio negoziazione dal 2024 233 con prezzo 233
+TR arrivi prequotati 56
+Componenti complessive 1296
+market  coorte           
+EU      assente                 2
+        indice_precedente      11
+        indice_recente          3
+        precedente            143
+TR      assente                 2
+        indice_precedente      80
+        indice_recente        209
+        precedente           1557
+USA     precedente             76
+dtype: int64
