@@ -1,0 +1,30 @@
+W19 · revisione del 27 dicembre 2026
+14 ZIP con impronte verificate. W16 ricostruita, tutte le 10 impronte coincidono. W17, 21 file di esito verificati.
+93 repliche base W17. Piani, pesi alla formazione, modalità, coppie Ridge e a sei mesi, 1.209 serie interne e rispettivi ordini. Identità dei 279 conti G, L e M e relativi movimenti.
+W18 TR T123 isolato. Identità di sei conti G, L e M prima e dopo la nuova scelta, movimenti, scelte di G, previsioni S11 entro 1e-10.
+La verifica indipendente ha individuato falsi positivi nei settori. Riviste 23 etichette TR. Ricalcolati i 93 scenari settoriali per area, in entrambi i disegni. 67 maschere TR diverse. Materiale preliminare non valido in privato/prima, escluso dalle sintesi.
+Nel controllo preliminare il benchmark M divergente prima del 2022 è stato corretto riportando la regola di cluster W17 e riusando la prima coppia del mese. Tutte le verifiche di parità sono successive alla correzione.
+Maschere di esclusione verificate 1860, contributi verificati 1116
+Scarto assoluto massimo sui contributi 7.276e-12, sui saldi 2.91e-11
+Integrazioni per temi non negoziati [('15A', 'EU', ['comunicazioni'])]
+Piani ed eleggibili U76 [['USA', 83, 4292], ['EU', 82, 8414], ['TR', 106, 79728]]
+Ridge 134106 distanza 17 min gruppi 12 S11 71408 errore massimo 1.887379141862766e-15
+  prova gruppo area scenario  cambi  mesiH  CAGR_innesto  CAGR_effettivo  residuo_pp  residuo_log  residuo_cambi_log    min13  sotto_minimo  negativo13
+    ris   FULL   TR     X123     11      9     -2.081177       -2.803395   -0.722218    -2.097818          -1.666374 0.628561             1           1
+isolato   FULL   TR     X123      9      9     -1.505402       -2.175381   -0.669979    -1.934146          -1.459960 0.628561             1           1
+Prefissi 9300 intervallo 18 scelte 518568
+USA scadenze interne 1054 scarto 0 ricalcoli Ridge e storici su prefisso 9 9
+EU scadenze interne 1054 scarto 0 ricalcoli Ridge e storici su prefisso 9 9
+TR scadenze interne 1054 scarto 0 ricalcoli Ridge e storici su prefisso 9 9
+Trimestri con esiti oscurati 1860
+Scarti per S11             min        max  median  <lambda_0>
+area                                          
+EU   -11.742539  16.684436     0.0         263
+TR   -37.212991  42.722796     0.0         254
+USA  -39.768168  23.400092     0.0         260
+NAV 46407 44640 4.3655745685101e-11
+La distanza Ridge è in sedute, il minimo osservato supera le cinque richieste. Ogni taglio del selettore precede di almeno 18 sedute la data di applicazione. I 9.300 prefissi sono esecuzioni interrotte, i 518.568 confronti di scelta includono ricalcoli nei controlli isolati. Gli scarti per S11 confrontano i CAGR di G su tutti gli stress fra esclusione simultanea e isolata, in punti percentuali, con conteggio degli scarti assoluti oltre 1e-10.
+Verifica specialistica separata di griglie e date. 2.566.660 distanze di stop, scarto massimo 9,65e-16. Controllate anche le date delle 92.434 righe U76 eleggibili del 2022–2026. Non sono certificati i singoli processi storici esterni di produzione dei punteggi. Ricette e cataloghi retrospettivi, presenza di segnali comuni, liquidità ed eseguibilità aperte.
+Seconda esecuzione su FULL, 01A, 01B, 15A e 15B. Per B, E123, F123, S123 e X123 gli esiti ricalcolati coincidono per ogni matrice e per i CSV, anche nel controllo isolato dove previsto.
+6417 archivi, 106569 matrici distinte
+Verifica completa 6417 106569
