@@ -1,0 +1,5 @@
+# W12 · Diagnosi successiva alla prima esecuzione
+
+Il primo calcolo mostra H_E0013 in 33 mesi TR su 34 dopo la doppia esclusione. Per capire quanto rimanga senza questa alternativa, ripetere a titolo esplorativo il graduale eliminando anche E0013 storica e locale, prima mantenendo H_UNICA e poi rimuovendola. Nella seconda verifica rimangono le tre versioni locali di UNICA con penalità Ridge diverse. Confrontare con il graduale locale W11, che conserva E0414 ed E0013 locali ma nessuna delle quattro storiche. Stesse scadenze, scelte ricostruite dai conti interni, sette scenari, riconciliazione delle curve locali W11. Nessuna ottimizzazione.
+
+Per distinguere la concentrazione nel 2025 dalla sola crescita delle cifre investite, misurare anche il contributo di ogni anno al differenziale tra i logaritmi di crescita. Per il confronto con H_E0013 fissa contare gli anni in vantaggio e misurare la concentrazione sui tre mesi più favorevoli. Analisi descrittiva aggiuntiva, esclusa dalle 15 bande del piano originale.
