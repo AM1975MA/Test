@@ -53,7 +53,8 @@ def one(job):
   av=np.array(av);data['train']=av
   params=[]
   for i,c in enumerate(cuts):
-   ab,obj=fit(av[:,:c-init+1]);assert c<mo[i]-5
+   ab,obj=fit(av[:,:c-init+1],table);assert c<mo[i]-5
+   np.testing.assert_allclose(ab,np.average(table,axis=0,weights=np.exp(4*obj)),rtol=0,atol=1.e-12)
    params.append(ab)
    fits.append([name,m,str(d[mo[i]].date()),str(d[c].date()),*ab,*obj])
   data['coeff']=np.array(params)

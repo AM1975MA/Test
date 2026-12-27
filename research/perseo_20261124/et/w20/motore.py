@@ -79,14 +79,14 @@ def manage(z,ix,meta,miss,tilt=1.,penalty=0.,reserve=True,trail=1,brake=False):
  model.ctrail(n,z.cash+2,z.start,int(ix[0]),len(ix),*[t.ctypes.data for t in vec],trail,0,1,int(reserve),ids.ctypes.data,w.ctypes.data)
  ids[:ix[0]]=z.cash;w[:ix[0]]=0.
  return ids,w,mode,np.full(n,brake),q['g'],np.ones(n,bool)
-def fit(past):
+def fit(past,coordinates=grid):
  # Una colonna di NAV per seduta, già troncata alla prima apertura del mese precedente.
  assert len(past)==10 and np.isfinite(past).all() and (past[:,0]==10000).all()
  log=np.log(past[:,-1]/10000)
  dd=-np.log((past/np.maximum.accumulate(past,axis=1)).min(1))
  obj=log[1:]-np.maximum(0,dd[1:]-dd[0])
  weights=np.exp(4*(obj-obj.max()));weights/=weights.sum()
- return weights@grid,obj
+ return weights@coordinates,obj
 def cor(x,y):
  a=rankdata(np.round(x,11))-7;b=rankdata(np.round(y,11))-7
  den=np.linalg.norm(a)*np.linalg.norm(b)
