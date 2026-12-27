@@ -1,0 +1,4 @@
+USA scadenze interne 1054 scarto 0 ricalcoli Ridge e storici su prefisso 9 9
+EU scadenze interne 1054 scarto 0 ricalcoli Ridge e storici su prefisso 9 9
+TR scadenze interne 1054 scarto 0 ricalcoli Ridge e storici su prefisso 9 9
+Trimestri con esiti oscurati 1860
