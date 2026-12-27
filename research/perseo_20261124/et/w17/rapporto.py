@@ -4,7 +4,7 @@ from pathlib import Path
 import pandas as pd,numpy as np
 B=Path('W17')
 D=pd.read_csv(B/'conti.csv');C=pd.read_csv(B/'confronti.csv',dtype={'periodo':str})
-BASE='https://github.com/AM1975MA/Test/blob/1744523e6e21306e2bac3c56b8475e2d4db225b1/research/perseo_20261124/et/w17/'
+BASE='https://github.com/AM1975MA/Test/blob/1f8c0a4fb65bf416547c7b24ff8e423e66f0e321/research/perseo_20261124/et/w17/'
 def n(x):
  return f'{x:.2f}'.replace('.',',').replace('-','−')
 def label(x):
