@@ -32,7 +32,7 @@ def run(m):
    np.testing.assert_array_equal(v[:k-s.a+1],refv[:k-s.a+1])
    assert [i for i in f if i[0]<k]==[i for i in reff if i[0]<k]
   nav[id]=v
-  for i,t in enumerate(z):plans[n+'_'+str(i)]=t
+  for i,t in enumerate(z):plans[id+'_'+str(i)]=t
   fills.extend((n,sc,*u) for u in f);logs.extend((n,sc,*u) for u in e)
   r=dict(area=m,modello=n,scenario=sc,**results(v),**x,errore=err,quote=sum(abs(i[2]) for i in f),ignoti=sum(not np.isfinite(t[-1]) for t in b))
   out.append(r)
