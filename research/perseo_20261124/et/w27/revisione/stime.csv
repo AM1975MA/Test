@@ -1,0 +1,13 @@
+area,orizzonte,insieme,gruppi,casi,valutabili,stime,mesi_fit_min,distanza_min_ultima_validazione,max_errore_p,max_errore_freq,penali_discordi,segni_discordi,cambi_base_completo
+EU,5s,intero,1,131,131,2096,18,2,1.6e-15,0.0e+00,0,0,48
+EU,5s,panieri,30,3214,3214,51424,15,2,6.8e-15,0.0e+00,0,0,897
+EU,mese,intero,1,131,131,2096,18,3,2.5e-15,0.0e+00,0,0,34
+EU,mese,panieri,30,3214,3214,51424,15,3,5.7e-15,0.0e+00,0,0,564
+TR,5s,intero,1,145,145,2320,19,2,1.8e-15,0.0e+00,0,0,39
+TR,5s,panieri,30,4280,4276,68480,16,2,4.6e-15,0.0e+00,0,0,1181
+TR,mese,intero,1,145,145,2320,18,3,1.3e-15,0.0e+00,0,0,30
+TR,mese,panieri,30,4278,4278,68448,16,3,4.2e-15,0.0e+00,0,0,989
+USA,5s,intero,1,128,128,2048,18,2,1.6e-15,0.0e+00,0,0,21
+USA,5s,panieri,30,3392,3392,54272,15,2,5.0e-15,0.0e+00,0,0,434
+USA,mese,intero,1,128,128,2048,17,3,1.6e-15,0.0e+00,0,0,40
+USA,mese,panieri,30,3387,3387,54192,16,3,6.7e-15,0.0e+00,0,0,957

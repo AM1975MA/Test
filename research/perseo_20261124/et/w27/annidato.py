@@ -4,6 +4,13 @@ import multiprocessing as mp,os,itertools
 LAM=np.array([1.,.1,.01])
 COL='m21 vol mem pos f21 f63 a5 a10 c5 ca cs'.split()
 USE=np.array([[1,1]+[int(bool(s&b)) for b in (1,1,2,2,4,4,8,8,8)] for s in range(16)],float)
+BMODE=os.environ.get('W27B')=='1'
+if BMODE:
+ COL='m21 vol f21 f63 m63 peer21 peer63 rank21 rank63'.split()
+ USE=np.array([[1,1,0,0,0,0,0,0,0],[1,1,1,1,0,0,0,0,0],
+ [1,1,0,0,1,0,0,0,0],[1,1,1,1,1,0,0,0,0],
+ [1,1,0,0,1,1,1,0,0],[1,1,0,0,1,0,0,1,1]],float)
+NS=len(USE)
 def models(X,Y,B):
  # Le soluzioni per i 16 sottoinsiemi sono riunite in un sistema a blocchi indipendenti.
  # Azzerare colonne assenti con penalità positiva equivale a ometterle.
@@ -33,6 +40,9 @@ def make(a,hr,subset=None):
  cutby=a.groupby('t').taglio.first().to_numpy()
  endby=a.groupby('t')[endcol].first().to_numpy()
  assert np.array_equal(np.unique(t),np.arange(n))
+ if BMODE:
+  same=(t[:,None]==t[None,:]) & (sec[:,None]!=sec[None,:])
+  ratios=[(v[:,None]>v[None,:]).astype(float)+.5*(v[:,None]==v[None,:]) for v in rc.T]
  for s in np.unique(sec):
   other=sec!=s
   tests=np.flatnonzero(calo&(~other)&(t>=24))
@@ -44,7 +54,13 @@ def make(a,hr,subset=None):
    total=np.bincount(t[good],weights=rc[good,k],minlength=n)
    qty=np.bincount(t[good],minlength=n)
    denom=qty[t]-good
-   X[:,4+k]=rc[:,k]-np.divide(total[t]-np.where(good,rc[:,k],0),denom,out=np.full(len(t),np.nan),where=denom>0)
+   peers=np.divide(total[t]-np.where(good,rc[:,k],0),denom,out=np.full(len(t),np.nan),where=denom>0)
+   X[:,(2 if BMODE else 4)+k]=rc[:,k]-peers
+   if BMODE:
+    X[:,5+k]=peers
+    mask=same&good[None,:]
+    assert np.array_equal(mask.sum(1),denom)
+    X[:,7+k]=np.divide((ratios[k]*mask).sum(1),denom,out=np.full(len(t),np.nan),where=(denom>0)&np.isfinite(rc[:,k]))
   lab=other&calo&np.isfinite(y)
   vmonths=np.unique(t[lab]);cache={};trains={}
   def training(j):
@@ -67,8 +83,8 @@ def make(a,hr,subset=None):
     miss.append([a.index[i],hr,len(v)]);continue
    assert max(endby[v])<=cut[i] and max(end[tr])<=cut[i]
    loss=np.stack([val(k)[0] for k in v]).mean(0);which=loss.argmin(1)
-   freq,p=models(X[tr],target[tr],X[i:i+1]);pred=p[np.arange(16),0,which]
-   res.append([a.index[i],hr,len(tr),len(np.unique(t[tr])),end[tr].max(),freq,*pred,*LAM[which],*X[i,4:6]])
+   freq,p=models(X[tr],target[tr],X[i:i+1]);pred=p[np.arange(NS),0,which]
+   res.append([a.index[i],hr,len(tr),len(np.unique(t[tr])),end[tr].max(),freq,*pred,*LAM[which],*(X[i,2:4] if BMODE else X[i,4:6])])
    log.append([a.index[i],hr,*v,*endby[v],*[val(k)[1] for k in v],*[val(k)[2] for k in v],*loss.ravel()])
  return res,log,miss
 def worker(key):
@@ -102,14 +118,15 @@ if __name__=='__main__':
   result=list(pool.imap(worker,loc,chunksize=1))
  r,l,m,f=([row for a in result for row in a[i]] for i in range(4))
  def labels(k,n=6):return [k+str(j) for j in range(n)]
- pred=pd.DataFrame(r,columns=['id','orizzonte','n','n_mesi','maturazione','freq']+labels('p',16)+labels('l',16)+['f21','f63'])
- log=pd.DataFrame(l,columns=['id','orizzonte']+labels('v')+labels('fine_v')+labels('fine_fit')+labels('n_fit')+[f'brier_{k}_{v}' for k in range(16) for v in LAM])
+ pred=pd.DataFrame(r,columns=['id','orizzonte','n','n_mesi','maturazione','freq']+labels('p',NS)+labels('l',NS)+['f21','f63'])
+ log=pd.DataFrame(l,columns=['id','orizzonte']+labels('v')+labels('fine_v')+labels('fine_fit')+labels('n_fit')+[f'brier_{k}_{v}' for k in range(NS) for v in LAM])
  miss=pd.DataFrame(m,columns=['id','orizzonte','origini'])
  assert len(pred)+len(miss)==2*((panel.t>=24)&(panel.m21<0)).sum()
  pred=pred.join(panel,on='id',validate='m:1')
  assert (pred.maturazione<=pred.taglio).all() and not pred.duplicated(['id','orizzonte']).any()
  log=log.join(panel[K+['mese','taglio']],on='id',validate='m:1')
- savepriv(pred,'stime');savepriv(log,'tarature');savepriv(miss.join(panel[K],on='id'),'omessi')
- savepriv(pd.DataFrame(f,columns='area g orizzonte t casi omessi'.split()),'prefissi')
+ suf='_B' if BMODE else ''
+ savepriv(pred,'stime'+suf);savepriv(log,'tarature'+suf);savepriv(miss.join(panel[K],on='id'),'omessi'+suf)
+ savepriv(pd.DataFrame(f,columns='area g orizzonte t casi omessi'.split()),'prefissi'+suf)
  print('omessi',len(m),'verifiche prefisso',len(f),'casi controllati',sum(x[-2] for x in f))
  print(pred.groupby(['area','orizzonte']).agg({'p0':'count','n':['min','max'],'n_mesi':'min','g':'nunique'}).to_string())

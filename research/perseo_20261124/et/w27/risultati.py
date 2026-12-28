@@ -112,7 +112,7 @@ def storico(a):
   for lab,u in periods(v):
    rows.append([*key,lab,len(u),(u.vantaggio>0).sum(),*u[['vantaggio','positivo1','positivo0','dsegno']].mean()])
  save(pd.DataFrame(rows,columns=B+['periodo','mesi','vinti','punti','pos_H','pos_altri','dsegno']),'storico')
-def bands(w):
+def bands(w,keys=('delta','vsfreq','shM','shF','shA','shC'),suffix=''):
  # Nessuna data mancante viene convertita in un esito zero.
  rng=np.random.default_rng(20261228)
  pick=((rng.integers(0,34,size=(10000,6,1))+np.arange(6))%34).reshape(-1,36)[:,:34]
@@ -121,19 +121,19 @@ def bands(w):
  memory=[];sims=[]
  for (area,hr),q in w[w.insieme=='panieri'].groupby(['area','orizzonte']):
   q=q.set_index('mese').reindex(dates)
-  for k in ['delta','vsfreq','shM','shF','shA','shC']:
+  for k in keys:
    x=q[k].values
    memory.append([area,hr,k,np.isfinite(x).sum(),np.nanmean(x),np.nanmean(x[:24])])
    count=rep@np.isfinite(x)
    sims.append((rep@np.nan_to_num(x))/np.where(count>0,count,np.nan))
  sims=np.array(sims);ok=np.isfinite(sims).all(0)
- assert ok.sum()>=9900 and len(memory)==36
+ assert ok.sum()>=9900 and len(memory)==len(keys)*6
  u=pd.DataFrame(memory,columns=['area','orizzonte','misura','mesi','stima','pre26'])
  sd=sims[:,ok].std(axis=1,ddof=1);assert (sd>0).all()
  z=(sims[:,ok]-u.stima.to_numpy()[:,None])/sd[:,None]
  mx=np.max(abs(z),axis=0);crit=np.quantile(mx,.95)
  u['se']=sd;u['crit']=crit;u['repliche']=ok.sum();u['inf']=u.stima-crit*sd;u['sup']=u.stima+crit*sd
- save(u,'intervalli')
+ save(u,'intervalli'+suffix)
  print(u[['area','orizzonte','misura','mesi','stima','pre26','inf','sup']].round(5).to_string(index=False))
 if __name__=='__main__':
  a=scala(read('stime').merge(read('storico'),on=K,validate='m:1'))

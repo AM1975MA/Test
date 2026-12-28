@@ -1,0 +1,13 @@
+area,orizzonte,insieme,casi,valutabili,stime,max_errore_p,max_errore_brier_interno,segni_discordi
+EU,5s,intero,131,131,786,1.0e-15,2.2e-16,0
+EU,5s,panieri,3214,3214,19284,3.6e-15,8.3e-16,0
+EU,mese,intero,131,131,786,2.0e-15,5.0e-16,0
+EU,mese,panieri,3214,3214,19284,3.2e-15,1.1e-15,0
+TR,5s,intero,145,145,870,1.3e-15,8.3e-16,0
+TR,5s,panieri,4280,4276,25680,3.2e-15,1.4e-15,0
+TR,mese,intero,145,145,870,7.2e-16,8.9e-16,0
+TR,mese,panieri,4278,4278,25668,5.5e-15,1.6e-15,0
+USA,5s,intero,128,128,768,8.9e-16,3.3e-16,0
+USA,5s,panieri,3392,3392,20352,2.1e-15,1.7e-15,0
+USA,mese,intero,128,128,768,7.2e-16,5.0e-16,0
+USA,mese,panieri,3387,3387,20322,5.6e-15,9.4e-16,0
