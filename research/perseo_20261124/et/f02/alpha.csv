@@ -1,0 +1,10 @@
+formula,nome
+"Mean($close, 10)/$close",MA10
+"Mean($close, 30)/$close",MA30
+"Mean($close, 60)/$close",MA60
+"Std($close, 10)/$close",STD10
+"Std($close, 30)/$close",STD30
+"Std($close, 60)/$close",STD60
+"Sum(Greater($close-Ref($close, 1), 0), 10)/(Sum(Abs($close-Ref($close, 1)), 10)+1e-12)",SUMP10
+"Sum(Greater($close-Ref($close, 1), 0), 30)/(Sum(Abs($close-Ref($close, 1)), 30)+1e-12)",SUMP30
+"Sum(Greater($close-Ref($close, 1), 0), 60)/(Sum(Abs($close-Ref($close, 1)), 60)+1e-12)",SUMP60
