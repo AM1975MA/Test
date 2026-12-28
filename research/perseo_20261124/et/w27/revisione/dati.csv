@@ -1,0 +1,13 @@
+area,insieme,fase,mesi_gruppo,senza_calo,settori_mese,m21_assente,cali,unica_famiglia,mese_mancante,cinque_mancante,mese_parziale,cinque_parziale,mese_zero,cinque_zero,mese_pos,cinque_pos
+EU,intero,storia_2022_23,24,5,240,0,110,30,0,0,0,0,0,0,61,49
+EU,intero,test_2024_26,34,6,340,0,131,23,0,0,0,0,0,0,81,76
+EU,panieri,storia_2022_23,720,165,5581,23,2525,1311,0,0,0,0,0,0,1472,1131
+EU,panieri,test_2024_26,1020,187,8384,17,3214,1633,0,0,0,0,0,0,1988,1971
+TR,intero,storia_2022_23,24,3,264,0,126,0,11,1,22,26,0,0,55,61
+TR,intero,test_2024_26,34,5,374,0,145,0,0,0,17,26,0,0,88,86
+TR,panieri,storia_2022_23,720,82,7694,0,3620,253,329,31,313,412,0,0,1493,1699
+TR,panieri,test_2024_26,1020,97,10958,1,4280,206,0,4,297,404,0,0,2646,2534
+USA,intero,storia_2022_23,24,4,240,0,120,10,0,0,0,0,0,0,61,71
+USA,intero,test_2024_26,34,2,340,0,128,11,0,0,0,0,0,0,83,74
+USA,panieri,storia_2022_23,720,94,6192,0,3033,1383,0,0,0,0,0,8,1457,1735
+USA,panieri,test_2024_26,1020,66,8772,0,3393,1516,0,0,0,0,6,0,2150,2063
