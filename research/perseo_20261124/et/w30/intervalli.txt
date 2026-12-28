@@ -1,0 +1,10 @@
+Famiglia 432 repliche 10000 critico 5.730086950408033
+stretto        1
+tolleranza     7
+mediane        2
+EU            20
+stress         1
+base_ok        0
+ICfav          0
+ICavverso      0
+robusto        0
