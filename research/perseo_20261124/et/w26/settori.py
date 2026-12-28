@@ -17,7 +17,7 @@ def load(m):
   return c,pd.DatetimeIndex(u['dates']),u['open'],np.log(u['close'])
 def write(a,n,folder=R):
  a.to_csv(folder/(n+'.csv'),index=False,float_format='%.12g')
-def calc():
+def calc(nominale=False):
  allrows=[]
  for m in M:
   c,d,op,L=load(m)
@@ -26,6 +26,12 @@ def calc():
   with np.load(P/'KO'/f'FULL_{m}.npz') as a:
    h=a['h'];mo=a['mo'];days=pd.DatetimeIndex(a['dates']);ix=d.get_indexer(days)
    assert ix.min()>126 and (np.diff(ix)==1).all()
+  if nominale and m=='TR':
+   with np.load('conto_TR/barre.npz') as u:
+    oo,lo,hi,cc,vol,dv,split,seen=np.moveaxis(u['raw'],2,0)
+    ok=(seen==1)&(vol>0)&(lo>0)&(hi>=lo)&(cc>0)&(oo>=lo-1e-6)&(oo<=hi+1e-6)
+    assert np.all((split==1)|~np.isfinite(split))
+    cum=np.nan_to_num(dv).cumsum(axis=0)
   # Features a fine mese. Definizione del paniere indipendente dalla validità delle aperture future.
   info=[]
   for t,k in enumerate(h):
@@ -37,6 +43,10 @@ def calc():
                       np.expm1(l[-1]-l[-6]),np.expm1(l[-1]-np.nanmax(l[-63:],axis=0))])*100
    def ret(i,j):return np.where((op[i]>0)&(op[j]>0),100*(op[j]/op[i]-1),np.nan)
    y=ret(b,e);ylag=ret(b+1,min(e+1,ix[-1]))
+   if nominale and m=='TR' and t<24:
+    j=k;v=ix.searchsorted(e)
+    cash=np.where(ok[j]&ok[v],100*((oo[v]+cum[v]-cum[j])/oo[j]-1),np.nan)
+    y=np.where(np.isfinite(y),y,cash)
    info.append((good,x,y,ylag,d[u].date(),d[b].date(),d[e].date(),days[mo[23+t]].date()))
   for g in G:
    with np.load(P/'KO'/f'{g}_{m}.npz') as a:
@@ -70,5 +80,5 @@ def calc():
  assert not a.duplicated(['area','g','t','settore']).any()
  print(a[['m21','m63','m126','vol','m5','dd','y','rit']].isna().sum())
  # Una misura di prezzo assente vale la media di training nella regressione standardizzata.
- a.to_csv(P/'settori.csv.gz',index=False,compression={'method':'gzip','mtime':0})
+ a.to_csv(P/('settori_alt.csv.gz' if nominale else 'settori.csv.gz'),index=False,compression={'method':'gzip','mtime':0})
 if __name__=='__main__':calc()
