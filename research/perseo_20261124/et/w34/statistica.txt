@@ -1,0 +1,10 @@
+Mesi 6 Famiglia 1104 repliche 10000 critico 8.44758434449683
+Mesi 3 Famiglia 12 repliche 10000 critico 3.6307247097084323
+Mesi 12 Famiglia 12 repliche 10000 critico 3.437535073740084
+calmar        3
+sortino       5
+stress        3
+robusto       0
+IC            0
+confermato    0
+dtype: int64
