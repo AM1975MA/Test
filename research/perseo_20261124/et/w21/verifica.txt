@@ -1,0 +1,3 @@
+Tarature riconciliate 22134 errore massimo utilità 5.10702591327572e-15
+CAGR sui controlli e su T 1395 stop T 5364 riacquisti 4937 in mesi successivi 1034
+L10 mai scelto. T = M10 e D = L10 su ogni traiettoria e scenario.

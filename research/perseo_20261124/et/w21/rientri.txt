@@ -1,0 +1,5 @@
+TR 3068 2745 452 558 283 70
+USA 1873 1799 531 511 455 38
+EU 423 393 51 28 15 3
+Totali 5364 4937 1034 1097 753 111
+Stop, primo riacquisto, riacquisto in un mese successivo, conferma anticipata, scadenza oltre il mese in caso di riacquisto, diverso parametro al rientro in un altro mese.

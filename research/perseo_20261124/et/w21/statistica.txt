@@ -1,0 +1,8 @@
+Conti esterni 6789 massimo errore di saldo 3.63797880709171e-11 cassa minima 312.575334387268
+Decisioni layer 22134 tagli 3162 attesa minima 18
+Parità di NAV e ordini con W20 sui quattro controlli 1116 verifiche di prefisso sui conti 6417
+Contrasti 108 senza variazione nel ricampionamento 37 quantile 4.301712421813433
+Intervalli che escludono lo zero
+Empty DataFrame
+Columns: [area, campo, variante, riferimento, delta, dev, inf, sup, soglia]
+Index: []
