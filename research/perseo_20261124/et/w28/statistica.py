@@ -50,7 +50,7 @@ pairs=[(x,y) for x in novel for y in ('D','R')]
 extra=[(x,y) for x in novel for y in ('X','R010')]+[('B','F'),('V','B'),('G','B'),('J','B'),('N','J'),('N','B'),('J','A'),('B','C'),('N','L'),('D','R'),('D','R010'),('D','X')]
 for sc in ['base','ritardo','severo']:
     for m in area:
-        f=df[(df.area==m)&(df.scenario==sc)].set_index(['metodo','gruppo'])
+        f=df[(df.area==m)&(df.scenario==sc)].set_index(['metodo','gruppo']).select_dtypes(include='number')
         for x,y in pairs+extra:
             t=f.loc[x].loc[gs]-f.loc[y].loc[gs]
             for k,sub in [('catalogo',t.iloc[:1]),('panieri',t.iloc[1:])]:
