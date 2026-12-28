@@ -1,0 +1,8 @@
+Conti aggiuntivi 837 ordini 181405 errore NAV 2.91038304567337e-11 minimo cassa 309.4472829361639
+Intervalli 54 50 soglia 3.562890486557268 positivi 0 negativi 0
+Finestre 3162 embargo minimo 18 minimo gruppi 46
+      standard  esteso  BA  BP  VA
+area                              
+EU         155     157  34  31  34
+TR        1638    1846  56  55  56
+USA         76      76  34  34  34
