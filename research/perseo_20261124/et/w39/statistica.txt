@@ -1,0 +1,3 @@
+Mesi 6 Famiglia 36 repliche 10000 critico 4.1204756933984035
+Mesi 3 Famiglia 36 repliche 10000 critico 4.111381145273232
+Mesi 12 Famiglia 36 repliche 10000 critico 4.212723342290491
