@@ -1,0 +1,4 @@
+Conti 4185 errore massimo NAV 5.82076609134674e-11 cassa minima 312.575334387268
+Decisioni su D 22134 su T 6324 alternative incluse conferme 71833
+Parità esatte W21 (NAV e ordini), prefissi e rami ricostruiti 2604 3813 6324
+Contrasti 48 quantile 3.6966102037703665 escludono lo zero 0
