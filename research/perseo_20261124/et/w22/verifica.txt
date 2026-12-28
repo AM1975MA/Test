@@ -1,0 +1,9 @@
+Rami riconciliati 28458 eventi extra o evitati 1572
+Scelte T, G, A con formulazione alternativa 66402 attesa minima 18 conti 4185
+Effetti mensili distinti fra stato locale e percorso 12648
+             continuo_pb  locale_pb  differenza_pb
+stato layer                                       
+D     L12       -16.4488   -18.1500         1.7011
+      L13       -33.2349   -32.2619        -0.9731
+T     L12        -9.8396    -7.5027        -2.3369
+      L13       -29.1917   -31.1064         1.9147

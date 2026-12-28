@@ -1,0 +1,25 @@
+L12 quota del vantaggio interno medio dovuta al calo 0.13659
+Scelta sotto o alla soglia 0,02 per la sola crescita 92 su 858
+Mesi confermati con recente non positivo 170
+L13 quota del vantaggio interno medio dovuta al calo 0.48012
+Scelta sotto o alla soglia 0,02 per la sola crescita 160 su 800
+Mesi confermati con recente non positivo 275
+L12 2025-11-03 per opzione
+        size      mean
+scelta                
+0          2    0.0000
+1          5 -526.4626
+2          6 -117.4530
+3         17 -729.6413
+Conferme 28 su 30
+Quota sul saldo delle differenze in pb 0.85027
+L13 2024-11-01 per opzione
+        size       mean
+scelta                 
+0          1     0.0000
+1         24 -1054.2132
+2          1   -63.7105
+3          4   -38.0009
+Conferme 29 su 30
+Quota sul saldo delle differenze in pb 0.77542
+Le quote non sono contributi additivi al CAGR.

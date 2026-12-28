@@ -1,0 +1,8 @@
+DAVV.DE uscite extra locali 13 variazione a 5 aperture 39.727512 %
+BLCH.DE uscite extra locali 5 variazione a 5 aperture 41.512393 %
+Parità di ordini e NAV di partenza 62 errore massimo saldi 2.9103830456733704e-11
+   campo metodo riferimento  n  stop_in_meno  migliora  peggiora  delta_originale  delta_modificato  variazione_appaiata  deltaDD     saldo
+catalogo    L13           D  1             1         1         0         -14.6237           -9.4105               5.2132  -0.0958 2828.5058
+catalogo      T         M13  1             1         1         0         -19.5079          -11.8035               7.7045   0.1947 4313.0704
+ panieri    L13           D 30            17        17         0          -5.1235           -2.0017               3.8796   0.0000 1562.5538
+ panieri      T         M13 30            17        17         0          -3.4129           -1.4375               4.1237   0.0000 1423.8396
