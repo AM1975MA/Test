@@ -131,3 +131,18 @@ for key,z in dt.groupby(['area','metodo','livello']):
     d=z[['Calmar','Sortino']].to_numpy()
     summaryrows.append([*key,z.segnali.mean(),*z[metrics].mean(),*z[metrics].median(),int((d>eps).all(1).sum()),int((d< -eps).all(1).sum())])
 save('decomposizione',pd.DataFrame(summaryrows,columns=['area','metodo','livello','segnali',*metrics,*['med_'+k for k in metrics],'migliori','peggiori']))
+cdata=load('universiC');assert len(cdata)==2790
+r0=[]
+for (m,g),x in cdata.groupby(['area','gruppo']):
+    with np.load(Q/f'run_{g}_{m}.npz') as ar,np.load(Q/f'delay_{g}_{m}.npz') as d:
+        days=pd.DatetimeIndex(ar['dates']);z=ar['score'][:,:8]
+        np.testing.assert_equal(d['even'],z[:,::2].argmax(1)*2)
+        np.testing.assert_equal(d['odd'],1+z[:,1::2].argmax(1)*2)
+        np.testing.assert_allclose(metric(d['v'],days),x[metrics],atol=2.e-8,rtol=0.)
+for (m,sc),x in cdata.groupby(['area','scenario']):
+    z={k:v.set_index('gruppo')[metrics] for k,v in x.groupby('metodo')}
+    for k,l in [('GIORNO','RELATIVA'),('RIENTRO','GIORNO'),('TRASF','BASE_R'),('GIORNO_R','BASE_R'),('GIORNO_R','TRASF')]:
+        r0.append([m,sc,k,l,*summary(z[k]-z[l])])
+save('rientro',pd.DataFrame(r0,columns=['area','scenario','metodo','base',*cols]))
+save('cataloghiC',cdata[cdata.gruppo=='FULL'].drop(columns=['impronta']))
+print('Conti C',len(cdata))
