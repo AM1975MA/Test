@@ -1,0 +1,7 @@
+Famiglia 600 repliche 10000 critico 7.105877417353597
+stretto       0
+tolleranza    0
+stress        2
+IC            0
+promosso      0
+dtype: int64
