@@ -1,0 +1,24 @@
+# Versioni principali effettivamente usate. Python 3.12.16, Linux x86_64.
+numpy==2.3.5
+pandas==2.2.3
+scipy==1.17.0
+scikit-learn==1.8.0
+reportlab==4.4.10
+joblib==1.5.3
+pyqlib==0.9.7
+lightgbm==4.6.0
+mlflow-skinny==2.22.1
+dill==0.4.1
+redis==8.2.1
+loguru==0.8.0
+fire==0.7.1
+ruamel.yaml==0.19.1
+pymongo==4.20.3
+termcolor==3.4.0
+python-redis-lock==4.0.1
+deprecated==3.0.1
+wrapt==2.5.2
+filelock==4.7.0
+tqdm==4.70.2
+pydantic-settings==2.15.0
+requests==2.34.2
