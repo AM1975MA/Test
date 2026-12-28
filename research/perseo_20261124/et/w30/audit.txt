@@ -1,0 +1,7 @@
+W28 1488 312635 distacco Ridge 17 errore massimo S11 1.1657341758564144e-15
+W29 3348 conti interni 2976 ordini interni 1176839 conti esterni 17205 ordini esterni 4678902 errore max 5.0931703299283975e-11
+Stime dello stop controllate 1798
+TR ok
+USA ok
+EU ok
+Scelte indipendenti 9486 giorni-obiettivo 66650 partizioni complementari 45 distacco minimo 18
