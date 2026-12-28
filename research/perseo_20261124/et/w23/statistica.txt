@@ -1,0 +1,6 @@
+Conti 3069 massimo errore NAV 3.637978807091713e-11 minimo cassa 336.6790333508252
+Fit eseguiti 3596 su 3596 minimo righe 335 minimo date 76
+S11 744 verifiche, errore massimo 1.165734175856414e-15
+Finestre 3162 taglio minimo 18 embargo minimo 18 gruppi minimi 46
+ammissioni 24 intervalli stimabili 16 escludono zero 0
+principale 42 intervalli stimabili 34 escludono zero 0

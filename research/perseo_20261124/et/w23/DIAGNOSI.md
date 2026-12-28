@@ -1,0 +1,5 @@
+# W23 · Diagnosi successiva ai confronti principali
+
+28 dicembre 2026. Dopo avere visto che il vantaggio su TR si restringe sia con ritardo sia senza il 2026, incrociare le due condizioni. Ricavare dalle curve già calcolate i rendimenti delle prime 24 mensilità senza il 2026 e dei singoli anni, senza ristima o selezione e con lo stesso capitale in continuità. Mantenere anche i 34 mesi e i dieci mesi del 2026. Rendimenti annualizzati solo sulle finestre 24 e 34 mesi. Valutare I e A contro R010 e R, ed XD101_I contro D_I, nei tre scenari e nelle tre aree. Si tratta di una verifica descrittiva a posteriori, fuori dalla famiglia inferenziale principale. Non cambiare parametri né escludere mesi dal confronto registrato.
+
+Riconciliare la diagnosi W21-N su posizioni fisse con le nuove distanze. Verificare che ogni quantità registrata sotto I e A provenga dal gruppo ammesso, che il ricalcolo dello stop abbia raggiunto S11 e che nessun esito esterno entri nella stima di volatilità. Tenere distinti il numero dei cambi su posizioni invariate e gli esiti economici su conti continui.
