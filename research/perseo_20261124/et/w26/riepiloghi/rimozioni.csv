@@ -1,0 +1,5 @@
+tipo,tema,presenti,proposti,presi,N,R,senza_UNICA,senza_E0013,senza_E0414,senza_S11,UNICA,E0013,E0414,S11
+intero,Auriferi,7,1,1,0,0,1,1,0,0,1,1,1,1
+intero,Corea,4,1,1,0,0,1,1,1,1,1,1,1,1
+panieri,Auriferi,105,43,26,0,0,26,26,22,12,29,29,29,43
+panieri,Corea,60,33,28,0,0,28,28,28,25,26,26,26,33
