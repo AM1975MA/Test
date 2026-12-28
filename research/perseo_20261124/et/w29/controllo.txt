@@ -1,0 +1,8 @@
+Replica W28 1488 312635 Ridge distacco minimo 17 S11 errore massimo 1.1657341758564144e-15
+Ordini interni ed esterni incluse 2 repliche BP in B 2384432 3472849 errore massimo saldi 5.0931703299283975e-11 distacco 18
+Date stop pregresse 1798
+TR ok
+USA ok
+EU ok
+Scelte ricalcolate 9486 errore attribuzione 1.8189894035458565e-11
+Riconciliazione cataloghi e 90 panieri completata
