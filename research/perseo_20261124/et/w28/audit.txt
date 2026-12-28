@@ -1,0 +1,3 @@
+Graduatorie BP e pesi di N verificati 3162 coppie diverse da B 347 ingressi mai ammessi dalla Ridge standard sommati su BA BP VA e gruppi 43
+Conti verificati con vincoli 1395 errore massimo 3.637978807091713e-11 residui in uscita 71
+Controlli W28C senza vincoli confrontati con W28 di vigilia 930
