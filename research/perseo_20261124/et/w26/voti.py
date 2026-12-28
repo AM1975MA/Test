@@ -40,9 +40,16 @@ def job(args):
   assert allowed[raw[init:en]].all() and allowed[lib[0][:,init:en]].all()
   common=C.ensemble(lib,z.cash)[2:]
   def vote(idx):
-   short=[x[idx] for x in lib];weights=A.vote(raw[:,idx])['D']
+   short=[x[idx] for x in lib];pairs=np.sort(np.ascontiguousarray(raw[:,idx]),axis=2)
+   weights=1./(pairs[:,:,None,:]==pairs[:,None,:,:]).all(-1).sum(-1)
+   weights/=weights.sum(1,keepdims=True)
+   if len(idx)==13:same(weights,A.vote(raw)['D'])
    return control(A.finalvote(short,weights,z.cash,common))
-  D=vote(np.arange(13));N=vote(np.arange(9));R=control(tuple(x[0] for x in lib))
+  D=Factory(m,z,raw,lib,init).make(np.zeros((z.n,7),np.int8))
+  check=vote(np.arange(13))
+  same(D[0][start:en],check[0][start:en])
+  np.testing.assert_allclose(D[1][start:en],check[1][start:en],atol=1.e-14,rtol=0.)
+  N=vote(np.arange(9));R=control(tuple(x[0] for x in lib))
   data=dict(dates=d.values,mo=mo,h=h,raw=raw[h],ids=lib[0][:,h],w=lib[1][:,h],alpha=A.vote(raw)['D'][h],keep=keep,
             event=z.ix,plan=p['D'][0],plain=p['NO_CLUSTER'][0],timing=p['timing'],betas=p['betas'])
   assert (raw[h,9]==raw[h,10]).all() and (raw[h,9]==raw[h,11]).all()
@@ -77,7 +84,7 @@ if __name__=='__main__':
  C.raw={m:C.pre(m) for m in M}
  P.fc=P.sel.load_fc();P.H={m:P.hist(m) for m in M}
  with mp.get_context('fork').Pool(4) as pool:
-  rs=pool.map(job,[(g,t) for t in ('base','KO') for g in groups],chunksize=1)
+  rs=list(pool.imap(job,[(g,t) for t in ('base','KO') for g in groups],chunksize=1))
  f=pd.DataFrame(sum(rs,[]),columns='universo g area modello scenario ordini errore cassa replica'.split())
  assert len(f)==1860
  f.to_csv(dest/'audit.csv',index=False)
