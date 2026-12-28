@@ -1,0 +1,4 @@
+Verifica sullo storico. Confronti W21-N su posizioni fisse coincidenti 186
+Maschere complementari, nessun titolo estraneo negli ordini. Conti 3069 ordini 708158 controlli W21 1116
+Controlli mensili del coefficiente XD101 9486 errore massimo 1.5543122344752192e-15
+Prefissi interni 9486 prefissi esterni 12648 inclusi saldi finali
