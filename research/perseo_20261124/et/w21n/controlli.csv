@@ -1,0 +1,7 @@
+ambito,area,universi,titoli_min,titoli_max,fit_ridge,embargo_min,gruppi_min,finestre,distacco_min,embargo_test_min,gruppi_test_min,repliche,ordini,errore_max
+catalogo,EU,1,159,159,68,18,12,34,18,18,46,9,1751,1.091393642e-11
+catalogo,TR,1,1848,1848,69,18,12,34,18,18,47,9,2407,2.910383046e-11
+catalogo,USA,1,76,76,69,17,12,34,19,18,47,9,2118,2.182787284e-11
+panieri,EU,30,78,81,2040,18,12,1020,18,18,46,270,52019,1.818989404e-11
+panieri,TR,30,919,929,2070,18,12,1020,18,18,47,270,71582,3.637978807e-11
+panieri,USA,30,38,38,2070,17,12,1020,19,18,47,270,57873,2.182787284e-11

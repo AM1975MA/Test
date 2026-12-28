@@ -1,0 +1,13 @@
+ambito,area,modello,giorni_titolo,distanze_diverse,stop_base,stop_solo_comune,stop_solo_locale,entrambi_distanza_diversa,divergenze,almeno_una,distanza_cambiata,n
+catalogo,EU,D,1424,0,5,0,0,0,0,0,0,1
+catalogo,EU,XD101,1424,0,5,0,0,0,0,0,0,1
+catalogo,TR,D,1391,0,20,0,0,0,0,0,0,1
+catalogo,TR,XD101,1392,0,20,0,0,0,0,0,0,1
+catalogo,USA,D,1350,0,26,0,0,0,0,0,0,1
+catalogo,USA,XD101,1350,0,26,0,0,0,0,0,0,1
+panieri,EU,D,42763,46,130,0,0,0,0,0,10,30
+panieri,EU,XD101,42763,46,130,0,0,0,0,0,10,30
+panieri,TR,D,41527,764,659,44,12,32,56,19,30,30
+panieri,TR,XD101,41510,764,659,44,12,32,56,19,30,30
+panieri,USA,D,41183,1084,517,64,12,14,76,25,30,30
+panieri,USA,XD101,41186,1084,517,64,12,14,76,25,30,30

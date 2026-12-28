@@ -1,0 +1,9 @@
+Collaudo storico gennaio 2024–ottobre 2026. Finestre prospettiche valutate 0.
+Maschere 15 coppie A/B per area, complementari e disgiunte per gruppo17.
+Universi 93, finestre 3162, di cui 3060 sulle 90 metà e 102 sui tre cataloghi.
+Ridge per prefisso 6386 aggiornamenti inclusa formazione. Embargo minimo 17 sedute, nei mesi esterni 18. Gruppi minimi 12, nei mesi esterni 46.
+S11 372 verifiche gruppo-trimestre, 3405 previsioni, errore massimo 1.166e-15. Stima congiunta tra aree.
+Taglio volatilità 18–23 sedute prima del mese. Prefissi interni 6324, prefissi esterni base 9486, compreso il saldo finale.
+Traiettorie 837, ordini simulati 187750, zero divergenze dagli archivi W21. Errore massimo di riconciliazione 3.638e-11.
+Stop pre, stime mensili locali 1020, mesi di controllo 34. Righe del gruppo complementare 38.38%–61.62% del campione condiviso.
+Controllo condizionato ai segnali esistenti. Le date registrate non provano il momento di pubblicazione.
