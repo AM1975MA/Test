@@ -1,0 +1,10 @@
+# F01 · Riscontro dei sei controlli
+
+28 dicembre 2026 · Chat ETF «Ok procedi con F01 su tutti e 6 i punti». [Protocollo F01](https://github.com/AM1975MA/Test/blob/058665ffffc0600958d7b09ac9a0ab9f4505c93b/research/perseo_20261124/et/f01/PIANO.md). Nessun cambiamento ai criteri. Verifica parallela su W39 e W40, i cui archivi privati risultano conformi al manifesto F01. Confrontare anche le altre prove W31–38 se hanno lo stesso BP. Nessuna conferma su dati nuovi.
+
+1. Registro delle linee di conto distinte a piena precisione, calendario, costi e identità del riferimento. Separare le repliche dalle proposte effettivamente diverse.
+2. PSR e DSR dei candidati a Sharpe mensile più alto e dei riferimenti, con numerosità effettiva da partecipazione spettrale e fino al totale nominale. Controllo a 57 mesi e varianza di lungo periodo sui rendimenti mensili.
+3. CSCV per famiglie e conti con blocchi bilanciati, pari merito e due criteri come da piano. Sensibilità su dieci blocchi. Distinguere il confronto tra i conti documentati da quello sulla griglia.
+4. Rifare a partire dalle variabili W39 la selezione delle penalità e la calibrazione di W40 su tutti i 93 universi, verificare gli otto contesti, i mesi di embargo, il taglio al mese 48, le scelte sui 393 candidati e la posizione alla vigilia dagli ordini. CPCV separata dalla selezione operativa. Controllare i limiti a monte delle serie.
+5. Confrontare White e Hansen sulle differenze mensili rispetto a BP, RELATIVA e SOLO_E. Intervalli simultanei appaiati per i rapporti economici. Le famiglie ridotte di questa verifica hanno un diverso numero di ipotesi e non sostituiscono il giudizio congiunto. Blocchi e numerosità da protocollo, semi 20261228 più lunghezza del blocco.
+6. Verificare su 82 mesi e sui 57 successivi all'avvio i 14 confronti di W40 in tre condizioni (fisso, trasferimento, scelta separata) con appaiamento delle stesse 90 metà, per area e cataloghi. Misurare i cambi di segno. Confrontare il risultato con i test di composizione, riesame e stress F01. Nessuna nuova ricerca di regole.
