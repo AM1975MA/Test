@@ -54,8 +54,10 @@ for k in names[1:]:
         entrambi=z.migliorano.sum(),su_RELATIVA=tab.query("metodo==@k and base=='RELATIVA' and scenario=='cap_rit'").migliorano.sum() if k!='RELATIVA' else np.nan))
 ver=pd.DataFrame(out)
 ver['requisiti_BP']=(ver.min_cataloghi>e)&(ver.min_mediane>e)&(ver.sortino>=-e)&(ver.min_stress>e)
-ver['conferma']=False
-assert (ci.query("mesi==6 and metrica=='Calmar'").sim_inf<=0).any()
+bounds=ci.query("mesi==6 and metrica=='Calmar'").groupby('metodo').sim_inf.min()
+ver['limite_IC']=ver.metodo.map(bounds)
+ver['conferma']=ver.requisiti_BP&(ver.min_su_RELATIVA>e)&(ver.limite_IC>0)
+assert not ver.conferma.any()
 save('verdetto',ver)
 scores=[];learn=[];rows=[];periodi=[];rolling=[];diag=[];signals=[]
 for (m,g),ref in data.query("scenario=='cap_rit'").groupby(['area','gruppo']):
