@@ -1,0 +1,7 @@
+Famiglia 1440 repliche 10000 critico 10.136706877562789
+stretto        0
+tolleranza    10
+stress         6
+IC             0
+promosso       0
+dtype: int64
