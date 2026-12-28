@@ -1,0 +1,5 @@
+# W25B · Sensibilità decisa dopo aver visto i contributi
+
+28 dicembre 2026. La lettura di W25 evidenzia più ETF sulla Corea e sui produttori d'oro tra i contributi relativi maggiori di TR. Verificare quanto resta se si ricalcolano scelte e conti invece di sottrarre meccanicamente il risultato. Prova esplorativa, non un filtro di investimento.
+
+Ripetere su tutti i gruppi il calcolo annidato del freno, le selezioni accessibili nel gruppo, S11, scala di rischio e conti per D, XB e Ridge, base e una seduta di ritardo. Escludere da TR, nell'intero storico disponibile, prima i quattro strumenti sugli indici nazionali coreani, poi i sette sugli indici di azioni aurifere, poi entrambi gli insiemi. Identificazione dall'etichetta dell'indice nel catalogo W17, esclusi indici che omettono la Corea, oro fisico e Goldman Sachs. Mantenere le altre due aree nel campione congiunto. Conservare ingressi storici esterni e segnali comuni congelati, escludendo i nomi rimossi dalle proposte finali come in W19. Confrontare scarti appaiati con il riferimento ricostruito nello stesso universo. Diagnosi retrospettiva, nessuna nuova conferma.
