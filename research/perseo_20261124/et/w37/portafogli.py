@@ -108,7 +108,7 @@ def simulate(job):
             prefix+=1
         row=w.record(m,g,name,'cap_rit',f,v,lim,w.exposure(m,v,f),days)
         rows.append(row);allv.append(v)
-        if g=='FULL' or name in ('DIRETTA','RELATIVA','BP','RINVIO','RISTIMA_RINVIO'):
+        if g=='FULL' or name in ('DIRETTA','TEMPI','RELATIVA','BP','RINVIO','RISTIMA_RINVIO'):
             orders.append(f);bounds.append(bounds[-1]+len(f))
         else:bounds.append(bounds[-1])
     vv=[]
@@ -147,8 +147,8 @@ def simulate(job):
             err=max(err,er)
             rows.append(w.record(m,g,tag,s,f,v,lim,w.exposure(m,v,f),days));vs.append(v)
         data['v'+str(j)]=np.stack(vs)
-    np.savez_compressed(Q/f'conti_{g}_{m}.npz',**data)
-    pd.DataFrame(rows).to_csv(Q/f'log_{g}_{m}.csv',index=False)
+    np.savez_compressed(Q/f'run_{g}_{m}.npz',**data)
+    pd.DataFrame(rows).to_csv(Q/f'esiti_{g}_{m}.csv',index=False)
     report=[m,g,len(config),inside,len(cache),len(labels),prefix,len(rows),err,sum(r['ordini'] for r in rows)]
     print(*report,flush=True)
     return report
@@ -157,6 +157,6 @@ if __name__=='__main__':
     if not sys.argv[1:]:
         salva('controlli',data,'area gruppo candidati interni_distinti distinti rami prefissi conti erroreNAV ordini'.split())
         salva('configurazioni',cfg,'base stop rinvio stimatore soglia taglio'.split())
-        u=pd.concat([pd.read_csv(Q/f'log_{g}_{m}.csv') for g in gruppi for m in aree])
+        u=pd.concat([pd.read_csv(Q/f'esiti_{g}_{m}.csv') for g in gruppi for m in aree])
         u.to_csv(Q/'universi.csv.gz',index=False,compression=dict(method='gzip',mtime=0))
         salva('cataloghi',u[u.gruppo=='FULL'].drop(columns=['impronta']))
