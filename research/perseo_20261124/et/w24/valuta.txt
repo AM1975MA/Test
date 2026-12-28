@@ -1,0 +1,3 @@
+Contrasti 24 stimabili 24 soglia 3.759413883269372 escludono zero 1
+DB contro D_I ordini -2.0 costi -2.862274590710058 calo 0.0 crescita 0.0 criterio False
+XB contro XD101_I ordini -32.0 costi -41.8805916388651 calo 0.07311300108280072 crescita 0.19515190377504865 criterio True

@@ -1,0 +1,19 @@
+TR ok
+USA ok
+EU ok
+      gruppo  sedute   errore_pesi  errore_scala  aumenti  banda  modalita_N_diversa_da_nove
+area                                                                                        
+EU        31   22289  8.881784e-16  1.332268e-15      400    756                        3376
+TR        31   22320  6.661338e-16  1.110223e-15       21    644                        4041
+USA       31   22041  1.110223e-15  1.332268e-15      712    673                        2215
+area  scenario confronto  scarto_mediano  scarto_DD  catalogo  catalogo_DD  vittorie  supera_CAGR
+  TR      base       D_I       -2.330952   0.384830  3.527609    -2.358238        13            0
+  TR      base         R        9.188763   0.621691 29.718290     7.276419        20            1
+  TR     costi       D_I       -1.971018   0.456833  3.050515    -2.242469        13            0
+  TR     costi         R        8.768292   1.334401 28.516305     7.121400        21            1
+  TR   ritardo       D_I       -1.963954  -0.372808  1.105647    -2.866139        11            0
+  TR   ritardo         R        0.459862  -0.482213 15.383812     5.837403        16            1
+  TR senza2026       D_I       -4.233641   0.217302  6.402645    -2.358238         8            0
+  TR senza2026         R       -4.750382  -2.070457 16.767970    -2.106791        11            0
+  TR    severo       D_I       -0.473503  -0.065114  2.280807    -3.835165        14            0
+  TR    severo         R        7.884313   2.771782 22.980243    11.468074        24            1

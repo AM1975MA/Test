@@ -1,0 +1,3 @@
+TR riferimenti verificati sulle chiusure anteriori valide 2527033
+3348 conti, max errore NAV 3.637978807091713e-11 minimo cassa 2.744335787518139
+riduzioni di cassa 22 rinvii per chiusura mancante 0

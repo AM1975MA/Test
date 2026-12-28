@@ -1,0 +1,3 @@
+5208 conti, max errore NAV 4.36557456851006e-11 minimo cassa 326.474853144704
+W23, riepiloghi coerenti 108 campi 8
+Contrasti 90 stimabili 72 soglia 4.172119913337116 escludono zero 0

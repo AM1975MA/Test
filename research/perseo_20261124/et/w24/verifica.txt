@@ -1,0 +1,4 @@
+Scelte ricalcolate su prefissi interni 22134 verifiche per troncamento conto 4836
+W24B, serie di saldi e ordini uguali a W24 1488
+W24B, applicazioni giornaliere DB e XB 133300 differenze 4757 riduzioni rispettate 3202
+W24 e W24B 8556 esecuzioni inclusi 1488 controlli ripetuti

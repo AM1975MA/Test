@@ -1,0 +1,7 @@
+ambito,area,gain_S11,previsioni_S11,segni_S11,mesi_ridotti,scala_media,distanze
+catalogo,EU,0,0,0,26,0.926383786225,0
+catalogo,TR,0,0,0,10,0.982156056464,0
+catalogo,USA,0,0,0,28,0.953925159036,0
+panieri,EU,0,850,14,782,0.957737853832,271
+panieri,TR,368,1053,27,526,0.959721738439,20506
+panieri,USA,462,858,16,678,0.953469563999,3971
