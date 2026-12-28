@@ -1,0 +1,7 @@
+# W33B · Separare la previsione del calo dall’azione
+
+Dopo aver visto i risultati sui tre cataloghi W33 e mentre sono in calcolo le 90 metà. Ramo esplorativo, parametri fissati prima di simulare le combinazioni. Stesse date e stessi modelli. AMPIEZZA ha un Calmar superiore a SCUDO su TR. L’intervento di protezione combinato ha un costo sul CAGR in TR e la soglia è poco attiva su EU. A parità di TEMPI incrociare due segnali di stress e due interventi.
+
+* A è la perdita attesa a dieci aperture di almeno 4%, come AMPIEZZA, con previsioni disponibili. V è il filtro di rischio realizzato di STOP_STRETTO di W32. Azione stop con distanza ridotta del 15%, azione peso come PESO di W33 con filtro di rendimento residuo a dieci sedute. Tenerle separate e confrontarle con la combinazione. TEMPI, STOP_STRETTO e AMPIEZZA sono già presenti in W33. Aggiungere A_STOP, A_PESO, V_PESO, V_ENTRAMBI.
+* Confrontare anche le alternative CONCORDE e UNIONE, stop sul singolo ETF rispettivamente con entrambi i segnali o almeno uno, senza cambiare peso. Combinare questi due stop e A_STOP con le regole di liquidità di MERCATO a pesi invariati in assenza di veto (C_MERCATO, U_MERCATO e A_MERCATO). ST_MERCATO e MERCATO di W32 sono già tra i controlli. Infine V_ME aggiunge lo stop V a ME_SINGOLA.
+* Verificare anche la stabilità del beneficio al variare delle date di partenza e del ritardo. Stessa famiglia statistica per tutte le varianti con segnalazione separata dello stato esplorativo. Nessuna promozione dopo ricerca ex post.
