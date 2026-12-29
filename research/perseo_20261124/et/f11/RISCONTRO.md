@@ -1,0 +1,7 @@
+# F11 · Controllo dell'indipendenza della versione a nove variabili
+
+29 dicembre 2026. Aggiunta metodologica dopo le prime misure della graduatoria, mentre sono in calcolo i conti. Nessun cambiamento del piano principale. La prima implementazione usa per M0 le stesse revisioni interne mature e complete per tutte le 18 alternative di M. Il vantaggio è il calendario identico. Il limite è che se manca l'esito di un titolo scelto solo dai nuovi modelli, anche M0 salta una data altrimenti utilizzabile. Resta rispettato l'ordine temporale. Separare i due confronti.
+
+Ricostruire da F08 le sole memorie originali R, R con emivita di dodici mesi e R con emivita e regime. Richiedere esiti interni soltanto per queste tre. Applicare le stesse scelte su dodici esempi con soglia minima sei. Riapplicare P0, E e O come P1, E1 e O1 con questa storia autonoma, sempre su 93 composizioni e quattro scenari con riavvii sui cataloghi. Registrare divergenze contro i controlli a calendario comune, senza scegliere il confronto vincente. Confronti aggiuntivi L contro O1, U contro E1, P contro P1 e ciascun controllo rispetto alla versione precedente. Banda simultanea estesa separata.
+
+Riportare anche gli esiti lordi delle coppie su sole date osservabili per entrambi i modelli, con conteggi. Nessuna imputazione dei rendimenti futuri assenti. Distinguere le medie disponibili dalle medie appaiate. Confrontare la validità del segnale distinguendo attesa iniziale e veri veti.
