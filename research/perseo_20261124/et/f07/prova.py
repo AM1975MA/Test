@@ -49,6 +49,17 @@ def choose(t,curves):
         z=np.log(curves[k][i:j+1])
         sc[k]=z[-1]-z[0]-(np.maximum.accumulate(z)-z).max()
     return next(k for k in names if sc[k]>=max(sc.values())-1.e-12),sc
+def misura(t,d,ids,w):
+    r=mo[t];v=r-1;u=v-63
+    if u<0:return np.nan,np.nan
+    def rend(j):
+        if not (d['ok'][u,j] and d['ok'][v,j] and d['op'][u,j]>0 and d['op'][v,j]>0):return np.nan
+        return (d['op'][v,j]+d['div'][u+1:v+1,j].sum())/d['op'][u,j]-1
+    mercato=rend(bm)
+    idx=w[r]>0
+    if not idx.any():return mercato,np.nan
+    ret=[rend(int(j)) for j in ids[r,idx]]
+    return mercato,np.average(ret,weights=w[r,idx])-mercato
 def run(g,s,name,quotas,b=0):
     kk=key(g,s,name,b)
     lag,volume,bp,slip=S[s]
@@ -90,7 +101,7 @@ with ExitStack() as st:
         ids,w,mode,br,cp,shock=(d[g+'_'+k] for k in ['ids','w','mode','br','cap','shock'])
         with np.load(P/f'work/W31/privato/distanze/{g}_I.npz') as z:base=z[m][:,ix]
         dist=base if br.all() else np.where(br[:,None],base,.055)
-        qs={k:np.tile([1.,0.],(82,1)) for k in 'HIFRPMTN'}
+        qs={k:np.tile([1.,0.],(82,1)) for k in 'HIFRPMTNLVDCA'}
         qs['I'][:]=[0.,1.];qs['F'][:]=[.5,.5]
         for s in S:
             run(g,s,'H',qs['H'])
@@ -107,8 +118,14 @@ with ExitStack() as st:
             if not strong:
                 qs['R'][t]=[0,1];qs['P'][t]=[.5,.5];qs['M'][t]=[.5,.5 if positive else 0]
             if not positive:qs['T'][t]=[.5,0]
-            records.append(dict(area=m,gruppo=g,t=t,mese=str(days[mo[t]])[:10],taglio=str(days[idx[t]])[:10] if t>=3 else '',forte=strong,positivo=positive))
-        for z in names[1:]:run(g,'c1',z,qs[z])
+            mk,adv=misura(t,d,ids,w)
+            if mk>0 and adv<=1e-12:
+                qs['L'][t]=[.5,.5];qs['D'][t]=[0.,1.]
+                if adv<-.0072:qs['A'][t]=[.5,.5]
+            if mk<=0:qs['V'][t]=[.5,0]
+            qs['C'][t]=qs['V'][t] if mk<=0 else qs['L'][t]
+            records.append(dict(area=m,gruppo=g,t=t,mercato63=mk,vantaggio=adv,mese=str(days[mo[t]])[:10],taglio=str(days[idx[t]])[:10] if t>=3 else '',forte=strong,positivo=positive))
+        for z in names[1:]+list('LVDCA'):run(g,'c1',z,qs[z])
         curves={z:nav[key(g,'c1',z)] for z in names}
         for t,r in enumerate(records):
             k,sc=choose(t,curves)
@@ -119,14 +136,14 @@ with ExitStack() as st:
         scelte.extend(records)
         run(g,'c1','N',qs['N'])
         for s in list(S)[1:]:
-            for z in 'FRPMTN':run(g,s,z,qs[z])
+            for z in 'FRPMTNLVDCA':run(g,s,z,qs[z])
         if g=='FULL':
             for s in S:
                 for z in qs:run(g,s,z,qs[z],48)
             by_index={v['chiave']:v for v in stats}
-            write('primi',stats)
+
         info(g,len(stats))
-assert len(stats)==len(nav)==len(orders)==1024
+assert len(stats)==len(nav)==len(orders)==1664
 write('esiti',stats);write('decisioni',scelte);write('tagli',controlli)
 np.savez_compressed(U/f'{m}_nav.npz',days=days,**nav)
 np.savez_compressed(U/f'{m}_ordini.npz',**orders)
