@@ -36,7 +36,7 @@ def fit(tab,mo,indice,keep,n):
             if len(sl)>=6:
                 scelta[t]=int(voti[t,1]>voti[t,0]+1e-12)
                 r=scelta[t]
-                fiducia[t]=int(ic[sl,r].mean()>0 and qualita[sl,r].mean()>0)
+                fiducia[t]=int(ic[sl,r].mean()>1e-12 and qualita[sl,r].mean()>1e-12)
         s=np.full((len(nomi),2),np.nan)
         if len(idx)>=12 and len(nomi)>=10:
             w=np.exp2((np.array(idx)-t)[None,:]*np.array([[0.],[1./6]]))
