@@ -1,0 +1,15 @@
+key,url,status,bytes,sha256
+funds20,https://nasdaqtrader.com/content/newsalerts/2020/infocircular/GOVZ%20XJH%20XJR%20XVV%20Circular.pdf,200,530160,7fea134a6f628be4a607c96dbbd8235d22b7ec5b84a346a25ba49d1842180396
+bsmv,https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2021-69,200,59388,32bb4e4998e041ea0350162198139b0052dc2d4cc648d941165426f7543fc6e2
+grag,https://leverageshares.com/us/etfs/leverage-shares-2x-long-grab-daily-etf,HTTP Error 403: Forbidden,0,
+xjh,https://www.cboe.com/us/equities/listings/listed_products/symbols/XJH,200,399087,aadf8765fd612dccbabfa3f50a890e852c31ccb869175c8fb9e304f3adb1e658
+unmatched_JPIB,https://www.dolthub.com/api/v1alpha1/post-no-preference/stocks/master?q=SELECT%20%2A%20FROM%20ohlcv%20WHERE%20date%20BETWEEN%20%272020-09-10%27%20AND%20%272020-09-14%27%20AND%20act_symbol%3D%27JPIB%27,HTTP Error 400: Bad Request,0,
+nas_JPIB,https://api.nasdaq.com/api/quote/JPIB/historical?assetclass=etf&fromdate=2020-09-10&todate=2020-09-14&limit=100,HTTP Error 503: Service Unavailable,0,
+unmatched_XJH,https://www.dolthub.com/api/v1alpha1/post-no-preference/stocks/master?q=SELECT%20%2A%20FROM%20ohlcv%20WHERE%20date%20BETWEEN%20%272020-09-25%27%20AND%20%272020-09-30%27%20AND%20act_symbol%3D%27XJH%27,The read operation timed out,0,
+nas_XJH,https://api.nasdaq.com/api/quote/XJH/historical?assetclass=etf&fromdate=2020-09-25&todate=2020-09-30&limit=100,HTTP Error 503: Service Unavailable,0,
+unmatched_XJR,https://www.dolthub.com/api/v1alpha1/post-no-preference/stocks/master?q=SELECT%20%2A%20FROM%20ohlcv%20WHERE%20date%20BETWEEN%20%272020-09-25%27%20AND%20%272020-09-30%27%20AND%20act_symbol%3D%27XJR%27,The read operation timed out,0,
+nas_XJR,https://api.nasdaq.com/api/quote/XJR/historical?assetclass=etf&fromdate=2020-09-25&todate=2020-09-30&limit=100,HTTP Error 503: Service Unavailable,0,
+unmatched_BSMV,https://www.dolthub.com/api/v1alpha1/post-no-preference/stocks/master?q=SELECT%20%2A%20FROM%20ohlcv%20WHERE%20date%20BETWEEN%20%272021-09-22%27%20AND%20%272021-10-26%27%20AND%20act_symbol%3D%27BSMV%27,The read operation timed out,0,
+nas_BSMV,https://api.nasdaq.com/api/quote/BSMV/historical?assetclass=etf&fromdate=2021-09-22&todate=2021-10-26&limit=100,HTTP Error 503: Service Unavailable,0,
+unmatched_FLSP,https://www.dolthub.com/api/v1alpha1/post-no-preference/stocks/master?q=SELECT%20%2A%20FROM%20ohlcv%20WHERE%20date%20BETWEEN%20%272021-08-06%27%20AND%20%272021-08-13%27%20AND%20act_symbol%3D%27FLSP%27,The read operation timed out,0,
+nas_FLSP,https://api.nasdaq.com/api/quote/FLSP/historical?assetclass=etf&fromdate=2021-08-06&todate=2021-08-13&limit=100,HTTP Error 503: Service Unavailable,0,

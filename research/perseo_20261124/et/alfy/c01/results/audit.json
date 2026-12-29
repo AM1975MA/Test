@@ -1,0 +1,60 @@
+{
+  "USA": {
+    "windows": 850,
+    "missing": 31,
+    "new_span_gaps": 32989,
+    "source_codes": {
+      "1": 1182241,
+      "2": 3,
+      "3": 54866,
+      "4": 27,
+      "5": 794
+    },
+    "live_rows": 1624,
+    "live_edits": 821,
+    "sep22_old_gaps": 795,
+    "sep22_remaining": 1,
+    "liquid_after_reference": 855.0,
+    "recovered_screened": 1152452,
+    "recovered_not_screened": 85479
+  },
+  "TR": {
+    "windows": 4489,
+    "missing": 494,
+    "new_span_gaps": 6002,
+    "source_codes": {
+      "1": 6821,
+      "2": 2841,
+      "3": 219,
+      "5": 222,
+      "6": 96,
+      "7": 20535
+    }
+  },
+  "EU": {
+    "windows": 6495,
+    "missing": 2412,
+    "new_span_gaps": 20179,
+    "source_codes": {
+      "1": 6875,
+      "2": 2841,
+      "3": 1683,
+      "5": 222,
+      "6": 96,
+      "7": 20535
+    }
+  },
+  "verification": {
+    "checked_means": 929,
+    "original_flags": 948,
+    "now_pass": 896,
+    "before": 55,
+    "validated_history": 807,
+    "ariva_funds": 101,
+    "ariva_bars": 4859,
+    "ariva_months": 225,
+    "ariva_venue_rejections": 72,
+    "intraday_before_termination": 50,
+    "intraday_after_or_at_termination": 0
+  }
+}

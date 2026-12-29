@@ -1,0 +1,2 @@
+key,url,status,bytes,sha256
+dltidx,https://registers.esma.europa.eu/solr/esma_registers_firds_files/select?q=file_name:DLTINS_*&rows=10000&wt=json,200,2730809,b75605a98aa03c7c65708000efe401ec5c5494a0e1bae1da81d65d9d578eddab

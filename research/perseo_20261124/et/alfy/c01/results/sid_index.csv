@@ -1,0 +1,7 @@
+key,url,status,bytes,sha256
+ohlcv,https://huggingface.co/api/datasets/siddharthmb/stocks-ohlcv,200,603,a2cfb86eaa110340275837319c46e417ff62ab6e1e885287dd72c305139737a5
+symbols,https://huggingface.co/api/datasets/siddharthmb/stocks-symbols,200,601,a3c8bede677f3e78cb97eb1efba8de6d890966c3d3f0df8bac9ce429421d838b
+splits,https://huggingface.co/api/datasets/siddharthmb/stocks-splits,200,597,e32b4a19ebaebe4df125b4455ba51fd75e274877a3c1f9b290284b5d0e80f685
+ohlcvtree,https://huggingface.co/api/datasets/siddharthmb/stocks-ohlcv/tree/main,200,398,a2875cdf5b0e7e58131c6d7c6b63e9c3bec8aea25b80e6f4e76b1083efbe0f96
+symbolstree,https://huggingface.co/api/datasets/siddharthmb/stocks-symbols/tree/main,200,202,3dc286d9c6c46787d921c582b6e480b88bee34fc77ac200bcad4a0b880452ae4
+splitstree,https://huggingface.co/api/datasets/siddharthmb/stocks-splits/tree/main,200,200,87be3f59dea5c3f252d7a3694603074f62409dd276661381c308b3fc89e2f293

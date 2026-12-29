@@ -1,0 +1,6 @@
+key,url,status,bytes,sha256
+splitfile,https://huggingface.co/datasets/siddharthmb/stocks-splits/resolve/main/split.csv,200,109667,5d41bf99dfcf47fde511837fe9c48f8885ec9bda1f4450f7c0f0ef32f800716b
+symfile,https://huggingface.co/datasets/siddharthmb/stocks-symbols/resolve/main/symbol.csv,200,2230769,35464a0dad9ac57e6abe0cedf4b6011c5bb6141a6d87e4dea5bffa369115b9f8
+dolt_dividend,https://www.dolthub.com/api/v1alpha1/post-no-preference/stocks/master?q=SELECT%20%2A%20FROM%20dividend%20ORDER%20BY%20ex_date%20DESC%20LIMIT%2010,The read operation timed out,0,
+dolt_split,https://www.dolthub.com/api/v1alpha1/post-no-preference/stocks/master?q=SELECT%20%2A%20FROM%20split%20ORDER%20BY%20ex_date%20DESC%20LIMIT%2010,The read operation timed out,0,
+dolt_ohlcv,https://www.dolthub.com/api/v1alpha1/post-no-preference/stocks/master?q=SELECT%20%2A%20FROM%20ohlcv%20ORDER%20BY%20date%20DESC%20LIMIT%2010,200,1847,2313c3e6639e3d5c630c706a4f91a07774465a2f4192334d811f8f6725395669

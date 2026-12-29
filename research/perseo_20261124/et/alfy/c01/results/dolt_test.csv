@@ -1,0 +1,6 @@
+key,url,status,bytes,sha256
+dprice,https://www.dolthub.com/api/v1alpha1/post-no-preference/stocks/master?q=SELECT%20%2A%20FROM%20ohlcv%20WHERE%20date%3D%272026-03-06%27%20LIMIT%2020000,200,127207,d40da8fd91f8f60f3860bb7329f6f60abe74b918245f63ae785875c7f15c5e7d
+ddiv,https://www.dolthub.com/api/v1alpha1/post-no-preference/stocks/master?q=SELECT%20%2A%20FROM%20dividend%20WHERE%20ex_date%20BETWEEN%20%272026-01-01%27%20AND%20%272026-02-28%27%20LIMIT%205000,200,64148,0e5495af5147c3b023dce1593d1d7236b233fd545409d7409cbb5743cfb3c4a0
+ddes,https://www.dolthub.com/api/v1alpha1/post-no-preference/stocks/master?q=DESCRIBE%20dividend,200,790,faa806d4f4287da7e6650369afadb2fc340cabd018c161df6d03f9a6e400cf02
+sd,https://www.dolthub.com/api/v1alpha1/post-no-preference/stocks/master?q=SELECT%20%2A%20FROM%20split%20WHERE%20ex_date%20BETWEEN%20%272026-01-01%27%20AND%20%272026-11-02%27%20LIMIT%205000,The read operation timed out,0,
+etfdaily,https://www.dolthub.com/api/v1alpha1/post-no-preference/stocks/master?q=SELECT%20o.%2A%20FROM%20ohlcv%20o%20INNER%20JOIN%20symbol%20s%20ON%20s.act_symbol%3Do.act_symbol%20WHERE%20o.date%3D%272026-03-06%27%20AND%20s.is_etf%3D1%20LIMIT%2010000,The read operation timed out,0,
