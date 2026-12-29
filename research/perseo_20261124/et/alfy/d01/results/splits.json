@@ -1,0 +1,48 @@
+{
+  "old": 128,
+  "missing_row": 20,
+  "original": {
+    "confirmed": 101,
+    "wrong_date": 18,
+    "not_ETF": 6,
+    "different_instrument": 3
+  },
+  "additional": 51,
+  "new": {
+    "confirmed": 41,
+    "not_ETF": 7,
+    "different_instrument": 3
+  },
+  "all": {
+    "price_only": 330,
+    "confirmed": 152,
+    "wrong_date": 19,
+    "not_ETF": 13,
+    "different_instrument": 9
+  },
+  "documents": 62,
+  "unique_ETF_actions": 152,
+  "confirmed_extra_dates": 1,
+  "archive": {
+    "missing": 130,
+    "raw_compatible": 19,
+    "uncertain": 2,
+    "smooth_compatible": 1
+  },
+  "latest": {
+    "raw_compatible": 120,
+    "missing": 29,
+    "uncertain": 2,
+    "smooth_compatible": 1
+  },
+  "no_prices": 2,
+  "no_external": 25,
+  "uncertain": 79,
+  "by_original": {
+    "smooth_compatible": 99,
+    "missing": 48,
+    "raw_compatible": 3,
+    "uncertain": 2
+  },
+  "incompatible": 0
+}

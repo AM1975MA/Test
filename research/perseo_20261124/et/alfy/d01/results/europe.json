@@ -1,0 +1,49 @@
+{
+  "TR": {
+    "rows": 2537314,
+    "unique": 1838,
+    "unknown": 21697,
+    "candidate_distribution_unknown": 4676,
+    "payments": 10555,
+    "price_test": 2500752,
+    "discrepancy": 1,
+    "large_jump": 2,
+    "split_in_source": 0,
+    "unmarked": 2,
+    "median_ready": 149.0,
+    "median_sensitive": 149.0,
+    "ready_loss": 184,
+    "intraday_matched": 86214,
+    "unit_alert_pairs": 152,
+    "unit_alert_ids": 2
+  },
+  "EU": {
+    "rows": 2987716,
+    "unique": 2440,
+    "unknown": 22974,
+    "candidate_distribution_unknown": 5235,
+    "payments": 13115,
+    "price_test": 2948398,
+    "discrepancy": 1,
+    "large_jump": 4,
+    "split_in_source": 0,
+    "unmarked": 2,
+    "median_ready": 156.0,
+    "median_sensitive": 156.0,
+    "ready_loss": 184,
+    "intraday_matched": 96480,
+    "unit_alert_pairs": 152,
+    "unit_alert_ids": 2
+  },
+  "540J": {
+    "pre_whole": 928,
+    "pre_total": 928
+  },
+  "SPYI": {
+    "close_20": 10.319999694824219,
+    "close_23": 10.312000274658203,
+    "pre_whole": 1793,
+    "pre_total": 1793,
+    "adv21": 7324709.143205688
+  }
+}

@@ -1,0 +1,4 @@
+source,confirmed,different_instrument,not_ETF,price_only,wrong_date
+01C_pending,101,3,6,0,18
+01C_plausible,10,3,0,330,1
+new,41,3,7,0,0

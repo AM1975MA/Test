@@ -1,0 +1,21 @@
+{
+  "doc_fer2": "https://www.amundietf.de/pdfDocuments/download/b9fc3754-370b-4c2c-bbbe-381a7ace840f/NoticeToShareholders_FR0010754127_DEU_DEU_20231025.pdf",
+  "doc_p55": "https://www.amundietf.it/pdfDocuments/download/604539d2-53e1-481f-90a1-eeb413782542/NoticeToShareholders_FR0010754135_ITA_ITA_20231025.pdf",
+  "doc_p56": "https://www.amundietf.de/pdfDocuments/download/ba03a292-a048-4ba6-8761-75bcc39caf24/NoticeToShareholders_FR0010754143_DEU_DEU_20231025.pdf",
+  "doc_p57": "https://www.amundietf.it/pdfDocuments/download/79fc444d-be5a-4e62-83b0-9c3bcdb8dc26/NoticeToShareholders_FR0010754168_ITA_ITA_20231025.pdf",
+  "doc_p58": "https://www.amundietf.it/pdfDocuments/download/9476126e-2c2d-49f9-bfa6-11b70c89a1b2/NoticeToShareholders_FR0010754176_ITA_ITA_20231025.pdf",
+  "doc_p59": "https://europe.ark-funds.com/wp-content/uploads/2025/02/Press-Release-Rize-Digital-Payments-Economy-Fund-Closure.pdf",
+  "doc_us7": "https://www.direxion.com/uploads/direxion-closing-three-etfs.pdf",
+  "doc_us8": "https://www.globalxetfs.com/content/files/BFIT-497K.pdf",
+  "doc_us1": "https://www.ishares.com/us/literature/press-release/ibonds-terminations-101724.pdf",
+  "doc_gxl": "https://www.nasdaq.com/press-release/global-x-etfs-to-liquidate-19-etfs-2024-01-19",
+  "doc_bs7": "https://www.ishares.com/us/literature/prospectus/p-ishares-trust-global-and-us-broad-4-30.pdf",
+  "doc_bs13": "https://www.bny.com/assets/investments/im/documents/manual/press-releases/05.19.2026%20BNY%20Mellon%20ETF%20Trust-%20FINAL%20Press%20Release%20Equity%20Index%20ETFs%20Forward%20Share%20Splits.pdf",
+  "doc_ib23": "https://www.ishares.com/us/products/closed-funds/updates?dataType=fund&fileName=iShares-iBonds-2025-Term-High-Yield-and-Income-ETF_fund&fileType=xls",
+  "doc_ar3": "https://www.sec.gov/Archives/edgar/data/1424958/000119312526037667/d80567d497.htm",
+  "doc_bdg": "https://www.justetf.com/es/etf-profile.html?isin=FR0010754127",
+  "closed": "https://www.ishares.com/us/products/closed-funds/updates",
+  "sstate": "https://www.ssga.com/us/en/intermediary/resources/documents/fund-closures",
+  "qs1": "https://huggingface.co/datasets/Quotelinks/stock-splits/resolve/main/stock-splits.csv",
+  "qs2": "https://huggingface.co/datasets/Quotelinks/reverse-stock-splits/resolve/main/reverse-stock-splits.csv"
+}

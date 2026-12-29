@@ -1,0 +1,22 @@
+{
+  "prior_conflict": 83,
+  "reviewed": 83,
+  "matches_second_parse": 83,
+  "matches_product": 34,
+  "scale_checks": 46,
+  "after_cutoff_scale": 27,
+  "roughly_double": 63,
+  "per_issuer": {
+    "StateStreet": 31,
+    "iShares": 52
+  },
+  "queries_covered": 3474,
+  "recent_rows": 10876,
+  "added_vendor": 7798,
+  "new_conflict": 1,
+  "issuer_override": 1,
+  "basis_review": 0,
+  "quarantine": 0,
+  "available_research": 68099,
+  "certified_for_decision": 0
+}

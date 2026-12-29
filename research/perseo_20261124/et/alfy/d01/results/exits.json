@@ -1,0 +1,33 @@
+{
+  "USA": {
+    "registered": 899,
+    "unambiguous_link": 793,
+    "any_trade": 792,
+    "outside_01C": 462,
+    "historical_rows": 466269,
+    "directly_priced": 85,
+    "cash_settlement": 85,
+    "paired_issuer_archive": 81,
+    "close_match": 72,
+    "notices_with_date": 107,
+    "observed_with_notice": 106,
+    "exact_month_with_notice": 83,
+    "month_and_price": 82,
+    "pending_899": 817,
+    "ambiguous_dates": 4
+  },
+  "XETRA": {
+    "registered": 77,
+    "TR_overlap": 0,
+    "TR_absent_last_snapshot": 0,
+    "outside_most_recent": 604,
+    "reported_after_termination": 17,
+    "any_trade": 50,
+    "issuer_last_day": 6,
+    "wrong_venue": 24,
+    "no_profile": 65,
+    "after_issuer_date": 6,
+    "exact_price": 0,
+    "unknown_price": 77
+  }
+}
