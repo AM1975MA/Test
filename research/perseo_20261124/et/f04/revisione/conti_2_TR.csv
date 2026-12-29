@@ -1,0 +1,5 @@
+area,ritardo,scenario,cassa,percorsi,richieste,acquisti,ordini,sedute,errore_NAV,residuo_minimo,prezzo_precedente_non_verificabile,prezzo_precedente_diverso,barre_incomplete,stop_immediati,uscite_con_slittamento_differito,oltre_volume,oltre_cap
+TR,2,cap_rit,mediana,156,43408,39247,81890,271752,7.27595761418e-12,0.0696567488087,0,0,935,6741,806,2083,8979
+TR,2,cap_rit,prenotata,156,44541,39535,82884,271752,7.27595761418e-12,0.0368973354016,0,0,0,6649,766,0,0
+TR,2,vol1,mediana,156,46330,41628,94821,271752,3.63797880709e-12,0.0566150312329,0,0,726,6093,3710,1020,23550
+TR,2,vol1,prenotata,156,47168,41209,91039,271752,3.63797880709e-12,0.0699593175427,0,0,0,6060,2870,0,0

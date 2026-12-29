@@ -1,0 +1,42 @@
+sigla,livello,verifica,riscontro
+ET01,lacuna,Rinvii collettivi a una lacuna. Manca una prova individuale.,origini/README.md
+ET02,lacuna,Due usi di et2 nel codice riguardano ExtraTrees. Manca una prova individuale.,origini/README.md
+ET03,lacuna,Nessuna fonte primaria attribuibile a ET03 nel perimetro esaminato.,origini/README.md
+ET04,lacuna,Nessuna fonte primaria attribuibile a ET04 nel perimetro esaminato.,origini/README.md
+ET05,ricalcolo parziale,"Capitale, CAGR e perdita massima su 339 percorsi e 1695 rendimenti annuali dai saldi congelati.",origini/ricalcoli.csv
+ET06,ricalcolo parziale,"Capitale, CAGR e perdita massima su 108 percorsi e 540 rendimenti annuali dai saldi congelati.",origini/ricalcoli.csv
+ET07,ricalcolo parziale,"Capitale, CAGR e perdita massima su 825 percorsi e 3630 rendimenti annuali dai saldi congelati.",origini/ricalcoli.csv
+ET08,ricalcolo parziale,"Capitale, CAGR e perdita massima su 144 percorsi e 720 rendimenti annuali dai saldi congelati.",origini/ricalcoli.csv
+ET09,ricalcolo parziale,"Capitale, CAGR e perdita massima su 120 percorsi e 600 rendimenti annuali dai saldi congelati.",origini/ricalcoli.csv
+OLC38,rieseguita da input congelati,Fattori europei F1–F3 e verifica indipendente sullo snapshot compatto. Concordano 10 tabelle.,origini/repliche.csv
+OLC40,ricalcolo parziale,Filtro storico per 9 ETF a distribuzione rieseguito. La sigla ricorre nel codice del filtro. Manca un verbale autonomo. Concordano 2 tabelle.,origini/repliche.csv
+OLC47,ricalcolo parziale,Primo stadio di OLC47. Composizione dei mesi e annualizzazione su 42 righe.,origini/ricalcoli.csv
+OLC48,ricalcolo parziale,"Verificati errori di previsione, fattori mensili e 192 scelte di maturità.",origini/ricalcoli.csv
+OLC49,solo documentale,"Il foglio NOTE, cella B2 di OLC50, cita ETF_OLC49_EU_RISK_20261105. Protocollo e risultati individuali ancora mancanti.",origini/README.md
+OLC50,ricalcolo parziale,CAGR su 40 combinazioni e differenze rispetto al 50/50 europeo.,origini/ricalcoli.csv
+OLC51,ricalcolo parziale,"Differenze di costo e di rendimento, CAGR 2021–24 su 22 combinazioni.",origini/ricalcoli.csv
+OLC52,ricalcolo parziale,CAGR di sei politiche EU dai rendimenti annui del foglio dei risultati.,origini/ricalcoli.csv
+OLC54,ricalcolo parziale,CAGR di cinque politiche per mercato in EU e USA.,origini/ricalcoli.csv
+OLC59,ricalcolo parziale,"183 righe, 15 possibili corrispondenze con proxy. Nessuna quotazione di sede attestata.",origini/ricalcoli.csv
+OLC77,rieseguita da input congelati,Predizioni a 125 sedute e struttura della coppia. Concordano 3 tabelle.,origini/repliche.csv
+OLC78,rieseguita da input congelati,Selezione delle variabili su orizzonti brevi. Concordano 4 tabelle.,origini/repliche.csv
+OLC79,rieseguita da input congelati,Confronto degli orizzonti brevi e controllo del segno. Concordano 4 tabelle.,origini/repliche.csv
+OLC80,ricalcolo parziale,72 righe di metriche dai rendimenti giornalieri originali.,origini/ricalcoli.csv
+OLC81,rieseguita da input congelati,"Allocazione dei primi due, contabilità e diagnostica. Concordano 9 tabelle.",origini/repliche.csv
+OLC82,rieseguita da input congelati,"Allocatore a breve orizzonte, previsioni, pesi e conti. Concordano 9 tabelle.",origini/repliche.csv
+OLC83,rieseguita da input congelati,"Allocazione fra 0 e 100%, previsioni, pesi e conti. Concordano 8 tabelle.",origini/repliche.csv
+OLC84,rieseguita da input congelati,"Allocatore aggressivo, analisi degli eventi e seguito. Esclusi due riepiloghi ausiliari. Concordano 19 tabelle.",origini/repliche.csv
+OLC85,rieseguita da input congelati,"Affidabilità, utilità e analisi degli errori. Concordano 14 tabelle.",origini/repliche.csv
+OLC86,rieseguita da input congelati,Affidabilità sulle code ed estensioni. Escluso un intervallo supplementare. Concordano 22 tabelle.,origini/repliche.csv
+OLC87,rieseguita da input congelati,"Test di segno su 90 eventi USA. Escluse le permutazioni, il registro e un riepilogo. Concordano 4 tabelle.",origini/repliche.csv
+OLC88,rieseguita da input congelati,Prezzi EIA e segno. Il ritardo di pubblicazione è ipotetico. Concordano 5 tabelle.,origini/repliche.csv
+OLC89,rieseguita da input congelati,Audit della disponibilità dei dati futures. Acquisizione a monte esclusa. Concordano 5 tabelle.,origini/repliche.csv
+OLC90,rieseguita da input congelati,Filtro di errore sui futures. Catalogo e dati di mercato congelati. Concordano 8 tabelle.,origini/repliche.csv
+OLC93,ricalcolo parziale,36 righe di metriche dai rendimenti giornalieri USA.,origini/ricalcoli.csv
+OLC97,ricalcolo parziale,"240 righe di metriche dai rendimenti delle varianti principale, B, C e D.",origini/ricalcoli.csv
+OLC100,ricalcolo parziale,"Composizione agosto–ottobre di sei percorsi, tre per mercato.",origini/ricalcoli.csv
+OLC101,ricalcolo parziale,Conti nativi e prudenti. Riprodotti CAGR e perdite massime di 80 percorsi.,origini/ricalcoli.csv
+OLC102,ricalcolo parziale,CAGR e perdite massime di 76 percorsi dai saldi giornalieri.,origini/ricalcoli.csv
+OLC103,ricalcolo parziale,CAGR e perdite massime di 48 percorsi dai saldi giornalieri.,origini/ricalcoli.csv
+OLC106,rieseguita da input congelati,"Diagnostica su 20 percorsi, comprese le quattro repliche del riferimento. Esclusi sei prospetti accessori. Concordano 42 tabelle.",origini/repliche.csv
+OLC107,rieseguita da input congelati,"Simulazione dei 200 percorsi, nessuno supera le soglie. Esclusi otto prospetti indipendenti o accessori. Concordano 803 tabelle.",origini/repliche.csv

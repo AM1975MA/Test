@@ -1,0 +1,5 @@
+area,ritardo,scenario,cassa,percorsi,richieste,acquisti,ordini,sedute,errore_NAV,residuo_minimo,prezzo_precedente_non_verificabile,prezzo_precedente_diverso,barre_incomplete,stop_immediati,uscite_con_slittamento_differito,oltre_volume,oltre_cap
+USA,2,cap_rit,mediana,156,39727,35137,70645,268008,0,0.611590486136,0,0,0,7833,0,0,13
+USA,2,cap_rit,prenotata,156,39729,35139,70647,268008,0,0.611590486136,0,0,0,7833,0,0,0
+USA,2,vol1,mediana,156,39456,34892,70640,268008,0,0.330457161037,0,0,0,7831,7,0,353
+USA,2,vol1,prenotata,156,39485,34927,70641,268008,0,1.12187768311,0,0,0,7831,7,0,0
