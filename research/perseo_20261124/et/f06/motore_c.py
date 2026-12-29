@@ -3,13 +3,13 @@ import numpy as np
 from math import floor
 FILL=np.dtype([('day','<u2'),('id','<u2'),('qty','<f8'),('price','<f8'),('fee','<f8'),('stop','u1')])
 def prepara(market,arrays,vol):
-    def simula(m,ids,w,mode,dist,cap,start,end,lag=0,bp=15,slip=0,intere=0,volume=0,shock=True,nominale=None,metodo="C",passivo=False,registro=None,variante="C",eventi=None,blocca_prezzo=False,vincolo='',singolo=None,prudente=True):
+    def simula(m,ids,w,mode,dist,cap,start,end,lag=0,bp=15,slip=0,intere=0,volume=0,shock=True,nominale=None,metodo="C",passivo=False,registro=None,variante="C",eventi=None,blocca_prezzo=False,vincolo='',singolo=None,prudente=True,escludi=(),fisso=1,dopo=False):
         """Output NAV locale, movimenti con giorno assoluto, numero di richieste d'acquisto ridotte per volume."""
         if nominale is None: nominale=(m=='TR' and bool(intere))
         assert metodo=="C" and variante in ("C","G","E","D","ED","V","Q")
         post=variante!="C"
         ingresso=variante in ("E","ED")
-        differito=variante in ("D","ED")
+        differito=dopo or variante in ("D","ED")
         misure=dict(anticipati=0,prima_bloccata=0,scadenze=0,confermati=0,nuovi=0,nuovi_stop=0,nuovi_gap=0,extra_due=0,attivi_max=0,senza_pc=0,no_riesame=0,uscite_coda=0)
         assert vincolo in ('','J','K','X')
         watch={};cost={};impediti=set()
@@ -175,16 +175,16 @@ def prepara(market,arrays,vol):
                 qty={}
                 if p and requests:
                     mass=sum(u*c for u,c in requests.values())
-                    ratio=min(1.,max(0.,(budget-len(requests))/mass))
+                    ratio=min(1.,max(0.,(budget-fisso*len(requests))/mass))
                     for j,(u,c) in requests.items():
                         num=floor(u*ratio)
                         if num:
-                            budget-=1+num*c
+                            budget-=fisso+num*c
                             qty[j]=num
                     if ratio<1.:
                         for j in sorted(requests,key=lambda j:(-(requests[j][0]*ratio-qty.get(j,0)),j)):
                             u,c=requests[j]
-                            extra=c+(j not in qty)
+                            extra=c+fisso*(j not in qty)
                             if qty.get(j,0)<u and extra<=budget:
                                 qty[j]=qty.get(j,0)+1
                                 budget-=extra
@@ -195,7 +195,7 @@ def prepara(market,arrays,vol):
                             if j in qty:obslog[5]+=1
                 else:
                     for j,(u,c) in requests.items():
-                        amount=1+u*c
+                        amount=fisso+u*c
                         if amount<=budget:
                             budget-=amount
                             qty[j]=u
@@ -204,14 +204,14 @@ def prepara(market,arrays,vol):
                             force=True
                 assert budget>=-1.e-7
                 if requests:
-                    assert abs(cash-budget-sum(1+requests[j][1]*u for j,u in qty.items()))<1e-6
-                    drift=max(drift,abs(cash-budget-sum(1+requests[j][1]*u for j,u in qty.items())))
+                    assert abs(cash-budget-sum(fisso+requests[j][1]*u for j,u in qty.items()))<1e-6
+                    drift=max(drift,abs(cash-budget-sum(fisso+requests[j][1]*u for j,u in qty.items())))
                     if registro is not None:registro.update(qty)
             for j in sorted(target,key=lambda j:(target[j]>pos.get(j,0.),j)):
                 old=pos.get(j,0.)
                 wanted=target[j]-old
                 if wanted>0 and metodo!="V":
-                    if j not in qty or not obs[k,j] or op[k,j]>pc[k,j]*1.02:
+                    if j not in qty or (k,j) in escludi or not obs[k,j] or op[k,j]>pc[k,j]*1.02:
                         if j in qty:
                             obslog[0]+=1
                             if (variante=="Q" or blocca_prezzo) and obs[k,j] and op[k,j]>pc[k,j]*1.02:misure["no_riesame"]+=1
@@ -238,7 +238,7 @@ def prepara(market,arrays,vol):
                 if j in urgent:
                     px*=1.-slip/10000.
                     misure['uscite_coda']+=1
-                fee=1.+abs(delta*px)*rate
+                fee=fisso+abs(delta*px)*rate
                 if delta>0 and delta*px+fee>cash+1.e-9:
                     assert metodo=="V"
                     blocked+=1
@@ -275,7 +275,7 @@ def prepara(market,arrays,vol):
                 if eventi is not None:eventi.append((k,j,"stop_nuovo" if j in acquisti else "stop",int(op[k,j]<=barrier),ref,raw))
                 num=0 if differito else fill(j,pos[j])
                 if num>0:
-                    fee=1.+num*px*rate
+                    fee=fisso+num*px*rate
                     records.append((k,j,-num,px,fee,1))
                     cash+=num*px-fee
                     pos[j]-=num
