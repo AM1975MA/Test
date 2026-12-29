@@ -52,4 +52,4 @@ Il file privato `privato/piani_ricalibrati.csv` è destinato soltanto a W19 nell
 
 Per rendere verificabile la disponibilità in avanti servono versioni archiviate al momento della decisione, orari di ricezione, calendario di ciascuna sede e conferme di negoziabilità datate. Prima della prima osservazione occorre congelare gli insiemi e il criterio delle metà. Un nuovo titolo richiede una regola di ingresso stabilita prima dell'uso. Le revisioni successive vanno confrontate a parte e non devono sovrascrivere la versione originaria.
 
-Il codice produce date_rischio.csv. Le tre tabelle pubblicate sono lo stesso file separato per area.
+Il codice produce date_rischio.csv e le tre tabelle separate per area.

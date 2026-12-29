@@ -44,6 +44,7 @@ for m in ['EU','TR','USA']:
     traces.append(trace)
     summaries.append(dict(area=m,sedute=len(days),sfasate=trace.sfasate.sum(),USA_piu_recente=(us.index[jj]>ds[ii]).sum(),USA_piu_remota=(us.index[jj]<ds[ii]).sum(),massimo_giorni=(days-us.index[jj]).days.max(),scarti_g=0,scarti_g7=0,aperture_diverse=(ds1|ds2).sum(),limiti_attivi=(g<1).sum(),diverse_se_USA_neutra=(active(neutral)!=g).sum(),diverse_se_USA_ritardata=(active(slow)!=g).sum()))
 pd.concat(traces).to_csv(out/'date_rischio.csv',index=False)
+for regione, quadro in pd.concat(traces).groupby('area'):quadro.to_csv(out/f'date_rischio_{regione}.csv', index=False)
 v=pd.DataFrame(summaries)
 print(v.to_string(index=False),flush=True)
 v.to_csv(out/'rischio.csv',index=False)
