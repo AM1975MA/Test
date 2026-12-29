@@ -1,0 +1,5 @@
+# F18 · Supplemento sulla comparabilità
+
+30 dicembre 2026 · Successivo a [Riesame](RIESAME.md). Nei 22 ordinari TR la prima sostituzione di B e M coinvolge in 18 casi un secondo ETF di Z non classificato. Il valore mancante era esplicitamente ammesso dal piano e trattato come inferiore a qualsiasi punteggio. Essere fuori dal filtro non significa avere una previsione sfavorevole.
+
+Ripetere le sostituzioni di B, M e S con lo stesso modello, rispettivamente come b, m e s, imponendo anche un punteggio finito per il secondo ETF di Z da sostituire. Ricomporre p da s ed E. Non toccare l’esposizione, il primo ETF, i tempi di ritorno a Z, i pesi o le regole del simulatore. Applicare a tutti i 93 gruppi nei quattro scenari e alle ripartenze. Usare le verifiche di saldo e cronologia adattate al vincolo. Confrontare i dieci criteri contro Z e g e le varianti originarie. Nuove bande simultanee per il supplemento. Esplorativo anche se migliora, senza ulteriori tarature o ridefinizione dell’ipotesi principale.
