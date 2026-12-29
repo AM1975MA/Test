@@ -1,0 +1,17 @@
+seed: 42
+simulations: 100
+assets: 64
+days: 1008
+horizons: [5, 21]
+first_train: 252
+first_test: 504
+refit: 126
+alpha: 1000.0
+top: 10
+family_error: 0.05
+adv_min: 1000000.0
+clone_corr: 0.98
+pca_components: 3
+commission_bps: 5.0
+stress: [1, 2, 3]
+currency: {TR: EUR, USA: USD, EU: EUR}

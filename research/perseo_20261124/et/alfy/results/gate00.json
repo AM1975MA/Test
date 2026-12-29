@@ -1,0 +1,22 @@
+{
+  "pass": true,
+  "hashes": {
+    "PIANO.md": "bc9d8ed45d3cf5c82c917cd51e0dae00b544348400297b0799dc395c64a26e70",
+    "config.yaml": "c2eaf17f131138367347fcf805bdbbfd0f69c07f7edcc8ffe795162943ba381b",
+    "results/00_seeds.csv": "1f87bbadb1aa3b0b0065be9e984fc233a236c5e840ffd7fe4f96b0d5bd4667d7",
+    "results/00_tests.csv": "7d0a44c3df375c3ef26cab766b2105f4c7fb73e68e0046bf9a46e2c02c4a3e9f",
+    "results/00_tests.txt": "129a2f8228a7ca2aeb057eb04c3891e1f73d14a56254eaa255ae41cc48b456a6",
+    "run.py": "af64c3d002c19297555a6a362715b47e5bd67321bd439a65aee9429197b43723",
+    "src/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "src/costs.py": "25ac4a9c63c990a094b9b8281610ce276cf8b61c31eacdbb1923fe03f73cd450",
+    "src/data.py": "970ba29fe01dfc04b5e7b9730a3b1da4f47e89fbdbab0aac46b23d9a028e933e",
+    "src/features.py": "47c5ab5c5e020cb2e2a6f428c011187765e18def0e0e855e61088dcce0d063a3",
+    "src/gates.py": "9c73e19c0c3ab310b879f24b606fbf7d0be74dbb008ecda99a386e4b3306b333",
+    "src/noise.py": "1d8abc88e9356220d5e65b6c19399076d3f5c7fb1a6ae2294688cf867f5a2f7d",
+    "src/pipeline.py": "0d241226df311a4c30ed791efd32ce52ea97a9cd207870676c6718c77dc52a3c",
+    "src/targets.py": "b3c2869f6c0bd3cd94595006844a0f3ad8a4a1d8da143dc65279e6d8ed4f5e3f",
+    "src/universe.py": "d12a65d5cde2562bbe379b665edee5e3c5e6cd658c47aeff47eba218ea18ca74",
+    "src/validation.py": "893057982e9ba774f848cdcd74f8db2ab7050b9d3e2b51fb30c2267125433f8b",
+    "tests/test_causal.py": "25bd01870f7e7e901b8576480c2a49baf6261b24820bcd7a8a9b69f8fe5d0dd0"
+  }
+}
