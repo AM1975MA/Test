@@ -1,0 +1,32 @@
+{
+  "XETRA": {
+    "extended": {
+      "gaps": 17767,
+      "price_candidate": 2169,
+      "valid_geometry_only": 223
+    },
+    "previous": {
+      "gaps": 2412,
+      "price_candidate": 421,
+      "valid_geometry_only": 122
+    }
+  },
+  "USA": {
+    "extended": {
+      "gaps": 32958,
+      "price_candidate": 28696,
+      "valid_geometry_only": 10637
+    },
+    "previous": {
+      "gaps": 31,
+      "price_candidate": 6,
+      "valid_geometry_only": 3
+    }
+  },
+  "xetra_rows": 3204562,
+  "usa_rows": 4652216,
+  "verified_files": 272,
+  "verified_ariva_months": 225,
+  "gate": "RESEARCH_ONLY",
+  "ALFY_02": "BLOCKED"
+}

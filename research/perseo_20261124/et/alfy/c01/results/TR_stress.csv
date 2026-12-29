@@ -1,0 +1,5 @@
+scenario,n_liquid_948,n_ready_948,median_post_clone,empty,empty_within_211,min_211,median_211
+complete,896,807,85.0,23,0,58,80.0
+no_6_7,805,720,82.0,23,0,50,73.0
+dual_only,270,206,67.0,23,0,19,24.0
+no_repair,55,0,66.0,237,211,0,0.0
