@@ -1,0 +1,10 @@
+# F10B · Il rientro dipende dalla forza relativa di lungo periodo?
+
+29 dicembre 2026. Estensione esplorativa registrata dopo la lettura di TR in F10 e prima di questi nuovi esiti. La valutazione primaria di F resta invariata. Le stime teoriche TR hanno poche conferme fino a novembre 2023, 5 su 33 attivazioni contro 35 su 63 dal 2024. È già noto che G restituisce parte del vantaggio iniziale di J, mentre il rientro completo D protegge meglio i mesi di forte salita ma penalizza l'inizio. Nessun periodo aggiuntivo indipendente.
+
+**Domanda.** Quando EJ mostra solo un miglioramento di pochi giorni, una condizione di forza relativa di medio termine può evitare di riacquistare troppo presto? Usare come orizzonte unico 126 sedute, il semestre già impiegato fra gli indicatori di Perseo, senza ricerca di altre durate. In ciascuna settimana confrontare H e I sulle 126 sedute concluse all'apertura della vigilia. Se manca storia o il rendimento di H non supera quello di I conservare la quota in corso. Se H supera I e il segnale di ripartenza ordinario del piano principale è attivo, ridurre la quota. Nessuna eccezione per date o strumenti. Mantenere J per il sostegno all'inizio del mese, la previsione settimanale con i propri tempi di maturazione e la selezione mensile annidata di Z. Le due regole di esecuzione aggiunte sono fisse.
+
+1. **C, regola principale dell'estensione.** Passo di 25 punti come G solo nelle settimane che superano il controllo a 126 sedute.
+2. **T, contrasto di velocità.** Azzeramento della parte passiva come D con identica condizione. In entrambi i casi ripristinare il piano J a inizio mese. In assenza di quota di mercato non si effettua alcuna sostituzione.
+
+Applicare a TR, USA, EU, tutte le 90 metà e quattro scenari del piano principale con ripartenze sui cataloghi. Ripetere verifica dei movimenti, passaggi di quota, calendari e prefissi. Mantenere i criteri del piano F10, aggiungere ai 15 confronti C rispetto a G, J, F, Z e H e T rispetto a D, C, J, F, Z e H. Le eventuali differenze non costituiscono una conferma fuori dal campione già esaminato. Escludere ulteriori tarature su queste date.

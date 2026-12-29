@@ -66,6 +66,10 @@ def main(m):
                     jq[left:right]=[.5,.5] if q[left,1]==0 else [.25,.75]
                     activations+=1
             assert activations==b.sostegno.sum()
+            # L'ultima apertura è il solo saldo finale. Nella matrice della quota
+            # di partenza resta l'ultima decisione mensile, senza invio di ordini.
+            if all(state[-1][:3]) and sum(q[mo[-2]])==1:
+                jq[-1]=[.5,.5] if q[-1,1]==0 else [.25,.75]
             plans['J']=(zid,w,jq)
             marks=set(a.h[a.segnale==1]);unusual=set(a.h[a.extra==1])
             for k in 'GDRE':
