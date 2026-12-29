@@ -12,6 +12,13 @@ spec=[(L,['H','I']),(A,['Z']),(B,['J','G']),(U,['T','Q','L']),(W,new)]
 names=sum([li for _,li in spec],[])
 assert len(names)==len(set(names))
 pairs=[(k,'T') for k in new]+[(k,'R') for k in ['K','X','C','CC']]+[(k,'C') for k in 'ABVDWMPS']+[('C','CC'),('P','S'),('U','O')]+[('F',k) for k in 'NUOYMQLZJHI']
+sup=len(sys.argv)>7
+if sup:
+    W=Path(sys.argv[7])
+    new='UT OT YT FT RT FR'.split()
+    spec=spec[:-1]+[(spec[-1][0],list('UOYF')),(W,new)]
+    names=sum([a for _,a in spec],[])
+    pairs=[(k,'T') for k in new]+[(k+'T',k) for k in 'UOYF']+[('FR','FT'),('FR','F'),('RT','UT')]
 raw=[]
 def save(df,name):
     df=pd.DataFrame(df)
@@ -111,7 +118,7 @@ for m in areas:
         df=pd.read_csv(W/f'{m}_{k}.csv')
         if k=='decisioni':
             for g,d1 in df.groupby('gruppo'):
-                for sel in ['M','F','N']:
+                for sel in (['FT','FR'] if sup else ['M','F','N']):
                     avv.append(dict(area=m,gruppo=g,regola=sel,stallo=int(d1.stall.sum()),**d1[sel].value_counts().to_dict()))
         if 'gruppo' in df and k!='differenze':df=df.query("gruppo=='FULL'")
         save(df,k+'_'+m)
