@@ -1,0 +1,3 @@
+# Sensibilità numerica di F11
+
+Il revisore ha individuato due abilitazioni USA attribuibili all'arrotondamento su una media teoricamente nulla in 09B e 14A. Dopo il calcolo principale, ripetere su entrambe le metà i 19 piani e i tre controlli autonomi con margine strettamente maggiore di 1e−12 per le due medie del filtro. Lasciare intatte tutte le altre soglie e tutte le altre date. Verificare su tutte le composizioni che l'esclusione riguardi solo i due casi. Riferire l'effetto sulle serie, incluse le scelte dipendenti, mantenendo identificabile la prova originale. Nessuna ricerca della soglia più remunerativa.
