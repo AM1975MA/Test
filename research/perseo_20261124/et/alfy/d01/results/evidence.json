@@ -1,0 +1,7 @@
+{
+  "prior_snapshot": 9,
+  "extracts": 16,
+  "web_payloads": 327,
+  "successful_SQL": 89,
+  "incomplete_SQL": 14
+}

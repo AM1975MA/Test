@@ -1,0 +1,60 @@
+{
+  "history": {
+    "log_session_count": 924,
+    "total_sessions": 1718,
+    "first": "2021-05-03",
+    "last": "2026-11-02",
+    "later_calendar_day": 911,
+    "same_calendar_day": 13,
+    "paired_rows": 50,
+    "changed": 23,
+    "changes_by_field": {
+      "open_bps": 2,
+      "high_bps": 11,
+      "low_bps": 14,
+      "close_bps": 0,
+      "volume_bps": 4
+    },
+    "max_abs_bps": {
+      "open_bps": 0.1988,
+      "high_bps": 0.531,
+      "low_bps": 0.6437,
+      "close_bps": 0.0,
+      "volume_bps": 166.793
+    },
+    "ADV21_measurable": 40,
+    "adv_switch": 0
+  },
+  "metadata": {
+    "TR": {
+      "missing": [
+        "known_at",
+        "revision_id"
+      ],
+      "certified": 0
+    },
+    "EU": {
+      "missing": [
+        "known_at",
+        "revision_id"
+      ],
+      "certified": 0
+    },
+    "USA": {
+      "missing": [
+        "known_at",
+        "revision_id"
+      ],
+      "certified": 0
+    }
+  },
+  "USA": {
+    "aliases_overlapping": 2117,
+    "aliases_close_match": 2116,
+    "median_liquid": 855.0,
+    "without_21": 855.0,
+    "without_253": 844.0,
+    "window_21_removed": 1341,
+    "window_253_removed": 20237
+  }
+}

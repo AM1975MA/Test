@@ -1,0 +1,43 @@
+{
+  "all": {
+    "windows": 698,
+    "liquid_days": 224,
+    "long_days": 87,
+    "n": 899
+  },
+  "outside": {
+    "windows": 376,
+    "liquid_days": 70,
+    "long_days": 18,
+    "n": 462
+  },
+  "unpriced": {
+    "windows": 602,
+    "liquid_days": 170,
+    "long_days": 50,
+    "n": 800
+  },
+  "outside_unpriced": {
+    "windows": 345,
+    "liquid_days": 59,
+    "long_days": 9,
+    "n": 428
+  },
+  "identity_review": {
+    "later_reports": 17,
+    "priority_after_review": 36,
+    "long_later": 14
+  },
+  "EU": {
+    "gap_and_liquid": 1540,
+    "gap_and_ready": 0,
+    "jump_and_liquid": 2,
+    "anomaly_and_liquid": 0
+  },
+  "TR": {
+    "gap_and_liquid": 1500,
+    "gap_and_ready": 0,
+    "jump_and_liquid": 1,
+    "anomaly_and_liquid": 0
+  }
+}

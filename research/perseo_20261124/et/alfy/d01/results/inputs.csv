@@ -1,0 +1,17 @@
+path,sha256,group
+../c01/private/XETRA.parquet,0f009f0eb577013dabc46743362c1a10c0a793baeac8cbc0cb464621a8b86eae,01C
+../c01/private/USA_research.parquet,56246d2c9cc47b7b0950bb0801b5170085cc1236e5b3edeea68d8417c9754707,01C
+../c01/private/US_events.parquet,d9587284e3ab6f5ff9785343270fbd6added5be05b5f75ad67590db511587490,01C
+../c01/private/USA_series.csv,74414cebde7f16f1ccbfbdc7d52cc53e0cbb5ec07fe3f91a779ad169d107a3fd,01C
+../c01/private/WEB_sources.csv,7c7a8b6f4fb6c2a5391081daf7888238c78dd51dea4f7ef07b0609b105bf3712,01C
+../c01/private/XETA_exits.parquet,975ac1c5b8c6e09abf07311d025e019a4b41af607098b480a4ef90ee19691fbf,01C
+../c01/results/US_filtered.csv,963a9b79d4746cafcc54773b41e1e719a10a691799e61f9e3d84ffe4d9207b47,01C
+../c01/results/EU_days.csv,5b55de7a36f0bce469450dff0d4cf6f12ac738c66bbd5c0ac961a765960b35b5,01C
+../c01/results/TR_days.csv,decf75eb60c2cfb7a3d77ce97be1805d7775b4e04185bc36ad39eae03c183fbf,01C
+../b01/private/sec_reports.parquet,00d7d4d4ccc01e9ee1aa737112cc57854dcf82b3d5f9e1f4f25de81a09a43627,private_extract
+../b01/private/sec_terminations.parquet,547bf6142aa476da7cf3603d682f41866dca1d4dac436f041bb7e29d3f0dc314,private_extract
+../b01/private/xeta.parquet,0a7bde1b7335b6a301fc9abc5fa16c203bff83d2e06082931a3c56648ec55fd5,private_extract
+../b01/private/TR_series.parquet,a82b902ca8ea8a39ba682a4d0c210dca3b80940701dd45b2f3dec897104c1dbd,private_extract
+../c01/private/us_pricing.parquet,44852cd23e1eed4deed46472ff7ad02b81a1f6d98046c3d5727a3fd78b45f842,private_extract
+../c01/private/db.parquet,58fb929928b5dfd48eebadb2b9135b76228f95f2666f9c9d4ab5da1569e0be05,private_extract
+../c01/private/bins.parquet,e49645810a5b908fe61c5dced1c85f58e39ab1fd94ecca9b3d1777373891a39e,private_extract

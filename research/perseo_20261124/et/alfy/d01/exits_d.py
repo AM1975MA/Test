@@ -15,9 +15,16 @@ def us():
     h,term,pairs,simple=sources()
     t=term.merge(simple,on='SERIES_ID',how='left',validate='1:1')
     t['ambiguous_symbol']=t.key.isna()
-    a=announcements().merge(simple,on='key',how='left',validate='m:1')
+    p=pd.read_csv('priority.csv',parse_dates=['day','announced','settled'])
+    p=p.rename(columns={'settled':'settlement_day','cash':'official_settlement'})
+    a=pd.concat([announcements(),p],ignore_index=True).merge(simple,on='key',how='left',validate='m:1')
+    t['last_report_period']=t.SERIES_ID.map(h.groupby('SERIES_ID').REPORT_ENDING_PERIOD.max())
+    t['later_report']=t.last_report_period.gt(t.month+pd.DateOffset(months=12))
+    t['review_identity']=t.later_report|t.month_conflict
     assert not a.duplicated(['key','day']).any()
     a['aligned_month']=a.day.dt.to_period('M').eq(a.SERIES_ID.map(t.set_index('SERIES_ID').month).dt.to_period('M'))
+    a['strict_day']=~a.kind.isin(['estimated','estimated_merger','session_before_merger'])
+    a['aligned_month']&=a.strict_day&~a.SERIES_ID.isin(t.loc[t.review_identity,'SERIES_ID'])
     # Closing records are investigated even when SEC linkage fails. Never promote an issuer event by ticker alone.
     px=primary_price(set(a.key)|set(t.key.dropna()),['open','high','low','close','volume'])
     extra=[v for path in W.glob('exit_*') for v in sql(path.name)]
@@ -26,6 +33,12 @@ def us():
         new.date=pd.to_datetime(new.date)
         new=new.astype({k:'float64' for k in ['open','high','low','close','volume']})
         px=pd.concat([px,new],ignore_index=True)
+    probe=pd.DataFrame(sql('prio_checks')).rename(columns={'act_symbol':'key'})
+    if not probe.empty:
+        probe.date=pd.to_datetime(probe.date)
+        probe=probe.astype({k:'float64' for k in ['open','high','low','close','volume']})
+        probe=probe.merge(px[['date','key']],on=['date','key'],how='left',indicator=True,validate='1:1')
+        px=pd.concat([px,probe[probe._merge.eq('left_only')].drop(columns='_merge')],ignore_index=True)
     px=px[px.date.between('2019-01-01',END)&px.volume.gt(0)&px.low.gt(0)&px.high.ge(px[['open','close']].max(axis=1))&
          px.low.le(px[['open','close']].min(axis=1))&px.date.isin(days('USA'))].copy()
     assert not px.duplicated(['date','key']).any()
@@ -34,6 +47,8 @@ def us():
     a['close_match']=a.difference_bps.abs().lt(15)
     a['evidenced_last_price']=a.official_close.combine_first(a.archive_last)
     a['quality']=np.select([a.official_close.notna(),a.archive_last.notna()],['issuer_close','scheduled_with_quote'],default='scheduled_only')
+    a.loc[~a.strict_day,'quality']='estimated_or_derived'
+    a.loc[a.kind.eq('merger')&a.archive_last.notna(),'quality']='merger_with_quote'
     a['eligible_reconstruction']=a.aligned_month&a.evidenced_last_price.notna()
     a['known_at_decision']=False
     a.to_csv(P/'USA_terminal.csv',index=False)
@@ -58,6 +73,7 @@ def us():
        paired_issuer_archive=(a.official_close.notna()&a.archive_last.notna()).sum(),close_match=a.close_match.sum(),
        notices_with_date=len(a),observed_with_notice=a.evidenced_last_price.notna().sum(),
        exact_month_with_notice=t.day.notna().sum(),month_and_price=t.evidenced_last_price.notna().sum(),
+       later_reports=t.later_report.sum(),strict_days=a.strict_day.sum(),
        pending_899=t.evidenced_last_price.isna().sum(),ambiguous_dates=t.month_conflict.sum())
 def eu():
     x=pd.read_parquet(B/'xeta.parquet')

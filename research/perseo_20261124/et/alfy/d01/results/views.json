@@ -1,0 +1,12 @@
+{
+  "XETRA": {
+    "rows": 3204562,
+    "events": 2,
+    "columns_preserved": 20
+  },
+  "USA": {
+    "rows": 4652216,
+    "events": 126,
+    "columns_preserved": 22
+  }
+}
