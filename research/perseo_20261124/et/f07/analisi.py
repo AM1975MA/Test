@@ -1,4 +1,4 @@
-"""F07 e F07B. Da sim2 a risultati. Usare le serie di una singola esecuzione."""
+"""F07, F07B e F07C. Da sim3 a risultati. Usare le serie di una singola esecuzione."""
 from pathlib import Path
 import numpy as np,pandas as pd,sys
 assert __debug__
@@ -7,8 +7,8 @@ U.mkdir(parents=True,exist_ok=True)
 areas='TR USA EU'.split()
 S='c1 c2 s1 s2'.split()
 G=['FULL']+[f'{j:02}{side}' for j in range(1,16) for side in 'AB']
-names=list('HIFRPMTNLVDCA')
-pairs=[(x,y) for x in 'RPMTNLVDCA' for y in 'HF']+[('I','H'),('F','H')]
+names=list('HIFRPMTNLVDCABQS')
+pairs=[(x,y) for x in 'RPMTNLVDCABQS' for y in 'HF']+[('I','H'),('F','H'),('S','L')]
 def save(df,name):
     pd.DataFrame(df).to_csv(U/(name+'.csv'),index=False,float_format='%.10g')
 def intervalli():
@@ -21,7 +21,7 @@ def underwater(y,days):
 X={};mat={};anni=[];pause=[];errori=[];esiti=[];cut=[];scelte=[]
 for m in areas:
     e=pd.read_csv(P/f'{m}_esiti.csv')
-    assert e.chiave.nunique()==len(e)==1664
+    assert e.chiave.nunique()==len(e)==2048
     save(e[e.gruppo=='FULL'],'cataloghi_'+m)
     for r in e[e.periodo=='lungo'].to_dict('records'):X[m,r['gruppo'],r['scenario'],r['regola']]=r
     cut.append(pd.read_csv(P/f'{m}_tagli.csv'))
@@ -66,13 +66,14 @@ for m in areas:
                     **{'scelta_'+x:int((t.scelta.iloc[max(a,12):b]==x).sum()) for x in 'HFRPMT'}})
                 for x in names[3:]:
                     for target,condition,alt in [('indice',t['I_'+x]>0,i),('cassa',t['H_'+x]+t['I_'+x]<1,np.zeros(82))]:
-                        hit=window&condition
+                        periodo=(t.t>=a)&(t.t<b)
+                        hit=periodo&condition
                         pos=hit&(h>alt);neg=hit&(h<alt)
                         delta=(log[x]-h)
                         errori.append(dict(**k,regola=x,sposta=target,mesi=hit.sum(),meglio_H=pos.sum(),meglio_sostituto=neg.sum(),
                             divario_H_log_se_H_meglio=(h-alt)[pos].sum(),divario_H_log_se_H_peggio=(h-alt)[neg].sum(),
                             delta_conto_se_H_meglio=delta[pos].sum(),delta_conto_se_H_peggio=delta[neg].sum(),
-                            delta_conto_durante=delta[hit].sum(),delta_conto_altri=delta[window&~condition].sum()))
+                            delta_conto_durante=delta[hit].sum(),delta_conto_altri=delta[periodo&~condition].sum()))
             save([dict(area=m,regola=x,**{str(days[mo[t]])[:7]:mat[m,g,'c1',x][t] for t in range(82)}) for x in names],'mesi_log_'+m)
 save(anni,'anni');save(pause,'pause');save(errori,'errori');save(scelte,'voti');save(pd.concat(cut),'tagli')
 def freq(n,b):
@@ -103,11 +104,11 @@ for sc in S:
                 cols.append(x);keys.append(dict(**k,gruppo=group))
     save(tables,'confronti_'+sc)
     arr=np.stack(cols,axis=1)
-    assert arr.shape==(82,132)
-    for tipo in ['piano','esteso']:
-        ii=np.array([r['prova'] in 'RPMTNIF' or tipo=='esteso' for r in keys])
+    assert arr.shape==(82,174)
+    for tipo in ['piano','esteso','completo']:
+        ii=np.array([r['prova'] in 'RPMTNIF' or (tipo=='esteso' and r['prova'] in 'LVDCA') or tipo=='completo' for r in keys])
         ix=np.flatnonzero(ii)
-        assert len(ix)==(72 if tipo=='piano' else 132)
+        assert len(ix)==dict(piano=72,esteso=132,completo=174)[tipo]
         bands=[]
         for n in [82,72]:
             v=arr[:n,ii];estimate=12*v.mean(0)
