@@ -8,7 +8,7 @@ for path in sorted(D.glob('*.csv')):
         rd=csv.DictReader(f); rows=list(rd)
     if path.stem in ('bande','bande_fattori'):
         by=['scenario','periodo'] if path.stem=='bande' else ['scenario','ramo','finestra']
-    elif path.stem=='mesi':by=['area','periodo']
+    elif path.stem=='mesi':by=['area']
     elif path.stem in ('cataloghi','anni','meta','effetti','tutte'):by=['area']
     else:by=[]
     groups={}
