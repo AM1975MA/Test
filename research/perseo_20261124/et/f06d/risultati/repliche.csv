@@ -1,0 +1,13 @@
+area,scenario,replica_EJ,movimenti_EJ,primo_EJ,acquisto_I
+TR,c1,identica,948,2020-01-30,2020-01-30
+TR,c2,identica,925,2020-01-30,2020-01-30
+TR,s1,identica,1983,2020-01-30,2020-01-30
+TR,s2,identica,1965,2020-01-30,2020-01-30
+USA,c1,identica,558,2020-01-06,2020-01-03
+USA,c2,identica,557,2020-01-07,2020-01-06
+USA,s1,identica,585,2020-01-06,2020-01-03
+USA,s2,identica,586,2020-01-07,2020-01-06
+EU,c1,identica,739,2020-01-03,2020-01-03
+EU,c2,identica,772,2020-01-06,2020-01-06
+EU,s1,identica,1317,2020-01-03,2020-01-03
+EU,s2,identica,1381,2020-01-06,2020-01-06
