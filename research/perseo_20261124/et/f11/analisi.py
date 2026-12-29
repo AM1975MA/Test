@@ -11,9 +11,25 @@ new=list('RABVDXYMPSQTUELNO')+['P0','S0']
 spec=[(L,['H','I']),(A,['Z']),(B,['J','G','F']),(U,new)]
 names=sum([li for _,li in spec],[])
 pairs=[(k,'J') for k in new]+[(k,'R') for k in 'ABVDXYM']+[('M','Y'),('P','M'),('Q','T'),('Q','G'),('U','E'),('P','P0'),('S','S0')]+[('L',k) for k in 'NOUFZGH']
+extra=['P1','E1','O1','QR','QD','QR63','QD63']
+if len(sys.argv)>6:
+    W,C=map(Path,sys.argv[6:8])
+    spec.extend([(W,extra[:3]),(C,extra[3:])])
+    names=names+extra
+    pairs+=[('L','O1'),('U','E1'),('P','P1'),('P1','P0'),('E1','E'),('O1','O'),('QD','QR'),('QD63','QR63')]+[(a,b) for a in extra[3:] for b in ('Q','J')]
+    new=new+extra
 raw=[]
 def save(df,name):
-    pd.DataFrame(df).to_csv(O/(name+'.csv'),index=False,float_format='%.10g')
+    df=pd.DataFrame(df)
+    if len(sys.argv)>6:
+        if 'prova' in df:
+            df=df[df.prova.isin(extra)|df.base.isin(extra)]
+            if name.startswith('bande_'):df=df[df.blocco==6]
+        elif 'regola' in df:df=df[df.regola.isin(extra)]
+        elif name=='mensili':df=df[['area','t','mese']+extra]
+        else:return
+        if not len(df):return
+    df.to_csv(O/(name+'.csv'),index=False,float_format='%.10g')
 def underwater(y,days):
     ix=np.r_[np.flatnonzero(y>=np.maximum.accumulate(y)),len(y)-1]
     d=(np.diff(days[ix])/np.timedelta64(1,'D')).astype(int);r=d.argmax()
