@@ -90,9 +90,9 @@ def predict(states,t,navh,navf,mo):
     assert b.max()+5<=mo[t]
     reg=states[dates];today=states[t]
     dist=((reg>=0)&(today>=0)&(reg!=today)).sum(1)
-    w=np.exp2(-dist);w/=w.sum()
+    raw=np.exp2(-dist);w=raw/raw.sum()
     delta=np.log(navf[b]/navf[a])-np.log(navh[b]/navh[a])
-    return w@delta,w@np.sign(delta),len(a),b[-1],1./(w@w)
+    return w@delta,(raw@np.sign(delta))/raw.sum(),len(a),b[-1],1./(w@w)
 past=pd.read_csv(L/f'{m}_decisioni.csv')
 weights={}
 with np.load(L/f'{m}_nav.npz') as prev, np.load(L/f'{m}_ordini.npz') as oldorders:
