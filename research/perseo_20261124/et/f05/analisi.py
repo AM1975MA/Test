@@ -93,7 +93,7 @@ for periodo,contr in [('lungo',long),('breve',short)]:
                     avg=lambda tag:np.mean([wide[m,periodo,g,sc,tag] for g in gr],axis=0)
                     x=avg(first)-avg(bench)
                     cols.append(x);keys.append({**k,'universo':typ})
-                    top=x.argsort()[-3:];t=datetime0='2020-01' if periodo=='lungo' else '2024-01'
+                    top=x.argsort()[-3:];t='2020-01' if periodo=='lungo' else '2024-01'
                     tails.append(dict(**keys[-1],totale_log=x.sum(),fino2025_log=x[:-10].sum(),nel2026_log=x[-10:].sum(),massimo_mese=str(np.datetime64(t,'M')+int(top[-1])),massimo=x.max(),positivo=(x>1e-10).sum(),negativo=(x< -1e-10).sum(),log_senza1=x.sum()-x.max(),log_senza3=x.sum()-x[top].sum()))
         x=np.stack(cols,axis=1)
         for label,xx in [('intero',x),('fino2025',x[:-10])]:
