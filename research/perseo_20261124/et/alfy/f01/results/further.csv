@@ -1,0 +1,15 @@
+key,url,status,bytes,sha256
+neos,https://neosfunds.com/QQQH/,HTTP Error 403: Forbidden,0,
+finra,https://cdn.finra.org/equity/regsho/daily/CNMSshvol20250221.txt,HTTP Error 403: Forbidden,0,
+finra20,https://cdn.finra.org/equity/regsho/daily/CNMSshvol20250220.txt,HTTP Error 403: Forbidden,0,
+finra24,https://cdn.finra.org/equity/regsho/daily/CNMSshvol20250224.txt,HTTP Error 403: Forbidden,0,
+finrasmh,https://cdn.finra.org/equity/regsho/daily/CNMSshvol20230502.txt,HTTP Error 403: Forbidden,0,
+xetra,https://mds.deutsche-boerse.com/mds-en/historical-data/marketplace,200,43216,c47a12d44a70b95f8b7663c24dd7963b39bef2957182540067b90222627b297b
+norgate,https://norgatedata.com/prices.php,200,113423,44a01551cee672fa44bac7b664430698bebc9eac22a4a530cb02a02783c77836
+stooq,https://stooq.com/q/d/l/?s=qqqh.us&i=d&d1=20250220&d2=20250224,HTTP Error 404: Not Found,0,
+stocks,https://stockanalysis.com/etf/qqqh/history/,HTTP Error 403: Forbidden,0,
+fund,https://www.statmuse.com/money/ask/qqqh-price-on-february-21-2025,HTTP Error 422: Unprocessable Entity,0,
+chart,https://www.barchart.com/etfs-funds/quotes/QQQH/historical-prices,HTTP Error 403: Forbidden,0,
+hist,https://www.statmuse.com/money/ask/qqqh-stock-price-in-february-2025,HTTP Error 422: Unprocessable Entity,0,
+chart2,https://stockscan.io/stocks/QQQH/price-history,HTTP Error 403: Forbidden,0,
+hf,https://huggingface.co/api/datasets?search=US%20etfs&limit=30,200,2,4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945

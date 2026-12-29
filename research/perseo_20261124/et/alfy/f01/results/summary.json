@@ -1,0 +1,15 @@
+{
+  "revision": {
+    "changed_labels": 10,
+    "max_abs_shift": 0.002707303687812801,
+    "flips": 0
+  },
+  "comparison": {
+    "count": 72,
+    "nominal": 26,
+    "stable": 11,
+    "robust": 0,
+    "min_holm": 0.1824317903766727,
+    "min_delta_holm": 0.9080600910307324
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "split": {
+    "pre": {
+      "SMH": {
+        "old": 253,
+        "retained": 0,
+        "retained_dates": 0
+      },
+      "QQQH": {
+        "old": 131,
+        "retained": 0,
+        "retained_dates": 0
+      }
+    },
+    "smh_archived": 3358843,
+    "smh_difference": 72000,
+    "smh_max_error_new": 3.6758981969198246e-05,
+    "smh_max_error_old": 0.021423408104535913,
+    "smh_threshold_flips": 0,
+    "smh_min_alternative": 725523450.0074042,
+    "smh_sessions": 21,
+    "qqqh_negative_queries": 5,
+    "qqqh_verified_first_volume": false,
+    "automatic_promotions": 0
+  },
+  "survivorship": {
+    "ledger": 899,
+    "bars": 466270,
+    "long": 87,
+    "outside": 18,
+    "screened": 15,
+    "day_pairs": 664,
+    "screened_terminal": 12,
+    "exposure": {
+      "5_outside": {
+        "dates": 292,
+        "affected": 63,
+        "symbols": 14,
+        "max_missing": 4,
+        "sum_missing": 93,
+        "max_share": 0.005865102639296188
+      },
+      "5_candidates": {
+        "dates": 292,
+        "affected": 63,
+        "symbols": 13,
+        "max_missing": 4,
+        "sum_missing": 88,
+        "max_share": 0.005865102639296188
+      },
+      "21_outside": {
+        "dates": 69,
+        "affected": 14,
+        "symbols": 12,
+        "max_missing": 4,
+        "sum_missing": 23,
+        "max_share": 0.005797101449275362
+      },
+      "21_candidates": {
+        "dates": 69,
+        "affected": 14,
+        "symbols": 11,
+        "max_missing": 4,
+        "sum_missing": 22,
+        "max_share": 0.005797101449275362
+      }
+    }
+  },
+  "europe": {
+    "issues": 77,
+    "new_indications": 3,
+    "terminal_confirmed": 0,
+    "positive_reported": 0,
+    "russia_matches_ohlc": true,
+    "russia_liquid_days": 5,
+    "russia_last": 7.4,
+    "russia_last_volume": 76217,
+    "russia_last_adv": 1083243.967857143,
+    "sample_full_history": 0
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "pass": true,
+  "replicas": 100,
+  "tests": 28,
+  "p_min": 0.0395254558990202,
+  "holm_min": 1.0,
+  "hashes": {
+    "models.py": "70f9789841e7cc915ef91df9e7d1b3b1e0eca7beb312e45503a73ee83c34a215",
+    "noise_f.py": "7a978ca3aeff36c449cb0d5906cc1b528ef43f43256aed7371d32ad31e774e25",
+    "results/noise.csv": "dcfd70ba0df807ecbe45a139a3fc91fb70b67e510edebe13c70e26f58987bd95",
+    "results/seeds.csv": "290a393aa31ca326a8788f42b577ea0dd26567846e626fb0dd21ce3672872fcf",
+    "PIANO.md": "ce1683ce10e9b44d9395a9bb9b72df68508c3945df4eaf9728f1c009fdb1c20e"
+  }
+}

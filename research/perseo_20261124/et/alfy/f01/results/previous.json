@@ -1,0 +1,34 @@
+{
+  "stage": "ALFY-01E",
+  "start": "2020-01-02",
+  "end": "2026-11-02",
+  "adv_min": 1000000,
+  "currency": {
+    "TR": "EUR",
+    "USA": "USD",
+    "EU": "EUR"
+  },
+  "test_count": 23,
+  "technical_checks": true,
+  "checks": {
+    "TR": {
+      "versions": "MISSING",
+      "exits": "MEMBERSHIP_UNVERIFIED",
+      "cash": "GAPS",
+      "splits": "PARTIAL"
+    },
+    "USA": {
+      "versions": "UNVERIFIED_AT_DECISION",
+      "exits": "INCOMPLETE",
+      "cash": "RETROSPECTIVE",
+      "splits": "UNVERIFIED_BASIS"
+    },
+    "EU": {
+      "versions": "MISSING",
+      "exits": "INCOMPLETE",
+      "cash": "GAPS",
+      "splits": "PARTIAL"
+    }
+  },
+  "allow_02": false
+}

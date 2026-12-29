@@ -1,0 +1,35 @@
+{
+  "prior_files": 84,
+  "panels": {
+    "TR": {
+      "rows": 290197,
+      "stress": 205384,
+      "sessions": 1993,
+      "first": "2019-01-02",
+      "last": "2026-11-02",
+      "strict": 0,
+      "strict_reason": "no certified vintage panel",
+      "asset_class_available": false
+    },
+    "EU": {
+      "rows": 302461,
+      "stress": 216312,
+      "sessions": 1993,
+      "first": "2019-01-02",
+      "last": "2026-11-02",
+      "strict": 0,
+      "strict_reason": "no certified vintage panel",
+      "asset_class_available": false
+    },
+    "USA": {
+      "rows": 1034944,
+      "stress": 824911,
+      "sessions": 1970,
+      "first": "2019-01-02",
+      "last": "2026-11-02",
+      "strict": 0,
+      "strict_reason": "no certified vintage panel",
+      "asset_class_available": false
+    }
+  }
+}

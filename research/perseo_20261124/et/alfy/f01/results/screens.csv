@@ -1,0 +1,8 @@
+key,url,status,bytes,sha256
+smh3,https://chartexchange.com/symbol/nasdaq-smh/historical/?page=3,200,378579,2121c5cd076124a9f33024ebbc559d3ffc5e079070f211955a907e407bbd4673
+smh4,https://chartexchange.com/symbol/nasdaq-smh/historical/?page=4,200,378331,eaf56c4e1074ebcbfadc7ad7b41d03622dd3968f4a54ffc74073087c550f1b2d
+smh5,https://chartexchange.com/symbol/nasdaq-smh/historical/?page=5,200,378579,c6eb15db295bf202c21b0c3c01987cd5a0ec7ecefdbbda25d1bd560c7f4bf30f
+qqqh1,https://chartexchange.com/symbol/nasdaq-qqqh/historical/?page=1,200,374803,4ab09ed31531265e28584892e1f2d362a72c3c7f260d10ee7c755795c1b9ff1f
+qqqh2,https://chartexchange.com/symbol/nasdaq-qqqh/historical/?page=2,200,374803,823574118f445215c2945121d18c73428adddd263bb0641d1395ce4c921118fc
+qqqh3,https://chartexchange.com/symbol/nasdaq-qqqh/historical/?page=3,200,374803,de840d134c0208646218e1370a23cdfd04e6197e4e505cefde875a434304d6c4
+qqdata,https://datacedar.com/markets/nasdaq/qqqh,200,148674,f4aa62f5e3cdec5bae387149a974cced36531b3bbfab73394ec7def33bcb8e8f

@@ -1,0 +1,10 @@
+key,url,status,bytes,sha256
+hist_QQQH,https://query1.finance.yahoo.com/v8/finance/chart/QQQH?period1=1739836800&period2=1740528000&interval=1d,HTTP Error 429: Too Many Requests,0,
+nasdaq_QQQH,https://api.nasdaq.com/api/quote/QQQH/historical?assetclass=etf&fromdate=2025-02-18&todate=2025-02-26&limit=20,HTTP Error 503: Service Unavailable,0,
+stock_QQQH,https://stockanalysis.com/etf/qqqh/history/?p=custom&start=2025-02-18&end=2025-02-26,HTTP Error 403: Forbidden,0,
+hist_SMH,https://query1.finance.yahoo.com/v8/finance/chart/SMH?period1=1682899200&period2=1683676800&interval=1d,HTTP Error 429: Too Many Requests,0,
+nasdaq_SMH,https://api.nasdaq.com/api/quote/SMH/historical?assetclass=etf&fromdate=2023-05-01&todate=2023-05-10&limit=20,HTTP Error 503: Service Unavailable,0,
+stock_SMH,https://stockanalysis.com/etf/smh/history/?p=custom&start=2023-05-01&end=2023-05-10,HTTP Error 403: Forbidden,0,
+hist_DBXM.DE,https://query1.finance.yahoo.com/v8/finance/chart/DBXM.DE?period1=1681430400&period2=1682640000&interval=1d,HTTP Error 429: Too Many Requests,0,
+hist_LRUS.DE,https://query1.finance.yahoo.com/v8/finance/chart/LRUS.DE?period1=1646092800&period2=1646956800&interval=1d,HTTP Error 429: Too Many Requests,0,
+hist_CI3G.DE,https://query1.finance.yahoo.com/v8/finance/chart/CI3G.DE?period1=1701129600&period2=1701734400&interval=1d,HTTP Error 429: Too Many Requests,0,
