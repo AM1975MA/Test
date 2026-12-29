@@ -1,0 +1,15 @@
+{
+  "TR_metadata_source": {
+    "etfdb_2026-10-24": 1848
+  },
+  "TR_strategy_tags": {
+    "Long-only": 1719,
+    "Active": 129
+  },
+  "adv_not_yet_corroborated": 948,
+  "adv_days_not_yet_corroborated": 113,
+  "adv_ids_not_yet_corroborated": 350,
+  "exposure_253_valid_adv": 948,
+  "year2026_adv_median": 318.5,
+  "year2026_without_repairs": 296.0
+}

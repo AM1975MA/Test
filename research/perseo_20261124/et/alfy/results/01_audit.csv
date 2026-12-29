@@ -1,0 +1,4 @@
+universe,first,last,sessions,instruments,cells,missing_isin,ref_calendar,only_panel,only_calendar,later_anchor_ids,later_anchor_sessions,max_anchor_days,unresolved_source_rows,close,open_absent_with_close,internal_absent_close,invalid_envelope,volume_missing_or_zero,zero_range,ohlcv_positive,jump25,changed_vs_F29,later_anchor,rolling253_exposure
+TR,2020-01-02,2026-11-02,1742,1848,3219216,0,XETR,,,1748,472,554,1360,2226293,221,288895,167944,0,212,2058128,2,9003,7832,8635
+USA,2020-01-02,2026-11-02,1718,76,130568,72,XNYS,,,0,0,0,0,130568,0,0,403,0,6,130165,3,0,0,0
+EU,2020-01-02,2026-11-02,1742,159,276978,0,XETR,2020-06-01,2025-10-24,133,407,554,77,250234,0,6089,455,0,11,249714,0,844,823,831
