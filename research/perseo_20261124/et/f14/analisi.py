@@ -7,11 +7,14 @@ from intervalli import bande
 assert __debug__
 L,B,U,R,W,O=map(Path,sys.argv[1:7]);O.mkdir(exist_ok=True,parents=True)
 areas=['TR','USA','EU']
-new=list('ACSDBRMLPGN')
+supp=len(sys.argv)>7
+new=list('UVWXYE' if supp else 'ACSDBRMLPGN')
 spec=[(L,['H','I']),(B,['T','Q']),(U,['F']),(R,['J','K','Z']),(W,new)]
+if supp:spec=spec[:-1]+[(Path(sys.argv[7]),list('PB')),(W,new)]
 names=sum([li for _,li in spec],[])
 assert len(names)==len(set(names))
 pairs=[(k,j) for k in new for j in ('Z','F')]+[('P','N'),('P','G'),('P','I'),('P','K'),('P','J'),('B','D'),('M','B'),('M','A'),('L','M'),('S','A'),('R','D')]
+if supp:pairs=[(k,j) for k in new for j in ('Z','F','P')]+[('V','U'),('W','V'),('Y','W'),('E','Y')]
 masks={};ind=np.arange(82)
 raw=[]
 def save(df,name):
@@ -124,7 +127,7 @@ for m in areas:
         df=pd.read_csv(W/f'{m}_{k}.csv')
         if k=='decisioni':
             for g,d1 in df.groupby('gruppo'):
-                for sel in list('PGN'):
+                for sel in list('E' if supp else 'PGN'):
                     avv.append(dict(area=m,gruppo=g,regola=sel,liberi=int(((d1.n>=12)&(d1.forti>=2)).sum()),**d1[sel].value_counts().to_dict()))
         if 'gruppo' in df and k!='differenze':df=df.query("gruppo=='FULL'")
         save(df,k+'_'+m)
