@@ -1,0 +1,14 @@
+{
+  "total": 79,
+  "enough": 79,
+  "both": 60,
+  "paired": 59,
+  "close": 68,
+  "quantities": 65,
+  "diagnostic_pairs": 359,
+  "nominal_observations": 354,
+  "pending": 20,
+  "event_day_liquid": 10,
+  "unresolved_liquid": 1,
+  "model": 0
+}

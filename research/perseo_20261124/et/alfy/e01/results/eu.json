@@ -1,0 +1,31 @@
+{
+  "records": 77,
+  "tr_overlap": 0,
+  "names": 77,
+  "with_monthly": 72,
+  "monthly_rows": 2653,
+  "prior": 6,
+  "documented": 43,
+  "conflict": 3,
+  "controlled_dates": 40,
+  "missing_date": 37,
+  "quotes": 65,
+  "nonzero": 56,
+  "matching": 13,
+  "prices_confirmed": 0,
+  "low_observed": 69,
+  "potential": 3,
+  "low_windows": 52537,
+  "potential_windows": 201,
+  "missing_windows": 11271,
+  "same_sample": 2,
+  "first_conflicts": 3,
+  "sample_liquid": 1,
+  "sample_with_adv": 49,
+  "dated_before": 40,
+  "reached": [
+    "FR0010754127",
+    "LU0290359032",
+    "LU1923627092"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "scope": 36,
+  "candidates": 33,
+  "consistent": 31,
+  "strict": 19,
+  "old_count": 99,
+  "new_count": 118,
+  "by_status": {
+    "two_feeds": 27,
+    "one_feed": 4,
+    "no_positive_volume": 3,
+    "manual_review": 2
+  },
+  "outside_prior": 9,
+  "outside_resolved": 9,
+  "inadmissible": 3,
+  "unresolved": [
+    "IRET",
+    "RUSL",
+    "BTEC",
+    "IUSS",
+    "ISEM"
+  ],
+  "certified": 0
+}

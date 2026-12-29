@@ -1,0 +1,22 @@
+{
+  "sessions": 15,
+  "expected": 540,
+  "paired": 451,
+  "missing": 89,
+  "changes": 203,
+  "by_field": {
+    "open": 31,
+    "high": 91,
+    "low": 101,
+    "close": 70,
+    "volume": 30
+  },
+  "observable": 318,
+  "switch": 4,
+  "full_windows": 24,
+  "complete": 24,
+  "changed_full": 15,
+  "switch_full": 0,
+  "max_bps": 17.95249,
+  "certified": 0
+}

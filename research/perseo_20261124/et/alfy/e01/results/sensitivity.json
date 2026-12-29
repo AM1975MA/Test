@@ -1,0 +1,27 @@
+{
+  "june": {
+    "n": 26,
+    "nasdaq": 9,
+    "large": 9,
+    "nasdaq_large": 9,
+    "panel": 8,
+    "original": 4,
+    "latest": 8,
+    "panel_switch": 4
+  },
+  "scale": {
+    "status": {
+      "paired": 59,
+      "mixed_before": 11,
+      "quantity_or_value": 7,
+      "no_raw_first_day": 2
+    },
+    "prior_mixed_liquid": 0,
+    "illusory": 11,
+    "exposures": 384,
+    "liquid_assets": 2,
+    "mixed_exposure": 0,
+    "outside_alias": 2722,
+    "alias_liquid": 0
+  }
+}

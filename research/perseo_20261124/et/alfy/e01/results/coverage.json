@@ -1,0 +1,72 @@
+{
+  "prior_matched": 11,
+  "panels": {
+    "TR": {
+      "rows": 2537314,
+      "assets": 1838,
+      "start": "2020-01-02",
+      "end": "2026-11-02",
+      "research": 293112,
+      "sensitive": 292928,
+      "unknown_or_conflict": 21697,
+      "gap_above_threshold": 1500,
+      "exposed": 0,
+      "risk_remains": 0,
+      "below_or_invalid": 0,
+      "approved": 0,
+      "unclassified": 0,
+      "potential_distribution_D": 4676
+    },
+    "USA": {
+      "rows": 4180578,
+      "assets": 3474,
+      "start": "2020-01-02",
+      "end": "2026-11-02",
+      "research": 1391387,
+      "sensitive": 1371150,
+      "unknown_or_conflict": 83,
+      "gap_above_threshold": 48,
+      "exposed": 0,
+      "risk_remains": 0,
+      "below_or_invalid": 0,
+      "approved": 0,
+      "unclassified": 0
+    },
+    "EU": {
+      "rows": 2987716,
+      "assets": 2440,
+      "start": "2020-01-02",
+      "end": "2026-11-02",
+      "research": 305376,
+      "sensitive": 305192,
+      "unknown_or_conflict": 22974,
+      "gap_above_threshold": 1540,
+      "exposed": 0,
+      "risk_remains": 0,
+      "below_or_invalid": 0,
+      "approved": 0,
+      "unclassified": 0,
+      "potential_distribution_D": 5235
+    }
+  },
+  "inherited": {
+    "TR": {
+      "versions": "MISSING",
+      "exits": "MEMBERSHIP_UNVERIFIED",
+      "cash": "GAPS",
+      "splits": "PARTIAL"
+    },
+    "USA": {
+      "versions": "MISSING",
+      "exits": "GAPS",
+      "cash": "RETROSPECTIVE",
+      "splits": "BASIS_UNVERIFIED"
+    },
+    "EU": {
+      "versions": "MISSING",
+      "exits": "GAPS",
+      "cash": "GAPS",
+      "splits": "PARTIAL"
+    }
+  }
+}
