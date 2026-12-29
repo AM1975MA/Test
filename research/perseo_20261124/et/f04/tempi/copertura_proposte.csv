@@ -1,0 +1,20 @@
+sigla,livello,verifica,riscontro
+W07,ricalcolo parziale,"Graduatorie di F03 dai punteggi intermedi W07 e dalla coda W06, tempi distinti per seduta e confronto con la correzione EU. Modelli originari condizionati.",tempi/cronologia.csv
+W09,ricalcolo parziale,"Nuovo calcolo della rosa U94 e dei piani U109 su 30 troncamenti e 6 prove estreme, con nastro donatore W09 conservato sino alla vigilia.",tempi/README.md
+W17,ricalcolo parziale,"Rifatte le 15 divisioni e ritrovate le 90 metà. Sensibilità documentata all'uso retrospettivo dell'anzianità definita nel 2024.",tempi/divisioni.csv
+W19,ricalcolo parziale,"Due regole per 8.339 formazioni attive ciascuna e 322.524 modalità giornaliere complessive verificate. Diagnostiche su maschere e prezzi rivisti.",tempi/sedute.csv
+W23,ricalcolo parziale,"Rifatte le sei caratteristiche e le 3.405 stime S11 su 31 gruppi. Test separati senza altre aree e senza la propria area.",tempi/s11.csv
+ET119,ricalcolo parziale,"Riprodotto il filtro di copertura su 120.814 righe. Le posizioni concordano con P01, due variazioni TR senza le integrazioni di prezzo.",tempi/raccordo.csv
+ET182,ricalcolo parziale,"Confrontate le 5.202 righe di griglia per i limiti di rischio, gli indicatori USA e le ampiezze di apertura. Non è il rifacimento dell'intero motore.",tempi/rischio.csv
+F7,ricalcolo parziale,"Ricalibrate le 86 proposte DD0 e rifatti i 271 piani. Sensibilità per area e ricalcolo con calendario EU corretto a monte.",tempi/calibrazione.csv
+F21,ricalcolo parziale,"Ricostruiti 663 recuperi dalla chiusura locale e verificati i due dati di origine per ogni recupero. Nessun ricalcolo degli altri bracci.",tempi/f21.csv
+F29,ricalcolo parziale,"Riconciliati 722 recuperi EU con F21 e calendario locale F03. Cinque coppie cambiano applicando la versione corretta alla rosa U94.",tempi/prefissi_EU.csv
+U64,ricalcolo parziale,"Incrociati i 3.005 ISIN col registro italiano di dicembre e ricostruito il ponte tra perimetri U19 e U91.",tempi/listino.csv
+U76,ricalcolo parziale,"Dopo la verifica F03 su 177.120 righe candidate, controlli per seduta e raccordo fra la graduatoria originaria e quella per sede europea.",tempi/cronologia.csv
+U91,ricalcolo parziale,"Ricostruito il perimetro TR da 1.846 originari e quattro aggiunte, comprese due esclusioni. Controllo con prezzi e pagine dell'elenco italiano.",tempi/listino.csv
+U92,ricalcolo parziale,"Rifatte le cinque matrici di quotazioni da quattro archivi. Dopo il ripristino U109 si ritrovano tutti i campi sulle 2.083 linee.",tempi/barre.csv
+U93,ricalcolo parziale,"Rifatti i fattori USA con sole sedute precedenti e riscontrati i 5.202 massimali di rischio. Prova di un'ulteriore seduta di ritardo.",tempi/rischio.csv
+U94,ricalcolo parziale,"Rifatte le 246 rotazioni della seconda scelta della rosa nelle tre aree. Il resto delle varianti rimane fuori dal confronto.",tempi/README.md
+U109,ricalcolo parziale,"Rifatti i 269 piani attivi dalla rosa ricalcolata. La rimozione dell'integrazione dei prezzi USA modifica 14 coppie su 82.",tempi/prefissi_USA.csv
+OLC108,ricalcolo parziale,"Incrociata la copertura con 1.848 linee TR e 145 EU. Ricostruite maschere e barre U92 dall'archivio Xetra. Disponibilità storica non attestata.",tempi/universi.csv
+OLC100,ricalcolo parziale,"Confronto fra due catture su 27.334 osservazioni grezze nel periodo e raccordo dei fattori di rettifica per 229 serie.",tempi/revisioni.csv
