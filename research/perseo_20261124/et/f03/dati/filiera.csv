@@ -1,0 +1,7 @@
+periodo,modello,righe_stima,distanza_min_giorni,coppie,stime
+full,M4,6084,1,,
+full,M5,64,1,,
+full,M6,100,19,33304.0,26596.0
+prefix,M4,3720,1,,
+prefix,M5,39,1,,
+prefix,M6,52,20,22083.0,15375.0
