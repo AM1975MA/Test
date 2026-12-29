@@ -1,0 +1,61 @@
+scheda,tipo,prova,numero,max_assoluto,impronta_o_scostamenti
+ET175,archivio,Perseo_ET175.zip,,,4ecb53826b65a6bb8fe2c7484484d7f36e4c401cb56332b5a83967477e0603fc
+ET175,SHA-256,inputs,41,,0
+ET175,SHA-256,frozen,6,,0
+ET175,SHA-256,match,2,,0
+ET175,SHA-256,outputs,64,,0
+ET175,file,scores.csv (810652 byte),1099,,67fed5ccdcc2ad740bb944ebebbba9a6ed76ac72fdf00a0a8b417dad2c9c1998
+ET175,scarto,EU CAGR dal NAV,40,2.220446049250313e-16,0
+ET175,scarto,EU DD dal NAV,40,1.6653345369377348e-16,0
+ET175,scarto,TR CAGR dal NAV,40,2.7755575615628914e-16,0
+ET175,scarto,TR DD dal NAV,40,1.1102230246251565e-16,0
+ET175,scarto,USA CAGR dal NAV,40,2.220446049250313e-16,0
+ET175,scarto,USA DD dal NAV,40,1.3877787807814457e-16,0
+EQ19B,archivio,Perseo_EQ19B.zip,,,4d2ea4de920fa87188bc6c56d3b2cf26bb0059d62fad7d89439440aec89b7a27
+EQ19C,archivio,Perseo_EQ19C.zip,,,8fb59d4433ef4e34eaeeef62d02bf8d569626f61fb66e1980674868b0dbcdf27
+EQ19B,scarto,CAGR da saldi mensili,9100,2.701831813833877e-16,0
+EQ19B,scarto,capitale da saldi mensili,9100,0.0,0
+EQ19,scarto,EQ19B V350 contro R149,3640,0.0,0
+EQ19,scarto,EQ19B V313 contro H149,3640,0.0,0
+EQ19,scarto,EQ19B ORD contro H149,3640,0.0,0
+EQ19,scarto,EQ19B U109 contro U109,5460,0.0,0
+EQ19,scarto,EQ19B HL contro HL,3640,0.0,0
+EQ19C,scarto,CAGR da saldi mensili,2548,2.498001805406602e-16,0
+EQ19C,scarto,capitale da saldi mensili,2548,0.0,0
+EQ19C,dipendenza,eq19/conto.csv.gz,9100,,ffbd71ae4b5b292fbdbaffef3d5b89c478c431a85122ad35602788736cb3ce95
+EQ19C,dipendenza,eq19/conto_mesi.csv.gz,9100,,e6760fcdba248ffc1b7cec437d32da103cf7a04e536648e4642e74b334827a07
+EQ19C,scarto,DD da saldi giornalieri,12,1.1657341758564144e-15,0
+EQ19C,scarto,differenze appaiate,8,3.713869489718746e-14,0
+W09,archivio,Perseo_W09.zip,,,aaeab3daf9d97c0b265c1786194941c37b073159c4912875456d85bbc79e96f3
+W13,archivio,Perseo_W13.zip,,,f7a4abc5e3af1cd2fd8f9b2ba7de5745df5d49a1c3d014679cf06acec7795fe6
+W13,richiesto,W09/ridge_full.csv.gz,,,ac5e8453e15a9878827004456bf5d20c72f1b59948ef341cafcba1962a6ccfa2
+W09,reperito,W09/ridge_full.csv.gz,6084,,42a28768161d4c1745f25f474acc3942fce6d3b775d40d630d554397da1d530d
+W09,date,maturazioni non anteriori,6084,,0
+ET202B,archivio,Perseo_ET202B.zip,,,11fa8c3fca626b4d353d2cb1fcb512165d730bd126fa8055abb987718b08df0c
+ET202B,file,diagnosi.py (4667 byte),,,f26cc3f69f1de0b91a4ae3ecc9264371fa7f545e98d344a7a78cbde5e51ecb0e
+ET202B,scarto,L cagr aggregati,72,4.894418204060003e-13,0
+ET202B,scarto,L calo aggregati,72,4.962419364318293e-13,0
+ET202B,scarto,L sharpe aggregati,72,4.834577183032707e-12,0
+ET202B,scarto,L sortino aggregati,72,4.8192561052928795e-12,0
+ET202B,scarto,P cagr aggregati,72,4.986844270860047e-13,0
+ET202B,scarto,P calo aggregati,72,4.797828800917614e-13,0
+ET202B,scarto,P sharpe aggregati,72,4.8052672951826025e-12,0
+ET202B,scarto,P sortino aggregati,72,4.845013279464183e-12,0
+ET202B,scarto,D2_TR CAGR nativi,3276,2.220446049250313e-16,0
+ET202B,scarto,D2_TR DD nativi,3276,0.0,0
+ET202B,scarto,D2_TR cagr aggregati,72,4.985734047835422e-13,0
+ET202B,scarto,D2_TR calo aggregati,72,4.924116669968726e-13,0
+ET202B,scarto,D2_TR sharpe aggregati,72,4.9895643172703785e-12,0
+ET202B,scarto,D2_TR sortino aggregati,72,4.959366251000574e-12,0
+ET202B,scarto,D2_USA CAGR nativi,3276,2.220446049250313e-16,0
+ET202B,scarto,D2_USA DD nativi,3276,0.0,0
+ET202B,scarto,D2_USA cagr aggregati,72,4.808098363895397e-13,0
+ET202B,scarto,D2_USA calo aggregati,72,4.937716902020384e-13,0
+ET202B,scarto,D2_USA sharpe aggregati,72,4.974243239530551e-12,0
+ET202B,scarto,D2_USA sortino aggregati,72,4.757971794333571e-12,0
+ET202B,scarto,D2_EU CAGR nativi,3276,1.6653345369377348e-16,0
+ET202B,scarto,D2_EU DD nativi,3276,0.0,0
+ET202B,scarto,D2_EU cagr aggregati,72,4.95298246860898e-13,0
+ET202B,scarto,D2_EU calo aggregati,72,4.996003610813204e-13,0
+ET202B,scarto,D2_EU sharpe aggregati,72,4.913847106990943e-12,0
+ET202B,scarto,D2_EU sortino aggregati,72,4.976019596369952e-12,0

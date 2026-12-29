@@ -1,0 +1,751 @@
+file,formula,confronti,scarti,max_abs,prima_riga_dati_in_disaccordo
+research/perseo_20261124/condizioni_combinato/risultati/conti_attribuzione_EU.csv,CAGR da terminal/initial giorni/365.2425,8,0,4.7184e-16,0
+research/perseo_20261124/condizioni_combinato/risultati/conti_attribuzione_TR.csv,CAGR da terminal/initial giorni/365.2425,8,0,6.6613e-16,0
+research/perseo_20261124/condizioni_combinato/risultati/conti_attribuzione_USA.csv,CAGR da terminal/initial giorni/365.2425,8,0,1.1102e-15,0
+research/perseo_20261124/condizioni_combinato/risultati/conti_condizioni_EU.csv.gz,CAGR da terminal/initial giorni/365.2425,27,0,1.9429e-15,0
+research/perseo_20261124/condizioni_combinato/risultati/conti_condizioni_TR.csv.gz,CAGR da terminal/initial giorni/365.2425,27,0,2.5535e-15,0
+research/perseo_20261124/condizioni_combinato/risultati/conti_condizioni_USA.csv.gz,CAGR da terminal/initial giorni/365.2425,27,0,2.8866e-15,0
+research/perseo_20261124/condizioni_combinato/risultati/controfattuale_TR.csv,CAGR da terminal/initial giorni/365.2425,5,0,7.2164e-16,0
+research/perseo_20261124/condizioni_combinato/risultati/scenari.csv,CAGR da terminal/initial giorni/365.2425,162,0,2.8866e-15,0
+research/perseo_20261124/econofisica/sintesi.csv,CAGR da terminal/initial giorni/365.2425,189,0,3.2196e-15,0
+research/perseo_20261124/equity/eq01/out/conti.csv,CAGR da finale/10000 2024-01-02 2026-11-02 /365.2425,336,0,2.0817e-16,0
+research/perseo_20261124/equity/eq01/out/controllo50.csv,CAGR da finale/10000 2024-01-02 2026-11-02 /365.2425,2,0,1.1102e-16,0
+research/perseo_20261124/equity/eq01/out/passivi.csv,CAGR da finale/10000 2024-01-02 2026-11-02 /365.2425,3,0,1.3878e-16,0
+research/perseo_20261124/equity/eq01/out/passivi_settore.csv,CAGR da finale/10000 2024-01-02 2026-11-02 /365.2425,11,0,1.6653e-16,0
+research/perseo_20261124/equity/eq02/out/A/conti.csv,CAGR da finale/10000 2024-01-02 2026-11-02 /365.2425,336,0,2.0817e-16,0
+research/perseo_20261124/equity/eq02/out/A/controllo50.csv,CAGR da finale/10000 2024-01-02 2026-11-02 /365.2425,2,0,1.1102e-16,0
+research/perseo_20261124/equity/eq02/out/B/conti.csv,CAGR da finale/10000 2024-01-02 2026-11-02 /365.2425,336,0,2.2204e-16,0
+research/perseo_20261124/equity/eq02/out/B/controllo50.csv,CAGR da finale/10000 2024-01-02 2026-11-02 /365.2425,2,0,1.1102e-16,0
+research/perseo_20261124/equity/eq02/out/C/conti.csv,CAGR da finale/10000 2024-01-02 2026-11-02 /365.2425,336,0,2.7756e-16,0
+research/perseo_20261124/equity/eq02/out/C/controllo50.csv,CAGR da finale/10000 2024-01-02 2026-11-02 /365.2425,2,0,1.1102e-16,0
+research/perseo_20261124/equity/eq02/out/fattoriale.csv,CAGR da finale/10000 2024-01-02 2026-11-02 /365.2425,64,0,2.2204e-16,0
+research/perseo_20261124/equity/eq02/out/sintesi.csv,CAGR da finale/10000 2024-01-02 2026-11-02 /365.2425,48,0,1.7718e-12,0
+research/perseo_20261124/equity/eq04/conti.csv,capitale da tre annuali,26,0,5.9999e-07,0
+research/perseo_20261124/equity/eq04/conti.csv,CAGR da final/10000 2024-01-02 2026-11-02 /365.2425,26,0,1.2703e-11,0
+research/perseo_20261124/equity/eq05/campioni.csv,capitale da tre annuali,756,0,1.418e-07,0
+research/perseo_20261124/equity/eq05/campioni.csv,CAGR da final/10000 2024-01-02 2026-11-02 /365.2425,756,0,1.8072e-12,0
+research/perseo_20261124/equity/eq05/conti.csv,capitale da tre annuali,36,0,8.1251e-08,0
+research/perseo_20261124/equity/eq05/conti.csv,CAGR da final/10000 2024-01-02 2026-11-02 /365.2425,36,0,1.0252e-12,0
+research/perseo_20261124/equity/eq05/liquidita.csv,capitale da tre annuali,16,0,1.0475e-07,0
+research/perseo_20261124/equity/eq05/liquidita.csv,CAGR da final/10000 2024-01-02 2026-11-02 /365.2425,16,0,1.1943e-12,0
+research/perseo_20261124/equity/eq06/campioni.csv,capitale da tre annuali,756,0,1.4021e-07,0
+research/perseo_20261124/equity/eq06/campioni.csv,CAGR da final/10000 2024-01-02 2026-11-02 /365.2425,756,0,1.6924e-12,0
+research/perseo_20261124/equity/eq06/conti.csv,capitale da tre annuali,36,0,1.3068e-07,0
+research/perseo_20261124/equity/eq06/conti.csv,CAGR da final/10000 2024-01-02 2026-11-02 /365.2425,36,0,1.1076e-12,0
+research/perseo_20261124/equity/eq07/campioni.csv,capitale da tre annuali,588,0,1.1767e-07,0
+research/perseo_20261124/equity/eq07/campioni.csv,CAGR da final/10000 2024-01-02 2026-11-02 /365.2425,588,0,1.69e-12,0
+research/perseo_20261124/equity/eq07/conti.csv,capitale da tre annuali,28,0,9.6421e-08,0
+research/perseo_20261124/equity/eq07/conti.csv,CAGR da final/10000 2024-01-02 2026-11-02 /365.2425,28,0,1.2402e-12,0
+research/perseo_20261124/equity/eq08/conti_AZ.csv,capitale da tre annuali,588,0,1.3514e-07,0
+research/perseo_20261124/equity/eq08/conti_AZ.csv,CAGR da final/10000 2024-01-02 2026-11-02 /365.2425,588,0,1.7979e-12,0
+research/perseo_20261124/equity/eq08/conti_EU.csv,capitale da tre annuali,2548,0,6.5353e-08,0
+research/perseo_20261124/equity/eq08/conti_EU.csv,CAGR da final/10000 2024-01-02 2026-11-02 /365.2425,2548,0,1.8984e-12,0
+research/perseo_20261124/equity/eq08/conti_TR.csv,capitale da tre annuali,2548,0,6.4389e-08,0
+research/perseo_20261124/equity/eq08/conti_TR.csv,CAGR da final/10000 2024-01-02 2026-11-02 /365.2425,2548,0,1.7562e-12,0
+research/perseo_20261124/equity/eq08/conti_USA.csv,capitale da tre annuali,2548,0,1.0028e-07,0
+research/perseo_20261124/equity/eq08/conti_USA.csv,CAGR da final/10000 2024-01-02 2026-11-02 /365.2425,2548,0,1.8064e-12,0
+research/perseo_20261124/equity/eq08/prima_non_valida.csv,CAGR da final/10000 2024-01-02 2026-11-02 /365.2425,112,0,1.7154e-12,0
+research/perseo_20261124/equity/eq08/sintesi.csv,CAGR da final/10000 2024-01-02 2026-11-02 /365.2425,112,0,1.6807e-12,0
+research/perseo_20261124/equity/eq09/conti_AZ.csv,capitale da tre annuali,672,0,1.3629e-07,0
+research/perseo_20261124/equity/eq09/conti_AZ.csv,CAGR da final/10000 2024-01-02 2026-11-02 /365.2425,672,0,1.7766e-12,0
+research/perseo_20261124/equity/eq09/conti_AZB.csv,capitale da tre annuali,672,0,1.1785e-07,0
+research/perseo_20261124/equity/eq09/conti_AZB.csv,CAGR da final/10000 2024-01-02 2026-11-02 /365.2425,672,0,1.571e-12,0
+research/perseo_20261124/equity/eq09/conti_EU.csv,capitale da tre annuali,2912,0,6.5353e-08,0
+research/perseo_20261124/equity/eq09/conti_EU.csv,CAGR da final/10000 2024-01-02 2026-11-02 /365.2425,2912,0,1.8678e-12,0
+research/perseo_20261124/equity/eq09/conti_TR.csv,capitale da tre annuali,2912,0,7.6441e-08,0
+research/perseo_20261124/equity/eq09/conti_TR.csv,CAGR da final/10000 2024-01-02 2026-11-02 /365.2425,2912,0,1.7911e-12,0
+research/perseo_20261124/equity/eq09/conti_USA.csv,capitale da tre annuali,2912,0,9.5861e-08,0
+research/perseo_20261124/equity/eq09/conti_USA.csv,CAGR da final/10000 2024-01-02 2026-11-02 /365.2425,2912,0,1.7638e-12,0
+research/perseo_20261124/equity/eq09/sintesi.csv,CAGR da final/10000 2024-01-02 2026-11-02 /365.2425,160,0,1.5493e-12,0
+research/perseo_20261124/equity/eq10/finestre.csv,CAGR da finale/10000 giorni/365.2425,414,0,9.4627e-12,0
+research/perseo_20261124/equity/eq10/sintesi.csv,CAGR da finale/10000 2024-01-02 2026-11-02 /365.2425,144,0,1.1405e-12,0
+research/perseo_20261124/equity/eq11/sintesi.csv,CAGR da finale/10000 2020-01-02 2026-11-02 /365.2425,88,0,7.8851e-13,0
+research/perseo_20261124/equity/eq12/A/sintesi.csv,CAGR da finale/10000 2020-01-02 2026-11-02 /365.2425,72,0,6.2168e-13,0
+research/perseo_20261124/equity/eq12/C/sintesi.csv,CAGR da finale/10000 2020-01-02 2026-11-02 /365.2425,72,0,7.2983e-13,0
+research/perseo_20261124/equity/eq12/riepilogo.csv,CAGR da finale/10000 2020-01-02 2026-11-02 /365.2425,36,0,6.2519e-13,0
+research/perseo_20261124/equity/eq13/omissioni.csv,CAGR da finale/10000 giorni/365.2425,23,0,5.4709e-13,0
+research/perseo_20261124/equity/eq13/sintesi.csv,CAGR da finale/10000 2020-01-02 2026-11-02 /365.2425,176,0,6.5717e-13,0
+research/perseo_20261124/equity/eq13t/conti.csv,CAGR da finale/iniziale giorni/365.2425,240,0,6.8137e-13,0
+research/perseo_20261124/equity/eq13t/fasi.csv,CAGR da finale/iniziale giorni/365.2425,480,0,2.6565e-12,0
+research/perseo_20261124/equity/eq13t/prudente_TR.csv,CAGR da finale/10000 giorni/365.2425,88,0,6.5717e-13,0
+research/perseo_20261124/equity/eq13t/sintesi.csv,CAGR da finale/10000 2020-01-02 2026-11-02 /365.2425,82,0,6.2894e-13,0
+research/perseo_20261124/equity/eq14/cataloghi.csv,CAGR da finale/10000 2020-01-02 2026-11-02 /365.2425,256,0,8.2524e-12,0
+research/perseo_20261124/equity/eq14/dal2022.csv,CAGR da finale/10000 giorni/365.2425,64,0,9.2215e-12,0
+research/perseo_20261124/equity/eq14/volumi.csv,CAGR da finale/10000 giorni/365.2425,64,0,6.2761e-13,0
+research/perseo_20261124/equity/eq15/annuali.csv,rendimento da capitale,524,0,8.8818e-16,0
+research/perseo_20261124/equity/eq15/annuali.csv,CAGR da finale/iniziale giorni/365.2425,524,0,1.3323e-15,0
+research/perseo_20261124/equity/eq15/scambi.csv,rendimento da capitale,168,0,8.8818e-16,0
+research/perseo_20261124/equity/eq15/scambi.csv,CAGR da finale/iniziale giorni/365.2425,168,0,7.7716e-16,0
+research/perseo_20261124/equity/eq15/verifica91/catalogo.csv,rendimento da capitale,420,0,1.2518e-11,0
+research/perseo_20261124/equity/eq15/verifica91/catalogo.csv,CAGR da finale/iniziale giorni/365.2425,420,0,9.2219e-12,0
+research/perseo_20261124/equity/eq16/verifica_ranking/sintesi.csv,CAGR da finale/10000 2020-01-02 2026-11-02 /365.2425,56,0,7.8315e-13,0
+research/perseo_20261124/equity/eq19/conto.csv.gz,CAGR da finale/10000 giorni/365.2425,5460,0,2.7018e-16,0
+research/perseo_20261124/equity/eq19/conto_estero.csv.gz,CAGR da finale/iniziale giorni/365.2425,156,0,3.0531e-16,0
+research/perseo_20261124/equity/eq19/sintesi.csv,CAGR da finale/10000 2020-01-02 2026-11-02 /365.2425,60,0,7.3147e-13,0
+research/perseo_20261124/equity/eq19b/sintesi.csv,CAGR da finale/10000 2020-01-02 2026-11-02 /365.2425,100,0,7.8315e-13,0
+research/perseo_20261124/equity/eq19c/sintesi.csv,CAGR da finale/10000 2020-01-02 2026-11-02 /365.2425,28,0,7.8315e-13,0
+research/perseo_20261124/equity/eq19d/sintesi.csv,CAGR da finale/10000 2020-01-02 2026-11-02 /365.2425,44,0,7.8315e-13,0
+research/perseo_20261124/et/ad04/out/alerts.csv,numerosità da matrice,21,0,0.0,0
+research/perseo_20261124/et/ad04/out/alerts.csv,recall da matrice,21,0,1.1102e-16,0
+research/perseo_20261124/et/ad04/out/alerts.csv,precision da TP e FP,17,0,5.5511e-17,0
+research/perseo_20261124/et/ad04/out/early_attribution.csv,somma segni,75,0,0.0,0
+research/perseo_20261124/et/ad04/out/early_scores.csv,precision da successi e allarmi,10,0,1.1102e-16,0
+research/perseo_20261124/et/et10/results/attribuzione_TR.csv,CAGR da capital/10000 2022-01-03 2026-11-02 /365.2425,5,0,1.1102e-16,0
+research/perseo_20261124/et/et10/results/conti.csv,CAGR da capital/10000 2022-01-03 2026-11-02 /365.2425,144,0,2.2204e-16,0
+research/perseo_20261124/et/et102/out/accounts.csv,CAGR da capitale e anni,120,0,1.6653e-16,0
+research/perseo_20261124/et/et102/out/accounts.csv,log da capitale,120,0,4.4409e-16,0
+research/perseo_20261124/et/et102/out/scores.csv,RMSE da MSE,12,0,1.4211e-14,0
+research/perseo_20261124/et/et105/out/accounts.csv,CAGR da capitale e anni,92,0,1.6653e-16,0
+research/perseo_20261124/et/et105/out/accounts.csv,log da capitale,92,0,4.4409e-16,0
+research/perseo_20261124/et/et105/out/events.csv,net da gross cost,146,0,1.1102e-16,0
+research/perseo_20261124/et/et108/out/accounts.csv,CAGR da capitale e anni,132,0,1.6653e-16,0
+research/perseo_20261124/et/et108/out/accounts.csv,log da capitale,132,0,4.4409e-16,0
+research/perseo_20261124/et/et108/out/events.csv,net da gross cost,146,0,1.1102e-16,0
+research/perseo_20261124/et/et11/results/conti.csv,CAGR da capital/10000 2022-01-03 2026-11-02 /365.2425,368,0,2.2204e-16,0
+research/perseo_20261124/et/et11/results/prove_extra.csv,CAGR da capital/10000 2022-01-03 2026-11-02 /365.2425,12,0,2.2204e-16,0
+research/perseo_20261124/et/et11/results/scarti.csv,CAGR da capital/10000 2022-01-03 2026-11-02 /365.2425,368,0,2.2204e-16,0
+research/perseo_20261124/et/et111/out/accounts.csv,CAGR da capitale e anni,142,0,2.2204e-16,0
+research/perseo_20261124/et/et111/out/accounts.csv,log da capitale,142,0,4.4409e-16,0
+research/perseo_20261124/et/et111/out/events.csv,net da gross cost,146,0,1.1102e-16,0
+research/perseo_20261124/et/et114/out/accounts.csv,CAGR da capitale e anni,84,0,1.6653e-16,0
+research/perseo_20261124/et/et114/out/accounts.csv,log da capitale,84,0,4.4409e-16,0
+research/perseo_20261124/et/et118/out/accounts.csv,CAGR da capitale e anni,84,0,1.6653e-16,0
+research/perseo_20261124/et/et118/out/accounts.csv,log da capitale,84,0,4.4409e-16,0
+research/perseo_20261124/et/et12/results/confronto_intero.csv,CAGR da capital/10000 2022-01-03 2026-11-02 /365.2425,84,0,2.2204e-16,0
+research/perseo_20261124/et/et12/results/conti.csv,CAGR da capital/10000 2022-01-03 2026-11-02 /365.2425,540,0,2.2204e-16,0
+research/perseo_20261124/et/et12/results/fasi.csv,CAGR da capital/10000 2022-01-03 2026-11-02 /365.2425,168,0,2.2204e-16,0
+research/perseo_20261124/et/et122/out/accounts.csv,CAGR da capitale e anni,72,0,2.7756e-16,0
+research/perseo_20261124/et/et122/out/accounts.csv,log da capitale,72,0,4.4409e-16,0
+research/perseo_20261124/et/et122/out/stress.csv,CAGR da capitale e anni,72,0,2.7756e-16,0
+research/perseo_20261124/et/et122/out/stress.csv,log da capitale,72,0,4.4409e-16,0
+research/perseo_20261124/et/et127/out/accounts_EU.csv,CAGR da final/initial 2022-01-03 2026-11-02 /365.2425 x100,72,0,1.3927e-12,0
+research/perseo_20261124/et/et127/out/accounts_TR.csv,CAGR da final/initial 2022-01-03 2026-11-02 /365.2425 x100,72,0,1.9895e-12,0
+research/perseo_20261124/et/et127/out/accounts_USA.csv,CAGR da final/initial 2022-01-03 2026-11-02 /365.2425 x100,72,0,1.144e-12,0
+research/perseo_20261124/et/et127/out/all.csv,CAGR da final/initial 2022-01-03 2026-11-02 /365.2425 x100,216,0,1.9895e-12,0
+research/perseo_20261124/et/et128/out/accounts_EU.csv,CAGR da final/initial 2022-01-03 2026-11-02 /365.2425 x100,49,0,1.4619e-12,0
+research/perseo_20261124/et/et128/out/accounts_TR.csv,CAGR da final/initial 2022-01-03 2026-11-02 /365.2425 x100,49,0,2.3022e-12,0
+research/perseo_20261124/et/et128/out/accounts_USA.csv,CAGR da final/initial 2022-01-03 2026-11-02 /365.2425 x100,49,0,1.2434e-12,0
+research/perseo_20261124/et/et128/out/all.csv,CAGR da final/initial 2022-01-03 2026-11-02 /365.2425 x100,147,0,2.3022e-12,0
+research/perseo_20261124/et/et129/out/accounts_EU.csv,CAGR da final/initial 2022-01-03 2026-11-02 /365.2425 x100,50,0,1.2612e-12,0
+research/perseo_20261124/et/et129/out/accounts_TR.csv,CAGR da final/initial 2022-01-03 2026-11-02 /365.2425 x100,50,0,1.6414e-12,0
+research/perseo_20261124/et/et129/out/accounts_USA.csv,CAGR da final/initial 2022-01-03 2026-11-02 /365.2425 x100,50,0,1.3927e-12,0
+research/perseo_20261124/et/et129/out/all.csv,CAGR da final/initial 2022-01-03 2026-11-02 /365.2425 x100,150,0,1.6414e-12,0
+research/perseo_20261124/et/et131/b/monthly.csv,BA da tpr tnr,865,0,2.2204e-16,0
+research/perseo_20261124/et/et140/extra.csv,BA da conteggi hit_up hit_dn,108,0,5.5511e-17,0
+research/perseo_20261124/et/et140/summary.csv,BA da conteggi hit_up hit_dn,315,0,5.5511e-17,0
+research/perseo_20261124/et/et141/summary.csv,BA da conteggi hit_up hit_dn,420,0,5.5511e-17,0
+research/perseo_20261124/et/et141/summary.csv,gain da ba base_ba,420,0,1.4572e-16,0
+research/perseo_20261124/et/et141/summary.csv,dauc da auc base_auc,420,0,1.6653e-16,0
+research/perseo_20261124/et/et142/summary.csv,BA da conteggi hit_up hit_dn,504,0,5.5511e-17,0
+research/perseo_20261124/et/et142/summary.csv,gain da ba base_ba,504,0,1.4572e-16,0
+research/perseo_20261124/et/et142/summary.csv,dauc da auc base_auc,504,0,1.3184e-16,0
+research/perseo_20261124/et/et143/fixed.csv,BA da conteggi right_up right_dn,1395,0,4.902e-11,0
+research/perseo_20261124/et/et143/performance.csv,BA da conteggi right_up right_dn,180,0,4.902e-11,0
+research/perseo_20261124/et/et148/annual.csv,precision da TP e FP,234,0,4.9273e-11,0
+research/perseo_20261124/et/et148/focus.csv,precision da TP e FP,78,0,4.9755e-11,0
+research/perseo_20261124/et/et148/results.csv,precision da TP e FP,312,0,4.9755e-11,0
+research/perseo_20261124/et/et149/annual.csv,precision da TP e FP,1872,0,5e-11,0
+research/perseo_20261124/et/et149/annual.csv,allarmi da TP e FP,1872,0,0.0,0
+research/perseo_20261124/et/et149/annual.csv,recall da TP e positivi,1872,0,4.99e-11,0
+research/perseo_20261124/et/et149/annual.csv,copertura,1872,0,4.9854e-11,0
+research/perseo_20261124/et/et149/annual.csv,resa media,1872,0,4.1463e-12,0
+research/perseo_20261124/et/et149/cooldown.csv,allarmi da TP e FP,351,0,0.0,0
+research/perseo_20261124/et/et149/monthly_EU.csv,allarmi da TP e FP,7072,0,0.0,0
+research/perseo_20261124/et/et149/monthly_TR.csv,allarmi da TP e FP,7072,0,0.0,0
+research/perseo_20261124/et/et149/monthly_USA.csv,allarmi da TP e FP,7072,0,0.0,0
+research/perseo_20261124/et/et149/pooled.csv,precision da TP e FP,48,0,4.8232e-11,0
+research/perseo_20261124/et/et149/pooled.csv,allarmi da TP e FP,48,0,0.0,0
+research/perseo_20261124/et/et149/pooled.csv,recall da TP e positivi,48,0,4.8607e-11,0
+research/perseo_20261124/et/et149/pooled.csv,copertura,48,0,4.9464e-11,0
+research/perseo_20261124/et/et149/pooled.csv,resa media,48,0,9.9032e-13,0
+research/perseo_20261124/et/et149/results.csv,precision da TP e FP,624,0,4.9842e-11,0
+research/perseo_20261124/et/et149/results.csv,allarmi da TP e FP,624,0,0.0,0
+research/perseo_20261124/et/et149/results.csv,recall da TP e positivi,624,0,4.9833e-11,0
+research/perseo_20261124/et/et149/results.csv,copertura,624,0,4.965e-11,0
+research/perseo_20261124/et/et149/results.csv,resa media,624,0,8.0822e-12,0
+research/perseo_20261124/et/et15/results/conti.csv,CAGR da capital/10000 2022-01-03 2026-11-02 /365.2425,444,0,2.2204e-16,0
+research/perseo_20261124/et/et15/results/conti_R.csv,CAGR da capital/10000 2022-01-03 2026-11-02 /365.2425,216,0,2.2204e-16,0
+research/perseo_20261124/et/et15/results/sensibilita.csv,CAGR da capital/10000 2022-01-03 2026-11-02 /365.2425,39,0,2.2204e-16,0
+research/perseo_20261124/et/et150/market.csv,precision da TP e FP,306,0,4.9962e-10,0
+research/perseo_20261124/et/et150/market.csv,allarmi da TP e FP,306,0,0.0,0
+research/perseo_20261124/et/et150/matched.csv,precision da TP e FP,30,0,9.2464e-10,0
+research/perseo_20261124/et/et150/matched.csv,allarmi da TP e FP,30,0,0.0007,0
+research/perseo_20261124/et/et150/pooled.csv,precision da TP e FP,102,0,4.9982e-10,0
+research/perseo_20261124/et/et150/pooled.csv,allarmi da TP e FP,102,0,0.0,0
+research/perseo_20261124/et/et151/curve.csv,allarmi da TP e FP,570,0,0.0,0
+research/perseo_20261124/et/et152/accounts.csv,CAGR da final/initial 2024-01-02 2026-11-02 /365.2425 x100,30,0,7.9936e-15,0
+research/perseo_20261124/et/et152/result.csv,CAGR da final/initial 2024-01-02 2026-11-02 /365.2425 x100,30,0,1.279e-13,0
+research/perseo_20261124/et/et153/paths_EU.csv,CAGR da final/initial 2024-01-02 2026-11-02 /365.2425 x100,259,0,1.2079e-13,0
+research/perseo_20261124/et/et153/paths_TR.csv,CAGR da final/initial 2024-01-02 2026-11-02 /365.2425 x100,259,0,1.8474e-13,0
+research/perseo_20261124/et/et153/paths_USA.csv,CAGR da final/initial 2024-01-02 2026-11-02 /365.2425 x100,259,0,3.2685e-13,0
+research/perseo_20261124/et/et153/scaled.csv,CAGR da final/initial 2024-01-02 2026-11-02 /365.2425 x100,6,0,6.3949e-14,0
+research/perseo_20261124/et/et154/paths_EU.csv,CAGR da final/initial 2024-01-02 2026-11-02 /365.2425 x100,259,0,9.2371e-14,0
+research/perseo_20261124/et/et154/paths_TR.csv,CAGR da final/initial 2024-01-02 2026-11-02 /365.2425 x100,259,0,1.8474e-13,0
+research/perseo_20261124/et/et154/paths_USA.csv,CAGR da final/initial 2024-01-02 2026-11-02 /365.2425 x100,259,0,3.5527e-13,0
+research/perseo_20261124/et/et155/paths_EU.csv,CAGR da final/initial 2024-01-02 2026-11-02 /365.2425 x100,388,0,1.2079e-13,0
+research/perseo_20261124/et/et155/paths_TR.csv,CAGR da final/initial 2024-01-02 2026-11-02 /365.2425 x100,388,0,1.7764e-13,0
+research/perseo_20261124/et/et155/paths_USA.csv,CAGR da final/initial 2024-01-02 2026-11-02 /365.2425 x100,388,0,3.6948e-13,0
+research/perseo_20261124/et/et158/diagnosis.csv,numerosità da matrice,12,0,0.0,0
+research/perseo_20261124/et/et160/quality.csv,numerosità da matrice,100,0,0.0,0
+research/perseo_20261124/et/et160/quality.csv,BA da matrice,100,0,4.9425e-11,0
+research/perseo_20261124/et/et161/annual.csv,numerosità da matrice,81,0,0.0,0
+research/perseo_20261124/et/et161/annual.csv,BA da matrice,81,0,4.9687e-11,0
+research/perseo_20261124/et/et161/annual.csv,precision da TP e FP,81,0,4.9691e-11,0
+research/perseo_20261124/et/et161/direction.csv,numerosità da matrice,51,0,0.0,0
+research/perseo_20261124/et/et161/direction.csv,BA da matrice,51,0,4.8492e-11,0
+research/perseo_20261124/et/et161/direction.csv,precision da TP e FP,51,0,4.8383e-11,0
+research/perseo_20261124/et/et161/quality.csv,numerosità da matrice,108,0,0.0,0
+research/perseo_20261124/et/et161/quality.csv,BA da matrice,108,0,4.9979e-11,0
+research/perseo_20261124/et/et161/quality.csv,precision da TP e FP,108,0,4.9881e-11,0
+research/perseo_20261124/et/et162/parts.csv,numerosità da matrice,9,0,0.0,0
+research/perseo_20261124/et/et162/parts.csv,BA da matrice,9,0,4.8716e-11,0
+research/perseo_20261124/et/et162/parts.csv,precision da TP e FP,9,0,4.7508e-11,0
+research/perseo_20261124/et/et162/scores.csv,numerosità da matrice,144,0,0.0,0
+research/perseo_20261124/et/et162/scores.csv,BA da matrice,144,0,4.9851e-11,0
+research/perseo_20261124/et/et162/scores.csv,precision da TP e FP,141,0,4.9185e-11,0
+research/perseo_20261124/et/et169/alerts.csv,precision da successi e allarmi,132,0,4.9639e-10,0
+research/perseo_20261124/et/et169/years.csv,precision da successi e allarmi,9,0,2.3736e-10,0
+research/perseo_20261124/et/et170/alerts.csv,precision da successi e allarmi,36,0,4.8148e-10,0
+research/perseo_20261124/et/et170/years.csv,precision da successi e allarmi,9,0,2.6984e-10,0
+research/perseo_20261124/et/et171/alerts.csv,precision da successi e allarmi,48,0,3.5211e-10,0
+research/perseo_20261124/et/et171/years.csv,precision da successi e allarmi,9,0,1.1111e-10,0
+research/perseo_20261124/et/et173/accounts.csv,CAGR da capitale e anni,72,0,2.7756e-16,0
+research/perseo_20261124/et/et173/accounts.csv,log da capitale,72,0,4.4409e-16,0
+research/perseo_20261124/et/et173/weight_paths.csv,CAGR da capitale e anni,144,0,2.2204e-16,0
+research/perseo_20261124/et/et173/weight_paths.csv,log da capitale,144,0,4.4409e-16,0
+research/perseo_20261124/et/et174/accounts.csv,CAGR da capitale e anni,264,0,2.7756e-16,0
+research/perseo_20261124/et/et174/accounts.csv,log da capitale,264,0,4.4409e-16,0
+research/perseo_20261124/et/et174/f_accounts.csv,CAGR da capitale e anni,72,0,2.7756e-16,0
+research/perseo_20261124/et/et174/f_accounts.csv,log da capitale,72,0,4.4409e-16,0
+research/perseo_20261124/et/et175/accounts.csv,CAGR da capitale e anni,120,0,2.7756e-16,0
+research/perseo_20261124/et/et175/accounts.csv,log da capitale,120,0,6.6613e-16,0
+research/perseo_20261124/et/et176/accounts.csv,CAGR da capitale e anni,60,0,2.7756e-16,0
+research/perseo_20261124/et/et176/accounts.csv,log da capitale,60,0,4.4409e-16,0
+research/perseo_20261124/et/et176/diagnosis_B.csv,somma segni,12,0,0.0,0
+research/perseo_20261124/et/et176/omissions.csv,CAGR da capitale e anni,298,0,3.3307e-16,0
+research/perseo_20261124/et/et176/omissions.csv,log da capitale,298,0,4.4409e-16,0
+research/perseo_20261124/et/et176/years.csv,CAGR da ret giorni/365.2425,60,0,4.4409e-16,0
+research/perseo_20261124/et/et177/accounts.csv,CAGR da capitale e anni,108,0,2.7756e-16,0
+research/perseo_20261124/et/et177/accounts.csv,log da capitale,108,0,4.4409e-16,0
+research/perseo_20261124/et/et177/omissions.csv,CAGR da capitale e anni,149,0,2.498e-16,0
+research/perseo_20261124/et/et177/omissions.csv,log da capitale,149,0,4.4409e-16,0
+research/perseo_20261124/et/et177/years.csv,CAGR da ret giorni/365.2425,108,0,4.4409e-16,0
+research/perseo_20261124/et/et178/accounts.csv,CAGR da capitale e anni,120,0,2.7756e-16,0
+research/perseo_20261124/et/et178/accounts.csv,log da capitale,120,0,6.6613e-16,0
+research/perseo_20261124/et/et178/omissions.csv,CAGR da capitale e anni,206,0,2.2204e-16,0
+research/perseo_20261124/et/et178/omissions.csv,log da capitale,206,0,4.4409e-16,0
+research/perseo_20261124/et/et178/years.csv,CAGR da ret giorni/365.2425,120,0,4.4409e-16,0
+research/perseo_20261124/et/et179/accounts.csv,CAGR da capitale e anni,120,0,2.7756e-16,0
+research/perseo_20261124/et/et179/accounts.csv,log da capitale,120,0,4.4409e-16,0
+research/perseo_20261124/et/et179/omissions.csv,CAGR da capitale e anni,8,0,2.2204e-16,0
+research/perseo_20261124/et/et179/omissions.csv,log da capitale,8,0,2.2204e-16,0
+research/perseo_20261124/et/et18/risultati/accuratezza.csv,BA da tpr tnr,3720,0,1.6653e-16,0
+research/perseo_20261124/et/et18/risultati/annuale.csv,BA da tpr tnr,480,0,1.1102e-16,0
+research/perseo_20261124/et/et196/out/sensibilita.csv,CAGR da finale/iniziale 2024-01-02 2026-11-02 /365.2425,40,0,1.7062e-12,0
+research/perseo_20261124/et/et202b/out/parita.csv,CAGR1 meno CAGR0,360,0,1e-12,0
+research/perseo_20261124/et/et203/out/parita.csv,CAGR1 meno CAGR0,192,0,1e-12,0
+research/perseo_20261124/et/et203/out/stesse_date.csv,CAGR1 meno CAGR0,16,0,8.0995e-13,0
+research/perseo_20261124/et/et204/out/parita.csv,CAGR1 meno CAGR0,144,0,1e-12,0
+research/perseo_20261124/et/et204/out/stesse_date.csv,CAGR1 meno CAGR0,12,0,1e-12,0
+research/perseo_20261124/et/et205/out/parita.csv,CAGR1 meno CAGR0,240,0,1e-12,0
+research/perseo_20261124/et/et205/out/stesse_date.csv,CAGR1 meno CAGR0,20,0,1e-12,0
+research/perseo_20261124/et/et206/out/annuali_focus.csv,rendimento da capitale,220,0,3e-09,0
+research/perseo_20261124/et/et206/out/annuali_focus.csv,CAGR da finale/iniziale giorni/365.2425,220,0,8.8349e-10,0
+research/perseo_20261124/et/et206/out/sintesi.csv,CAGR da finale/10000 2020-01-02 2026-11-02 /365.2425,92,0,1.121e-10,0
+research/perseo_20261124/et/et206/out/wf.csv,CAGR da finale/10000 2020-01-02 2026-11-02 /365.2425,16,0,1.6653e-16,0
+research/perseo_20261124/et/et208/precisione.csv,CAGR da finale/10000 2020-01-02 2026-11-02 /365.2425 x100,5,0,7.1054e-15,0
+research/perseo_20261124/et/et208/sintesi.csv,CAGR da finale/10000 2020-01-02 2026-11-02 /365.2425 x100,118,0,1.4211e-14,0
+research/perseo_20261124/et/et21/risultati/annuale.csv,BA da tpr tnr,1920,0,1.1102e-16,0
+research/perseo_20261124/et/et21/risultati/casualita.csv,BA da tpr tnr,117,0,1.1102e-16,0
+research/perseo_20261124/et/et21/risultati/metriche.csv,BA da tpr tnr,2160,0,1.1102e-16,0
+research/perseo_20261124/et/et21/risultati/metriche.csv,accuratezza,2160,0,5.5511e-17,0
+research/perseo_20261124/et/et22/risultati/importi.csv,RMSE da MSE,792,0,1.8076e-15,0
+research/perseo_20261124/et/et22/risultati/metriche.csv,precision da successi e allarmi,462,0,5.5511e-17,0
+research/perseo_20261124/et/et22/risultati/metriche.csv,falsi allarmi,462,0,0.0,0
+research/perseo_20261124/et/et28/out/trasferimento.csv,CAGR da total giorni/365.2425,88,0,9.3021e-13,0
+research/perseo_20261124/et/et59/out/accounts_EU.csv,CAGR da final/initial giorni/365.2425,210,0,1.8097e-14,0
+research/perseo_20261124/et/et59/out/accounts_TR.csv,CAGR da final/initial giorni/365.2425,210,0,1.4433e-14,0
+research/perseo_20261124/et/et59/out/accounts_USA.csv,CAGR da final/initial giorni/365.2425,210,0,1.7208e-14,0
+research/perseo_20261124/et/et59/out/source_accounts_EU.csv,CAGR da final/initial giorni/365.2425,96,0,1.4905e-14,0
+research/perseo_20261124/et/et59/out/source_accounts_TR.csv,CAGR da final/initial giorni/365.2425,96,0,1.2434e-14,0
+research/perseo_20261124/et/et59/out/source_accounts_USA.csv,CAGR da final/initial giorni/365.2425,96,0,1.299e-14,0
+research/perseo_20261124/et/et70/out/alarms.csv,numerosità da matrice,21,0,0.0,0
+research/perseo_20261124/et/et70/out/alarms.csv,recall da matrice,7,0,1.1102e-16,0
+research/perseo_20261124/et/et70/out/alarms.csv,precision da TP e FP,7,0,5.5511e-17,0
+research/perseo_20261124/et/et73/out/accuracy.csv,RMSE da MSE,392,0,1.7764e-15,0
+research/perseo_20261124/et/et79/out/accounts.csv,CAGR da capitale e anni,80,0,1.6653e-16,0
+research/perseo_20261124/et/et79/out/accounts.csv,log da capitale,80,0,4.4409e-16,0
+research/perseo_20261124/et/et79/out/ledger_EU.csv,CAGR da capitale e anni,28,0,1.1102e-16,0
+research/perseo_20261124/et/et79/out/ledger_EU.csv,log da capitale,28,0,2.2204e-16,0
+research/perseo_20261124/et/et79/out/ledger_TR.csv,CAGR da capitale e anni,27,0,1.6653e-16,0
+research/perseo_20261124/et/et79/out/ledger_TR.csv,log da capitale,27,0,4.4409e-16,0
+research/perseo_20261124/et/et79/out/ledger_USA.csv,CAGR da capitale e anni,25,0,1.1102e-16,0
+research/perseo_20261124/et/et79/out/ledger_USA.csv,log da capitale,25,0,4.4409e-16,0
+research/perseo_20261124/et/et83/out/accounts.csv,CAGR da capitale e anni,142,0,1.6653e-16,0
+research/perseo_20261124/et/et83/out/accounts.csv,log da capitale,142,0,4.4409e-16,0
+research/perseo_20261124/et/et83/out/events.csv,net da gross cost,146,0,1.1102e-16,0
+research/perseo_20261124/et/et84/out/accounts.csv,CAGR da capitale e anni,169,0,1.6653e-16,0
+research/perseo_20261124/et/et84/out/accounts.csv,log da capitale,169,0,4.4409e-16,0
+research/perseo_20261124/et/et87/out/accounts.csv,CAGR da capitale e anni,85,0,1.6653e-16,0
+research/perseo_20261124/et/et87/out/accounts.csv,log da capitale,85,0,4.4409e-16,0
+research/perseo_20261124/et/et87/out/detection.csv,precision da TP e FP,9,0,5.5511e-17,0
+research/perseo_20261124/et/et90/out/accounts.csv,CAGR da capitale e anni,127,0,1.6653e-16,0
+research/perseo_20261124/et/et90/out/accounts.csv,log da capitale,127,0,4.4409e-16,0
+research/perseo_20261124/et/et90/out/swap_outcomes.csv,net da gross cost,52,0,1.0061e-16,0
+research/perseo_20261124/et/et93/out/accounts.csv,CAGR da capitale e anni,105,0,2.2204e-16,0
+research/perseo_20261124/et/et93/out/accounts.csv,log da capitale,105,0,4.4409e-16,0
+research/perseo_20261124/et/et96/out/accounts.csv,CAGR da capitale e anni,197,0,1.6653e-16,0
+research/perseo_20261124/et/et96/out/accounts.csv,log da capitale,197,0,4.4409e-16,0
+research/perseo_20261124/et/et96/out/scores.csv,RMSE da MSE,12,0,1.4211e-14,0
+research/perseo_20261124/et/et99/out/accounts.csv,CAGR da capitale e anni,74,0,1.6653e-16,0
+research/perseo_20261124/et/et99/out/accounts.csv,log da capitale,74,0,4.4409e-16,0
+research/perseo_20261124/et/et99/out/proposals.csv,net da gross cost,146,0,1.1102e-16,0
+research/perseo_20261124/et/et99/out/value.csv,net da gross cost,126,0,3.3307e-16,0
+research/perseo_20261124/et/f01/cataloghi.csv,Calmar da CAGR e maxdd,747,0,8.4984e-11,0
+research/perseo_20261124/et/f01/riesame_cataloghi.csv,Calmar da CAGR e maxdd,108,0,7.5198e-11,0
+research/perseo_20261124/et/f02/bp.csv,Calmar da CAGR e maxdd,93,0,7.3764e-11,0
+research/perseo_20261124/et/f02/cataloghi.csv,Calmar da CAGR e maxdd,612,0,8.0772e-11,0
+research/perseo_20261124/et/f02/dettaglio_periodi.csv,Calmar da CAGR e maxdd,810,0,1.6273e-10,0
+research/perseo_20261124/et/f02/gestione_cataloghi.csv,Calmar da CAGR e maxdd,288,0,7.3989e-11,0
+research/perseo_20261124/et/l04p1/annual.csv,BA da tpr tnr,648,0,5e-09,0
+research/perseo_20261124/et/l04p1/annual.csv,correzioni x100,587,0,4.9733e-09,0
+research/perseo_20261124/et/l04p1/annual.csv,inversioni individuate x100,600,0,4.9612e-09,0
+research/perseo_20261124/et/l04p1/annual.csv,inversioni esatte x100,600,0,4.9133e-09,0
+research/perseo_20261124/et/l04p1/disjoint.csv,BA da tpr tnr,216,0,5e-09,0
+research/perseo_20261124/et/l04p1/disjoint.csv,correzioni x100,213,0,4.9451e-09,0
+research/perseo_20261124/et/l04p1/disjoint.csv,inversioni individuate x100,216,0,4.8879e-09,0
+research/perseo_20261124/et/l04p1/disjoint.csv,inversioni esatte x100,216,0,4.9327e-09,0
+research/perseo_20261124/et/l04p1/summary.csv,BA da tpr tnr,216,0,5e-09,0
+research/perseo_20261124/et/l04p1/summary.csv,correzioni x100,213,0,4.9746e-09,0
+research/perseo_20261124/et/l04p1/summary.csv,inversioni individuate x100,216,0,4.8809e-09,0
+research/perseo_20261124/et/l04p1/summary.csv,inversioni esatte x100,216,0,4.9805e-09,0
+research/perseo_20261124/et/l04p12/metrics.csv,BA da recall_up recall_down,90,0,1.1102e-16,0
+research/perseo_20261124/et/l04p13/metrics.csv,BA da recall_up recall_down,90,0,1.1102e-16,0
+research/perseo_20261124/et/l04p14/metrics.csv,BA da recall_up recall_down,300,0,1.1102e-16,0
+research/perseo_20261124/et/l04p16/metrics.csv,BA da up down,210,0,1.1102e-16,0
+research/perseo_20261124/et/l04p17b/metrics.csv,n da esiti,540,0,0.0,0
+research/perseo_20261124/et/l04p2/annual_2024.csv,BA da tpr tnr,324,0,5e-09,0
+research/perseo_20261124/et/l04p2/annual_2024.csv,correzioni x100,302,0,4.9772e-09,0
+research/perseo_20261124/et/l04p2/annual_2024.csv,inversioni individuate x100,306,0,4.9558e-09,0
+research/perseo_20261124/et/l04p2/annual_2024.csv,inversioni esatte x100,306,0,4.9425e-09,0
+research/perseo_20261124/et/l04p2/annual_2025.csv,BA da tpr tnr,324,0,5e-09,0
+research/perseo_20261124/et/l04p2/annual_2025.csv,correzioni x100,287,0,4.9275e-09,0
+research/perseo_20261124/et/l04p2/annual_2025.csv,inversioni individuate x100,270,0,4.9275e-09,0
+research/perseo_20261124/et/l04p2/annual_2025.csv,inversioni esatte x100,270,0,4.7826e-09,0
+research/perseo_20261124/et/l04p2/annual_2026.csv,BA da tpr tnr,324,0,5e-09,0
+research/perseo_20261124/et/l04p2/annual_2026.csv,correzioni x100,305,0,4.9398e-09,0
+research/perseo_20261124/et/l04p2/annual_2026.csv,inversioni individuate x100,324,0,4.9664e-09,0
+research/perseo_20261124/et/l04p2/annual_2026.csv,inversioni esatte x100,324,0,4.9612e-09,0
+research/perseo_20261124/et/l04p2/brier.csv,quota inversioni,180,0,4.8544e-11,0
+research/perseo_20261124/et/l04p2/disjoint.csv,BA da tpr tnr,324,0,5e-09,0
+research/perseo_20261124/et/l04p2/disjoint.csv,correzioni x100,324,0,4.8718e-09,0
+research/perseo_20261124/et/l04p2/disjoint.csv,inversioni individuate x100,324,0,4.9776e-09,0
+research/perseo_20261124/et/l04p2/disjoint.csv,inversioni esatte x100,324,0,4.9327e-09,0
+research/perseo_20261124/et/l04p2/events.csv,quota inversioni x100,96,0,4.903e-09,0
+research/perseo_20261124/et/l04p2/sensitivity.csv,BA da tpr tnr,108,0,5e-09,0
+research/perseo_20261124/et/l04p2/sensitivity.csv,correzioni x100,216,0,4.9664e-09,0
+research/perseo_20261124/et/l04p2/sensitivity.csv,inversioni individuate x100,216,0,4.9645e-09,0
+research/perseo_20261124/et/l04p2/sensitivity.csv,inversioni esatte x100,216,0,4.9822e-09,0
+research/perseo_20261124/et/l04p2/solo.csv,BA da tpr tnr,102,0,5e-09,0
+research/perseo_20261124/et/l04p2/solo.csv,correzioni x100,102,0,4.8649e-09,0
+research/perseo_20261124/et/l04p2/solo.csv,inversioni individuate x100,102,0,4.9123e-09,0
+research/perseo_20261124/et/l04p2/solo.csv,inversioni esatte x100,102,0,4.9398e-09,0
+research/perseo_20261124/et/l04p2/summary.csv,BA da tpr tnr,324,0,5e-09,0
+research/perseo_20261124/et/l04p2/summary.csv,correzioni x100,324,0,4.918e-09,0
+research/perseo_20261124/et/l04p2/summary.csv,inversioni individuate x100,324,0,4.9254e-09,0
+research/perseo_20261124/et/l04p2/summary.csv,inversioni esatte x100,324,0,4.9805e-09,0
+research/perseo_20261124/et/l04p3/annual.csv,BA da tpr tnr,324,0,5e-09,0
+research/perseo_20261124/et/l04p3/annual.csv,correzioni x100,266,0,4.8428e-09,0
+research/perseo_20261124/et/l04p3/annual.csv,inversioni individuate x100,276,0,4.9425e-09,0
+research/perseo_20261124/et/l04p3/annual.csv,inversioni esatte x100,276,0,4.7541e-09,0
+research/perseo_20261124/et/l04p3/disjoint.csv,BA da tpr tnr,108,0,5e-09,0
+research/perseo_20261124/et/l04p3/disjoint.csv,correzioni x100,98,0,4.5455e-09,0
+research/perseo_20261124/et/l04p3/disjoint.csv,inversioni individuate x100,108,0,4.9822e-09,0
+research/perseo_20261124/et/l04p3/disjoint.csv,inversioni esatte x100,108,0,4.4444e-09,0
+research/perseo_20261124/et/l04p3/sensitivity.csv,BA da tpr tnr,72,0,5e-09,0
+research/perseo_20261124/et/l04p3/sensitivity.csv,correzioni x100,144,0,4.9776e-09,0
+research/perseo_20261124/et/l04p3/sensitivity.csv,inversioni individuate x100,144,0,4.9123e-09,0
+research/perseo_20261124/et/l04p3/sensitivity.csv,inversioni esatte x100,144,0,4.9645e-09,0
+research/perseo_20261124/et/l04p3/summary.csv,BA da tpr tnr,108,0,5e-09,0
+research/perseo_20261124/et/l04p3/summary.csv,correzioni x100,98,0,4.878e-09,0
+research/perseo_20261124/et/l04p3/summary.csv,inversioni individuate x100,108,0,4.9123e-09,0
+research/perseo_20261124/et/l04p3/summary.csv,inversioni esatte x100,108,0,4.981e-09,0
+research/perseo_20261124/et/l04p4/annual.csv,BA da tpr tnr,324,0,5e-09,0
+research/perseo_20261124/et/l04p4/annual.csv,correzioni x100,273,0,4.3662e-09,0
+research/perseo_20261124/et/l04p4/annual.csv,inversioni individuate x100,276,0,4.8837e-09,0
+research/perseo_20261124/et/l04p4/annual.csv,inversioni esatte x100,276,0,4.9133e-09,0
+research/perseo_20261124/et/l04p4/disjoint.csv,BA da tpr tnr,108,0,5e-09,0
+research/perseo_20261124/et/l04p4/disjoint.csv,correzioni x100,105,0,4.8618e-09,0
+research/perseo_20261124/et/l04p4/disjoint.csv,inversioni individuate x100,108,0,4.7458e-09,0
+research/perseo_20261124/et/l04p4/disjoint.csv,inversioni esatte x100,108,0,4.8031e-09,0
+research/perseo_20261124/et/l04p4/sensitivity.csv,BA da tpr tnr,72,0,5e-09,0
+research/perseo_20261124/et/l04p4/sensitivity.csv,correzioni x100,144,0,4.5455e-09,0
+research/perseo_20261124/et/l04p4/sensitivity.csv,inversioni individuate x100,144,0,4.9495e-09,0
+research/perseo_20261124/et/l04p4/sensitivity.csv,inversioni esatte x100,144,0,4.9645e-09,0
+research/perseo_20261124/et/l04p4/summary.csv,BA da tpr tnr,108,0,5e-09,0
+research/perseo_20261124/et/l04p4/summary.csv,correzioni x100,105,0,4.7619e-09,0
+research/perseo_20261124/et/l04p4/summary.csv,inversioni individuate x100,108,0,4.7368e-09,0
+research/perseo_20261124/et/l04p4/summary.csv,inversioni esatte x100,108,0,4.981e-09,0
+research/perseo_20261124/et/l04p5/annual.csv,BA da tpr tnr,459,0,5e-09,0
+research/perseo_20261124/et/l04p5/annual.csv,correzioni x100,382,0,4.4601e-09,0
+research/perseo_20261124/et/l04p5/annual.csv,inversioni individuate x100,391,0,4.8837e-09,0
+research/perseo_20261124/et/l04p5/annual.csv,inversioni esatte x100,391,0,4.9612e-09,0
+research/perseo_20261124/et/l04p5/disjoint.csv,BA da tpr tnr,153,0,5e-09,0
+research/perseo_20261124/et/l04p5/disjoint.csv,correzioni x100,144,0,4.8276e-09,0
+research/perseo_20261124/et/l04p5/disjoint.csv,inversioni individuate x100,153,0,4.7458e-09,0
+research/perseo_20261124/et/l04p5/disjoint.csv,inversioni esatte x100,153,0,4.7458e-09,0
+research/perseo_20261124/et/l04p5/reg_annual.csv,numerosità da matrice,54,0,0.0,0
+research/perseo_20261124/et/l04p5/reg_sensitivity.csv,numerosità da matrice,90,0,0.0,0
+research/perseo_20261124/et/l04p5/regimes.csv,numerosità da matrice,42,0,0.0,0
+research/perseo_20261124/et/l04p5/sensitivity.csv,BA da tpr tnr,102,0,5e-09,0
+research/perseo_20261124/et/l04p5/sensitivity.csv,correzioni x100,204,0,4.5455e-09,0
+research/perseo_20261124/et/l04p5/sensitivity.csv,inversioni individuate x100,204,0,4.9495e-09,0
+research/perseo_20261124/et/l04p5/sensitivity.csv,inversioni esatte x100,204,0,4.9645e-09,0
+research/perseo_20261124/et/l04p5/summary.csv,BA da tpr tnr,153,0,5e-09,0
+research/perseo_20261124/et/l04p5/summary.csv,correzioni x100,144,0,4.7619e-09,0
+research/perseo_20261124/et/l04p5/summary.csv,inversioni individuate x100,153,0,4.7368e-09,0
+research/perseo_20261124/et/l04p5/summary.csv,inversioni esatte x100,153,0,4.981e-09,0
+research/perseo_20261124/et/l04p5/wide_summary.csv,BA da tpr tnr,153,0,5e-09,0
+research/perseo_20261124/et/l04p5/wide_summary.csv,correzioni x100,144,0,4.7619e-09,0
+research/perseo_20261124/et/l04p5/wide_summary.csv,inversioni individuate x100,153,0,4.7368e-09,0
+research/perseo_20261124/et/l04p5/wide_summary.csv,inversioni esatte x100,153,0,4.981e-09,0
+research/perseo_20261124/et/l04p6/annual.csv,BA da tpr tnr,297,0,5e-09,0
+research/perseo_20261124/et/l04p6/annual.csv,correzioni x100,250,0,4.491e-09,0
+research/perseo_20261124/et/l04p6/annual.csv,inversioni individuate x100,253,0,4.902e-09,0
+research/perseo_20261124/et/l04p6/annual.csv,inversioni esatte x100,253,0,4.7059e-09,0
+research/perseo_20261124/et/l04p6/direct_annual.csv,BA da tpr tnr,243,0,5e-09,0
+research/perseo_20261124/et/l04p6/direct_annual.csv,correzioni x100,205,0,4.6269e-09,0
+research/perseo_20261124/et/l04p6/direct_annual.csv,inversioni individuate x100,207,0,4.8837e-09,0
+research/perseo_20261124/et/l04p6/direct_annual.csv,inversioni esatte x100,207,0,4.9612e-09,0
+research/perseo_20261124/et/l04p6/direct_disjoint.csv,BA da tpr tnr,81,0,5e-09,0
+research/perseo_20261124/et/l04p6/direct_disjoint.csv,correzioni x100,79,0,4.9438e-09,0
+research/perseo_20261124/et/l04p6/direct_disjoint.csv,inversioni individuate x100,81,0,4.7458e-09,0
+research/perseo_20261124/et/l04p6/direct_disjoint.csv,inversioni esatte x100,81,0,4.9822e-09,0
+research/perseo_20261124/et/l04p6/direct_sensitivity.csv,BA da tpr tnr,54,0,5e-09,0
+research/perseo_20261124/et/l04p6/direct_sensitivity.csv,correzioni x100,108,0,4.9776e-09,0
+research/perseo_20261124/et/l04p6/direct_sensitivity.csv,inversioni individuate x100,108,0,4.8485e-09,0
+research/perseo_20261124/et/l04p6/direct_sensitivity.csv,inversioni esatte x100,108,0,4.9645e-09,0
+research/perseo_20261124/et/l04p6/direct_summary.csv,BA da tpr tnr,81,0,5e-09,0
+research/perseo_20261124/et/l04p6/direct_summary.csv,correzioni x100,79,0,4.934e-09,0
+research/perseo_20261124/et/l04p6/direct_summary.csv,inversioni individuate x100,81,0,4.7368e-09,0
+research/perseo_20261124/et/l04p6/direct_summary.csv,inversioni esatte x100,81,0,4.981e-09,0
+research/perseo_20261124/et/l04p6/disjoint.csv,BA da tpr tnr,99,0,5e-09,0
+research/perseo_20261124/et/l04p6/disjoint.csv,correzioni x100,96,0,4.9098e-09,0
+research/perseo_20261124/et/l04p6/disjoint.csv,inversioni individuate x100,99,0,4.7698e-09,0
+research/perseo_20261124/et/l04p6/disjoint.csv,inversioni esatte x100,99,0,4.9822e-09,0
+research/perseo_20261124/et/l04p6/sensitivity.csv,BA da tpr tnr,66,0,5e-09,0
+research/perseo_20261124/et/l04p6/sensitivity.csv,correzioni x100,132,0,4.9776e-09,0
+research/perseo_20261124/et/l04p6/sensitivity.csv,inversioni individuate x100,132,0,4.9495e-09,0
+research/perseo_20261124/et/l04p6/sensitivity.csv,inversioni esatte x100,132,0,4.898e-09,0
+research/perseo_20261124/et/l04p6/summary.csv,BA da tpr tnr,99,0,5e-09,0
+research/perseo_20261124/et/l04p6/summary.csv,correzioni x100,96,0,4.8998e-09,0
+research/perseo_20261124/et/l04p6/summary.csv,inversioni individuate x100,99,0,4.7931e-09,0
+research/perseo_20261124/et/l04p6/summary.csv,inversioni esatte x100,99,0,4.981e-09,0
+research/perseo_20261124/et/l04p7/summary.csv,BA da tpr tnr,126,0,5e-09,0
+research/perseo_20261124/et/l04p7/summary.csv,correzioni x100,126,0,4.7619e-09,0
+research/perseo_20261124/et/l04p7/summary.csv,inversioni individuate x100,126,0,4.7368e-09,0
+research/perseo_20261124/et/l04p7/summary.csv,inversioni esatte x100,126,0,4.5678e-09,0
+research/perseo_20261124/et/l04p8/annual.csv,BA da tre recall,180,0,4.9982e-11,0
+research/perseo_20261124/et/l04p8/summary.csv,BA da tre recall,60,0,6.6667e-11,0
+research/perseo_20261124/et/l04p9/P8.csv,BA da tre recall,60,0,6.6667e-11,0
+research/perseo_20261124/et/l04p9/annual.csv,BA da tre recall,162,0,4.9909e-11,0
+research/perseo_20261124/et/l04p9/disjoint.csv,BA da tre recall,54,0,4.7619e-11,0
+research/perseo_20261124/et/l04p9/summary.csv,BA da tre recall,54,0,6.6667e-11,0
+research/perseo_20261124/et/l04s1/coverage.csv,BA da tpr tnr,108,0,1e-09,0
+research/perseo_20261124/et/l04s1/diagnosi.csv,BA da tpr tnr,1710,0,4.9985e-09,0
+research/perseo_20261124/et/l04s1/months.csv,BA da tpr tnr,3060,0,1e-09,0
+research/perseo_20261124/et/l04s1/replica.csv,BA da tpr tnr,2052,0,1e-09,0
+research/perseo_20261124/et/l04s1/residuo.csv,BA da tpr tnr,72,0,5e-09,0
+research/perseo_20261124/et/l04s1/summary.csv,BA da tpr tnr,630,0,1e-09,0
+research/perseo_20261124/et/l04s1/years.csv,BA da tpr tnr,270,0,6.91e-10,0
+research/perseo_20261124/et/l04s2/catalog.csv,BA da tpr tnr,72,0,5e-08,0
+research/perseo_20261124/et/l04s2/year.csv,BA da tpr tnr,216,0,5.5e-08,0
+research/perseo_20261124/et/l04s4/abstain.csv,BA da tpr tnr,90,0,5e-09,0
+research/perseo_20261124/et/l04s4/abstain.csv,inversioni individuate x100,85,0,4.6154e-09,0
+research/perseo_20261124/et/l04s4/annual.csv,inversioni individuate x100,450,0,4.9612e-09,0
+research/perseo_20261124/et/l04s4/confirm.csv,inversioni individuate x100,27,0,4.7945e-09,0
+research/perseo_20261124/et/l04s4/sensitivity.csv,inversioni individuate x100,324,0,4.9911e-09,0
+research/perseo_20261124/et/l04s4/summary.csv,BA da tpr tnr,162,0,5e-09,0
+research/perseo_20261124/et/l04s4/summary.csv,inversioni individuate x100,162,0,4.9974e-09,0
+research/perseo_20261124/et/l04s5/annual.csv,BA da tpr tnr,378,0,5e-09,0
+research/perseo_20261124/et/l04s5/annual.csv,correzioni x100,341,0,4.9398e-09,0
+research/perseo_20261124/et/l04s5/annual.csv,inversioni individuate x100,350,0,4.898e-09,0
+research/perseo_20261124/et/l04s5/annual.csv,inversioni esatte x100,350,0,4.902e-09,0
+research/perseo_20261124/et/l04s5/disjoint.csv,BA da tpr tnr,126,0,5e-09,0
+research/perseo_20261124/et/l04s5/disjoint.csv,correzioni x100,123,0,4.8837e-09,0
+research/perseo_20261124/et/l04s5/disjoint.csv,inversioni individuate x100,126,0,4.9606e-09,0
+research/perseo_20261124/et/l04s5/disjoint.csv,inversioni esatte x100,126,0,4.878e-09,0
+research/perseo_20261124/et/l04s5/summary.csv,BA da tpr tnr,126,0,5e-09,0
+research/perseo_20261124/et/l04s5/summary.csv,correzioni x100,123,0,4.9315e-09,0
+research/perseo_20261124/et/l04s5/summary.csv,inversioni individuate x100,126,0,4.9974e-09,0
+research/perseo_20261124/et/l04s5/summary.csv,inversioni esatte x100,126,0,4.9123e-09,0
+research/perseo_20261124/et/l04sc1/abstain.csv,BA da up down,150,0,5e-09,0
+research/perseo_20261124/et/l04sc1/all_signs.csv,BA da up down,225,0,5e-09,0
+research/perseo_20261124/et/l04sc1/annual.csv,BA da up down,585,0,5e-09,0
+research/perseo_20261124/et/l04sc1/cover.csv,BA da up down,225,0,5e-09,0
+research/perseo_20261124/et/l04sc1/criteria.csv,BA da up down,10,0,5e-09,0
+research/perseo_20261124/et/l04sc1/extra.csv,BA da up down,105,0,5e-09,0
+research/perseo_20261124/et/l04sc1/summary.csv,BA da up down,195,0,5e-09,0
+research/perseo_20261124/et/w10/conti.csv,CAGR da finale/10000 2024-01-02 2026-11-02 /365.2425 x100,435,0,5.6843e-14,0
+research/perseo_20261124/et/w10/vigilia.csv,CAGR da finale/10000 2024-01-02 2026-11-02 /365.2425 x100,10,0,1.4211e-14,0
+research/perseo_20261124/et/w11/conti.csv,CAGR da finale/10000 2024-01-02 2026-11-02 /365.2425 x100,287,0,2.8422e-14,0
+research/perseo_20261124/et/w12/conti.csv,CAGR da finale/10000 2024-01-02 2026-11-02 /365.2425 x100,483,0,5.6843e-14,0
+research/perseo_20261124/et/w13/conti.csv,CAGR da finale/10000 2024-01-02 2026-11-02 /365.2425,369,0,3.3307e-16,0
+research/perseo_20261124/et/w13/supp/conti.csv,CAGR da finale/10000 2024-01-02 2026-11-02 /365.2425,504,0,2.7756e-16,0
+research/perseo_20261124/et/w14/risultati.csv,CAGR da finale/10000 2024-01-02 2026-11-02 /365.2425,1176,0,3.6082e-16,0
+research/perseo_20261124/et/w15/EU_esclusioni.csv,CAGR da finale/10000 2024-01-02 2026-11-02 /365.2425,40,0,2.2204e-16,0
+research/perseo_20261124/et/w15/TR_esclusioni.csv,CAGR da finale/10000 2024-01-02 2026-11-02 /365.2425,160,0,2.2204e-16,0
+research/perseo_20261124/et/w15/congiunta.csv,CAGR da finale/10000 2024-01-02 2026-11-02 /365.2425,10,0,1.6653e-16,0
+research/perseo_20261124/et/w15/sintesi.csv,CAGR da finale/10000 2024-01-02 2026-11-02 /365.2425,105,0,2.7756e-16,0
+research/perseo_20261124/et/w18/conti.csv,CAGR da capitale/10000 2024-01-02 2026-11-02 /365.2425 x100,105,0,1.5983e-11,0
+research/perseo_20261124/et/w18/grafici.csv,CAGR da capitale/10000 2024-01-02 2026-11-02 /365.2425 x100,27,0,1.7764e-14,0
+research/perseo_20261124/et/w18/solo_conti.csv,CAGR da capitale/10000 2024-01-02 2026-11-02 /365.2425 x100,48,0,1.7721e-10,0
+research/perseo_20261124/et/w33/cataloghi.csv,Calmar da CAGR e maxdd,1368,0,1.9708e-10,0
+research/perseo_20261124/et/w34/cataloghi.csv,Calmar da CAGR e maxdd,1368,0,1.695e-10,0
+research/perseo_20261124/et/w34/volumi.csv,Calmar da CAGR e maxdd,3534,0,1.1648e-10,0
+research/perseo_20261124/et/w35/cataloghi.csv,Calmar da CAGR e maxdd,1008,0,1.8734e-10,0
+research/perseo_20261124/et/w35/cataloghiB.csv,Calmar da CAGR e maxdd,147,0,2.0247e-10,0
+research/perseo_20261124/et/w36/cataloghi.csv,Calmar da CAGR e maxdd,357,0,7.7679e-10,0
+research/perseo_20261124/et/w36/cataloghiB.csv,Calmar da CAGR e maxdd,75,0,7.1725e-11,0
+research/perseo_20261124/et/w36/cataloghiC.csv,Calmar da CAGR e maxdd,366,0,9.269e-11,0
+research/perseo_20261124/et/w36/esclusioni.csv,Calmar da CAGR e maxdd,416,0,7.6334e-11,0
+research/perseo_20261124/et/w36/periodi.csv,Calmar da CAGR e maxdd,690,0,5.7303e-09,0
+research/perseo_20261124/et/w37/cataloghi.csv,Calmar da CAGR e maxdd,225,0,7.3686e-11,0
+research/perseo_20261124/et/w37/cataloghiB.csv,Calmar da CAGR e maxdd,63,0,6.2964e-11,0
+research/perseo_20261124/et/w37/omissioni.csv,Calmar da CAGR e maxdd,29,0,2.1555e-11,0
+research/perseo_20261124/et/w37/omissioniB.csv,Calmar da CAGR e maxdd,60,0,4.2817e-11,0
+research/perseo_20261124/et/w37/periodi.csv,Calmar da CAGR e maxdd,396,0,5.1984e-10,0
+research/perseo_20261124/et/w38/blocchi.csv,Calmar da CAGR e maxdd,93,0,6.7951e-11,0
+research/perseo_20261124/et/w38/cataloghi.csv,Calmar da CAGR e maxdd,99,0,7.3686e-11,0
+research/perseo_20261124/et/w38/omissioni.csv,Calmar da CAGR e maxdd,173,0,7.5909e-11,0
+research/perseo_20261124/et/w38/periodi.csv,Calmar da CAGR e maxdd,462,0,3.6279e-10,0
+research/perseo_20261124/et/w39/blocchi.csv,Calmar da CAGR e maxdd,25,0,6.4919e-11,0
+research/perseo_20261124/et/w39/cataloghi.csv,Calmar da CAGR e maxdd,111,0,7.5098e-11,0
+research/perseo_20261124/et/w39/cataloghiB.csv,Calmar da CAGR e maxdd,66,0,8.4984e-11,0
+research/perseo_20261124/et/w39/omissioni.csv,Calmar da CAGR e maxdd,128,0,6.5453e-11,0
+research/perseo_20261124/et/w39/omissioniB.csv,Calmar da CAGR e maxdd,46,0,5.6664e-11,0
+research/perseo_20261124/et/w39/periodi.csv,Calmar da CAGR e maxdd,462,0,3.6279e-10,0
+research/perseo_20261124/et/w40/cataloghi.csv,Calmar da CAGR e maxdd,141,0,8.4984e-11,0
+research/perseo_20261124/et/w40/cataloghiB.csv,Calmar da CAGR e maxdd,36,0,5.8834e-11,0
+research/perseo_20261124/et/w40/cataloghiC.csv,Calmar da CAGR e maxdd,90,0,7.5935e-11,0
+research/perseo_20261124/et/w40/omissioni.csv,Calmar da CAGR e maxdd,61,0,6.8858e-11,0
+research/perseo_20261124/et/w40/periodi.csv,Calmar da CAGR e maxdd,462,0,4.5796e-10,0
+research/perseo_20261124/hf07_unica/results/B_metriche.csv,CAGR da capitale e anni,72,0,1.6653e-16,0
+research/perseo_20261124/hf07_unica/results/B_metriche.csv,log da capitale,72,0,4.4409e-16,0
+research/perseo_20261124/hf07_unica/results/D2_metriche.csv,CAGR da capitale e anni,288,0,3.3307e-16,0
+research/perseo_20261124/hf07_unica/results/D2_metriche.csv,log da capitale,288,0,4.4409e-16,0
+research/perseo_20261124/hf07_unica/results/metriche.csv,CAGR da capitale e anni,288,0,2.2204e-16,0
+research/perseo_20261124/hf07_unica/results/metriche.csv,log da capitale,288,0,6.6613e-16,0
+research/perseo_20261124/hf08_ranking/results/B_metriche.csv,CAGR da capitale e anni,36,0,1.1102e-16,0
+research/perseo_20261124/hf08_ranking/results/B_metriche.csv,log da capitale,36,0,4.4409e-16,0
+research/perseo_20261124/hf08_ranking/results/D2_metriche.csv,CAGR da capitale e anni,324,0,1.9429e-16,0
+research/perseo_20261124/hf08_ranking/results/D2_metriche.csv,log da capitale,324,0,6.6613e-16,0
+research/perseo_20261124/hf08_ranking/results/metriche.csv,CAGR da capitale e anni,324,0,2.2204e-16,0
+research/perseo_20261124/hf08_ranking/results/metriche.csv,log da capitale,324,0,6.6613e-16,0
+research/perseo_20261124/hf09_crescita/results/D2_metriche.csv,CAGR da capitale e anni,360,0,2.2204e-16,0
+research/perseo_20261124/hf09_crescita/results/D2_metriche.csv,log da capitale,360,0,4.4409e-16,0
+research/perseo_20261124/hf09_crescita/results/metriche.csv,CAGR da capitale e anni,360,0,2.2204e-16,0
+research/perseo_20261124/hf09_crescita/results/metriche.csv,log da capitale,360,0,4.4409e-16,0
+research/perseo_20261124/hf10_dinamica/results/D2_metriche.csv,CAGR da capitale e anni,396,0,2.2204e-16,0
+research/perseo_20261124/hf10_dinamica/results/D2_metriche.csv,log da capitale,396,0,4.4409e-16,0
+research/perseo_20261124/hf10_dinamica/results/metriche.csv,CAGR da capitale e anni,396,0,2.2204e-16,0
+research/perseo_20261124/hf10_dinamica/results/metriche.csv,log da capitale,396,0,4.4409e-16,0
+research/perseo_20261124/hf_affidabilita/results/conto_metriche.csv,CAGR da capitale e anni,384,0,2.7756e-16,0
+research/perseo_20261124/hf_affidabilita/results/conto_metriche.csv,log da capitale,384,0,4.4409e-16,0
+research/perseo_20261124/hf_incremento/results/B_metriche.csv,CAGR da capitale e anni,72,0,1.6653e-16,0
+research/perseo_20261124/hf_incremento/results/B_metriche.csv,log da capitale,72,0,4.4409e-16,0
+research/perseo_20261124/hf_incremento/results/metriche.csv.gz,CAGR da capitale e anni,180,0,2.2204e-16,0
+research/perseo_20261124/hf_incremento/results/metriche.csv.gz,log da capitale,180,0,4.4409e-16,0
+research/perseo_20261124/hf_incremento/results/principale.csv,CAGR da capitale e anni,15,0,8.3267e-17,0
+research/perseo_20261124/hf_incremento/results/principale.csv,log da capitale,15,0,4.4409e-16,0
+research/perseo_20261124/hf_margine/results/B_metriche.csv,CAGR da capitale e anni,240,0,2.2204e-16,0
+research/perseo_20261124/hf_margine/results/B_metriche.csv,log da capitale,240,0,4.4409e-16,0
+research/perseo_20261124/hf_margine/results/conto_metriche.csv,CAGR da capitale e anni,384,0,2.7756e-16,0
+research/perseo_20261124/hf_margine/results/conto_metriche.csv,log da capitale,384,0,4.4409e-16,0
+research/perseo_20261124/hf_mensile/results/d2_metriche.csv.gz,CAGR da capitale e anni,684,0,2.2204e-16,0
+research/perseo_20261124/hf_mensile/results/d2_metriche.csv.gz,log da capitale,684,0,4.4409e-16,0
+research/perseo_20261124/hf_mensile/results/metriche.csv.gz,CAGR da capitale e anni,684,0,2.2204e-16,0
+research/perseo_20261124/hf_mensile/results/metriche.csv.gz,log da capitale,684,0,4.4409e-16,0
+research/perseo_20261124/hf_mensile/results/principale.csv,CAGR da capitale e anni,57,0,1.3531e-16,0
+research/perseo_20261124/hf_mensile/results/principale.csv,log da capitale,57,0,4.4409e-16,0
+research/perseo_20261124/hf_percorso/results/B_conto_metriche.csv,CAGR da capitale e anni,216,0,2.2204e-16,0
+research/perseo_20261124/hf_percorso/results/B_conto_metriche.csv,log da capitale,216,0,4.4409e-16,0
+research/perseo_20261124/hf_percorso/results/conto_metriche.csv,CAGR da capitale e anni,216,0,2.2204e-16,0
+research/perseo_20261124/hf_percorso/results/conto_metriche.csv,log da capitale,216,0,4.4409e-16,0
+research/perseo_20261124/hf_valore/results/C_conti.csv,CAGR da capitale e anni,150,0,1.6653e-16,0
+research/perseo_20261124/hf_valore/results/C_conti.csv,log da capitale,150,0,4.4409e-16,0
+research/perseo_20261124/hf_valore/results/conto_metriche.csv,CAGR da capitale e anni,384,0,3.3307e-16,0
+research/perseo_20261124/hf_valore/results/conto_metriche.csv,log da capitale,384,0,4.4409e-16,0
+research/perseo_20261124/informazione_barre/risultati/conti_barre_EU.csv.gz,CAGR da terminal/initial giorni/365.2425,54,0,2.276e-15,0
+research/perseo_20261124/informazione_barre/risultati/conti_barre_TR.csv.gz,CAGR da terminal/initial giorni/365.2425,54,0,1.9984e-15,0
+research/perseo_20261124/informazione_barre/risultati/conti_barre_USA.csv.gz,CAGR da terminal/initial giorni/365.2425,54,0,2.6645e-15,0
+research/perseo_20261124/informazione_barre/risultati/conti_segno_EU.csv.gz,CAGR da terminal/initial giorni/365.2425,27,0,1.5266e-15,0
+research/perseo_20261124/informazione_barre/risultati/conti_segno_TR.csv.gz,CAGR da terminal/initial giorni/365.2425,27,0,1.7764e-15,0
+research/perseo_20261124/informazione_barre/risultati/conti_segno_USA.csv.gz,CAGR da terminal/initial giorni/365.2425,27,0,2.4425e-15,0
+research/perseo_20261124/selezione_perdite/sintesi.csv,CAGR da terminal/initial giorni/365.2425,279,0,3.2196e-15,0
+research/perseo_20261124/spettro_momenti/risultati/sintesi_conti_momenti.csv,CAGR da terminal/initial giorni/365.2425,81,0,2.7756e-15,0
+research/perseo_20261124/tenuta_posizioni/confronto.csv,CAGR da terminal/initial giorni/365.2425,108,0,2.2204e-16,0
+research/perseo_20261124/u103/risultati/annuali.csv,delta_cagr da cagr_u103 cagr_u100,21,0,9e-13,0
+research/perseo_20261124/u103/risultati/annuali.csv,delta_quota da quota_u103 quota_u100,21,0,7.0001e-13,0
+research/perseo_20261124/u103/risultati/annuali.csv,delta_totale_netto da totale_netto_u103 totale_netto_u100,21,0,9.9995e-13,0
+research/perseo_20261124/u103/risultati/esclusioni.csv,delta_cagr da cagr_u103 cagr_u100,21,0,5e-13,0
+research/perseo_20261124/u103/risultati/esclusioni.csv,delta_quota da quota_u103 quota_u100,21,0,7.0001e-13,0
+research/perseo_20261124/u103/risultati/esclusioni.csv,delta_totale_netto da totale_netto_u103 totale_netto_u100,21,0,2e-12,0
+research/perseo_20261124/u103/risultati/sintesi.csv,delta_cagr da cagr_u103 cagr_u100,15,0,5e-13,0
+research/perseo_20261124/u103/risultati/sintesi.csv,delta_quota da quota_u103 quota_u100,15,0,6.9998e-13,0
+research/perseo_20261124/u103/risultati/sintesi.csv,delta_totale_netto da totale_netto_u103 totale_netto_u100,15,0,4e-12,0
+research/perseo_20261124/u105/risultati/annuali.csv,delta_cagr da cagr_u105 cagr_base,63,0,1e-12,0
+research/perseo_20261124/u105/risultati/annuali.csv,delta_quota da quota_u105 quota_base,63,0,7.0001e-13,0
+research/perseo_20261124/u105/risultati/annuali.csv,delta_totale_netto da totale_netto_u105 totale_netto_base,63,0,9.0006e-13,0
+research/perseo_20261124/u105/risultati/esclusioni.csv,delta_cagr da cagr_u105 cagr_base,63,0,5.0002e-13,0
+research/perseo_20261124/u105/risultati/esclusioni.csv,delta_quota da quota_u105 quota_base,63,0,1e-12,0
+research/perseo_20261124/u105/risultati/esclusioni.csv,delta_totale_netto da totale_netto_u105 totale_netto_base,63,0,4e-12,0
+research/perseo_20261124/u105/risultati/sintesi.csv,delta_cagr da cagr_u105 cagr_base,36,0,4.9999e-13,0
+research/perseo_20261124/u105/risultati/sintesi.csv,delta_quota da quota_u105 quota_base,36,0,8.9999e-13,0
+research/perseo_20261124/u105/risultati/sintesi.csv,delta_totale_netto da totale_netto_u105 totale_netto_base,36,0,4e-12,0
+research/perseo_20261124/u106/risultati/annuali.csv,delta_cagr da cagr_variante cagr_base,273,0,1e-12,0
+research/perseo_20261124/u106/risultati/annuali.csv,delta_quota da quota_variante quota_base,273,0,1e-12,0
+research/perseo_20261124/u106/risultati/annuali.csv,delta_totale_netto da totale_netto_variante totale_netto_base,273,0,1e-12,0
+research/perseo_20261124/u106/risultati/esclusioni.csv,delta_cagr da cagr_variante cagr_base,273,0,6.5998e-13,0
+research/perseo_20261124/u106/risultati/esclusioni.csv,delta_quota da quota_variante quota_base,273,0,1e-12,0
+research/perseo_20261124/u106/risultati/esclusioni.csv,delta_totale_netto da totale_netto_variante totale_netto_base,273,0,6.2998e-12,0
+research/perseo_20261124/u106/risultati/sintesi.csv,delta_cagr da cagr_variante cagr_base,156,0,5.4e-13,0
+research/perseo_20261124/u106/risultati/sintesi.csv,delta_quota da quota_variante quota_base,156,0,1e-12,0
+research/perseo_20261124/u106/risultati/sintesi.csv,delta_totale_netto da totale_netto_variante totale_netto_base,156,0,5e-12,0
+research/perseo_20261124/u107/risultati/annuali.csv,CAGR da rendimento e giorni,189,0,9.4283e-13,0
+research/perseo_20261124/u107/risultati/benchmark.csv,CAGR da rendimento e giorni,24,0,8.8421e-13,0
+research/perseo_20261124/u107/risultati/esclusioni.csv,CAGR da rendimento e giorni,189,0,7.9856e-13,0
+research/perseo_20261124/u107/risultati/sintesi.csv,CAGR da rendimento e giorni,243,0,5.5757e-13,0
+research/perseo_20261124/u108/risultati/metriche_EU.csv.gz,CAGR da terminal/initial giorni/365.2425,45,0,1.717e-13,0
+research/perseo_20261124/u108/risultati/metriche_TR.csv.gz,CAGR da terminal/initial giorni/365.2425,45,0,2.2266e-13,0
+research/perseo_20261124/u108/risultati/metriche_USA.csv.gz,CAGR da terminal/initial giorni/365.2425,45,0,2.4519e-13,0
+research/perseo_20261124/u108/risultati/pos_metriche_EU.csv.gz,CAGR da terminal/initial giorni/365.2425,18,0,1.6694e-13,0
+research/perseo_20261124/u108/risultati/pos_metriche_TR.csv.gz,CAGR da terminal/initial giorni/365.2425,18,0,1.7331e-13,0
+research/perseo_20261124/u108/risultati/pos_metriche_USA.csv.gz,CAGR da terminal/initial giorni/365.2425,18,0,1.4744e-13,0
+research/perseo_20261124/u109/risultati/metriche_EU.csv.gz,CAGR da terminal/initial giorni/365.2425,36,0,1.712e-13,0
+research/perseo_20261124/u109/risultati/metriche_TR.csv.gz,CAGR da terminal/initial giorni/365.2425,36,0,1.9296e-13,0
+research/perseo_20261124/u109/risultati/metriche_USA.csv.gz,CAGR da terminal/initial giorni/365.2425,54,0,1.6309e-13,0
+research/perseo_20261124/u44/results/CONTI.csv,CAGR da ret giorni/365.2425,12,0,1.6653e-16,0
+research/perseo_20261124/u45/results/CONTI.csv,CAGR da ret giorni/365.2425,42,0,1.6653e-16,0
+research/perseo_20261124/u45/results/CONTI.csv,delta_cagr da cagr base_cagr,42,0,1.3878e-16,0
+research/perseo_20261124/u45/results/SENSIBILITA.csv,CAGR da ret giorni/365.2425,3,0,1.1102e-16,0
+research/perseo_20261124/u45/results/SENSIBILITA.csv,delta_cagr da cagr base_cagr,3,0,4.5103e-17,0
+research/perseo_20261124/u46/results/ALLOCAZIONE_INTEGRALE.csv,CAGR da ret giorni/365.2425,54,0,2.0817e-16,0
+research/perseo_20261124/u46/results/SINTESI_INTEGRALE.csv,CAGR da ret giorni/365.2425,120,0,2.2204e-16,0
+research/perseo_20261124/u47/results/CONTI_INTERI.csv,CAGR da ret giorni/365.2425,162,0,2.2204e-16,0
+research/perseo_20261124/u48/results/CONTI_INTEGRALI.csv,CAGR da ret giorni/365.2425,88,0,2.2204e-16,0
+research/perseo_20261124/u48/results/TOP10_CONTI_INTEGRALI.csv,CAGR da ret giorni/365.2425,27,0,1.3878e-16,0
+research/perseo_20261124/u49/results/CONTI_INTEGRALI.csv,CAGR da ret giorni/365.2425,109,0,2.7756e-16,0
+research/perseo_20261124/u50/results/CONTI_INTEGRALI.csv,CAGR da ret giorni/365.2425,51,0,2.2204e-16,0
+research/perseo_20261124/u50/results/SINTESI_PREVISIONI.csv,edge_over_native da chosen_edge native_edge,9,0,1.0061e-16,0
+research/perseo_20261124/u50/results_due_stadi/CONTI_INTEGRALI.csv,CAGR da ret giorni/365.2425,51,0,2.2204e-16,0
+research/perseo_20261124/u50/results_due_stadi/SINTESI_PREVISIONI.csv,edge_over_native da chosen_edge native_edge,9,0,1.0061e-16,0
+research/perseo_20261124/u50/results_stabilita/CONTI_INTEGRALI.csv,CAGR da ret giorni/365.2425,51,0,2.2204e-16,0
+research/perseo_20261124/u50/results_stabilita/SINTESI_PREVISIONI.csv,edge_over_native da chosen_edge native_edge,9,0,1.0061e-16,0
+research/perseo_20261124/u51/results/CONTI_INTEGRALI.csv,CAGR da ret giorni/365.2425,120,0,2.2204e-16,0
+research/perseo_20261124/u52/results/CONTI_INTEGRALI.csv,CAGR da ret giorni/365.2425,72,0,2.2204e-16,0
+research/perseo_20261124/u52/results/PRIMA_DI_U51.csv,CAGR da ret giorni/365.2425,36,0,1.1102e-16,0
+research/perseo_20261124/u52/results/PRIMA_DI_U51.csv,delta_cagr da cagr cagr_base,36,0,1.1102e-16,0
+research/perseo_20261124/u52/results/PRIMA_DI_U51.csv,delta_maxdd da maxdd maxdd_base,36,0,1.3878e-16,0
+research/perseo_20261124/u53/results/CONTI_INTEGRALI.csv,CAGR da ret giorni/365.2425,60,0,2.2204e-16,0
+research/perseo_20261124/u54/results/CONTI.csv,CAGR da ret giorni/365.2425,480,0,4.4409e-16,0
+research/perseo_20261124/u57/results/CONTI.csv,CAGR da ret giorni/365.2425,480,0,6.6613e-16,0
+research/perseo_20261124/u58/results/CONTI.csv.gz,CAGR da ret giorni/365.2425,360,0,4.4409e-16,0
+research/perseo_20261124/u58/results/CONTI_SETTIMANALI.csv,CAGR da ret giorni/365.2425,48,0,2.2204e-16,0
+research/perseo_20261124/u60/results/CONTI_EU.csv.gz,CAGR da ret giorni/365.2425,21,0,1.9429e-16,0
+research/perseo_20261124/u60/results/CONTI_TR.csv.gz,CAGR da ret giorni/365.2425,21,0,1.1102e-16,0
+research/perseo_20261124/u60/results/CONTI_USA.csv.gz,CAGR da ret giorni/365.2425,21,0,2.2204e-16,0
+research/perseo_20261124/u62/results/CONTI_OMBRA.csv,CAGR da ret giorni/365.25,36,0,6.24e-11,0
+research/perseo_20261124/u62/results/LIVELLI_U44.csv,CAGR da ret giorni/365.2425,21,0,1.2622e-10,0
+research/perseo_20261124/u62/results/U44_E_BENCHMARK.csv,CAGR da ret giorni/365.25,6,0,7.7296e-11,0
+research/perseo_20261124/u63/results/CONTO_RANKING_LOCALE.csv,CAGR da ret giorni/365.25,54,0,1.0883e-11,0
+research/perseo_20261124/u66/results/CONFRONTI.csv,delta da variante base,80,0,1.0001e-12,0
+research/perseo_20261124/u66/results/CONFRONTI_CURVA.csv,delta da variante base,50,0,1e-12,0
+research/perseo_20261124/u67/results/CONFRONTI.csv,delta da variante base,50,0,1e-12,0
+research/perseo_20261124/u70/results/CONFRONTO_U44.csv,CAGR da cum giorni/365.25,36,0,4.7273e-13,0
+research/perseo_20261124/u70/results/CONFRONTO_U44.csv,delta_cagr da cagr cagr_u44,36,0,1e-12,0
+research/perseo_20261124/u70/results/CONFRONTO_U44.csv,delta_cum da cum cum_u44,54,0,3e-12,0
+research/perseo_20261124/u70/results/SINTESI.csv,cumulative da final/initial,180,0,6.7739e-12,0
+research/perseo_20261124/u70/results/SINTESI.csv,CAGR da final/initial giorni/365.25,90,0,1.6459e-12,0
+research/perseo_20261124/u70/results/SINTESI.csv,CAGR da cumulative giorni/365.25,90,0,1.1968e-12,0
+research/perseo_20261124/u70/results/SINTESI.csv,delta_cagr da cagr cagr_base,90,0,1.0001e-12,0
+research/perseo_20261124/u70/results/SINTESI.csv,delta_maxdd da maxdd maxdd_base,180,0,1e-12,0
+research/perseo_20261124/u70/results/U44_STORICO.csv,CAGR da cumulative giorni/365.25,3,0,7.3158e-13,0
+research/perseo_20261124/u72/results/ECONOMIA_U44.csv,cumulative da final/initial,31,0,5e-10,0
+research/perseo_20261124/u72/results/ECONOMIA_U44.csv,CAGR da final/initial giorni/365.25,31,0,1.6638e-10,0
+research/perseo_20261124/u72/results/ECONOMIA_U44.csv,CAGR da cumulative giorni/365.25,31,0,1.0018e-10,0
+research/perseo_20261124/u73/confronto_completo/SINTESI.csv,cum da final_10000/10000,15,0,4.4013e-13,0
+research/perseo_20261124/u73/confronto_completo/SINTESI.csv,CAGR da final_10000/10000 giorni/365.25,15,0,1.2768e-13,0
+research/perseo_20261124/u73/confronto_completo/SINTESI.csv,CAGR da cum giorni/365.25,15,0,1.2768e-13,0
+research/perseo_20261124/u73/confronto_completo/SINTESI.csv,delta_cagr da cagr cagr_u44,15,0,8.9984e-14,0
+research/perseo_20261124/u73/confronto_completo/SINTESI.csv,delta_maxdd da maxdd maxdd_u44,15,0,1.0003e-13,0
+research/perseo_20261124/u73/confronto_completo/SINTESI.csv,delta_cum da cum cum_u44,15,0,8.999e-12,0
+research/perseo_20261124/u73/confronto_completo/SOTTOPERIODI.csv,cum da final_10000/10000,45,0,4.9993e-13,0
+research/perseo_20261124/u73/confronto_completo/SOTTOPERIODI.csv,CAGR da final_10000/10000 giorni/365.25,45,0,1.5052e-13,0
+research/perseo_20261124/u73/confronto_completo/SOTTOPERIODI.csv,CAGR da cum giorni/365.25,45,0,9.226e-14,0
+research/perseo_20261124/u73/results/ECONOMIA_U44.csv,cumulative da final/initial,24,0,4e-10,0
+research/perseo_20261124/u73/results/ECONOMIA_U44.csv,CAGR da final/initial giorni/365.25,24,0,1.4379e-10,0
+research/perseo_20261124/u73/results/ECONOMIA_U44.csv,CAGR da cumulative giorni/365.25,24,0,1.4379e-10,0
+research/perseo_20261124/u74/COPPIA_SINTESI.csv,total da final/10000,273,0,5.0027e-13,0
+research/perseo_20261124/u74/COPPIA_SINTESI.csv,CAGR da final/10000 giorni/365.25,273,0,1.5367e-12,0
+research/perseo_20261124/u74/COPPIA_SINTESI.csv,CAGR da total giorni/365.25,273,0,1.2768e-13,0
+research/perseo_20261124/u74/COPPIA_TR_RISCONTRO.csv,total da final/10000,3,0,3.0097e-14,0
+research/perseo_20261124/u74/SINTESI.csv,total da final/10000,273,0,4.0004e-12,0
+research/perseo_20261124/u74/SINTESI.csv,CAGR da final/10000 giorni/365.25,273,0,1.6086e-12,0
+research/perseo_20261124/u74/SINTESI.csv,CAGR da total giorni/365.25,273,0,1.3406e-13,0
+research/perseo_20261124/u74/TR_RISCONTRO.csv,total da final/10000,3,0,4.0024e-14,0
+research/perseo_20261124/u75/SINTESI.csv,total da final/10000,648,0,3.9968e-13,0
+research/perseo_20261124/u75/SINTESI.csv,CAGR da final/10000 giorni/365.25,648,0,1.3996e-13,0
+research/perseo_20261124/u75/SINTESI.csv,CAGR da total giorni/365.25,648,0,1.3878e-14,0
+research/perseo_20261124/u75/TR_RISCONTRO.csv,total da final/10000,9,0,3.734e-15,0
+research/perseo_20261124/u76/results/EU/SINTESI.csv,CAGR da total giorni/365.25,12,0,3.2213e-13,0
+research/perseo_20261124/u76/results/TR/SINTESI.csv,CAGR da total giorni/365.25,12,0,1.0426e-12,0
+research/perseo_20261124/u76/results/USA/SINTESI.csv,CAGR da total giorni/365.25,12,0,4.4879e-13,0
+research/perseo_20261124/u77/results/CONTI.csv,delta_cagr da cagr u76_cagr,84,0,8.0002e-13,0
+research/perseo_20261124/u77/results/CONTI.csv,delta_maxdd da maxdd u76_maxdd,84,0,7.0001e-13,0
+research/perseo_20261124/u77/results/CONTI.csv,delta_total da total u76_total,84,0,1.9999e-13,0
+research/perseo_20261124/u78/results/CONTI.csv,delta_cagr da cagr u76_cagr,96,0,1e-12,0
+research/perseo_20261124/u78/results/CONTI.csv,delta_maxdd da maxdd u76_maxdd,96,0,6.6798e-13,0
+research/perseo_20261124/u78/results/CONTI.csv,delta_total da total u76_total,96,0,1.0001e-13,0
+research/perseo_20261124/u80/results/ATTRIBUZIONE_LOCALE.csv,delta da cagr cagr_parent,12,0,1.249e-16,0
+research/perseo_20261124/u80/results/CONFRONTI_APPAIATI.csv,delta_cagr da cagr base_cagr,42,0,1.3878e-16,0
+research/perseo_20261124/u80/results/CONTI.csv,delta_cagr da cagr u76_cagr,108,0,1.3878e-16,0
+research/perseo_20261124/u80/results/CONTI.csv,delta_maxdd da maxdd u76_maxdd,108,0,1.4919e-16,0
+research/perseo_20261124/u80/results/CONTI.csv,delta_total da total u76_total,108,0,2.6645e-15,0
+research/perseo_20261124/u81/results/CONTI.csv,delta da cagr cagr_parent,72,0,1.249e-16,0
+research/perseo_20261124/u81/results/CONTI_TARATI.csv,delta da cagr cagr_parent,48,0,1.3531e-16,0
+research/perseo_20261124/u83/results/CONTI.csv,CAGR da total giorni/365.25,750,0,1.3883e-12,0
+research/perseo_20261124/u85/results/RISERVA_SINTESI.csv,total da final/10000,108,0,4.2601e-12,0
+research/perseo_20261124/u86/results/RIENTRO_SINTESI.csv,total da final/10000,96,0,4.2601e-12,0
+research/perseo_20261124/u87/SINTESI.csv,total da final/10000,192,0,5.0002e-12,0
+research/perseo_20261124/u87/SINTESI_CONFERMA.csv,total da final/10000,96,0,5.0001e-12,0
+research/perseo_20261124/u87_adozione/SINTESI.csv,total da final/10000,72,0,1.7764e-15,0
+research/perseo_20261124/u87_esecuzione/SINTESI_STORIA.csv,total da final/10000,120,0,1.7764e-15,0
+research/perseo_20261124/u87_esecuzione/SINTESI_STORIA.csv,CAGR da final/10000 giorni/365.25,120,0,1.3739e-15,0
+research/perseo_20261124/u87_esecuzione/SINTESI_STORIA.csv,CAGR da total giorni/365.25,120,0,3.0184e-16,0
+research/perseo_20261124/u87_rientro/SINTESI.csv,total da final/10000,72,0,1.7764e-15,0
+research/perseo_20261124/u87_rischio/SINTESI.csv,total da final/10000,96,0,4.9993e-13,0
+research/perseo_20261124/u87_rischio/SINTESI.csv,CAGR da final/10000 giorni/365.25,96,0,1.5271e-13,0
+research/perseo_20261124/u87_rischio/SINTESI.csv,CAGR da total giorni/365.25,96,0,1.526e-13,0
+research/perseo_20261124/u87_settimanale_ml/SINTESI.csv,total da final/10000,192,0,4.9993e-13,0
+research/perseo_20261124/u87_settimanale_ml/SINTESI.csv,CAGR da final/10000 giorni/365.25,192,0,1.3177e-12,0
+research/perseo_20261124/u88/flussi/risultati/STRESS.csv,delta_cagr da cagr cagr_base,40,0,9.7145e-17,0
+research/perseo_20261124/u88/flussi/risultati/STRESS.csv,delta_maxdd da maxdd maxdd_base,40,0,8.8471e-17,0
+research/perseo_20261124/u90/risultati/METRICHE_EU.csv,CAGR da terminal/initial giorni/365.2425,24,0,1.7833e-14,0
+research/perseo_20261124/u90/risultati/METRICHE_TR.csv,CAGR da terminal/initial giorni/365.2425,24,0,1.0728e-14,0
+research/perseo_20261124/u90/risultati/METRICHE_USA.csv,CAGR da terminal/initial giorni/365.2425,24,0,2.2857e-14,0
+research/perseo_20261124/u91/risultati/sintesi.csv,attivi da origini e variazioni,3,0,0.0,0
+research/perseo_20261124/u93/results/budget_confronti.csv,CAGR da terminal/initial giorni/365.2425,90,0,2.2626e-13,0
+research/perseo_20261124/u93/results/budget_confronti.csv,delta_cagr da cagr cagr_base,90,0,5.0002e-14,0
+research/perseo_20261124/u93/results/conferma_capitale_comune.csv,CAGR da terminal/initial giorni/365.2425,30,0,1.4344e-13,0
+research/perseo_20261124/u93/results/conferma_capitale_comune.csv,delta_cagr da cagr cagr_base,30,0,6.0009e-14,0
+research/perseo_20261124/u93/results/confronti.csv,CAGR da terminal/initial giorni/365.2425,495,0,2.8065e-13,0
+research/perseo_20261124/u93/results/confronti.csv,delta_cagr da cagr cagr_base,495,0,4.9995e-15,0
+research/perseo_20261124/u93/results/sviluppo.csv,CAGR da terminal/initial giorni/365.2425,36,0,1.1366e-13,0
+research/perseo_20261124/u93/results/sviluppo.csv,delta_cagr da cagr cagr_base,36,0,4.0003e-15,0
+research/perseo_20261124/u93/results/sviluppo_stop.csv,CAGR da terminal/initial giorni/365.2425,18,0,1.1085e-13,0
+research/perseo_20261124/u93/results/sviluppo_stop.csv,delta_cagr da cagr cagr_base,18,0,2.0019e-15,0
+research/perseo_20261124/valore_marginale/risultati/conti_valore_EU.csv.gz,CAGR da terminal/initial giorni/365.2425,45,0,2.5535e-15,0
+research/perseo_20261124/valore_marginale/risultati/conti_valore_TR.csv.gz,CAGR da terminal/initial giorni/365.2425,45,0,2.498e-15,0
+research/perseo_20261124/valore_marginale/risultati/conti_valore_USA.csv.gz,CAGR da terminal/initial giorni/365.2425,45,0,2.5535e-15,0
+research/perseo_20261124/valore_marginale/risultati/qualita.csv,RMSE da MSE,9,0,1.7139e-15,0

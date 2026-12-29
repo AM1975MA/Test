@@ -1,0 +1,184 @@
+scheda,revisione,file,formula,confronti,scarti,max_abs
+OLC109,12908133d98dba91d09cdb1a5266a64421d9d075,research/olc109/analysis/ALL_SCORECARD.csv,Calmar da maxdd_sampled,200,0,4.4409e-16
+OLC109,12908133d98dba91d09cdb1a5266a64421d9d075,research/olc109/analysis/MATCHED_STATE_ANNUAL.csv,n da tre conteggi,14,0,0.0
+OLC109,12908133d98dba91d09cdb1a5266a64421d9d075,research/olc109/analysis/MATCHED_STATE_SUMMARY.csv,n da tre conteggi,4,0,0.0
+OLC109,12908133d98dba91d09cdb1a5266a64421d9d075,research/olc109/results/SCORECARD.csv,Calmar da maxdd_sampled,110,0,3.3307e-16
+OLC109,12908133d98dba91d09cdb1a5266a64421d9d075,research/olc109/results_stage2/DEDUP_DUAL_TREND_OPP__BASE/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,1.0914e-11
+OLC109,12908133d98dba91d09cdb1a5266a64421d9d075,research/olc109/results_stage2/DEDUP_DUAL_TREND_OPP__DOUBLE_COST/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,9.7771e-12
+OLC109,12908133d98dba91d09cdb1a5266a64421d9d075,research/olc109/results_stage2/DEDUP_DUAL_TREND_OPP__LAG1/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,9.436e-12
+OLC109,12908133d98dba91d09cdb1a5266a64421d9d075,research/olc109/results_stage2/DEDUP_DUAL_TREND_OPP__LAG2/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,6.1791e-12
+OLC109,12908133d98dba91d09cdb1a5266a64421d9d075,research/olc109/results_stage2/DEDUP_DUAL_TREND_OPP__ZERO_COST/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,1.1823e-11
+OLC109,12908133d98dba91d09cdb1a5266a64421d9d075,research/olc109/results_stage2/SCORECARD.csv,Calmar da maxdd_sampled,50,0,4.4409e-16
+OLC109,12908133d98dba91d09cdb1a5266a64421d9d075,research/olc109/results_stage3/SCORECARD.csv,Calmar da maxdd_sampled,40,0,1.8041e-16
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/analysis/action_diagnostics/SUMMARY_ALL_EVENTS.csv,totale intervalli,45,0,0.0
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/analysis/action_diagnostics/SUMMARY_ALL_EVENTS.csv,esiti intervalli,45,0,0.0
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/analysis/action_diagnostics/SUMMARY_BY_CLASS.csv,totale intervalli,225,0,0.0
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/analysis/action_diagnostics/SUMMARY_BY_CLASS.csv,esiti intervalli,225,0,0.0
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/analysis/action_diagnostics/SUMMARY_BY_SUBTYPE.csv,totale intervalli,315,0,0.0
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/analysis/action_diagnostics/SUMMARY_BY_SUBTYPE.csv,esiti intervalli,315,0,0.0
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/analysis/action_diagnostics/SUMMARY_BY_YEAR.csv,totale intervalli,1575,0,0.0
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/analysis/action_diagnostics/SUMMARY_BY_YEAR.csv,esiti intervalli,1575,0,0.0
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/BASE__BASE/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,1.0914e-11
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/BASE__DOUBLE_COST/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,9.7771e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/BASE__LAG1/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,9.436e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/BASE__LAG2/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,6.1791e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/BASE__NEXT_CLOSE/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,1.1498e-11
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/BASE__ZERO_COST/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,1.1823e-11
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/EXIT21_FAST__BASE/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,5.457e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/EXIT21_FAST__DOUBLE_COST/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,5.457e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/EXIT21_FAST__LAG1/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,5.457e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/EXIT21_FAST__LAG2/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,3.4409e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/EXIT21_FAST__NEXT_CLOSE/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,3.638e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/EXIT21_FAST__ZERO_COST/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,7.276e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/EXIT21_MONTHLY__BASE/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,7.276e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/EXIT21_MONTHLY__DOUBLE_COST/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,5.457e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/EXIT21_MONTHLY__LAG1/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,7.276e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/EXIT21_MONTHLY__LAG2/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,7.276e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/EXIT21_MONTHLY__NEXT_CLOSE/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,7.276e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/EXIT21_MONTHLY__ZERO_COST/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,7.276e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/EXIT21_SLOW__BASE/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,5.457e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/EXIT21_SLOW__DOUBLE_COST/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,3.638e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/EXIT21_SLOW__LAG1/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,5.5707e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/EXIT21_SLOW__LAG2/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,7.276e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/EXIT21_SLOW__NEXT_CLOSE/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,4.853e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/EXIT21_SLOW__ZERO_COST/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,7.276e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/EXIT21_STAGED_FRESHD__BASE/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,7.276e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/EXIT21_STAGED_FRESHD__DOUBLE_COST/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,4.4764e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/EXIT21_STAGED_FRESHD__LAG1/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,4.6363e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/EXIT21_STAGED_FRESHD__LAG2/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,4.3201e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/EXIT21_STAGED_FRESHD__NEXT_CLOSE/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,5.7554e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/EXIT21_STAGED_FRESHD__ZERO_COST/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,1.0914e-11
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/EXIT21_STAGED_FRESHW__BASE/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,5.457e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/EXIT21_STAGED_FRESHW__DOUBLE_COST/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,3.638e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/EXIT21_STAGED_FRESHW__LAG1/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,5.457e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/EXIT21_STAGED_FRESHW__LAG2/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,5.457e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/EXIT21_STAGED_FRESHW__NEXT_CLOSE/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,5.457e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/EXIT21_STAGED_FRESHW__ZERO_COST/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,1.0914e-11
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/EXIT21_STAGED__BASE/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,7.276e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/EXIT21_STAGED__DOUBLE_COST/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,3.638e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/EXIT21_STAGED__LAG1/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,4.6825e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/EXIT21_STAGED__LAG2/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,5.457e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/EXIT21_STAGED__NEXT_CLOSE/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,3.638e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/EXIT21_STAGED__ZERO_COST/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,7.276e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/EXIT63_STAGED__BASE/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,8.5265e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/EXIT63_STAGED__DOUBLE_COST/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,7.276e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/EXIT63_STAGED__LAG1/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,5.457e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/EXIT63_STAGED__LAG2/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,3.638e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/EXIT63_STAGED__NEXT_CLOSE/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,8.062e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/EXIT63_STAGED__ZERO_COST/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,1.0289e-11
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/REFRESH_WEEKLY__BASE/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,5.1728e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/REFRESH_WEEKLY__DOUBLE_COST/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,4.2633e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/REFRESH_WEEKLY__LAG1/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,4.6043e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/REFRESH_WEEKLY__LAG2/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,4.4906e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/REFRESH_WEEKLY__NEXT_CLOSE/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,4.6896e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/REFRESH_WEEKLY__ZERO_COST/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,9.0097e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/SCORECARD.csv,Calmar da maxdd_sampled,78,0,3.3307e-16
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/STATIC_75__BASE/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,7.276e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/STATIC_75__DOUBLE_COST/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,7.276e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/STATIC_75__LAG1/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,4.5475e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/STATIC_75__LAG2/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,3.638e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/STATIC_75__NEXT_CLOSE/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,7.276e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/STATIC_75__ZERO_COST/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,7.276e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/STATIC_HALF__BASE/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,7.276e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/STATIC_HALF__DOUBLE_COST/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,5.457e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/STATIC_HALF__LAG1/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,5.457e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/STATIC_HALF__LAG2/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,5.457e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/STATIC_HALF__NEXT_CLOSE/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,7.276e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/STATIC_HALF__ZERO_COST/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,7.276e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/TRAIL15_STAGED__BASE/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,7.276e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/TRAIL15_STAGED__DOUBLE_COST/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,5.457e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/TRAIL15_STAGED__LAG1/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,1.0914e-11
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/TRAIL15_STAGED__LAG2/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,7.276e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/TRAIL15_STAGED__NEXT_CLOSE/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,8.8107e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/TRAIL15_STAGED__ZERO_COST/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,9.2086e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/VOLTRAIL_STAGED__BASE/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,5.457e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/VOLTRAIL_STAGED__DOUBLE_COST/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,3.638e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/VOLTRAIL_STAGED__LAG1/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,5.457e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/VOLTRAIL_STAGED__LAG2/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,5.457e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/VOLTRAIL_STAGED__NEXT_CLOSE/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,5.7412e-12
+OLC110,5752452e565037b790a4099c9d5f8de9d5788509,research/olc110/results/VOLTRAIL_STAGED__ZERO_COST/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,7.276e-12
+OLC111,26f962502db9fa3eb527423720fdea65f7698ee2,research/olc111/data/BASELINE_PRIMARY_DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,1.1498e-11
+OLC111,26f962502db9fa3eb527423720fdea65f7698ee2,research/olc111/results/BASE__DOUBLE_COST/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,5.798e-12
+OLC111,26f962502db9fa3eb527423720fdea65f7698ee2,research/olc111/results/BASE__NEXT_CLOSE/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,1.1498e-11
+OLC111,26f962502db9fa3eb527423720fdea65f7698ee2,research/olc111/results/BASE__NEXT_OPEN/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,1.0914e-11
+OLC111,26f962502db9fa3eb527423720fdea65f7698ee2,research/olc111/results/MEAN__DOUBLE_COST/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,4.718e-12
+OLC111,26f962502db9fa3eb527423720fdea65f7698ee2,research/olc111/results/MEAN__NEXT_CLOSE/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,3.5811e-12
+OLC111,26f962502db9fa3eb527423720fdea65f7698ee2,research/olc111/results/MEAN__NEXT_OPEN/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,4.8601e-12
+OLC111,26f962502db9fa3eb527423720fdea65f7698ee2,research/olc111/results/PRICE__DOUBLE_COST/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,4.718e-12
+OLC111,26f962502db9fa3eb527423720fdea65f7698ee2,research/olc111/results/PRICE__NEXT_CLOSE/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,3.5811e-12
+OLC111,26f962502db9fa3eb527423720fdea65f7698ee2,research/olc111/results/PRICE__NEXT_OPEN/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,4.8601e-12
+OLC111,26f962502db9fa3eb527423720fdea65f7698ee2,research/olc111/results/STATIC_75__DOUBLE_COST/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,4.5475e-12
+OLC111,26f962502db9fa3eb527423720fdea65f7698ee2,research/olc111/results/STATIC_75__NEXT_CLOSE/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,7.276e-12
+OLC111,26f962502db9fa3eb527423720fdea65f7698ee2,research/olc111/results/STATIC_75__NEXT_OPEN/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,7.276e-12
+OLC111,26f962502db9fa3eb527423720fdea65f7698ee2,research/olc111/results/TERM__DOUBLE_COST/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,7.276e-12
+OLC111,26f962502db9fa3eb527423720fdea65f7698ee2,research/olc111/results/TERM__NEXT_CLOSE/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,3.638e-12
+OLC111,26f962502db9fa3eb527423720fdea65f7698ee2,research/olc111/results/TERM__NEXT_OPEN/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,7.276e-12
+OLC111,26f962502db9fa3eb527423720fdea65f7698ee2,research/olc111/results/VIX__DOUBLE_COST/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,7.276e-12
+OLC111,26f962502db9fa3eb527423720fdea65f7698ee2,research/olc111/results/VIX__NEXT_CLOSE/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,7.276e-12
+OLC111,26f962502db9fa3eb527423720fdea65f7698ee2,research/olc111/results/VIX__NEXT_OPEN/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,4.8601e-12
+OLC112,26f962502db9fa3eb527423720fdea65f7698ee2,research/olc112/results/MEAN_ROTATION__DOUBLE_COST/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,5.798e-12
+OLC112,26f962502db9fa3eb527423720fdea65f7698ee2,research/olc112/results/MEAN_ROTATION__NEXT_CLOSE/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,1.1498e-11
+OLC112,26f962502db9fa3eb527423720fdea65f7698ee2,research/olc112/results/MEAN_ROTATION__NEXT_OPEN/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,1.0914e-11
+OLC112,26f962502db9fa3eb527423720fdea65f7698ee2,research/olc112/results/PRICE_ROTATION__DOUBLE_COST/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,5.7554e-12
+OLC112,26f962502db9fa3eb527423720fdea65f7698ee2,research/olc112/results/PRICE_ROTATION__NEXT_CLOSE/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,9.436e-12
+OLC112,26f962502db9fa3eb527423720fdea65f7698ee2,research/olc112/results/PRICE_ROTATION__NEXT_OPEN/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,7.276e-12
+OLC112,26f962502db9fa3eb527423720fdea65f7698ee2,research/olc112/results/TERM_ROTATION__DOUBLE_COST/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,5.457e-12
+OLC112,26f962502db9fa3eb527423720fdea65f7698ee2,research/olc112/results/TERM_ROTATION__NEXT_CLOSE/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,6.7075e-12
+OLC112,26f962502db9fa3eb527423720fdea65f7698ee2,research/olc112/results/TERM_ROTATION__NEXT_OPEN/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,7.276e-12
+OLC112,26f962502db9fa3eb527423720fdea65f7698ee2,research/olc112/results/VIX_ROTATION__DOUBLE_COST/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,5.5707e-12
+OLC112,26f962502db9fa3eb527423720fdea65f7698ee2,research/olc112/results/VIX_ROTATION__NEXT_CLOSE/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,5.3433e-12
+OLC112,26f962502db9fa3eb527423720fdea65f7698ee2,research/olc112/results/VIX_ROTATION__NEXT_OPEN/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,7.1054e-12
+OLC113,3fb4b44141bfe18cf8dde771a63e0686d400bdec,research/olc113/results/MEAN_RESET__DOUBLE_COST/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,5.798e-12
+OLC113,3fb4b44141bfe18cf8dde771a63e0686d400bdec,research/olc113/results/MEAN_RESET__NEXT_CLOSE/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,1.1498e-11
+OLC113,3fb4b44141bfe18cf8dde771a63e0686d400bdec,research/olc113/results/MEAN_RESET__NEXT_OPEN/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,1.0914e-11
+OLC113,3fb4b44141bfe18cf8dde771a63e0686d400bdec,research/olc113/results/PRICE_RESET__DOUBLE_COST/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,5.7554e-12
+OLC113,3fb4b44141bfe18cf8dde771a63e0686d400bdec,research/olc113/results/PRICE_RESET__NEXT_CLOSE/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,9.905e-12
+OLC113,3fb4b44141bfe18cf8dde771a63e0686d400bdec,research/olc113/results/PRICE_RESET__NEXT_OPEN/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,7.276e-12
+OLC113,3fb4b44141bfe18cf8dde771a63e0686d400bdec,research/olc113/results/TERM_RESET__DOUBLE_COST/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,7.276e-12
+OLC113,3fb4b44141bfe18cf8dde771a63e0686d400bdec,research/olc113/results/TERM_RESET__NEXT_CLOSE/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,7.276e-12
+OLC113,3fb4b44141bfe18cf8dde771a63e0686d400bdec,research/olc113/results/TERM_RESET__NEXT_OPEN/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,1.4552e-11
+OLC113,3fb4b44141bfe18cf8dde771a63e0686d400bdec,research/olc113/results/VIX_RESET__DOUBLE_COST/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,7.276e-12
+OLC113,3fb4b44141bfe18cf8dde771a63e0686d400bdec,research/olc113/results/VIX_RESET__NEXT_CLOSE/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,5.6843e-12
+OLC113,3fb4b44141bfe18cf8dde771a63e0686d400bdec,research/olc113/results/VIX_RESET__NEXT_OPEN/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,7.276e-12
+OLC114,1f212eaa061a01278137b1caeb1313e2da85e060,research/olc114/results/BASE__DELAY1_CLOSE/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,5.8833e-12
+OLC114,1f212eaa061a01278137b1caeb1313e2da85e060,research/olc114/results/BASE__DOUBLE_COST/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,5.798e-12
+OLC114,1f212eaa061a01278137b1caeb1313e2da85e060,research/olc114/results/BASE__NEXT_CLOSE/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,1.1498e-11
+OLC114,1f212eaa061a01278137b1caeb1313e2da85e060,research/olc114/results/MEAN_CYCLE__DELAY1_CLOSE/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,5.8833e-12
+OLC114,1f212eaa061a01278137b1caeb1313e2da85e060,research/olc114/results/MEAN_CYCLE__DOUBLE_COST/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,5.798e-12
+OLC114,1f212eaa061a01278137b1caeb1313e2da85e060,research/olc114/results/MEAN_CYCLE__NEXT_CLOSE/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,1.1498e-11
+OLC114,1f212eaa061a01278137b1caeb1313e2da85e060,research/olc114/results/RIDGE_CYCLE__DELAY1_CLOSE/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,7.276e-12
+OLC114,1f212eaa061a01278137b1caeb1313e2da85e060,research/olc114/results/RIDGE_CYCLE__DOUBLE_COST/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,7.276e-12
+OLC114,1f212eaa061a01278137b1caeb1313e2da85e060,research/olc114/results/RIDGE_CYCLE__NEXT_CLOSE/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,1.0914e-11
+OLC114,1f212eaa061a01278137b1caeb1313e2da85e060,research/olc114/results/STATIC_75__DELAY1_CLOSE/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,3.638e-12
+OLC114,1f212eaa061a01278137b1caeb1313e2da85e060,research/olc114/results/STATIC_75__DOUBLE_COST/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,4.5475e-12
+OLC114,1f212eaa061a01278137b1caeb1313e2da85e060,research/olc114/results/STATIC_75__NEXT_CLOSE/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,7.276e-12
+OLC114,1f212eaa061a01278137b1caeb1313e2da85e060,research/olc114/results/TREE_CYCLE__DELAY1_CLOSE/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,7.276e-12
+OLC114,1f212eaa061a01278137b1caeb1313e2da85e060,research/olc114/results/TREE_CYCLE__DOUBLE_COST/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,1.0914e-11
+OLC114,1f212eaa061a01278137b1caeb1313e2da85e060,research/olc114/results/TREE_CYCLE__NEXT_CLOSE/DAILY.csv.gz,cassa da NAV chiusura e peso,1699,0,7.276e-12
+OLC27,914fc42769be9a173e438279bbe44a112e981e22,research/olc27_top_tail_20261102/results/ALL_ECONOMIC.csv,CAGR a 252,560,0,1.1102e-15
+OLC27,914fc42769be9a173e438279bbe44a112e981e22,research/olc27_top_tail_20261102/results/ANNUAL_ECONOMIC.csv,CAGR a 252,392,0,1.1102e-15
+OLC27,914fc42769be9a173e438279bbe44a112e981e22,research/olc27_top_tail_20261102/results/INDEPENDENT_CAGR_CHECK.csv,confronto tassi,32,0,2.4425e-15
+OLC27,914fc42769be9a173e438279bbe44a112e981e22,research/olc27_top_tail_20261102/results/PRIMARY_MATCHED.csv,CAGR a 252,56,0,1.1102e-16
+OLC34,cee1f339d68b18a65433d4efc9c84a28a9feca6e,research/olc34_vix_context_20261103/results/OLC34_MARKET_METRICS.csv,p1_minus_p2_brier,4,0,1.1102e-16
+OLC34,cee1f339d68b18a65433d4efc9c84a28a9feca6e,research/olc34_vix_context_20261103/results/OLC34_MARKET_METRICS.csv,p0_minus_p2_brier,4,0,9.541e-17
+OLC46,b5e767952adf3d31818cc1eaeb95480407955bce,research/olc46_price_integrity/results/quality_summary.csv,incidenza barre errate,3,0,3.5527e-15
+OLC60,c6064ab0a292226d6cefb8051e0c02e40fca82bb,research/olc60_upstream_20261107/results/OLC60_RETRIEVAL_ORACLE_DIAGNOSTIC_SUMMARY.csv,shortlist_avail_gain,16,0,1.0408e-16
+OLC60,c6064ab0a292226d6cefb8051e0c02e40fca82bb,research/olc60_upstream_20261107/results/OLC60_RETRIEVAL_ORACLE_DIAGNOSTIC_SUMMARY.csv,universe_avail_gain,16,0,9.7145e-17
+OLC63,7560fff4cb9fa436e14f57ea5794b8bbb5e867d6,research/olc63_native_fusion_attribution_20261107/results/OLC63_INTERACTION_SUMMARY.csv,contributo medio,48,0,8.8818e-16
+OLC65,0cfaec3bc523feabaaffcd565a9d386a54a97340,research/olc65_top2_errors_20261107/results/OLC65_ANNUAL.csv,scomposizione gap,10,0,1.1102e-16
+OLC65,0cfaec3bc523feabaaffcd565a9d386a54a97340,research/olc65_top2_errors_20261107/results/OLC65_SUMMARY.csv,scomposizione gap,4,0,1.1102e-16
+OLC68,91098c49df52f800489df8ba1905e8462104e4cb,research/olc68_rally_diagnosis_20261107/results/OLC68_TWO_SLEEVES_SCORECARD.csv,CAGR a 252,60,0,2.8422e-14
+OLC69,fa4650bb7fc2ec4aa2ac124ce8bd280d4099c93f,research/olc69_exante_policy_routing_20261107/results/OLC69_FORECAST_SKILL_SUMMARY.csv,ridge_minus_naive_rmse_bp,6,0,5.6843e-14
+OLC70,f49f5c560d8bf74ba52c314b63b949787cb4492a,research/olc70_common_state_20261107/results/OLC70_FORECAST_SKILL_SUMMARY.csv,delta_rmse_logbp,12,0,5.6843e-14
+OLC71,ab8dc2fb297a51eac13fc805eee9aa17fcca1207,research/olc71_return125_residual_20261107/results/OLC71B_SUMMARY.csv,RMSE da MSE,16,0,5.6843e-14
+OLC71,ab8dc2fb297a51eac13fc805eee9aa17fcca1207,research/olc71_return125_residual_20261107/results/OLC71_SUMMARY.csv,RMSE da MSE,28,0,5.6843e-14
+OLC73,3594bf27fac06ef2ad7ba437472776f125e52937,research/olc73_top2_allocation_20261108/results/OLC73_SCORECARD.csv,CAGR da log annuo,576,0,2.2204e-16
+OLC73,3594bf27fac06ef2ad7ba437472776f125e52937,research/olc73_top2_allocation_20261108/results/OLC73_SCORECARD.csv,CAGR a 252,576,0,8.8818e-16
+OLC74,6fd79b849c1f399ab2f2b185151a2b88c14dae2b,research/olc74_top2_exante_20261108/results/OLC74B_SCORECARD.csv,CAGR da log annuo,144,0,2.2204e-16
+OLC74,6fd79b849c1f399ab2f2b185151a2b88c14dae2b,research/olc74_top2_exante_20261108/results/OLC74B_SCORECARD.csv,CAGR a 252,144,0,2.7756e-16
+OLC74,6fd79b849c1f399ab2f2b185151a2b88c14dae2b,research/olc74_top2_exante_20261108/results/OLC74C_SCORECARD.csv,CAGR da log annuo,36,0,1.1102e-16
+OLC74,6fd79b849c1f399ab2f2b185151a2b88c14dae2b,research/olc74_top2_exante_20261108/results/OLC74C_SCORECARD.csv,CAGR a 252,36,0,2.2204e-16
+OLC74,6fd79b849c1f399ab2f2b185151a2b88c14dae2b,research/olc74_top2_exante_20261108/results/OLC74_SCORECARD.csv,CAGR da log annuo,504,0,4.4409e-16
+OLC74,6fd79b849c1f399ab2f2b185151a2b88c14dae2b,research/olc74_top2_exante_20261108/results/OLC74_SCORECARD.csv,CAGR a 252,504,0,8.8818e-16
+OLC75,70dc096f699ba24463d12e7de57feb051ef4db0e,research/olc75_reliability_20261109/results/OLC75_SCORECARD.csv,CAGR da log annuo,360,0,4.4409e-16
+OLC75,70dc096f699ba24463d12e7de57feb051ef4db0e,research/olc75_reliability_20261109/results/OLC75_SCORECARD.csv,CAGR a 252,360,0,4.4409e-16
