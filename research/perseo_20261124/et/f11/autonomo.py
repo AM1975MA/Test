@@ -8,6 +8,12 @@ assert __debug__
 P,L,F,A,B,R,T,U=map(Path,sys.argv[1:9])
 m=sys.argv[9]
 assert m in ['TR','USA','EU']
+normale=U
+sens=len(sys.argv)>10
+if sens:
+    assert m=='USA'
+    U=Path(sys.argv[10])
+    G=['09B','14A']
 U.mkdir(parents=True,exist_ok=True)
 with np.load(P/f'run/{m}_piani.npz') as z:d=dict(z)
 with np.load(F/f'{m}_mercato.npz') as z:e=dict(z)
@@ -122,7 +128,7 @@ with ExitStack() as stack:
                 if np.isfinite(pe).all():mats.append(pe);valid.append(h+21)
             vals=np.mean(mats[-12:],axis=0) if mats else np.zeros((3,2));score=vals.mean(1)
             u=int(np.flatnonzero(score>=score.max()-1.e-12)[0]) if len(valid)>=6 else 0
-            j=[0,1,3][u];ok=len(valid)>=6 and vals[u].min()>0
+            j=[0,1,3][u];ok=len(valid)>=6 and vals[u].min()>(1.e-12 if sens else 0)
             if ok:
                 t=np.arange(a,b)
                 first=x['coppie'][r,j,0];sl=slice(*x['ends'][r:r+2])
@@ -153,7 +159,7 @@ with ExitStack() as stack:
                 if not (sc=='c1' and name in stored):run(g,sc,name,plans[name])
                 if g=='FULL':run(g,sc,name,plans[name],48)
         if g=='FULL' or g.endswith('B'):info(g,len(stats))
-assert len(stats)==len(nav)==len(orders)==384
+assert len(stats)==len(nav)==len(orders)==(24 if sens else 384)
 write('esiti',stats);write('decisioni',aud);write('tagli',controlli);write('differenze',diffs)
 for name,archive in [('pesi',stima),('piani',piani),('nav',dict(days=days,**nav)),('ordini',orders)]:
     np.savez_compressed(U/f'{m}_{name}.npz',**archive)

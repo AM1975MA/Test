@@ -1,0 +1,7 @@
+# F11 · Interazione esplorativa tra rischio e rientro
+
+29 dicembre 2026. Dopo gli esiti principali TR e prima di questa prova. Il blocco D sul secondo ETF porta a 15.918 € prima di dicembre 2023 e riduce il calo rispetto a J, ma mantiene soltanto il 76,28% del fattore composto nei mesi forti di EJ. Il rientro Q arriva a 15.409 € e mantiene il 98,65%. Verificare se D aggiunge informazione sul secondo titolo proprio mentre il conto è in stallo, dopo aver ricalcolato i rientri. F09 aveva già provato il vincolo di stallo per la graduatoria con due memorie.
+
+Bloccare i piani già emessi di Q. Applicare la modifica del secondo ETF di R e D per tutto il campione (QR e QD) o solo nei mesi in cui EJ alla vigilia della prima seduta non raggiunge il massimo da almeno 63 sedute (QR63 e QD63). Negli altri mesi mantenere il piano Q. Nessun uso di date specifiche, nessuna nuova soglia. R, D, Q e J già congelati completano il confronto. Interesse principale QD63 rispetto a QR63 e Q. Le condizioni di affidabilità P restano separate. Non scegliere retrospettivamente tra i risultati per dichiarare F11 riuscita.
+
+Stessi 82 mesi, 93 composizioni, scenari, riavvii, esecuzione, costi e controlli F11. Misurare i nove criteri originari e i confronti QD contro QR, QD63 contro QR63, ciascuna variante contro Q e J. Intervalli insieme ai confronti aggiuntivi di RISCONTRO. Nessun aggiornamento operativo. Storico già conosciuto.

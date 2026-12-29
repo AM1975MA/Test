@@ -8,6 +8,12 @@ assert __debug__
 P,L,F,A,B,U=map(Path,sys.argv[1:7])
 m=sys.argv[7]
 assert m in ['TR','USA','EU']
+normale=U
+sens=len(sys.argv)>8
+if sens:
+    assert m=='USA'
+    U=Path(sys.argv[8])
+    G=['09B','14A']
 U.mkdir(parents=True,exist_ok=True)
 with np.load(P/f'run/{m}_piani.npz') as z:d=dict(z)
 with np.load(F/f'{m}_mercato.npz') as z:e=dict(z)
@@ -88,7 +94,7 @@ def vota(y,H,times):
         a=w[k]@u[k];b0=w[k]@r[k]
         res.append((scelta(a),scelta(b0)));log.append(np.r_[len(k),times[k[-1]+1] if len(k) else -1,a,b0]);ww.append(w)
     return np.array(res),np.array(log),np.array(ww)
-wk=pd.read_csv(U/f'{m}_settimane.csv',usecols=['gruppo','h','rientro0','rientro1','indice0','indice1'])
+wk=pd.read_csv(normale/f'{m}_settimane.csv',usecols=['gruppo','h','rientro0','rientro1','indice0','indice1'])
 aud=[];stima={};diffs=[]
 new=list('RABVDXYMPSQTUELNO')+['P0','S0']
 assert len(new)==len(set(new))==19
@@ -111,8 +117,11 @@ with ExitStack() as stack:
             for k,pl in [('J',J),('Z',Z),('G',gg)]:
                 np.testing.assert_array_equal(run(g,'c1',k,pl),stored[k])
                 stats.pop();orders.pop(key(g,'c1',k));nav.pop(key(g,'c1',k))
-        with np.load(U/f'{m}_{g}_fit.npz') as db:
+        with np.load(normale/f'{m}_{g}_fit.npz') as db:
             x={k:db[k] for k in ('t','h','ids','ends','coppie','via','score')}
+            if sens:
+                vv=db['voti'];ss=db['selezione'][:,1:]
+                x['via']*=vv[np.arange(len(vv))[:,None],ss].min(2)>1.e-12
         plans={};timegate={}
         for name in list('RABVDXYMP')+['P0']:
             ixm=mods.index({'P':'M','P0':'M0'}.get(name,name));out=ids.copy()
@@ -167,7 +176,7 @@ with ExitStack() as stack:
                 if not (sc=='c1' and name in stored):run(g,sc,name,pl)
                 if g=='FULL':run(g,sc,name,pl,48)
         if g=='FULL' or g.endswith('B'):info(g,len(stats))
-assert len(stats)==len(nav)==len(orders)==128*len(new)
+assert len(stats)==len(nav)==len(orders)==(8 if sens else 128)*len(new)
 write('esiti',stats);write('decisioni',aud);write('tagli',controlli);write('differenze',diffs)
 for name,archive in [('pesi',stima),('piani',piani),('nav',dict(days=days,**nav)),('ordini',orders)]:
     np.savez_compressed(U/f'{m}_{name}.npz',**archive)
