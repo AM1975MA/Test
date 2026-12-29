@@ -12,6 +12,12 @@ spec=[(L,['H','I']),(B,['T','Q']),(U,['F']),(W,new)]
 names=sum([li for _,li in spec],[])
 assert len(names)==len(set(names))
 pairs=[(k,j) for k in new for j in ('F','T')]+[('P','N'),('P','G'),('P','Q'),('A','B'),('C','A'),('C','R'),('W','C'),('E','S'),('L','W'),('U','L'),('S','C'),('P','I')]
+sup=len(sys.argv)>6
+if sup:
+    new='CS VS WS ES LS PS PM'.split()
+    spec=spec[:-1]+[(W,list("CVWEULP"))];W=Path(sys.argv[6])
+    spec.append((W,new));names=sum([li for _,li in spec],[])
+    pairs=[(k,b) for k in new for b in ('T','F')]+[(k+'S',k) for k in 'CVWELP']+[('PS','PM'),('PM','P')]
 masks={};ind=np.arange(82)
 raw=[]
 def save(df,name):
@@ -124,7 +130,7 @@ for m in areas:
         df=pd.read_csv(W/f'{m}_{k}.csv')
         if k=='decisioni':
             for g,d1 in df.groupby('gruppo'):
-                for sel in 'PGN':
+                for sel in (['PS','PM'] if sup else list('PGN')):
                     avv.append(dict(area=m,gruppo=g,regola=sel,liberi=int(((d1.n>=12)&(d1.forti>=2)).sum()),**d1[sel].value_counts().to_dict()))
         if 'gruppo' in df and k!='differenze':df=df.query("gruppo=='FULL'")
         save(df,k+'_'+m)
