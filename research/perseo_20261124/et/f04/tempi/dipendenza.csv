@@ -1,0 +1,16 @@
+area_A,area_B,chiave,chiavi_A,chiavi_B,comuni,linee_A,linee_B,divisioni_verificate,attraversamenti_AB
+USA,EU,isin,4,159,0,0,0,15,0
+USA,EU,symbol,76,159,0,0,0,15,0
+USA,EU,family,73,116,0,0,0,15,0
+USA,EU,indice,73,116,0,0,0,15,0
+USA,EU,gruppo17,73,116,0,0,0,15,0
+USA,TR,isin,4,1848,0,0,0,15,0
+USA,TR,symbol,76,1848,0,0,0,15,0
+USA,TR,family,73,1344,0,0,0,15,0
+USA,TR,indice,73,1216,0,0,0,15,0
+USA,TR,gruppo17,73,1216,0,0,0,15,0
+EU,TR,isin,159,1848,139,139,139,15,0
+EU,TR,symbol,159,1848,131,131,131,15,0
+EU,TR,family,116,1344,105,147,199,15,0
+EU,TR,indice,116,1216,105,147,205,15,0
+EU,TR,gruppo17,116,1216,109,151,209,15,0

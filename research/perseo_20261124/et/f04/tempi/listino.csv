@@ -1,0 +1,5 @@
+blocco,isin,in_origine,registro_italiano,censimento_U64,ammesse_U64,paniere_U91,con_prezzo_U109,righe_U76,ranghi_U76,primo_rango,ultimo_rango,rango_migliore,prime_dieci,acquisti_donatore
+origine_ammessa,1844,1844,1844,1844,1844,1844,1844,151208,100471,2020-01-02,2026-10-01,1.0,820,332
+origine_esclusa,2,2,0,0,0,0,0,164,50,2020-04-01,2026-10-01,41.0,0,0
+aggiunte,4,0,4,4,4,4,2,0,0,,,,0,0
+altre_del_registro,1157,0,1157,1157,1001,0,0,0,0,,,,0,0
