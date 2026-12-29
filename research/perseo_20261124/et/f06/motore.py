@@ -3,7 +3,7 @@ import numpy as np
 from math import floor
 FILL=np.dtype([('day','<u2'),('id','<u2'),('qty','<f8'),('price','<f8'),('fee','<f8'),('stop','u1')])
 def prepara(market,arrays,vol):
-    def simula(m,ids,w,mode,dist,cap,start,end,lag=0,bp=15,slip=0,intere=0,volume=0,shock=True,nominale=None,metodo="C",passivo=False,registro=None,variante="C",eventi=None):
+    def simula(m,ids,w,mode,dist,cap,start,end,lag=0,bp=15,slip=0,intere=0,volume=0,shock=True,nominale=None,metodo="C",passivo=False,registro=None,variante="C",eventi=None,blocca_prezzo=False):
         """Output NAV locale, movimenti con giorno assoluto, numero di richieste d'acquisto ridotte per volume."""
         if nominale is None: nominale=(m=='TR' and bool(intere))
         assert metodo=="C" and variante in ("C","G","E","D","ED","V","Q")
@@ -190,7 +190,7 @@ def prepara(market,arrays,vol):
                     if j not in qty or not obs[k,j] or op[k,j]>pc[k,j]*1.02:
                         if j in qty:
                             obslog[0]+=1
-                            if variante=="Q" and obs[k,j] and op[k,j]>pc[k,j]*1.02:misure["no_riesame"]+=1
+                            if (variante=="Q" or blocca_prezzo) and obs[k,j] and op[k,j]>pc[k,j]*1.02:misure["no_riesame"]+=1
                             elif r:memo.add(j)
                         pending.pop(j,None)
                         continue
