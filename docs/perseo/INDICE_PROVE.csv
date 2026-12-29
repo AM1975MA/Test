@@ -212,3 +212,4 @@ V01,V01,V01 | Non avviata | Nessuna candidatura in conferma. Potenza e riesame d
 ALFY-00,Alfy 00,Test su rumore e causalità superati a 5 e 21 sedute,https://github.com/AM1975MA/Test/blob/936dbfbd4af26a372ef9bbbda79221685b6fda77/research/perseo_20261124/et/alfy/ALFY-00.md
 ALFY-01,Alfy 01,Audit su sette archivi e arresto per tre universi,https://github.com/AM1975MA/Test/blob/d47a85bda0455d503b32279e542ab62cc57aa56a/research/perseo_20261124/et/alfy/README.md
 ALFY-01B,Alfy 01B,Ricostruzione TR USA EU e confronto fonti a soglia invariata. ALFY-02 bloccato,https://github.com/AM1975MA/Test/blob/7ee49da2121a4692e357c52bfb518cf64260f42a/research/perseo_20261124/et/alfy/b01/README.md
+ALFY-01C,Alfy 01C,Recupero delle lacune e limiti degli storici TR USA EU. ALFY-02 bloccato,https://github.com/AM1975MA/Test/blob/f933fe2e5efb26f5ad4a9c65098e4e345749d75c/research/perseo_20261124/et/alfy/c01/README.md
