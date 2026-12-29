@@ -209,3 +209,5 @@ C01,C01,C01 | Nessuna candidatura | Nessuna delle sei combinazioni di metodo e m
 E02,E02,E02 | Sospeso | Nessuna riapertura implicita da ET81 | Rendimenti,https://github.com/AM1975MA/Test/blob/a7c6b78a20b98de3e2465d5606d1c4a493b08d99/docs/perseo/REGISTRO.md#L330
 "D01, E03, R02","D01, E03, R02","D01, E03, R02 | Diagnosi e varianti archiviate | D01 di attribuzione è distinto da D01-K sulla diversificazione | Diagnosi",https://github.com/AM1975MA/Test/blob/a7c6b78a20b98de3e2465d5606d1c4a493b08d99/docs/perseo/REGISTRO.md#L331
 V01,V01,V01 | Non avviata | Nessuna candidatura in conferma. Potenza e riesame da fissare prima dell’avvio | Revisore indipendente,https://github.com/AM1975MA/Test/blob/a7c6b78a20b98de3e2465d5606d1c4a493b08d99/docs/perseo/REGISTRO.md#L332
+ALFY-00,Alfy 00,Test su rumore e causalità superati a 5 e 21 sedute,https://github.com/AM1975MA/Test/blob/936dbfbd4af26a372ef9bbbda79221685b6fda77/research/perseo_20261124/et/alfy/ALFY-00.md
+ALFY-01,Alfy 01,Audit su sette archivi e arresto per tre universi,https://github.com/AM1975MA/Test/blob/d47a85bda0455d503b32279e542ab62cc57aa56a/research/perseo_20261124/et/alfy/README.md
