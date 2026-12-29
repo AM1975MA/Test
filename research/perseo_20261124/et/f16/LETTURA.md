@@ -1,0 +1,3 @@
+# F16 · Lettura contabile aggiuntiva
+
+Registrata dopo aver letto i risultati delle regole. P non supera Z su TR e il beneficio di h scompare col budget separato. Per interpretare economicamente la perdita ordinaria, scomporre retrospettivamente i rendimenti in movimenti di mercato e dividendi, differenze di prezzo rispetto all'apertura, fisso e costo in proporzione al negoziato. Mantenere quantità, prezzi e capitale di inizio mese effettivamente simulati. Comporre i contributi su 22, 44, forti e intero periodo. Riportare anche quanto dipendono gli scarti dal mese più favorevole. Questa attribuzione contabile non identifica una strategia senza costi, non introduce nuove regole e non cambia i criteri del piano.
