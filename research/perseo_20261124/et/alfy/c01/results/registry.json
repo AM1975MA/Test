@@ -1,0 +1,10 @@
+{
+  "months": 83,
+  "first": "2019-12",
+  "last": "2026-10",
+  "isins": 3677,
+  "documented_terminations": 72,
+  "terminations_with_intraday": 50,
+  "not_in_01B": 1237,
+  "EUR_trades_outside_01B": 328
+}

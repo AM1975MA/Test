@@ -1,0 +1,26 @@
+key,url,status,bytes,sha256
+etfiq,https://huggingface.co/api/datasets/etfiq/etfiq-us-etf-data,200,1874,8cf59eb49ca18c84ae49ee3ee803061babb3df4b1c4b6e660c63eefaca24fe82
+fmetadata,https://huggingface.co/datasets/thecharttruth/etf-data/resolve/main/instrument_metadata.parquet,200,7610,d70bba35838a5ed4a40e7c557967810b283445560f37e10c36545416d5fadcb7
+dehist,https://www.cashmarket.deutsche-boerse.com/cash-en/Data-Tech/statistics/etf-etp-statistics,200,125661,4e1625ad120572b71b05156fbd82456e53f35ffd929c3f5d04f77590e52443f7
+xetra,https://www.cashmarket.deutsche-boerse.com/resource/blob/1528/2c43aa8de36aa91bb82252ec52a056d1/data/t7-xetr-allTradableInstruments.csv,200,4952173,a38c5e1ee7b64eaef765fcbb1c4a203fb2d3183ac64a9a072e619698c46b5aca
+ar45,https://www.ariva.de/etf/ishares-core-s-p-500-ucits-etf-usd-acc/kurse/historische-kurse?boerse_id=45&month=2023-12-31,200,296551,f2a64d162a1b278a4969407cb8969595e2f768abc111cac64b89129953fc4407
+arisin,https://www.ariva.de/etf/IE00B4L5Y983/kurse/historische-kurse?boerse_id=45&month=2023-12-31,HTTP Error 404: Not Found,0,
+arquery,https://www.ariva.de/search/search.m?searchname=IE00B4L5Y983,200,253394,310323fae3c250a66a7ce496a9394690dae4c88a1db16ab500494beb4a7534d1
+arlist,https://www.ariva.de/etf/etf-suche,HTTP Error 404: Not Found,0,
+maps,https://www.ariva.de/sitemap.xml,200,45177,aace231ad0b1da8b930bba3ed623ca71f7682d2a808682146ed97be210a51563
+etflist,https://www.ariva.de/etf,200,277166,b0ce181b94af64c685515952dcc771341be99a27d2a2291414c7522ea7ae42dc
+usinfo,https://www.kaggle.com/api/v1/datasets/view/liewyousheng/historical-etf,200,2996,93aba846f45d084b3377656d772236517795b9d1dd0d814c84c61ebbbfddcc76
+xinfo,https://www.kaggle.com/api/v1/datasets/view/laxmsun/xetra-stocks,200,4007,ed3115a40a5d925a03a0c02dcc6ca1fde03309d7e993447bba5274f3bf25b498
+us500,https://www.kaggle.com/api/v1/datasets/download/liewyousheng/historical-etf?datasetVersionNumber=3,200,28969337,9b3d6bfa4afdb44d56f45b9fd9e311ac452e50f3a41edeb7787db88bed68142d
+spdr,https://www.kaggle.com/api/v1/datasets/download/guillemservera/spdr-sector-etfs?datasetVersionNumber=187,200,4474487,4970b811b90275e4b38c3941ccb6fb7db734ef4748bda8815b6aa65ee04887c2
+fullx,https://www.kaggle.com/api/v1/datasets/download/laxmsun/xetra-stocks?datasetVersionNumber=1,200,250757407,8516604c6400bcdec87639bf7098826d51db47f9cd8229f158ad9ce7263701ff
+ishare,https://www.ishares.com/us/products/etf-investments,200,497592,1bf0f4402a9b573167b107d7d482e77e8d8155bacc00ad3d558008a61a0ccebf
+usdiv,https://www.ssga.com/us/en/intermediary/resources/documents/dividend-distributions,200,63551,b43971451bb90e94b24dfa2d68798d2d412ad5da702a0cc1bdbfab1ac4fb33e4
+dcl,https://www.digrin.com/stocks/detail/SPY/,HTTP Error 403: Forbidden,0,
+dataeu,https://www.justetf.com/en/etf-profile.html?isin=IE00B4L5Y983,HTTP Error 403: Forbidden,0,
+hfus,https://huggingface.co/api/datasets/no-ry/world-stock-prices-daily-updating,200,630,a7e4d8827eb6de1a771b5033accfa5a56c1c8022ba8e14f2affa0a501afc992f
+hfmore,https://huggingface.co/api/datasets/?search=us_stocks&limit=100,200,19665,67e14d9d8c52437b46e09aa606f53b9d1df153820b7e860ccede058faf375515
+ky,https://www.kaggle.com/api/v1/datasets/list?search=dividends,200,87775,049270a706180a3020c8b4a62ac3cda70f23d2686090cd6daa4ae3645f46afed
+extra,https://www.kaggle.com/api/v1/datasets/list?search=etf%20dividends,200,62096,91590000e544df75349d1ce6bc78408b2ac2652cc6a71848f4c2eaac1bb989df
+split,https://www.splithistory.com/qqq/,200,25405,2c932065488cb939809da7a79bbea76b652d7121a0acfc968fafc604bba67ed9
+hist,https://stockanalysis.com/etf/spy/dividend/,HTTP Error 403: Forbidden,0,

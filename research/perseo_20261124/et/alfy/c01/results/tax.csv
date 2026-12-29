@@ -1,0 +1,9 @@
+key,url,status,bytes,sha256
+taxdoc,https://www.ishares.com/us/library/tax,200,263266,a549d5bcbc073460470c4b1935b09af022672339dbf40d0b8da7b3ae0f7b9470
+divfile,https://huggingface.co/datasets/siddharthmb/stocks-dividends/resolve/main/dividend.csv,200,10979056,721b68e166c3d377093868c4f89fddf2d4a34d9bf3304b281fd5c2ee1ba4ac77
+spdrsplit,https://www.ssga.com/us/en/institutional/resources/documents/etf-dividend-distributions,200,80079,2bb8d82de463a97d9a8ccb9d83a9033fb77e2ab5fb5af58135c3681f75fc7bba
+ish19,https://www.ishares.com/us/literature/tax-information/2019-ishares-distribution-summary-stamped.pdf,HTTP Error 404: Not Found,0,
+at1,https://www.ishares.com/us/literature/tax-information/2023-ishares-distribution-summary-stamped.pdf,200,2742743,983eeb374b5df42194533920bdb5cb31c27c88815e7d4c11b904997ab492b265
+at2,https://www.ishares.com/us/literature/tax-information/2024-ishares-distribution-summary-stamped.pdf,HTTP Error 404: Not Found,0,
+at3,https://www.ishares.com/us/literature/tax-information/2025-ishares-distribution-summary-stamped.pdf,200,470033,7af219515b26b135b3a146fcc305064ac16d9cdb9debd875ffc72e6150f207d3
+de01,https://www.ariva.de/etf/xtrackers-ii-eur-overnight-rate-swap-ucits-etf-1c/kurse/historische-kurse?month=2023-12-31&boerse_id=45,200,299084,13ea69dfa76c877798caa5c275a768194df4fc555bd5050c2900f2c7ad3c4e44

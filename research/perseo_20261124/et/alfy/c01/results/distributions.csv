@@ -1,0 +1,18 @@
+key,url,status,bytes,sha256
+ssgax,https://www.ssga.com/library-content/products/fund-data/etfs/us/spdr-etf-historical-distributions.xlsx,200,593652,cda51ef2c83cf024abc960ef072cdb7e4b452598d762bc793a99bd1a7c50e663
+black,https://www.ishares.com/us/tax-information,HTTP Error 404: Not Found,0,
+tax,https://www.ishares.com/us/resources/tax,HTTP Error 404: Not Found,0,
+ishtax,https://www.ishares.com/us/resources/tax-information,HTTP Error 404: Not Found,0,
+blacktax,https://www.blackrock.com/us/individual/resources/tax-information,200,113172,a5d60799189567de30a290bc391f1e9e60b44ed5404abb81c6c549557d94a8e9
+vs,https://investor.vanguard.com/investor-resources-education/taxes/funds-tax-information,200,142720,48ec03df102f37931b55c100ecde04713d7ec4b6108780dee2f6ea357d602452
+div1,https://huggingface.co/api/datasets/supersam7/stock_dividends,200,482,04f7817b6efbdbd9d9246416208a6b60343219037abc12c1061efe190d9e9e2c
+div2,https://huggingface.co/api/datasets/siddharthmb/stocks-dividends,200,588,cda66e956c73bbd4166fdd526bec3ef2ed3191e0a4b17d3f7e7ee4fffb8f8907
+us2019,https://www.ishares.com/us/literature/tax-information/2019-ishares-distribution-summary.pdf,HTTP Error 404: Not Found,0,
+us2020,https://www.ishares.com/us/literature/tax-information/2020-ishares-distribution-summary.pdf,200,990506,f032385e52cb513e7f0e1d379712fb687c070e84b0a7398bf5d59dd0a2a8f409
+us2021,https://www.ishares.com/us/literature/tax-information/2021-ishares-distribution-summary.pdf,200,2167148,9c68d17309d7b275d8f08a06fb980dd45b77379811f5c32ae13042cd4bd3e506
+us2022,https://www.ishares.com/us/literature/tax-information/2022-ishares-distribution-summary-stamped.pdf,200,2894275,c28353a359e3cd5bb7178540ee585d03d3b9c3d8a6ca0544c43007320c62630c
+us2023,https://www.ishares.com/us/literature/tax-information/2023-ishares-distribution-summary.pdf,HTTP Error 404: Not Found,0,
+us2024,https://www.ishares.com/us/literature/tax-information/2024-ishares-distribution-summary.pdf,HTTP Error 404: Not Found,0,
+us2025,https://www.ishares.com/us/literature/tax-information/2025-ishares-distribution-summary.pdf,HTTP Error 404: Not Found,0,
+usfull,https://huggingface.co/datasets/younginpiniti/us-stocks-daily-all/resolve/main/data/train-00000-of-00001.parquet,200,18774976,9861659671eba5a12095275c5bbb172d0a87baa28c5f006f845aab503ad89efe
+usa1,https://huggingface.co/datasets/younginpiniti/us-stocks-daily-all/resolve/main/data/chunks/all/chunk-20260312-054253-90237c18.parquet,200,4589924,ad76d4ec9ba75c7c9fba459473a012487b40022a24f4995ddd021120d868a13e

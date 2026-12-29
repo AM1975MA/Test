@@ -1,0 +1,25 @@
+key,url,status,bytes,sha256
+hf,https://huggingface.co/api/datasets/thecharttruth/etf-data,200,2131,931af261d8ff316ddb810b14eca54119e685d6cf91652b18da61ddf3cbb4eb29
+etfus,https://huggingface.co/datasets/thecharttruth/etf-data/resolve/main/etf_daily_prices.parquet,200,2372716,cfb074bb7ae23de69ce75f640c8a3a1b87b1fe0d0eec5723c285a2e596ad78a6
+etfmeta,https://huggingface.co/api/datasets?search=etf&limit=100,200,46703,c1926ad3f74d240eaa851ca71ec7747f7f7d5faf3792cb53c8463f6ffc14ba49
+stockmeta,https://huggingface.co/api/datasets?search=stock%20prices&limit=100,200,23697,9cc56f19c827538a206f7fe838f805de00d9cf54ec53b56bcbfaa7cb667ff780
+kaggle_etf,https://www.kaggle.com/api/v1/datasets/list?search=etf,200,76273,76bdf9c62879ee042e720c1cc3883db09f5cad852d178c83f78e8dd4d4d1cdb1
+kaggle_xetra,https://www.kaggle.com/api/v1/datasets/list?search=xetra,200,18576,0f84af7bdd6cf9689bff0c5d02dc2e87070eb7f8c1763d8df3aab72cae5b88da
+etfmarket,https://marketparquet.com/data/etfs,HTTP Error 403: Forbidden,0,
+deutsche,https://www.cashmarket.deutsche-boerse.com/cash-en/Data-Tech/statistics/market-data,200,119297,0d096e5a8fdd2e1da959850175b46d8eada987f6990840920106ad5b591e8f07
+german,https://www.cashmarket.deutsche-boerse.com/cash-de/Handel/Handelbare-Werte-Xetra/Downloads/xetra-downloads,200,122169,8c85504d50b8e12aad36528dca7616a4505596c463ebab78b4ebac9d98815c58
+sxr8,https://live.deutsche-boerse.com/en/etf/ishares-core-s-p-500-ucits-etf-usd-acc/historical-prices-and-volumes,HTTP Error 404: Not Found,0,
+xprice,https://api.boerse-frankfurt.de/v1/data/price_history?isin=IE00B5BMR087&mic=XETR&minDate=2023-12-01&maxDate=2023-12-08,200,2,44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a
+ft,https://markets.ft.com/data/etfs/tearsheet/historical?s=SXR8:GER:EUR,HTTP Error 403: Forbidden,0,
+yahoo,https://query1.finance.yahoo.com/v8/finance/chart/SXR8.DE?range=10y&interval=1d&events=div%2Csplits,HTTP Error 429: Too Many Requests,0,
+justetf,https://www.justetf.com/api/etfs/IE00B5BMR087/performance-chart?locale=en&currency=EUR&valuesType=MARKET_VALUE&dateFrom=2023-12-01&dateTo=2023-12-07,HTTP Error 403: Forbidden,0,
+stooq,https://stooq.com/q/d/l/?s=sxr8.de&i=d,HTTP Error 404: Not Found,0,
+ariva,https://www.ariva.de/etf/ishares-core-s-p-500-ucits-etf-usd-acc/kurse/historische-kurse?boerse_id=6&month=2023-12-31,200,296561,44cfb49b8a3442f4e4eb4c9a3108f3ab9f9077904b0069f80eca7ed396ebfa5a
+us,https://api.nasdaq.com/api/quote/SPY/dividends?assetclass=etf,HTTP Error 503: Service Unavailable,0,
+spl,https://www.splithistory.com/spy/,200,25397,89f61d6a8450bcabd251d45fd948d8981be8d86354590cb2795a53ebbca836e5
+ish,https://www.ishares.com/us/products/239726/ishares-core-sp-500-etf/1464253357814.ajax?fileType=xls&fileName=iShares-Core-SP-500-ETF&dataType=fund,200,2431731,da8f484edd7a369e089a8d92fda28acea27713889a677cbf4d5bb839955c888c
+xetracsv,https://www.cashmarket.deutsche-boerse.com/cash-en/trading/Tradable-Instruments-Xetra/xetra,200,173480,409e3c2a547a3c741816e6be10744f8ef9d52b6ad07f180b5d3dc8ec144963cf
+fond,https://www.finanzen.net/etf/kurse/ishares-core-sp-500-etf-ie00b5bmr087,200,268363,762c318408e3d327b871b9c8bc47b13467e3098a00cc1c2c10a39502946d4e03
+sec,https://www.sec.gov/files/company_tickers_mf.json,200,1240304,2f242f0eb2c45200dd5a30ce2406ebdeaaa4fb1759b9d9f6c5646870b9bb49a5
+ssga,https://www.ssga.com/us/en/intermediary/etfs/library-content/products/fund-docs/etfs/us/information-schedules/spdr-etf-historical-distributions.xlsx,HTTP Error 404: Not Found,0,
+xetraarchive,https://data.deutsche-boerse.com/downloads/etf-and-etp,200,958,de14da4b833c3d45785c350bf9c86ef11c9797f5ef16850c6dd594155ac8e78d
