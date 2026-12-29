@@ -1,7 +1,7 @@
 """F13 verifica della conferma a 21 sedute, dipendenze e contabilità."""
 from verifica import *
 REGOLE=list('JKXYZ')
-def trasmissione(g,base,p,mesi,voci,T,H0,I0,diario,plan0,meta,x):
+def verifica_trasmissione(g,base,p,mesi,voci,T,H0,I0,diario,plan0,meta,x):
     idsH=np.r_[base['ix'],len(p['ix']),len(p['ix'])+1][base[g+'_ids']]
     H=idsH,base[g+'_w'],np.tile([1.,0.],(len(H0),1))
     ids,w,q=T;conta={}
@@ -61,7 +61,7 @@ def verifica(radice,src8,src11,src,dest,m):
             assert_same(yh,n3[f'lungo_{g}_c1_H'])
             try:
                 with np.load(ref13/f'{m}_{g}_fit.npz') as meta:
-                    H,riga=trasmissione(g,base,p,mesi,voci,T,yh,n3[f'lungo_{g}_c1_I'],diario,plan0,meta,pf[g+'_F_q'])
+                    H,riga=verifica_trasmissione(g,base,p,mesi,voci,T,yh,n3[f'lungo_{g}_c1_I'],diario,plan0,meta,pf[g+'_F_q'])
             except Exception:
                 print('Piani da esaminare',m,g,flush=True)
                 raise

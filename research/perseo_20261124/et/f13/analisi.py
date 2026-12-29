@@ -13,7 +13,13 @@ names=sum([li for _,li in spec],[])
 assert len(names)==len(set(names))
 pairs=[(k,j) for k in new for j in ('F','T')]+[('P','N'),('P','G'),('P','Q'),('A','B'),('C','A'),('C','R'),('W','C'),('E','S'),('L','W'),('U','L'),('S','C'),('P','I')]
 sup=len(sys.argv)>6
-if sup:
+rit=sup and Path(sys.argv[6]).name=='sim13r'
+if rit:
+    new=list('JKXYZ')
+    spec=spec[:-1]+[(W,list("CRWP"))];W=Path(sys.argv[6])
+    spec.append((W,new));names=sum([li for _,li in spec],[])
+    pairs=[(k,b) for k in new for b in ('T','F')]+[('J','C'),('J','W'),('K','R'),('Y','X'),('Z','X'),('Z','Y'),('J','Z')]
+elif sup:
     new='CS VS WS ES LS PS PM'.split()
     spec=spec[:-1]+[(W,list("CVWEULP"))];W=Path(sys.argv[6])
     spec.append((W,new));names=sum([li for _,li in spec],[])
@@ -128,14 +134,15 @@ for m in areas:
     save(monthly,'saldi_'+m);save(catalog,'catalogo_'+m)
     for k in ['decisioni','tagli','differenze']:
         df=pd.read_csv(W/f'{m}_{k}.csv')
-        if k=='decisioni':
+        if k=='decisioni' and not rit:
             for g,d1 in df.groupby('gruppo'):
                 for sel in (['PS','PM'] if sup else list('PGN')):
                     avv.append(dict(area=m,gruppo=g,regola=sel,liberi=int(((d1.n>=12)&(d1.forti>=2)).sum()),**d1[sel].value_counts().to_dict()))
         if 'gruppo' in df and k!='differenze':df=df.query("gruppo=='FULL'")
         save(df,k+'_'+m)
     print(m,len(X),flush=True)
-save(anni,'anni');save(forti,'mesi_forti');save(rec,'recuperi');save(singoli,'dipendenza');save(pd.DataFrame(avv).fillna(0),'selettore')
+save(anni,'anni');save(forti,'mesi_forti');save(rec,'recuperi');save(singoli,'dipendenza');
+if avv:save(pd.DataFrame(avv).fillna(0),'selettore')
 save(raw,'mensili')
 for sc in S:
     cols=[];keys=[];tables=[];ordcols=[]
