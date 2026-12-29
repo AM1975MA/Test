@@ -1,0 +1,22 @@
+{
+  "tr_isins": 3035,
+  "tr_archive": 3035,
+  "tr_symmetric_diff": 0,
+  "tr_orig": 1848,
+  "tr_new_snapshot_missing": 7,
+  "tr_orig_no_olc": 3,
+  "eu_no_olc": 8,
+  "xeta_historical_only_no_prices": 1208,
+  "xeta_dated_terminations_with_price": 0,
+  "bars_before_current_listing": 74521,
+  "us_ambiguous": 122,
+  "us_known_from_sec": 2919,
+  "us_terminated_price_candidate": 414,
+  "us_source_counts": {
+    "US2021": 1865,
+    "us_prices": 1301,
+    "W18_USA": 168,
+    "YFcache": 76,
+    "us_old": 64
+  }
+}

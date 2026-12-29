@@ -1,0 +1,6 @@
+left,right,tickers,pairs,price_diff_1pct,volume_diff
+US2021,us_prices,309,142044,9549,9611
+US2021,YFcache,42,20286,5796,5870
+YFcache,us_prices,9,15454,0,10
+W18_USA,us_prices,32,54947,1702,1737
+W18_USA,US2021,114,55062,4830,4986

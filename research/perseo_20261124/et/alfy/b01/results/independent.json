@@ -1,0 +1,27 @@
+{
+  "EU": {
+    "active_ids": 3662,
+    "last_live": 3058,
+    "explicit": 77,
+    "prior_to_term": 77,
+    "missing_first": 6370
+  },
+  "USA": {
+    "has2026": 1545,
+    "ends2021": 1865,
+    "symbols_single_id": 2797,
+    "symbols_with_termination_and_unique_id": 346,
+    "multiple_ids": 122,
+    "missing_id": 555,
+    "with_event_provider": 168
+  },
+  "TR": {
+    "pre_launch_sessions": 499,
+    "pre_launch_alerts": 21,
+    "alerts_eligible_by_adv_only": 454,
+    "possible_after_launch_and_positive_volume": 40,
+    "missing_events_in_raw_archive": 6,
+    "duplicates": 0,
+    "off_calendar": 35
+  }
+}

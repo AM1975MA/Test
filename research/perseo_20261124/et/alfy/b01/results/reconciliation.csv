@@ -1,0 +1,4 @@
+universe,legacy_keys,overlap,new_keys,corrections_with_later_anchor,comparable_positive_volume,different_close_1bp,positive_ohlc_bad_range,volume_zero,no_open_positive_close,missing_inside,raw_jump25,calendar_days,min_check,min_after_clones,zero_check_days,median_with_spread
+TR,1848,1838,0,7832,1013,1013,1015,300374,0,4489,47,1742,0,0,251,111.0
+USA,76,76,3398,0,0,0,31,44487,0,850,1840,1718,141,86,0,122.0
+EU,159,151,2289,823,389,389,1393,422425,0,6495,58,1742,0,0,37,117.0

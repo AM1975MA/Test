@@ -1,0 +1,141 @@
+{
+  "gate": "ALFY-01B",
+  "adv21_min": 1000000.0,
+  "date_range": [
+    "2020-01-02",
+    "2026-11-02"
+  ],
+  "verified_00": true,
+  "passed_tests": 21,
+  "markets": [
+    {
+      "market": "TR",
+      "currency": "EUR",
+      "inventory": 1838,
+      "certified_rows": 0,
+      "passed": false,
+      "checks": [
+        {
+          "point": 1,
+          "issues": [
+            "publication_timestamp_missing",
+            "historical_bar_versions_unverified"
+          ],
+          "result": "STOP"
+        },
+        {
+          "point": 2,
+          "issues": [
+            "split_and_original_quote_basis_unverified",
+            "unresolved_adjusted_return_disagreement"
+          ],
+          "result": "STOP"
+        },
+        {
+          "point": 3,
+          "issues": [
+            "historical_membership_and_leverage_unverified",
+            "last_tradable_quote_and_delistings_unverified",
+            "pre_launch_sessions",
+            "historical_broker_availability_missing"
+          ],
+          "result": "STOP"
+        },
+        {
+          "point": 4,
+          "issues": [
+            "sessions_without_candidates",
+            "inventory_not_certifiable"
+          ],
+          "result": "STOP"
+        }
+      ]
+    },
+    {
+      "market": "USA",
+      "currency": "USD",
+      "inventory": 3474,
+      "certified_rows": 0,
+      "passed": false,
+      "checks": [
+        {
+          "point": 1,
+          "issues": [
+            "publication_timestamp_missing",
+            "historical_bar_versions_unverified"
+          ],
+          "result": "STOP"
+        },
+        {
+          "point": 2,
+          "issues": [
+            "split_and_original_quote_basis_unverified",
+            "missing_event_history",
+            "unresolved_adjusted_return_disagreement"
+          ],
+          "result": "STOP"
+        },
+        {
+          "point": 3,
+          "issues": [
+            "historical_membership_and_leverage_unverified",
+            "last_tradable_quote_and_delistings_unverified",
+            "ambiguous_or_missing_series_id"
+          ],
+          "result": "STOP"
+        },
+        {
+          "point": 4,
+          "issues": [
+            "inventory_not_certifiable"
+          ],
+          "result": "STOP"
+        }
+      ]
+    },
+    {
+      "market": "EU",
+      "currency": "EUR",
+      "inventory": 2440,
+      "certified_rows": 0,
+      "passed": false,
+      "checks": [
+        {
+          "point": 1,
+          "issues": [
+            "publication_timestamp_missing",
+            "historical_bar_versions_unverified"
+          ],
+          "result": "STOP"
+        },
+        {
+          "point": 2,
+          "issues": [
+            "split_and_original_quote_basis_unverified",
+            "unresolved_adjusted_return_disagreement"
+          ],
+          "result": "STOP"
+        },
+        {
+          "point": 3,
+          "issues": [
+            "historical_membership_and_leverage_unverified",
+            "last_tradable_quote_and_delistings_unverified",
+            "missing_terminated_listings"
+          ],
+          "result": "STOP"
+        },
+        {
+          "point": 4,
+          "issues": [
+            "sessions_without_candidates",
+            "inventory_not_certifiable"
+          ],
+          "result": "STOP"
+        }
+      ]
+    }
+  ],
+  "pass_gate": false,
+  "ALFY_02": "BLOCKED"
+}

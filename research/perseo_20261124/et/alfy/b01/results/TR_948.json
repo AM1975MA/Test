@@ -1,0 +1,25 @@
+{
+  "rebuilt": 948,
+  "ids": 350,
+  "days": 113,
+  "strict": {
+    "zero_in_window": 442,
+    "incomplete": 417,
+    "still_above": 55,
+    "below": 32,
+    "missing_id": 2
+  },
+  "with_zero": {
+    "incomplete": 417,
+    "today_zero": 399,
+    "below": 75,
+    "still_above": 55,
+    "missing_id": 2
+  },
+  "matched_symbols": 1838,
+  "old_only": 14148,
+  "new_only": 0,
+  "both": 297811,
+  "repairs_with_usable_source_close_and_volume": 1013,
+  "repairs_with_disagreeing_close_over_1bp": 1013
+}

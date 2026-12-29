@@ -1,0 +1,4 @@
+universe,inventory,has_bars,has_liquidity,ever_ref,med_adv,last_adv,med_adv_2026,med_ref_liquid,med_history,ever_ready,med_ready,med_after_clones,max_after_clones,n_clones,bars,bars_event_feed,dividends,split_days,diff75
+TR,1838,1838,776,1838,157.0,299,296.0,156.0,124.0,536,123.0,66.0,148,83521,2210314,2210314,9657,0,1
+EU,2440,2440,866,2439,166.0,316,314.5,165.0,131.0,578,130.0,67.0,151,91835,2536925,2536925,11801,0,1
+USA,3474,3474,2441,2462,569.0,786,759.5,441.5,158.0,161,150.0,128.0,145,44048,2187140,288623,4529,25,1
