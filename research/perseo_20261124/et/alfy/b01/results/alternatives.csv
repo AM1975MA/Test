@@ -1,0 +1,7 @@
+name,url,status,bytes,sha256,modified
+berd,https://berd-platform.de/api/records/6yna0-ajc96,200,7941,d728623a1b4096f802f10b1a1b847df54ea50ac244ed61f3e8a4b853709dea1e,
+berdpage,https://berd-platform.de/records/6yna0-ajc96,200,71700,48216992f06a5e8a3399379a42ff5ea00ac594bca68e0fa7bf41aa71a452c125,
+kaggle,https://www.kaggle.com/api/v1/datasets/list?search=etf%20price,200,79204,f7cf22eb899613ecbafb04c6191f3a41e22eeaa3ff62950da96a6f9df068da75,
+yftest,https://api.nasdaq.com/api/quote/SPY/historical?assetclass=etf&fromdate=2020-01-02&todate=2026-11-02&limit=2500,HTTP Error 503: Service Unavailable,0,,
+hfopen,https://huggingface.co/api/datasets/Hardy0102/quant-research-dataset,200,15808,dce288e4ac3697cc48e5f2819dd7ab89bedbf58dc85a0d4cb2617016686751c6,
+exchange,https://www.alphavantage.co/query?function=LISTING_STATUS&date=2020-01-02&apikey=demo,200,2,44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a,

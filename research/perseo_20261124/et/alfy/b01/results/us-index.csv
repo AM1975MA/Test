@@ -1,0 +1,4 @@
+name,url,status,bytes,sha256,modified
+us1,https://www.kaggle.com/api/v1/datasets/view/benjaminpo/finance-dataset,200,22169,89de43cadd8a95f33d4b3e145511df6b4f23bf6beaebb61f81f570aebf96e18d,
+us2,https://www.kaggle.com/api/v1/datasets/list/benjaminpo/finance-dataset,200,7208,bc884aa4f988c29451921b141cbd3a9bc0bc14f9571743742dc02ff1f4b354f4,
+us3,https://www.kaggle.com/api/v1/datasets/list/malik1641/stocks-and-etfs-prices,200,7327,d6bf6433876851f67f81ffa69c1a2b4347118e319dead1f6ba016aa445e43fb9,

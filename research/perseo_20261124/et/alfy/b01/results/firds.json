@@ -1,0 +1,12 @@
+{
+  "snapshots": 359,
+  "indexed": 359,
+  "first": "2019-12-07",
+  "last": "2026-10-31",
+  "max_gap": 14,
+  "unique": 3662,
+  "final": 3058,
+  "former": 604,
+  "ids_with_termination_field": 77,
+  "dated_terminations_active_before": 77
+}

@@ -1,0 +1,4 @@
+name,url,status,bytes,sha256,modified
+finfo,https://www.kaggle.com/api/v1/datasets/view/malik1641/stocks-and-etfs-prices,200,3867,a8b4898ae93f1202a7fa70a5adf8b9799cf82e560eaa37872d66ca593e93d45a,
+fu,https://www.kaggle.com/api/v1/datasets/list?search=US%20funds%20Yahoo%20finance,200,44227,820be8df8596cfda561a6db7df3d90ea4ea6e3f3f55589a39817f39bc5aea726,
+fquotes,https://www.kaggle.com/api/v1/datasets/list?search=ETFs%20stock%20historical,200,88527,46e4f804b2b74246b16621d5cde5c437c2bd2fcbc9f887182f991f223cdb1955,

@@ -1,0 +1,4 @@
+name,url,status,bytes,sha256,modified
+pwb,https://huggingface.co/api/datasets/paperswithbacktest/ETFs-Daily-Price,200,27817,014cb3cff142e56c30f313a85c548f5598ba1482ec5ff26b58697ff49f3cb06c,
+mik,https://huggingface.co/api/datasets/mik3ml/timeseries-finance-ETF,200,874,b7d2adae7d8f1e8452b5c7a9c586f742ef45eb910eeafac0c95447bbf403afcf,
+pwbreadme,https://huggingface.co/datasets/paperswithbacktest/ETFs-Daily-Price/raw/main/README.md,HTTP Error 401: Unauthorized,0,,

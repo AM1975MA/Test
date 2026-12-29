@@ -1,0 +1,11 @@
+name,url,status,bytes,sha256,modified
+sec,https://www.sec.gov/data-research/sec-markets-data/form-n-cen-data-sets,200,90866,97fa7e73f3c0786607873b694e23daf95a1bc5aa1424e51e63b0b7251e966b77,"Tue, 29 Dec 2026 19:38:18 GMT"
+secmf,https://www.sec.gov/files/company_tickers_mf.json,200,1240304,2f242f0eb2c45200dd5a30ce2406ebdeaaa4fb1759b9d9f6c5646870b9bb49a5,"Mon, 28 Dec 2026 22:28:35 GMT"
+nasdaq,https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt,200,346309,46859c8577dc73702bf633bb55713d3f73b7965004cce99c01cbee9874ee38e5,"Tue, 29 Dec 2026 19:01:40 GMT"
+other,https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt,200,544887,466f7569b4a85d3ce8a25e63c157e3f76ca757d8b3f20a68e9dc6bff83506e34,"Tue, 29 Dec 2026 19:01:40 GMT"
+tr,https://assets.traderepublic.com/assets/files/IT/Instrument_Universe_IT_en.pdf,200,746416,dbc79cf7f7c4abbe22d3263c6520e534f66d40a65aafb4996f48c6225c5ea5f2,"Mon, 28 Dec 2026 06:05:45 GMT"
+trarc,https://web.archive.org/cdx/search/cdx?url=assets.traderepublic.com/assets/files/IT/Instrument_Universe_IT_en.pdf&output=json&filter=statuscode:200&collapse=digest,200,3,37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570,
+esma,https://registers.esma.europa.eu/solr/esma_registers_firds_files/select?q=*:*&rows=3&wt=json,200,1446,4abf61df3d97785a2599014aa2ffcd1972c3e994529418910f2d07e5130d8cf6,
+yahoo,https://query2.finance.yahoo.com/v8/finance/chart/SPY?period1=1546300800&period2=1793664000&interval=1d&events=div%2Csplits&includeAdjustedClose=true,HTTP Error 429: Too Many Requests,0,,
+stooq,https://stooq.com/q/d/l/?s=spy.us&i=d,HTTP Error 404: Not Found,0,,
+etf,https://www.cboe.com/us/equities/market_statistics/listed_symbols/csv/,200,70353,0265bcc9290bb197c12ee95fc0abc82af37e8c1f39aed3a821a8cee4d3d88f13,"Tue, 29 Dec 2026 19:38:15 GMT"

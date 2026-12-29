@@ -1,0 +1,3 @@
+name,url,status,bytes,sha256,modified
+firdsC,https://registers.esma.europa.eu/solr/esma_registers_firds_files/select?q=file_name:FULINS_C_*&rows=1000&wt=json,200,223650,c6e84cbbcace59dc0a3f168effe3fd835d433fa8b62a9011678f48e1c2da99ba,
+firdsE,https://registers.esma.europa.eu/solr/esma_registers_firds_files/select?q=file_name:FULINS_E_*&rows=1000&wt=json,200,424375,0bc434c809a03c94c51d5f558c65b26011980409baac069757e449ea9d83a416,
