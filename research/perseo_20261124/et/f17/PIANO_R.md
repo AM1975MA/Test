@@ -1,0 +1,9 @@
+# F17 · Controprova esplorativa sulle piccole tranche
+
+Dopo la lettura del primo blocco. In c1 R riduce i costi normalizzati in entrambi i periodi su 90 metà su 90 e migliora la finestra TR di 0,25 punti, mantenendo i 13 rialzi. Peggiora i 44 mesi, il calo e il CAGR. Inoltre la commissione sull'intero vettore di ordini richiesti è spesso molto diversa dalla commissione liquidata nella prima asta. Questo supplemento non sostituisce P e non costituisce conferma su date nuove.
+
+Stesso disegno del [piano](PIANO.md), stesse serie, ritardi, costi, prefissi, veti, prove su 93 composizioni e dieci criteri. Ripetere R per verificarne l'identità. Solo tra gli acquisti parziali individuati da R, separare aumenti di posizioni già aperte (a), nuove entrate (b), ETF indice (i), tutti gli altri (j). Per ciascuna variante rinviare solo il sottoinsieme indicato, lasciando passare le altre richieste.
+
+Per g confrontare il fisso di un'unità potenzialmente evitabile col guadagno previsto della tranche per una seduta. Addestramento nel singolo paniere sugli acquisti parziali potenziali di Z c1. Misurare il rendimento da apertura a apertura incluse le distribuzioni. Caratteristiche di vigilia, stime mensili, media e Ridge, selezione interna ed embargo come nel blocco principale. Finché mancano 24 esempi maturi mantenere Z. Rinviare solo quando il guadagno previsto è inferiore al fisso. Per u aggiungere un margine di sicurezza pari a una deviazione tipica dell'errore moltiplicata per il controvalore e proteggere gli ingressi che crescono almeno del 10% in 21 sedute. Il fisso è un massimo teorico evitabile. L'asta di domani potrebbe non avvenire.
+
+Ordine Z R a b i j g u. Ricomporre con n, c e p come per N, C e P. Misurare le alternative su tutto lo storico, incluse le due finestre ordinarie e i rialzi. Intervalli separati per la famiglia esplorativa e nessuna nuova ricerca di soglie dopo questa scomposizione.
