@@ -1,0 +1,1 @@
+5000 problemi confrontati con enumerazione, 20000 allocazioni controllate, zero errori
