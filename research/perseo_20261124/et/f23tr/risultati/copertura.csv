@@ -1,0 +1,5 @@
+scenario,linee,con_dati,proposte,ammissibili,valutati,avvio,uniformi,graduatorie,cambi,date_cambio,cambi36,min_gruppo,mediana_gruppo,max_gruppo,piani_orig,piani_liberi,nuovi_nomi,riscontri
+c1,1848,1846,160,1841,1617,29,59,54,53,40,53,1075,1240,1485,95,91,21,269
+c2,1848,1846,160,1841,1839,29,18,90,87,59,56,1035,1363,1726,95,95,37,447
+s1,1848,1846,160,1823,1562,27,61,55,54,40,54,971,1115,1339,95,90,20,274
+s2,1848,1846,160,1822,1810,29,18,94,93,64,60,942,1239.5,1608,95,98,40,469
