@@ -77,19 +77,27 @@ def launch(region,action):
         Q=add_features(load(us))
         if us and P.name!='reference':
             blocked=Q['ids'].isin(['FRAK','BTF','WBND','FFR'])
-            assert blocked.sum()==4 and (P/'reference'/'1000000'/'USA_ic.parquet').exists()
+            assert blocked.sum()==4 and (P/'reference'/'1000000'/'USA_build.json').exists()
             for v in ['ready','stress']: Q[v][:,blocked]=False
         print('eligible',region,Q['ready'].sum(),flush=True)
     else:
         assert action=='evaluate'
     worker=build if action=='build' else evaluate
     started=time.perf_counter()
-    # Check the 1m replication before any alternative of the same exchange.
-    for m in markets:worker((m,BASE))
+    # Original F2 comparator must already have been validated. After quarantine,
+    # use a parallel queue with one worker per independent threshold.
+    if action=='evaluate' and us and P.name!='reference':
+        assert (P/'reference'/'1000000'/'USA_ic.parquet').exists()
+        import csv
+        with open(P/'USA_gaps.csv') as f:
+            assert max(abs(float(a['gap'])) for a in csv.DictReader(f))<.5
+        jobs=[('USA',l) for l in [BASE,100000,250000,500000,5000000]]
+        n=4
+    else:
+        for m in markets:worker((m,BASE))
+        jobs=[(m,l) for l in LEVELS if l!=BASE for m in markets]
+        n=3
     gc.collect()
-    jobs=[(m,l) for l in LEVELS if l!=BASE for m in markets]
-    if action=='evaluate' and us:n=2
-    else:n=3
     with ProcessPoolExecutor(n,mp_context=mp.get_context('fork')) as pool:
         list(pool.map(worker,jobs))
     print(region,action,'finished',time.perf_counter()-started,flush=True)
