@@ -238,3 +238,4 @@ ALFY-01K-DIR,Alfy dopo 01K e F22,Proposta sul valore delle sostituzioni senza nu
 F22S,F22S · ETF,Segnale incrementale per le rotazioni a dieci aperture su TR USA EU e 90 panieri,https://github.com/AM1975MA/Test/blob/e004f4952dfafc4a077f7e464a5fba39f1be080b/research/perseo_20261124/et/f22s/README.md
 ALFY-01L,Alfy 01L,Valore incrementale dei cambi e componente nota dei costi,https://github.com/AM1975MA/Test/blob/76069fbd81ca1bb37118faaab2041d272df38088/research/perseo_20261124/et/alfy/l01/README.md
 ALFY-01M,Alfy 01M,Arresto sul rumore e censimento SEC senza test economici,https://github.com/AM1975MA/Test/blob/4e9a3967952f1794f95e581a3b082a81cfa5fa39/research/perseo_20261124/et/alfy/m01/README.md
+F23,F23 · ETF,Segnale e quantità delle rotazioni con controllo X a posteriori,https://github.com/AM1975MA/Test/blob/e890569816581c9693f5ab1167cfc28dfa6e1900/research/perseo_20261124/et/f23/README.md
