@@ -38,14 +38,15 @@ for m in sys.argv[1:] or ['TR','USA','EU']:
             for name in 'ZgMBNFRTQP':
                 kk=f'lungo_FULL_{sc}_{name}'
                 results[name]=pieces(v[kk],o[kk],e)
-            results['D']=pieces(vd[kk],od[kk],e)
-            for name,base in [('D','P'),('D','Z'),('P','Z'),('P','g'),('P','T'),('P','Q'),('M','g'),('B','M'),('N','g'),('F','N'),('R','F'),('T','R'),('Q','T'),('g','Z')]:
+            chiaveD=f'lungo_FULL_{sc}_P'
+            results['D']=pieces(vd[chiaveD],od[chiaveD],e)
+            for name,base in [('T','Z'),('T','g'),('D','P'),('D','Z'),('P','Z'),('P','g'),('P','T'),('P','Q'),('M','g'),('B','M'),('N','g'),('F','N'),('R','F'),('T','R'),('Q','T'),('g','Z')]:
                 for tag,mask in [('ord22',(t>=24)&(t<47)&~forte),('ord44',(t<47)&~forte),('forti',forte),('continuo',(t>=24)&(t<47)),('intero',t>=0),('dal2024',t>=48),('periodo36',(t>=24)&(t<60)),('anno24',(t>=48)&(t<60))]:
                     a=concat(results[name],results[base],mask)
                     meta=dict(area=m,scenario=sc,regola=name,base=base,periodo=tag)
                     rows.append(dict(**meta,mesi=len(a),delta_pp=a.sum(),**dict(zip(terms,a.sum(0))),
                         mesi_sopra=(a.sum(1)>1.e-7).sum(),mesi_sotto=(a.sum(1)<-1.e-7).sum()))
-                    if name=='P' and base=='Z' and sc=='c1' and tag in ['ord22','forti','periodo36','intero']:
+                    if name in 'TP' and base=='Z' and sc=='c1' and tag in ['ord22','forti','periodo36','intero']:
                         for i,q in zip(np.flatnonzero(mask),a):
                             months.append(dict(**meta,mese=str(e['days'][mo[i]])[:7],delta_pp=q.sum(),**dict(zip(terms,q))))
     print(m,flush=True)

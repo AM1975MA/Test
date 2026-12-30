@@ -1,0 +1,5 @@
+# F22 · Quanto dura l'effetto di una rinuncia
+
+Approfondimento descrittivo definito dopo la lettura dei risultati di TR base. Riferimenti P e T già calcolati. Nel 2024 le due varianti hanno 78 sedute di stallo contro 27 per Z. Il riesame di marzo suggerisce che una differenza momentanea di picco lasci effetti molto più lunghi.
+
+Sul catalogo TR c1 ricalcolare per ogni decisione inferiore al 100%, presa in tutto lo storico, le due alternative a parità di stato. Lasciare inalterate le altre regole. Dalla proposta successiva la politica reagisce allo stato effettivo del proprio conto fino al 2 novembre 2026. Si misurano il differenziale a dieci aperture e a fine storia, il numero di sedute di stallo dal 2022 al 2024 e sull’intera storia rispetto alla scelta originale. Segnalare le rinunce che spostano il picco di riferimento anche a parità di rendimento quasi invariato. Pubblicare solo riepiloghi e mesi. Nessuna riscrittura della strategia in base al mese osservato. Sono simulazioni che si sovrappongono e i loro differenziali non si possono sommare.
