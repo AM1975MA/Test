@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="it"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Perseo · F23 sul catalogo TR</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;background:#f3f6f7;color:#152f41;font:16px/1.53 system-ui,sans-serif;max-width:1040px;padding:26px}header{border-top:5px solid #163e60;padding:20px 2px 6px}h1{font-size:clamp(28px,5vw,41px);letter-spacing:-.04em;line-height:1.13;margin:9px 0 15px}p{margin:8px 0 12px}h2{font-size:21px;margin:0 0 10px;line-height:1.3}.k{font-size:12px;letter-spacing:.11em;font-weight:720;color:#4b6171;text-transform:uppercase}.light{font-size:14px;color:#496374}section,details{background:#fff;border:1px solid #dfe7ea;border-radius:12px;padding:20px;margin-top:14px}label,select{display:block;color:#19344a;font-size:14px;font-weight:640}select{font-family:inherit;border:1px solid #b1c6d1;border-radius:6px;padding:9px;background:#fff;margin-top:5px;width:100%}.row{display:flex;flex-wrap:wrap;gap:14px}label{flex:1 1 190px}.badge{display:flex;justify-content:space-between;gap:10px;margin:20px 0 0}.badge div{flex:1;border-left:4px solid;padding-left:12px;font-weight:650;font-size:15px}.badge b{display:block;font-size:clamp(20px,4vw,27px);font-variant-numeric:tabular-nums}#chart{display:block;width:100%;height:318px;touch-action:pan-y}#read{min-height:26px;border-bottom:1px solid #e6eaed;padding:0 0 8px;font-size:14px}input{width:100%;accent-color:#175c76}.o{color:#244e85}.l{color:#b54718}.clip{overflow-x:auto}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:15px}td,th{padding:9px 8px;text-align:right;border-bottom:1px solid #e9edef}th{color:#486272;font-size:13px;font-weight:650}td:first-child,th:first-child{text-align:left}td:not(:first-child){white-space:nowrap}tr:last-child td{border-bottom:0}tr.hit{background:#fff2e5}summary{cursor:pointer;font-size:18px;font-weight:650}footer{margin:20px 0}#main td:nth-child(2){color:#244e85}#main td:nth-child(3){color:#ab4416}#main td{font-weight:550}#main td:first-child{font-weight:400}.note{border-left:4px solid #b54718;padding-left:15px}#annual td,#mon td{width:23%}
+@media(max-width:600px){body{padding:12px}section,details{padding:13px}td,th{padding:8px 4px;font-size:13px}#chart{height:244px}.row{gap:7px}.badge div{padding-left:7px;font-size:13px}#read{min-height:46px}}
+</style>
+<header><div class=k>Perseo ETF &nbsp; / &nbsp; TR storico &nbsp; / &nbsp; 31 dicembre 2026</div>
+<h1>Come cambia F23 se può scegliere gli ETF?</h1>
+<p class=note><b>Con un giorno di ritardo, F23 E libera guadagna terreno nel 2022–23 e lo perde nel 2024.</b> Chiude a 89.927 € contro 95.367 € e supera il +10% in 10 dei 13 mesi forti. In nessuno dei quattro scenari batte l’originale sul capitale finale.</p>
+<p class=light>Simulazione con 10.000 € dal 2 gennaio 2020 al 2 novembre 2026. Distribuzioni e costi inclusi, imposte escluse. Le 1.848 linee del catalogo sono quelle dell’archivio di ricerca. Due sono prive di prezzi.</p></header>
+<noscript>Per cambiare scenario e vedere il grafico apri questo file in un browser con JavaScript.</noscript>
+<section><div class=row>
+<label>Regola di rotazione<select id=rule><option value=E>F23 E · Principale</option><option value=X>F23 X · Calma e stallo</option><option value=g>g · Cambio intero</option></select></label>
+<label>Esecuzione<select id=sc><option value=c1>Base · 1 seduta</option><option value=c2>Base · 2 sedute</option><option value=s1>Stress · 1 seduta</option><option value=s2>Stress · 2 sedute</option></select></label>
+<label>Grafico logaritmico<select id=window><option value=82>Intero · Euro</option><option value=36>2022–24 · Base 100</option><option value=24>2022–23 · Base 100</option><option value=12>2024 · Base 100</option></select></label></div>
+<div class=badge><div class=o>Piano originale<b id=v0></b></div><div class=l>Scelta libera<b id=v1></b></div></div>
+<canvas id=chart role=img aria-label="Confronto giornaliero delle due versioni in scala logaritmica"></canvas>
+<input id=range type=range aria-label="Seduta da leggere nel grafico"><div id=read></div><p class=light id=help></p>
+</section>
+<section><h2>Intero storico e stagnazione</h2><p class=light>Le tabelle seguono la regola e lo scenario selezionati. La finestra cambia soltanto il grafico.</p><div class=clip id=main></div>
+<p class=light id=crit></p>
+<p class=light>I 22 mesi ordinari vanno da gennaio 2022 a novembre 2023, escluso luglio 2022. I rendimenti dei sottoinsiemi sono composti. I 13 mesi forti sono fissati sul riferimento storico H. Una seduta conta come stallo dal 63° giorno di Borsa sotto il massimo storico.</p>
+</section>
+<section><h2>Rendimento per anno</h2><div class=clip id=annual></div><p class=light>Il 2026 termina a ottobre. Lo scarto è calcolato prima degli arrotondamenti, in punti percentuali.</p></section>
+<section><h2>Quali mesi fanno la differenza?</h2>
+<label>Seleziona i mesi<select id=filter><option value=13>I 13 mesi forti</option><option value=22>I 22 ordinari</option><option value=36>Triennio 2022–24</option><option value=82>Intero periodo</option></select></label>
+<p class=light>In arancio i mesi forti in cui solo il piano originale raggiunge il +10%.</p><div class=clip id=mon></div></section>
+<details><summary>Quali ETF entrano al posto degli originali?</summary><p id=cover></p><p class=light>Le righe mostrano proposte del piano comune prima dell’asta. Le quantità acquistate dipendono da cassa, costi, volumi, stop e regola scelta. I simboli sono quelli dell’archivio. Le tabelle complete con ISIN sono nel pacchetto privato.</p><div class=clip id=names></div></details>
+<details open><summary>Perché il risultato è fragile</summary><p>Nel caso base E il vantaggio tra i 22 ordinari è di 44,09 punti. Escludendo giugno e novembre 2022 e aprile 2023, i tre mesi più favorevoli alla scelta libera, scende a 1,09 punti. Le 53 sostituzioni si concentrano fra febbraio 2022 e novembre 2024.</p>
+<p>Con esecuzione a due sedute, il capitale finale di E è 75.086 € con il piano originale, 65.560 € mantenendo gli ETF scelti a una seduta e 33.649 € ricalcolando anche la selezione a due sedute. Questo controllo è successivo alla prova iniziale.</p>
+<p>Il modello ha imparato quanto anticipare un cambio su coppie preselezionate. Il punteggio stima il vantaggio del cambio intero rispetto al rinvio. La graduatoria fra migliaia di alternative è un uso sperimentale. Su 53 sostituzioni nel caso base, l’alternativa batte il nome proposto a 21 sedute solo 19 volte, con stacchi e prima di costi e stop. Questo confronto lordo non misura il risultato del portafoglio.</p></details>
+<details><summary>Protocollo e limiti</summary>
+<p>F23 E può spostare 0%, 25%, 50%, 75% o 100% in calma oppure in stallo, se supera il margine di prudenza e il candidato non accelera. X richiede entrambe le condizioni. g chiede il cambio completo, salvo vincoli. Con la scelta libera il conto g confronta ogni nuova candidatura idonea con tutte le alternative disponibili. E e X gestiscono poi separatamente i rispettivi conti sullo stesso piano.</p>
+<p>La stima mensile combina 5, 10, 21, 42 e 63 sedute usando solo episodi passati già maturi. Quando mancano un’uscita, dati o un punteggio in grado di distinguere gli ETF, resta la proposta iniziale. Si mantengono le due posizioni obiettivo, il benchmark autonomo, il calendario e le protezioni. I riempimenti parziali possono lasciare posizioni residue.</p>
+<p>Budget del 95%, quote intere e capienza del 10% del volume mediano precedente e del volume effettivo. Ogni eseguito costa 1 € più 15 punti base, con altri 10 per gli stop. Sotto stress la capienza è 1%, i costi sono 1 € più 30 punti base e gli stop aggiungono 50 punti base.</p>
+<p>I nove criteri richiedono almeno 21 sedute di stallo in meno nel triennio e 2 punti in più nei 22 ordinari. Rendimento e calo nel triennio, numero e rendimento composto dei mesi forti, stallo totale, calo massimo e rendimento annualizzato devono almeno pareggiare l’originale.</p>
+</details><footer class=light>Ricerca retrospettiva su date già esaminate. La disponibilità di ogni ETF sul broker a ciascuna data non è certificata. Nessun ordine reale.</footer>
+<script>
+const D=__DATI__,id=x=>document.getElementById(x),fmt=(x,n=2)=>Number(x).toLocaleString('it-IT',{minimumFractionDigits:n,maximumFractionDigits:n}),money=x=>fmt(x,0)+' €',per=x=>(x>0?'+':'')+fmt(x)+'%',date=i=>D.giorni[i].split('-').reverse().join('/');
+const table=(k,head,rows)=>{let tb=document.createElement('table');[head,...rows].forEach((row,i)=>{let tr=tb.insertRow();if(row.hit)tr.className='hit';row.forEach(txt=>{let cell=document.createElement(i?'td':'th');cell.textContent=txt;tr.appendChild(cell)})});id(k).replaceChildren(tb)};
+let plot,mm;const cv=id('chart'),rg=id('range'),C=['#244e85','#b54718'];
+function draw(){
+ const {a,b,series,abs}=plot,w=cv.clientWidth,h=cv.clientHeight,r=window.devicePixelRatio||1;
+ cv.width=w*r;cv.height=h*r;let ctx=cv.getContext('2d');ctx.scale(r,r);
+ let all=series.flat(),min=Math.log(Math.min(...all))-.065,max=Math.log(Math.max(...all))+.065;
+ const left=abs?59:36,right=w-15,xx=i=>left+(right-left)*(i-a)/(b-a),yy=x=>17+(max-Math.log(x))/(max-min)*(h-49);plot.X=x=>Math.round(a+(x-left)/(right-left)*(b-a));
+ function line(x1,y1,x2,y2,c){ctx.strokeStyle=c;ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(x1,y1);ctx.lineTo(x2,y2);ctx.stroke()}
+ ctx.fillStyle='#496374';ctx.font='12px system-ui';ctx.textAlign='right';
+ for(let i=0;i<6;i++){let x=Math.exp(min+(max-min)*(.07+.17*i)),v=Math.round(x/(abs?500:5))*(abs?500:5);line(left,yy(v),right,yy(v),'#dde5e8');ctx.fillText(fmt(v,0),left-6,yy(v)+4)}
+ ctx.textAlign='center';let step=abs?(w<520?24:12):b-a>600?(w<520?12:6):b-a>360?6:3;
+ for(let j=D.mo.indexOf(a);D.mo[j]<b;j+=step){let t=D.mo[j],s=D.giorni[t];ctx.fillText(abs?s.slice(0,4):s.slice(5,7)+'/'+s.slice(2,4),xx(t),h-9)}
+ let i=Number(rg.value);line(xx(i),12,xx(i),h-29,'#899cab');
+ series.forEach((v,k)=>{ctx.beginPath();ctx.strokeStyle=C[k];ctx.lineWidth=1.75;v.forEach((z,j)=>ctx.lineTo(xx(a+j),yy(z)));ctx.stroke();ctx.fillStyle=C[k];ctx.beginPath();ctx.arc(xx(i),yy(v[i-a]),4,0,Math.PI*2);ctx.fill()});
+ let val=series.map(v=>fmt(v[i-a])+(abs?' €':''));id('read').textContent=date(i)+'    ·    Originale '+val[0]+'    ·    Libera '+val[1]
+}
+function update(){
+ const s=id('sc').value,k=id('rule').value,win=id('window').value,abs=win=='82',names=[k,k+'L'];
+ const [a,b]=({'82':[0,82],'36':[24,60],'24':[24,48],'12':[48,60]})[win].map(t=>D.mo[t]);
+ let series=names.map(n=>{let v=D.curve[s][n];return v.slice(a,b+1).map(x=>abs?x:100*x/v[a])});
+ plot={a,b,series,abs};rg.min=a;rg.max=b;rg.value=b;series.forEach((v,j)=>id('v'+j).textContent=abs?money(v.at(-1)):per(v.at(-1)-100));
+ id('help').textContent=(abs?'Saldi finali in euro. ':'Rendimenti del periodo, curve da base 100. ')+'Tocca il grafico o sposta il cursore per leggere ogni seduta.';draw();
+ const pair=items=>names.map(n=>items.filter(x=>x.scenario==s&&x.conto==n)),v=pair(D.risultati).map(a=>a[0]);
+ const rows=[['Capitale finale','finale',money],['Rendimento composto','totale',per],['Rendimento annuo composto','CAGR',per],['Massimo calo dal picco','MaxDD',per],['Stallo totale in sedute','stallo82'],['Rendimento 2022–24','r36',per],['Stallo 2022–24 in sedute','stallo36'],['22 mesi ordinari','ord22',per],['Mesi forti ≥10%','numero',x=>x+' / 13'],['Rendimento nei 13 mesi','forti',per],['ETF acquistati distinti','distinti'],['Eseguiti','ordini',x=>fmt(x,0)],['Costi complessivi','spese',money],['Stop eseguiti','stop']];
+ table('main',['Misura','Originale','Libera'],rows.map(([t,key,f])=>[t,...v.map(x=>f?f(x[key]):x[key])]));
+ id('crit').textContent='La versione libera supera '+pair(D.criteri)[1][0].superati+' criteri su 9 rispetto alla corrispondente versione originale.';
+ let [y0,y1]=pair(D.annuali);table('annual',['Anno','Originale','Libera','Scarto'],y0.map((v,i)=>[v.anno+(i==6?'*':''),per(v.rendimento),per(y1[i].rendimento),fmt(y1[i].rendimento-v.rendimento)]));
+ mm=pair(D.mensili);monthly();let z=D.copertura.find(v=>v.scenario==s);
+ id('cover').textContent=z.ammissibili+' ETF idonei almeno una volta. Per '+z.valutati+' il modello ha potuto produrre un confronto differenziato. Su '+z.proposte+' proposte ha formato '+z.graduatorie+' graduatorie e ha cambiato '+z.cambi+' nomi in '+z.date_cambio+' sedute.';
+ table('names',['Data','Proposto','Scelto','Idonei'],D.curve[s].piani)
+}
+function monthly(){let [o,l]=mm,filter=id('filter').value,rows=[];
+ o.forEach((x,i)=>{if(filter=='13'&&!x.forte||filter=='22'&&!x.ordinario22||filter=='36'&&(i<24||i>=60))return;let y=l[i].rendimento,r=[x.mese,per(x.rendimento),per(y),fmt(y-x.rendimento)];r.hit=x.forte&&x.rendimento>=10&&y<10;rows.push(r)});
+ table('mon',['Mese','Originale','Libera','Scarto'],rows)}
+for(let k of ['rule','sc','window'])id(k).onchange=update;id('filter').onchange=monthly;rg.oninput=draw;
+cv.onpointermove=cv.onpointerdown=e=>{rg.value=plot.X(e.clientX-cv.getBoundingClientRect().left);draw()};window.onresize=draw;update()
+</script></html>
