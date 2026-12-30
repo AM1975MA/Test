@@ -1,0 +1,12 @@
+{
+  "ok": true,
+  "sha": {
+    "PIANO.md": "55f6aa50bd12d9306324d8fe1b8d1ded0356359b6a6fd9c1c9f3547fa4f81099",
+    "core.py": "a3eaa5a53354430ff48414fb584ad6dbf5ba30423214cb66b1d69ac5ebd296a7",
+    "noise.py": "e8e78f622df86d00719927c237b556ba0d82dd427b002a7f7c530a3f1d045d6f",
+    "results/random.csv": "e21c263e8392fad4ba9b3b04cd0abb2e9f050e1cb698fda57fe0abbbc6a0ab3f",
+    "results/parent_manifest.txt": "ccb9ce738e5698f04fa08dd4c1d1552bfba8bed5a085ac48b40828763bfb0fb1",
+    "results/parent.json": "ebd714bc8dc8948444935bee2bf5dd8275046e32a92bb974115a469d7fe99aa2",
+    "results/replica.txt": "99ced43fa525097617ffda3b59322c64093a79d9997b59787e71406e3741cf99"
+  }
+}

@@ -1,0 +1,5 @@
+# ALFY-01L · Sospensione di controllo prima dei dati reali
+
+30 dicembre 2026. A 512 cammini per orizzonte nessun allarme al livello familiare del 5% (Holm minimo 0,0949). I quattro Sharpe lordi hanno tutti segno negativo e p nominale inferiore a 0,05. Le regole condividono cammini e scelte, dunque gli allarmi non sono indipendenti. I quattro IC sono compatibili con zero. Sospendere la valutazione economica e controllare prima di procedere.
+
+Conservare il primo esito. Su 4.096 cammini indipendenti per orizzonte, seme [42, 1013, H], senza modificare regole, finestre o soglie, ripetere i test su Sharpe e IC. Controllare anche la media dei rendimenti non standardizzati, il prodotto diretto degli incrementi di detenzione e le scelte dopo una perturbazione del futuro, con controllo positivo deliberato. Per proseguire richiedere p bilaterale nominale ≥ 0,05 su tutti e quattro gli Sharpe e IC di conferma. Nessuna ulteriore ricerca di un campione favorevole. L'esito iniziale rimane un limite della prova.
