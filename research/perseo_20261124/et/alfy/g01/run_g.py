@@ -14,7 +14,13 @@ def pair(p,level):
     gate=(p['adv']>=level)&(p['check_adv']>=level)
     return dict(p,ready=p['ready']&gate,stress=p['stress']&gate)
 def compare_frame(folder,m,suffix):
-    a=pd.read_parquet(folder/f'{m}_{suffix}.parquet')
+    import pyarrow.parquet as pq
+    target=folder/f'{m}_{suffix}.parquet'
+    source=F/target.name
+    with target.open('rb') as tf,source.open('rb') as sf:
+        if hashlib.file_digest(tf,'sha256').digest()==hashlib.file_digest(sf,'sha256').digest():
+            return pq.ParquetFile(target).metadata.num_rows
+    a=pd.read_parquet(target)
     b=pd.read_parquet(F/f'{m}_{suffix}.parquet')
     pd.testing.assert_frame_equal(a,b,check_exact=False,atol=1e-10,rtol=1e-10)
     return len(a)
@@ -27,7 +33,7 @@ def build(job):
     u=pair(Q,lev)
     stats=generator.make(u,m)
     stored={}
-    if lev==BASE:
+    if lev==BASE and (m!='USA' or P.name=='reference'):
         for field in ['members','features','outcomes']:stored[field]=compare_frame(path,m,field)
     a=pd.read_parquet(path/(m+'_outcomes.parquet'))
     assert (a.exit<=a.maturity).all() and (a.entry<=a.exit).all()
@@ -52,7 +58,7 @@ def evaluate(job):
     z.to_csv(path/(m+'_coverage.csv'),index=False)
     g=pd.DataFrame(scores,columns=['market','view','H','sid','date','n','observed','complete']+names)
     g.to_parquet(path/(m+'_ic.parquet'),index=False)
-    if lev==BASE:
+    if lev==BASE and (m!='USA' or P.name=='reference'):
         x=pd.read_parquet(F/'ic.parquet')
         pd.testing.assert_frame_equal(g,x[x.market.eq(m)].reset_index(drop=True),atol=1e-10,rtol=1e-10)
         for v in views:
@@ -69,6 +75,10 @@ def launch(region,action):
         files=audit(not us)
         print('checked',files,flush=True)
         Q=add_features(load(us))
+        if us and P.name!='reference':
+            blocked=Q['ids'].isin(['FRAK','BTF','WBND','FFR'])
+            assert blocked.sum()==4 and (P/'reference'/'1000000'/'USA_ic.parquet').exists()
+            for v in ['ready','stress']: Q[v][:,blocked]=False
         print('eligible',region,Q['ready'].sum(),flush=True)
     else:
         assert action=='evaluate'

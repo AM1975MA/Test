@@ -8,13 +8,13 @@ def parse(src):
     values=t.values
     hdr=next(r for r in values if 'ISIN' in r)
     i=hdr.index('ISIN')
-    a=next(j for j,v in enumerate(hdr) if 'XLM' in str(v).upper())
-    c=next((j for j,v in enumerate(hdr) if 'trd cry' in str(v).lower()),None)
+    a=next((j for j,v in enumerate(hdr) if 'XLM' in str(v).upper()),None)
+    c=next((j for j,v in enumerate(hdr) if 'trd cry' in str(v).lower() or 'trading currency' in str(v).lower()),None)
     rows=[]
     for r in values:
         key=str(r[i]).strip()
         if re.fullmatch('[A-Z]{2}[A-Z0-9]{9}[0-9]',key):
-            rows.append([src.name[5:],key,str(r[c]).strip() if c is not None else '',c is not None,r[a]])
+            rows.append([src.name[5:],key,str(r[c]).strip() if c is not None else '',c is not None,r[a] if a is not None else None])
     assert len(rows)>=700
     return rows
 if __name__=='__main__':
