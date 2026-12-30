@@ -21,7 +21,7 @@ def txt(x,y,s,c=navy,size=11,bold=0,ha='left'):
 def pct(x):return ('%+.2f%%'%x).replace('.',',').replace('-','−')
 txt(.06,.966,'PERSEO    /    F22                                     TRADE REPUBLIC     •     BASE A UNA SEDUTA',teal,11,1)
 txt(.06,.930,'Cambiare ETF nei mercati poco mobili',navy,24,1)
-txt(.06,.901,'Le due regole migliorano il rendimento dei 22 mesi ordinari. Il tempo in stallo aumenta su entrambi gli orizzonti.',gray,10.8)
+txt(.06,.901,'P e T rendono di più nei 22 mesi ordinari. Il tempo in stallo aumenta sia nel triennio sia sugli 82 mesi.',gray,10.8)
 for x,k,desc in zip([.06,.35,.645],colors,['Z  ·  riferimento','P  ·  prova principale','T  ·  rientro rapido']):
     fig.add_artist(Line2D([x,x+.044],[.868,.868],transform=fig.transFigure,lw=3,color=colors[k]))
     txt(x+.058,.868,desc,colors[k],11.7,1)
@@ -56,11 +56,12 @@ ax=graf(.224,.132,24,47,[24,30,36,42,47],['gen 22','lug 22','gen 23','lug 23','d
 txt(.06,.177,'04    Sedute in stallo e rendimento degli ordinari',navy,14,1)
 for x,t in zip([.06,.348,.545,.75],['Regola','Stallo su 36 mesi','Stallo su 82 mesi','22 mesi ordinari']):
     txt(x,.149,t,gray,10,1)
-for i,(k,l) in enumerate(zip(colors,['Z  ·  riferimento','P  ·  prova principale','T  ·  rientro rapido'])):
+y=pd.concat([y,pd.read_csv('f22/contrasto/quadro.csv').query("area=='TR' and scenario=='c1'").set_index('regola')])
+for i,(k,l) in enumerate(zip('ZPTI',['Z  ·  riferimento','P  ·  prova principale','T  ·  rientro rapido','I   ·  calma dell’indice'])):
     z=y.loc[k]
     for x,v in zip([.06,.348,.545,.75],[l,str(z.stallo),str(z.stallo82),pct(z.ordinari)]):
-        txt(x,.128-.019*i,v,colors[k],11.3,1)
+        txt(x,.129-.017*i,v,colors.get(k,gold),11.1,1)
 txt(.06,.058,'Capitale in scala logaritmica, base 100 a ogni inizio finestra. I rendimenti finali sono cumulati. Costi inclusi, imposte escluse.',gray,9.3)
 txt(.06,.041,'Lo stallo conta le sedute dal 63° giorno di borsa sotto il massimo storico. Gli ordinari escludono luglio 2022 a consuntivo.',gray,9.3)
-txt(.06,.024,'Simulazione Perseo. Ultimo saldo al 2 novembre 2026. T è una variante esplorativa selezionata dopo il confronto.',gray,9.3)
+txt(.06,.024,'Ultimo saldo al 2 novembre 2026. T è evidenziata dopo il confronto. I, solo in tabella, è una verifica successiva.',gray,9.3)
 fig.savefig(Path(sys.argv[1]) if len(sys.argv)>1 else 'out/Perseo_F22_log.png',dpi=180)
