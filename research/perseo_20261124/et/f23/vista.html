@@ -1,0 +1,60 @@
+<!doctype html><html lang="it"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perseo F23 • Quanto conviene cambiare ETF</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;background:#f2f6f7;color:#102e4c;font:16px/1.53 system-ui,sans-serif;max-width:1100px;padding:24px}header{padding:10px 0}h1{font-size:clamp(28px,4vw,44px);line-height:1.15;letter-spacing:-.03em;margin:8px 0 15px}p{margin:7px 0;color:#405a6b}h2{font-size:21px;margin:0 0 7px}b{color:#102e4c}section,.filters{background:white;border:1px solid #dfe9eb;border-radius:14px;padding:20px;margin:14px 0}small,label{color:#007568;font-weight:700;font-size:13px}.filters,#cards{display:grid;grid-template-columns:1fr 1.3fr 1.8fr;gap:12px}.filters{background:#e2eeef}select{display:block;color:#102e4c;border:1px solid #b1c8cc;padding:8px;width:100%;margin-top:5px;font:inherit;background:white;border-radius:7px}#cards{grid-template-columns:repeat(4,1fr)}article{background:#102e4c;color:white;border-radius:10px;padding:14px;font-size:13px}strong{font-size:23px;display:block;margin:4px 0}article span{color:#b4e6df}.table{overflow:auto;margin:10px 0}table{border-collapse:collapse;font-size:14px;width:100%;font-variant-numeric:tabular-nums}th,td{text-align:right;border-bottom:1px solid #e6edef;padding:9px;white-space:nowrap}td:first-child,th:first-child{text-align:left;position:sticky;left:0;background:#fff}th{color:#456578}tr.sel td{background:#e6f4f1;font-weight:bold}svg{display:block;width:100%}input{width:100%;accent-color:#007568}footer,.note{font-size:13px;color:#526b7f}.key{display:inline-block;margin-right:22px;font-weight:bold}.zoom{max-width:310px;margin:10px 0}#point{font-size:14px;min-height:30px}a{color:#007568}
+@media(max-width:680px){body{padding:10px;font-size:15px}section,.filters{padding:12px}.filters,#cards{grid-template-columns:1fr 1fr}.filters label:last-child{grid-column:span 2}th,td{font-size:13px;padding:7px}strong{font-size:20px}article{padding:11px}}
+</style>
+<header><small>PERSEO ETF　 /　 F23　　 30 DIC 2026</small><h1>Quanto conviene cambiare ETF?</h1>
+<p>La regola E può rinviare la rotazione per un massimo di cinque aste o attuarla al 25, 50, 75 o 100%. Confrontala con Z, il riferimento F13, e con le altre prove. La verifica X richiede contemporaneamente calma e stallo di g. È stata aggiunta dopo aver osservato i risultati. Tutti i conti partono da 10.000 unità. Costi inclusi, imposte escluse.</p></header>
+<div class="filters"><label>Universo<select id="market"><option>TR</option><option>USA</option><option>EU</option></select></label><label>Esecuzione<select id="scenario"><option value="c1">Base · 1 seduta</option><option value="c2">Base · 2 sedute</option><option value="s1">Stress · 1 seduta</option><option value="s2">Stress · 2 sedute</option></select></label><label>Regola da confrontare<select id="rule"></select></label></div>
+<div id="cards"></div>
+<section><h2>Storico completo in scala logaritmica</h2><p class="note">Chiusure mensili da gennaio 2020 a ottobre 2026, base 100. L’area evidenziata indica il triennio 2022–24. La stessa distanza verticale corrisponde alla stessa variazione percentuale.</p>
+<div id="legend"></div><div id="long"></div>
+<label>Mese da esaminare<input type="range" min="1" max="82" value="60" id="month"></label><div id="point"></div>
+<label class="zoom">Dettaglio con base 100 all’inizio<select id="window"><option value="36">2022–24 · 36 mesi</option><option value="23">Gen 2022 – nov 2023 · 23 mesi</option><option value="12">2024 · 12 mesi</option></select></label><div id="short"></div><p id="focus"></p></section>
+<section><h2>Stallo, rendimento e rischio</h2><p id="intro"></p><div id="board" class="table"></div><p class="note">Lo stallo conta le sedute dal 63° giorno di borsa sotto il massimo storico. Il calo massimo usa i saldi giornalieri. Gli ordinari brevi sono i mesi da gennaio 2022 a novembre 2023 che restano sotto la soglia del riferimento storico H di F07. I mesi forti sono fissati a consuntivo su H con rendimento almeno del 10%. Il fattore è il prodotto dei moltiplicatori nei soli mesi forti.</p>
+<div class="table" id="pan"></div><p class="note">I panieri sono 15 coppie di metà per area. Condividono date e strumenti. I nove requisiti riguardano stallo, ordinari, cali e rendimenti, con tutela sia del numero che del risultato dei mesi forti.</p></section>
+<section><h2>Costi ed esiti annuali</h2><div id="fees" class="table"></div><p class="note">Il costo normalizzato è la somma delle spese di ogni mese divise per il capitale all’inizio di quel mese. Lo stress porta la partecipazione massima dal 10% all’1% dei volumi e i costi per lato da 15 a 30 punti base, oltre al fisso di 1 e ai costi aggiuntivi degli stop.</p><div class="table" id="years"></div></section>
+<section><h2>Le previsioni dello stesso cambio</h2><p id="explain"></p><div class="table" id="signal"></div><p class="note">Una riduzione positiva dell’errore quadratico medio indica che il modello batte la media storica disponibile. C usa le relazioni con ETF simili. D combina le cinque scadenze. E usa le stime D per scegliere la quantità con un margine di prudenza.</p><div class="table" id="dec"></div><p class="note">Il vantaggio è in punti base rispetto al cambio intero sulle stesse proposte. I periodi si sovrappongono, perciò non si sommano come rendimenti del conto. Il confronto senza margine isola l’effetto delle sole frazioni.</p></section>
+<footer>Simulazione retrospettiva su periodi già esaminati. Il walk-forward annidato usa esiti maturi e lascia cinque sedute di margine. Ultimo saldo al 2 novembre 2026. Occorrono date nuove per una verifica indipendente. <a href="https://github.com/AM1975MA/Test/blob/b8dfce3753d99b822c9c7964357f53a9dfc25f02/research/perseo_20261124/et/f23/PIANO.md">Piano F23</a></footer>
+<script>
+const [Q,G,M,S,Y,A,P,T,V,O]=__RISULTATI__, el=id=>document.getElementById(id);
+const labels={E:'F23 · quantità con margine',X:'F23 · calma e stallo (a posteriori)',D:'F23 · più orizzonti',C:'F23 · propagazione',B:'F23 · probabilità e importi',A:'F23 · segnali collettivi',H:'F23 · controllo a 26 ingressi',T:'F22 · rientro rapido',P:'F22 · prova principale',g:'F17 · cambio intero',Z:'F13 · riferimento'};
+const fmt=(x,n=2)=>Number(x).toLocaleString('it-IT',{minimumFractionDigits:n,maximumFractionDigits:n}),pct=x=>(x>0?'+':'')+fmt(x)+'%',clr=['#102e4c','#ba384d','#00786b'];
+el('rule').innerHTML=Object.keys(labels).filter(k=>k!='Z').map(k=>'<option value="'+k+'">'+k+' ／ '+labels[k]+'</option>').join('');el('rule').value='E';
+function table(id,head,rows,sel=-1){el(id).innerHTML='<table><thead><tr>'+head.map(c=>'<th>'+c+'</th>').join('')+'</tr></thead><tbody>'+rows.map((r,i)=>'<tr class="'+(sel===i?'sel':'')+'">'+r.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table>'}
+function plot(id,rows,keys,a,b,marker=0){
+ let w=Math.max(280,el(id).clientWidth),ht=w<520?230:280,bot=ht-32,r=w-16;
+ let paths=keys.map(key=>{let v=[100];for(let i=a;i<b;i++)v.push(v[v.length-1]*(1+rows[i][key]/100));return v}),all=paths.flat(),lo=Math.log(Math.min(...all))-.04,hi=Math.log(Math.max(...all))+.05
+ let x=i=>43+(r-43)*i/(b-a), y=v=>bot-(bot-18)*(Math.log(v)-lo)/(hi-lo)
+ let s='<svg role="img" aria-label="Capitale mensile in scala logaritmica" viewBox="0 0 '+w+' '+ht+'">'
+ if(b==82)s+='<rect x="'+x(24)+'" width="'+(x(60)-x(24))+'" y="8" height="'+(bot-8)+'" fill="#eaf2f4"/>'
+ for(let i=0;i<6;i++){let v=Math.round(Math.exp(lo+(hi-lo)*i/5));s+='<path d="M43 '+y(v)+' H'+r+'" stroke="#d7e3e7"/><text x="36" text-anchor="end" y="'+(y(v)+4)+'" fill="#526b7f" font-size="11">'+v+'</text>'}
+ let skip=b==82?(w<540?24:12):(b-a>15?(w<540?12:6):3)
+ for(let i=a;i<b;i+=skip)s+='<text x="'+x(i-a)+'" y="'+(ht-7)+'" text-anchor="middle" fill="#526b7f" font-size="11">'+(skip>=12?rows[i].mese.slice(0,4):rows[i].mese.slice(5)+'/'+rows[i].mese.slice(2,4))+'</text>'
+ paths.forEach((v,j)=>s+='<polyline points="'+v.map((p,i)=>x(i)+','+y(p)).join(' ')+'" fill="none" stroke="'+clr[j]+'" stroke-width="'+(j==1?2.5:2)+'" '+(j===1?'stroke-dasharray="6 3"':'')+'/>')
+ if(marker){s+='<path d="M'+x(marker)+' 10 V'+bot+'" stroke="#718a98"/>';paths.forEach((v,j)=>s+='<circle cx="'+x(marker)+'" cy="'+y(v[marker])+'" r="3" fill="'+clr[j]+'"/>')}
+ el(id).innerHTML=s+'</svg>';return paths
+}
+function render(){
+ let area=el('market').value,sc=el('scenario').value,k=el('rule').value,cur=area=='USA'?'$':'€',keys=[...new Set(['Z',k,k=='E'?'X':'T'])],full=['Z','g','P','T','H','A','B','C','D','E','X']
+ let match=z=>z.area===area&&z.scenario===sc,find=(arr,i)=>arr.find(z=>match(z)&&z.regola==i),a=find(S,k),z=find(S,'Z'),q=find(Q,k),rows=M.filter(match)
+ el('cards').innerHTML=[['CAGR · 82 mesi',pct(a.CAGR82),pct(z.CAGR82)],['Stallo 2022–24',a.stallo+' sedute',z.stallo],['Ordinari · '+a.n22+' mesi',pct(a.ordinari),pct(z.ordinari)],['Calo massimo',pct(a.DD82),pct(z.DD82)]].map(v=>'<article>'+v[0]+'<strong>'+v[1]+'</strong><span>Z　'+v[2]+'</span></article>').join('')
+ el('legend').innerHTML=keys.map((i,j)=>'<span class="key" style="color:'+clr[j]+'">'+i+'　'+labels[i]+'</span>').join('')
+ let pos=+el('month').value,series=plot('long',rows,keys,0,82,pos)
+ el('point').innerHTML='<b>'+rows[pos-1].mese+'</b>　'+keys.map((i,j)=>i+'　'+fmt(series[j][pos])+' ('+pct(rows[pos-1][i])+')').join('　•　')
+ let win=+el('window').value,near=plot('short',rows,keys,win==12?48:24,win==23?47:60)
+ el('focus').innerHTML='Rendimento cumulato　'+keys.map((i,j)=>i+'　'+pct(near[j][win]-100)).join('　•　')
+ let ex=O.find(o=>match(o)&&o.base=='Z'&&o.regola==k&&o.periodo=='36')
+ el('intro').innerHTML=k+' supera '+a.n_criteri+' criteri su 9. Nel triennio il divario di rendimento rispetto a Z è di '+fmt(ex.delta)+' punti. Escludendo i tre mesi più favorevoli al confronto passa a '+fmt(ex.senza3)+' punti.'
+ table('board',['Conto','Ordinari','2022–24','Stallo triennio','Stallo 82 mesi','CAGR','Calo max','Mesi ≥10%','Fattore','Criteri'],full.map(i=>{let v=find(S,i);return [i+' · '+labels[i],pct(v.ordinari),pct(v.r36),v.stallo,v.stallo82,pct(v.CAGR82),pct(v.DD82),v.numero+'/'+q.n_forti,fmt(1+v.forti/100)+'×',i=='Z'?'—':v.n_criteri+'/9']}),full.indexOf(k))
+ table('pan',['Universo','Stallo −21 o meglio','Ordinari +2 o meglio','Mesi forti salvi','Tutti i 9'],[area,'Totale'].map((m,j)=>{let r=G.find(e=>e.area==m&&e.regola==k&&e.scenario==sc),n=j?90:30;return [m+' · '+n,r.stallo_ok,r.ordinari_ok,r.conserva,r.tutti]}))
+ table('fees',['Regola','Saldo finale','Ordini','Spese','Spese norm.','Ordini ordinari','Spese ordinari'],keys.map(i=>{let v=find(Q,i);return [i,fmt(v.finale)+' '+cur,v.ordini82,fmt(v.euro_o_usd82)+' '+cur,fmt(v.costo82)+'%',v.ordini22,fmt(v.euro_o_usd22)+' '+cur]}))
+ table('years',['Anno',...keys,'Calo max '+k,'Stacco da Z in punti'],Y.filter(r=>match(r)&&r.regola==k).map(r=>{let p=keys.map(i=>Y.find(y=>match(y)&&y.regola==i&&y.anno==r.anno).rendimento);return [r.anno+(r.mesi===10?' · 10 mesi':''),...p.map(pct),pct(r.massimo_calo),fmt(p[1]-p[0])]}))
+ const one=(ar,per,rule)=>ar.find(r=>r.area==area&&r.scenario=='c'+sc[1]&&r.periodo==per&&(!rule||r.regola==rule))
+ el('explain').innerHTML='Stato iniziale comune di g, ritardo di '+(sc[1]==1?'una seduta':'due sedute')+', costi base anche se sopra è selezionato lo stress. Le differenze si misurano alla 21ª seduta. Il tratto 5–21 confronta la previsione diretta di quel solo intervallo con la sua media storica.'
+ table('signal',['Periodo','Eventi','Cambio − attesa (pb)','Errore ridotto C','Errore ridotto D','Errore ridotto 5–21'],['82','36','ord'].map((t,j)=>{let r=one(V,t);return [['82 mesi','2022–24','Ordinari'][j],r.n,fmt(r.vantaggio),pct(one(P,t,'C').rid_media),pct(one(P,t,'D').rid_media),pct(one(T,t).rid_diretta)]}))
+ table('dec',['Scelta · 82 mesi','Attesa','25%','50%','75%','100%','Vantaggio medio (pb)'],['D','griglia','E'].map(i=>{let d=one(A,'82',i);return [i=='griglia'?'Senza margine':i,d.q0,d.q25,d.q50,d.q75,d.q100,fmt(d.beneficio)]}))
+}
+for(let id of ['market','scenario','rule','window','month'])el(id).oninput=render;window.addEventListener('resize',render);render()
+</script></html>
