@@ -1,0 +1,9 @@
+{
+  "rows": 9740,
+  "reconciled": 9688,
+  "unknown": 52,
+  "dates": 1914,
+  "decisions": 1948,
+  "max_drift": 2.1219692669660617e-12,
+  "exits": 0
+}
