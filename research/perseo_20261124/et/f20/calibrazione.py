@@ -44,7 +44,7 @@ for m in sys.argv[1:] or ['TR','USA','EU']:
     print(m,flush=True)
 d=pd.DataFrame(summary)
 d.query("gruppo=='FULL'").to_csv(out/'calibrazione.csv',index=False,float_format='%.10g')
-pd.DataFrame(detail).to_csv(out/'rinvii_comuni.csv',index=False,float_format='%.10g')
+pd.DataFrame(detail).to_csv(Path('sim20')/'rinvii_comuni.csv',index=False,float_format='%.10g')
 a=d.query("gruppo!='FULL'").copy()
 for c in ['reale','corretta','superamento','sovrastima','previsione']:
     a[c+'_somma']=a[c].fillna(0)*a.attese

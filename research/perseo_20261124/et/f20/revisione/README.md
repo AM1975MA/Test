@@ -33,3 +33,19 @@ I controlli su P considerano solo i conti lunghi. Gli eventi senza dieci apertur
 Il programma confronta il ramo scelto con la traiettoria continua di P se non c’è un altro rinvio nelle dieci aperture. Verifica anche la corrispondenza del ramo immediato con g fino al primo rinvio di P, incluso. Confronta il ramo immediato senza g con Z dove coincidono anche tutte le esecuzioni e tutti i saldi fino alla decisione. Questi riscontri si sovrappongono e non sono campioni indipendenti.
 
 La replica è indipendente nel calcolo e condizionata agli ingressi e alle opportunità registrate. I codici delle famiglie e i patrimoni dei rami non osservabili direttamente da un conto rimangono dati condivisi. Il [controllo contabile](../audit/) verifica separatamente saldi ed esecuzioni. Le verifiche non certificano la disponibilità storica delle classificazioni o delle quotazioni. Una conferma economica richiede dati nuovi.
+
+## [Durate distribuite a caso](casuale.csv)
+
+Dopo il confronto del conto P, eseguire il riscontro su cataloghi e metà.
+
+```bash
+python3 -B f20/revisione/casuale.py --riscontro
+```
+
+Per ogni area, composizione, scenario, periodo e anno, si forma la matrice che assegna all’evento di riga la durata effettivamente decisa per l’evento di colonna. Ogni cella indica il vantaggio netto della durata sul cambio immediato con g, in punti base rispetto al patrimonio di vigilia. La media sulla diagonale riproduce le scelte osservate. La media di tutti gli elementi della matrice dà l’attesa esatta se si distribuiscono le medesime durate senza reinserimento. Gli anni contribuiscono in proporzione al numero di eventi.
+
+Si controllano la media per evento, le spese, il confronto immediato senza g, la media casuale e il divario fra osservato e casuale, nonché il numero di eventi, quelli con storia sufficiente e i rinvii. Si applicano gli stessi controlli a un campione di origini distanti almeno dieci sedute, selezionate in ordine cronologico prima delle suddivisioni per periodo. Il CSV riporta le sole misure di catalogo dopo i controlli estesi ai panieri. I risultati si riferiscono a tutti gli eventi con esito nella finestra, comprese le azioni immediate.
+
+Il confronto principale lascia fissi gli zeri obbligati di avvio e distribuisce le durate, compresi gli altri zeri, tra i soli eventi con otto previsioni concluse. Le colonne con suffisso esteso permettono la permutazione anche durante l’avvio. Nel primo caso il contributo degli zeri obbligati è sempre nullo e il denominatore include comunque tali occasioni.
+
+Per la dispersione si sottraggono da ogni elemento le medie di riga e colonna e si riaggiunge la media generale. La somma dei quadrati di questi residui, divisa per il numero di elementi della diagonale meno uno, è la varianza della somma di una permutazione casuale. Per blocchi di una sola riga è zero. Si sommano le varianze dei blocchi, si prende la radice e si divide per il totale degli eventi. Il programma verifica le formule enumerando tutte le permutazioni di tre casi sintetici. Questa dispersione riguarda l’assegnazione casuale a stati fissi. Le date sovrapposte e la selezione delle regole sullo stesso storico impediscono di considerarla un’incertezza sul rendimento futuro.

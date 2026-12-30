@@ -38,7 +38,7 @@ for m in sys.argv[1:] or ['TR','USA','EU']:
 d=pd.DataFrame(rows)
 assert len(crit)==1
 pd.DataFrame(crit).to_csv(out/'episodio.csv',index=False,float_format='%.10g')
-pd.DataFrame(cases).to_csv(out/'rinvii_effettivi.csv',index=False,float_format='%.10g')
+pd.DataFrame(cases).to_csv(Path('sim20')/'rinvii_effettivi.csv',index=False,float_format='%.10g')
 agg=[]
 for period,mask in [('totale',d.mese!=''),('senza26',d.mese<'2026-01'),('senza_giugno26',d.mese!='2026-06')]:
     a=d[mask].groupby(['area','gruppo','scenario','oltre_meta']).agg(n=('esito','size'),mesi=('mese','nunique'),media=('esito','mean'),mediana=('esito','median'),
