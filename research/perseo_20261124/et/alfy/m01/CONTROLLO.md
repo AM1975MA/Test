@@ -1,0 +1,9 @@
+# ALFY-01M · Arresto e protocollo di diagnosi
+
+30 dicembre 2026. **STOP.** Sul primo campione di 1.536 cammini per orizzonte l’IC a 5 sedute del controllo di prezzo è −0,00254143 con t −2,758 e p bilaterale 0,005879, corretta di Holm su otto test 0,047035. L’IC con il flusso sintetico ha p 0,02667 e p corretta 0,18667. Gli Sharpe e i test a 21 sedute non sono significativi. Congelato il fallimento. Nessun risultato economico M calcolato. Le fonti possono essere censite separatamente. La soglia corretta non cambia.
+
+Verifiche fissate prima della replica.
+
+1. Ricreare le stesse estrazioni. Ricavare i rendimenti direttamente dalle innovazioni, formare la Ridge con intercetta, centratura e sistema regolarizzato separati dal codice iniziale, verificare gli IC e gli Sharpe di tutti i cammini originari, i ranghi con SciPy e le previsioni con scikit-learn su casi sentinella. Alterare futuro e bersagli non ancora disponibili. Le previsioni precedenti devono restare identiche e i dati successivi devono cambiare. Verificare che un segnale costruito apposta con i rendimenti futuri venga rilevato.
+2. Una sola replica su 6.144 nuovi cammini per orizzonte, seme SeedSequence [42, 1015, H], senza taratura. Conservare separatamente primo campione, replica e totale. Ripetere gli otto test bilaterali con Holm 5% sulla replica e sul totale. Richiedere anche p nominale ≥ 0,05 per la singola anomalia del controllo a cinque sedute sia sulla replica sia sul totale. Qualunque errore di causalità o di equivalenza blocca la ripresa. Nessun secondo tentativo su un altro seme.
+3. Il primo esito resta negativo. Un eventuale proseguimento della diagnosi sperimentale richiede consenso esplicito, controlli superati e decisione separata. In nessun caso promuovere 02 o 03. Conservare i log e le impronte di entrambe le analisi.

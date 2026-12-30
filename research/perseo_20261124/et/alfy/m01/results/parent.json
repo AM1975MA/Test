@@ -1,0 +1,36 @@
+{
+  "stage": "ALFY-01L",
+  "approved_model": false,
+  "adv21": 1000000,
+  "certified": 0,
+  "required": 12,
+  "controls": {
+    "TR": {
+      "versions": "MISSING",
+      "exits": "MEMBERSHIP_UNVERIFIED",
+      "cash": "GAPS",
+      "splits": "PARTIAL"
+    },
+    "USA": {
+      "versions": "UNVERIFIED_AT_DECISION",
+      "exits": "INCOMPLETE",
+      "cash": "RETROSPECTIVE",
+      "splits": "UNVERIFIED_BASIS"
+    },
+    "EU": {
+      "versions": "MISSING",
+      "exits": "INCOMPLETE",
+      "cash": "GAPS",
+      "splits": "PARTIAL"
+    }
+  },
+  "allow_02": false,
+  "allow_03": false,
+  "independent": false,
+  "official_portfolio": false,
+  "economic21": 0,
+  "economic5": 0,
+  "ic_screen": 5,
+  "auxiliary": 645,
+  "auxiliary_positive": 3
+}
