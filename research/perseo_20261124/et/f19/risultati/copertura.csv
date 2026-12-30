@@ -1,0 +1,13 @@
+area,scenario,lato,eventi,maturi,previsti,settore,famiglia,senza,identita_precedente,gruppo_precedente,altro_etf_nel_gruppo
+TR,c1,uscita,78,78,66,23,43,0,17,24,14
+TR,c1,ingresso,78,78,66,19,47,0,16,21,9
+TR,c2,uscita,78,78,66,25,41,0,16,24,13
+TR,c2,ingresso,78,78,66,18,48,0,14,17,7
+USA,c1,uscita,79,79,67,25,5,37,40,21,1
+USA,c1,ingresso,79,79,67,24,5,38,40,20,0
+USA,c2,uscita,78,78,65,24,4,37,38,20,1
+USA,c2,ingresso,78,78,65,22,6,37,38,19,0
+EU,c1,uscita,82,82,70,56,14,0,37,46,18
+EU,c1,ingresso,82,82,70,56,14,0,39,47,18
+EU,c2,uscita,80,80,68,54,14,0,36,44,16
+EU,c2,ingresso,80,80,68,54,14,0,36,44,17
