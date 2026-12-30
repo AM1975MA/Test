@@ -1,0 +1,8 @@
+{
+  "pass": true,
+  "paths_per_horizon": 100,
+  "tests": 8,
+  "G2": "725abd6fb2e43496d19ff2b88e1f2dd1672d9a81e85785098ac21232f1de94db",
+  "source": "a7311a6b67bc9bf0cf00e6fa5255f2be53ed43354f3b864e6dd183e6e34ce1b4",
+  "noise": "3bb7e99a7a5b560c13a9a06cc640ca5062221510c67c348c7142bd3129e3d3d1"
+}
