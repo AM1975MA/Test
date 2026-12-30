@@ -10,9 +10,9 @@ def run():
   (d/P).mkdir()
   for f in ('labels','proposals','payments','extra_alerts'):
    x=P/(f+'.parquet');shutil.copy2(x,d/x)
-  names=['folds','Alfy_01L','contrasts','details','timing','years','diagnostic','attribution','audit','subperiods','spread_floor','events']
+  names=['folds','Alfy_01L','contrasts','details','timing','years','diagnostic','attribution','audit','subperiods','spread_floor','events','influence','ic_common']
   for f in names:(d/R/(f+'.csv')).unlink()
-  for script in ('models','evaluate','diagnose','audit','eventcheck'):
+  for script in ('models','evaluate','diagnose','audit','eventcheck','influence'):
    subprocess.run([sys.executable,script+'.py'],cwd=d,check=True)
   for f in names:
    x=R/(f+'.csv')
