@@ -33,6 +33,7 @@ python3 -B f19/revisione/replica.py
 python3 -B f19/revisione/ereditato.py
 python3 -B f19/diagnosi.py
 python3 -B f19/tempi.py
+python3 -B f19/sensibilita.py
 python3 -B f19/attribuzione.py
 python3 -B f19/analisi.py
 python3 -B f19/grafico.py
