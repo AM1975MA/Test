@@ -1,0 +1,5 @@
+# F23 · Diagnosi successiva all’esito principale
+
+30 dicembre 2026. Dopo aver osservato i risultati, [TR c1](risultati/stallo.csv) ha 5 sedute di stallo in meno nel 2023 con E rispetto a Z e 52 in più nel 2024. Sul cammino autonomo di E le nove attese nel 2022–23 ricadono tutte in calma e in stallo di g. Le quattro nel 2024 ricadono in calma fuori dallo stallo di g. Questa coincidenza è nota a chi ha formulato il controllo.
+
+Si ripete quindi il solo conto E imponendo entrambe le condizioni per modulare la rotazione. Tutte le altre regole e stime restano identiche, compreso il margine. Nessuna selezione di mesi o soglie. Stesso storico, tre aree, quattro scenari e 90 metà. Confronto diagnostico retrospettivo, separato dalla famiglia iniziale, senza promozione o inferenza di significatività. Nelle cartelle separate il codice E rappresenta questa verifica congiunta. Gli altri sette conti sono ripresi invariati per verificare i saldi e la contabilità. La riduzione dello stallo in questa analisi non è una validazione indipendente.
