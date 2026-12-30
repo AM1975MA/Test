@@ -1,0 +1,22 @@
+{
+  "stage": "ALFY-01M",
+  "adv21": 1000000,
+  "status": "STOP_NOISE",
+  "first_gate": false,
+  "replication": false,
+  "allow_market_test": false,
+  "allow_02": false,
+  "allow_03": false,
+  "certified": 0,
+  "required": 12,
+  "price_test": null,
+  "spread_test": null,
+  "rotation_test": null,
+  "incremental_ic": null,
+  "reason": "noise alerts at H=5 IC and H=21 Sharpe",
+  "data_only": [
+    "SEC archive inventory",
+    "as-of mapping on identity keys",
+    "EDGAR source audit"
+  ]
+}

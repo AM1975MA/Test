@@ -1,0 +1,18 @@
+{
+  "ncen_files": 31,
+  "nport_files": 28,
+  "reported_rows": 336295,
+  "etf_possible": 85219,
+  "etf_series": 5454,
+  "identities": 25687,
+  "identity_ambiguous": 181,
+  "first_version": "2024-07-19",
+  "last_version": "2026-10-08",
+  "negative_rows": 70085,
+  "n_amendments": 1075,
+  "timely_etf_rows": 39908,
+  "timely_etf_series": 4787,
+  "delay_median": 100.0,
+  "earliest_eligible": "2024-07-20",
+  "latest_eligible": "2026-10-08"
+}
