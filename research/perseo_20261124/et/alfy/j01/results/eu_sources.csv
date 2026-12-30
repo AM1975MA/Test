@@ -1,0 +1,15 @@
+file,url,size,sha256,valid
+DETR-pretrade-2026-12-29T08_31.json.gz,https://mfs.deutsche-boerse.com/api/download/DETR-pretrade-2026-12-29T08_31.json.gz,24964171,6d3fdf937d4e780a0044cb9d23cb62d1093a5c8cd3f24afb26c94fd1b82157e8,True
+DETR-pretrade-2026-12-29T09_00.json.gz,https://mfs.deutsche-boerse.com/api/download/DETR-pretrade-2026-12-29T09_00.json.gz,28569874,6bc0cf650fac897e1f5ab31fd039f1167a78cc0c828fd5bfe42caabace8b10a3,True
+DETR-pretrade-2026-12-29T11_00.json.gz,https://mfs.deutsche-boerse.com/api/download/DETR-pretrade-2026-12-29T11_00.json.gz,22440399,5bc768d2e46234773537df4cdb248bd352ff60defd16e8606dcc048c22cab3b6,True
+DETR-pretrade-2026-12-29T14_30.json.gz,https://mfs.deutsche-boerse.com/api/download/DETR-pretrade-2026-12-29T14_30.json.gz,51051113,c6ab476ae73f250a1801b5601961a11f2750cc1bb95ff60d980d5bf0600e0e8b,True
+DETR-pretrade-2026-12-30T08_31.json.gz,https://mfs.deutsche-boerse.com/api/download/DETR-pretrade-2026-12-30T08_31.json.gz,23500884,43001ce46cbbe2cdb11b0708fd0b0f61205c37d20d8e71e0bb198bfb235e00dd,True
+DETR-pretrade-2026-12-30T09_00.json.gz,https://mfs.deutsche-boerse.com/api/download/DETR-pretrade-2026-12-30T09_00.json.gz,32355969,6a74999ed674250f902f5656ddf6ce201d2852e8c13ee4c53d3a38f23b0eff69,True
+DETR-pretrade-2026-12-30T11_00.json.gz,https://mfs.deutsche-boerse.com/api/download/DETR-pretrade-2026-12-30T11_00.json.gz,20076173,d5eb62767da92233be5b161caaae74541bb6b6b5739495ca21f37cac2d737a47,True
+DGAT-pretrade-2026-12-29T08_31.json.gz,https://mfs.deutsche-boerse.com/api/download/DGAT-pretrade-2026-12-29T08_31.json.gz,2095779,4d08ab6ef063743136713122a47937523358082893857ac3fc23c787ff2e61df,True
+DGAT-pretrade-2026-12-29T09_00.json.gz,https://mfs.deutsche-boerse.com/api/download/DGAT-pretrade-2026-12-29T09_00.json.gz,2082938,4a940432f712b391a94a6588088da4fd37b9ceabdba9f784ffcc9914dcbec5c8,True
+DGAT-pretrade-2026-12-29T11_00.json.gz,https://mfs.deutsche-boerse.com/api/download/DGAT-pretrade-2026-12-29T11_00.json.gz,1595264,965f94f3686a699bbb7ca43dd011085c594040d7cd0dcde83b04df075e7764ff,True
+DGAT-pretrade-2026-12-29T14_30.json.gz,https://mfs.deutsche-boerse.com/api/download/DGAT-pretrade-2026-12-29T14_30.json.gz,5431725,756322530cd79fd3e5669b3808d21fa5e739d0a656bea0392188cdb8184903da,True
+DGAT-pretrade-2026-12-30T08_31.json.gz,https://mfs.deutsche-boerse.com/api/download/DGAT-pretrade-2026-12-30T08_31.json.gz,2082893,76e1ef54d956deeaf94df290463bd65910b262da92c540ce1c6552922ef755c4,True
+DGAT-pretrade-2026-12-30T09_00.json.gz,https://mfs.deutsche-boerse.com/api/download/DGAT-pretrade-2026-12-30T09_00.json.gz,2592808,79eba0c8c8893512fa13471c824a86b64dc54fde4abe89d19f56580eea94bc09,True
+DGAT-pretrade-2026-12-30T11_00.json.gz,https://mfs.deutsche-boerse.com/api/download/DGAT-pretrade-2026-12-30T11_00.json.gz,1248660,4b1edc8b455ed273d66ffb56dd96dd7d1e94ff01bb1036de38c05e2fa5bf4956,True

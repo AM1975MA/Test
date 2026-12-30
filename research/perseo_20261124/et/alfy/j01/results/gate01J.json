@@ -1,0 +1,57 @@
+{
+  "controls": {
+    "TR": {
+      "versions": "MISSING",
+      "exits": "MEMBERSHIP_UNVERIFIED",
+      "cash": "GAPS",
+      "splits": "PARTIAL"
+    },
+    "USA": {
+      "versions": "UNVERIFIED_AT_DECISION",
+      "exits": "INCOMPLETE",
+      "cash": "RETROSPECTIVE",
+      "splits": "UNVERIFIED_BASIS"
+    },
+    "EU": {
+      "versions": "MISSING",
+      "exits": "INCOMPLETE",
+      "cash": "GAPS",
+      "splits": "PARTIAL"
+    }
+  },
+  "required": 12,
+  "certified": 0,
+  "allow_02": false,
+  "allow_03": false,
+  "adv21": 1000000,
+  "independent": false,
+  "additional_quarantine_USA": [
+    "BTGD",
+    "NTSI",
+    "NTSX",
+    "TSYY",
+    "NVYY",
+    "BTAL",
+    "CSM",
+    "MAXI",
+    "SPBC",
+    "SPD",
+    "SPUC",
+    "SPYC",
+    "ALLW",
+    "RPAR",
+    "FMF",
+    "FFUT",
+    "WTMF"
+  ],
+  "stage": "ALFY-01J",
+  "diagnostic": "ALFY-02E EXPERIMENTAL",
+  "fills": false,
+  "verified_execution_costs": false,
+  "venue_validation": "partial",
+  "new_holdout": false,
+  "passed_relative_after_holm": 0,
+  "within_significant": 0,
+  "n_rows": 376696,
+  "stageI_manifest": "5877d29736e80c85b488bb749b83d68a5efc8a461dd0c5db0583dce2a166b841"
+}
