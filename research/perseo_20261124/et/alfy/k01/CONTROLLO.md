@@ -1,0 +1,3 @@
+# Verifica aggiuntiva del 30 dicembre 2026
+
+Il piano prevedeva 24 verifiche con correzione Holm. Su 384 cammini per orizzonte nessun allarme corretto. Per prudenza, dopo p nominali 0,020 e 0,028 sullo Sharpe del momentum e del momentum con permanenza a cinque sedute, sospendere le nuove valutazioni economiche. Verificare su 1.536 cammini indipendenti a cinque sedute le due regole coinvolte, senza cambiare algoritmo o soglia. Controllare numericamente i rendimenti da incrementi isolati, la stabilità del prefisso decisionale e la risposta di un controllo positivo che conosce il futuro. Richiedere p bilaterale non corretto almeno 0,05 per entrambi gli Sharpe di conferma. Nessuna risimulazione ulteriore in caso di esito avverso.
