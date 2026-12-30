@@ -1,0 +1,18 @@
+{
+  "confirmed_checks": false,
+  "first_gate": false,
+  "sentinel_max_drift": 1.6750923564901044e-17,
+  "sentinels": 16,
+  "sha": {
+    "PIANO.md": "1001c776d4bf9fd6931d4c9b30575982a421f646ce535d548b86cf1819611607",
+    "CONTROLLO.md": "7a33956028b0cd13f5e43f88025081c0c8952a742efa4d34e117c5c115b6a7bf",
+    "core_m.py": "b2418736844c6ce73f9ebc814de6213b080c1691f60e937231dc6afc5ef734c9",
+    "audit_noise.py": "8f5d5e5b32471ff840b1c3718539fa92981ae08573aadf21133c69942b3c0e44",
+    "noise_m.py": "5a3cf056916ad89013bac5b8c7900fe1d8f0d9d36e243287904f0ee2408e8679",
+    "results/parent.json": "b297bb30fb032ff39042d70df2aae93733d7b07d24f3266cb74965903d9be077",
+    "results/noise.csv": "fc49fc37649f321aebe52a96447e0309c7d44b5bb668b634ceccaa63a55cd5d7",
+    "results/confirmation.csv": "ea4e064f1f7d009da92563003b70536b15d3d3ca996ae708eab14711d55dde69",
+    "results/replica.txt": "c26052f489172114aaf6594a414a100ad511f6a270128c73e2222b53a3438e75",
+    "results/parent_manifest.txt": "7e4cf07505892b8595b3cde1c452c41c8bcb3e5710eaf77cc985c8749072d655"
+  }
+}
