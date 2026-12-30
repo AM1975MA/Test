@@ -67,7 +67,7 @@ def proponi(t,p,q,e,h,a,b):
             V=int(DAYS[np.argmax(np.r_[0.,np.where(valid[idx],p[idx,3:],0.)])])
     return (B,E,L,V,V,int(ha),int(hb),int(idx),int(DAYS[best[0]]))
 
-def decisione(e,model,month,name,record=None):
+def decisione(e,name,month,model,record=None):
     q,predict=model;col=RULES.index(name)
     def callback(z):
         h,k,a,b=z[:4];t=month[h]
