@@ -1,0 +1,5 @@
+# F22 I · Calma del mercato e vicinanza tra ETF
+
+30 dicembre 2026. Sensibilità posteriore ai risultati, motivata dalla propagazione di una rinuncia a marzo 2024. È stata scelta dopo aver visto l'errore nel catalogo TR. Nessuna pretesa di validazione futura. Non modificare la prova principale, la stima o le otto varianti della sua famiglia.
+
+Una sola modifica a P. Quando g non è in stallo, il solo fatto che il rendimento a cinque sedute dei due ETF sia simile non basta per autorizzare il mantenimento o il dimezzamento. Occorre la calma del benchmark a 21 sedute con la stessa soglia del 3%. Se g è già in stallo vale la regola di P. Conservare integralmente i dati utilizzati nella regressione di P inclusa la variabile di calma originale. Cambiare soltanto il filtro finale, senza nuove soglie. Nessuna condizione di calendario. Ripetere tutti i conti nei tre cataloghi, sui 90 panieri e quattro scenari, misurando i nove obiettivi e i dieci storici con gli stessi criteri. Verificare anche la dipendenza dal mese che ha suggerito il riesame. Esito da riportare separatamente anche se sfavorevole. Si chiude qui la ricerca di varianti nel ciclo F22.
