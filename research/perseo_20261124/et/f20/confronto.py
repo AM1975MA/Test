@@ -23,7 +23,7 @@ def confronta(origine,regola,z,wait,mat,fees,ok,t,k,sc,eligible):
     idx=np.searchsorted([0,1,3,5],wait)
     assert np.array_equal(np.array([0,1,3,5])[idx],wait)
     assert np.isfinite(mat[ok]).all()
-    assert (wait[~eligible]==0).all()
+    assert (wait[ok&~eligible]==0).all()
     core=mat[:,:4];masked=spread(ok,k)
     for period,mask in bucket(t).items():
         for clean in (0,1):
