@@ -1,0 +1,7 @@
+# Verifica diagnostica successiva ai confronti principali
+
+30 dicembre 2026. Nei risultati originali a 5 sedute USA STRESS il Rank IC del controllo B supera quello dei modelli G e A. Il bersaglio economico utilizza come parte del costo lo stesso spread già disponibile nell'input. Questa componente nota può rendere prevedibile il netto anche in assenza di informazione sui prezzi futuri. Prima di attribuire il risultato a una previsione sui rendimenti, calcolare senza riaddestrare i modelli, nelle stesse sezioni e senza cambiare i confronti iniziali:
+
+1. IC dei punteggi B, G e A e del solo minor costo previsto, contro il beneficio netto e quello lordo. Per il costo atteso valutare entrambi i titoli a prezzi invariati, senza distribuzioni. Misurare il divario appaiato di IC fra A e B e fra B e solo costo. Verificare anche la scelta top contro il minimo costo. Holm su tutte le diagnostiche supplementari insieme.
+2. Dimostrare con una verifica indipendente che ogni decisione usa solo le date di training ammesse. Ricostruire moltiplicatori e cash flow delle coppie selezionate e contare rettifiche, problemi di copertura, titoli usciti e anomalie di distribuzione sulle scelte. 
+3. Riportare l'effetto sul costo della sostituzione a 1.000 di nominale e la dipendenza da poche scelte. Per la concentrazione aggregare il contributo per identità stabile dell'ETF. Non concatenare identificativi numerici di gruppo da date diverse. Nessuna modifica di soglie, campione o modelli.
