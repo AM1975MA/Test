@@ -1,0 +1,74 @@
+<!doctype html><html lang="it"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Perseo ETF · F19 · Cambiare o aspettare?</title>
+<style>
+*{box-sizing:border-box}body{font:16px/1.48 system-ui,sans-serif;margin:0;background:#f2f5f7;color:#122f49;--muted:#506777;--red:#af3747;--teal:#00776a;--line:#dce4e9}
+main{width:min(980px,100%);margin:0 auto;padding:24px}header{padding:8px 0 16px}.cap{letter-spacing:.13em;font-weight:750;color:var(--teal);font-size:.77rem}h1{font-size:clamp(1.65rem,5vw,2.6rem);line-height:1.07;letter-spacing:-.04em;margin:12px 0}p{margin:.5em 0;color:var(--muted)}h2{font-size:1.22rem;letter-spacing:-.025em;margin:.1em 0 .45em}
+section{padding:22px;border:1px solid var(--line);border-radius:16px;background:white;margin:14px auto}nav,.cards{display:grid;grid-template-columns:1fr 1.6fr 1.6fr;gap:12px}label{font-weight:650;font-size:.81rem}select{font:inherit;width:100%;margin-top:5px;border:1px solid #aac2d0;border-radius:8px;padding:9px;color:#102f47;background:#fff}.cards{grid-template-columns:1fr 1fr 1fr;margin-top:18px}.cards>div{background:white;border:1px solid var(--line);border-radius:12px;padding:16px}.kpi{font-size:1.66rem;letter-spacing:-.03em;font-weight:740}small,.sm{font-size:.84rem;color:var(--muted)}.c{color:var(--red);font-weight:700}.t{color:var(--teal);font-weight:700}.z{color:#122f49;font-weight:700}#chart{display:block;width:100%;touch-action:pan-y}#dates{width:100%;accent-color:var(--red)}#detail{display:flex;justify-content:space-between;font-size:.9rem;gap:10px;flex-wrap:wrap;font-variant-numeric:tabular-nums}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:.94rem}td,th{padding:9px 5px;text-align:right;border-bottom:1px solid var(--line)}td:first-child,th:first-child{text-align:left}td:last-child{color:var(--red);font-weight:660}tr:last-child td{border-bottom:0}summary{cursor:pointer;font-weight:700}footer{margin:18px 4px 24px;color:var(--muted);font-size:.82rem}select:focus-visible,summary:focus-visible{outline:2px solid #00776a}.bar{height:8px;background:var(--line);border-radius:4px;margin:.45em 0 1.1em}.bar div{height:100%;background:var(--teal);border-radius:4px}.r{float:right}
+@media(max-width:620px){main{padding:12px}section{padding:14px}nav{grid-template-columns:1fr 2fr;gap:7px}nav label:last-child{grid-column:span 2}.cards{gap:7px;grid-template-columns:1fr 1fr}.cards>div:last-child{grid-column:span 2}.cards>div{padding:10px}.kpi{font-size:1.35rem}table{font-size:.78rem}th,td{padding:8px 2px}h2{font-size:1.07rem}#detail{font-size:.8rem}body{font-size:15px}.sm,small{font-size:.78rem}}
+</style>
+<main><header><div class="cap">PERSEO ETF　 /　 F19　 ·　 RICERCA</div>
+<h1>Cambiare o aspettare?</h1>
+<p>Confronto fra Z, il riferimento F13, g, il filtro F17 sui piccoli acquisti, e una delle otto regole F19.</p></header>
+<nav><label>Mercato<select id="market"><option>TR</option><option>USA</option><option>EU</option></select></label>
+<label>Esecuzione<select id="scenario"><option value="c1">Base · 1 seduta</option><option value="c2">Base · 2 sedute</option><option value="s1">Stress · 1 seduta</option><option value="s2">Stress · 2 sedute</option></select></label>
+<label>Regola F19<select id="rule"><option value="P">P · Durata adattiva con g</option><option value="A">A · Durata adattiva</option><option value="W">W · Priorità ai rialzi</option><option value="F">F · Famiglia o settore</option><option value="I">I · Memoria per ETF</option><option value="C">C · Vantaggio netto</option><option value="D">D · Differenziale lordo</option><option value="R">R · Attesa di 3 sedute</option></select></label></nav>
+<div class="cards" id="cards" aria-live="polite"></div>
+<section><h2>Capitale a fine mese in scala logaritmica</h2><p class="sm" id="units"></p>
+<svg id="chart" role="img" aria-label="Confronto dei tre capitali"></svg>
+<label for="dates" class="sm">Sposta il cursore per leggere il saldo di ciascun mese</label><input id="dates" type="range" min="0" max="82" step="1" value="82"><div id="detail"></div></section>
+<section><h2>Somme investite e rendimenti</h2><table id="board"></table>
+<p class="sm">Gli ordinari escludono a posteriori i mesi in cui H ha reso almeno il 10%. Le finestre continue includono ogni mese. I costi normalizzati sommano i costi mensili divisi per il capitale di inizio mese. Il calo massimo usa i saldi giornalieri.</p></section>
+<section><h2>Riscontro sui 30 panieri del mercato</h2><div id="pan"></div>
+<p class="sm">Le 15 coppie di metà condividono date e strumenti. I dieci criteri confrontano con Z due rendimenti ordinari, fattore e numero dei rialzi, CAGR, calo massimo, stallo iniziale, pausa massima e due misure di costo.</p></section>
+<section><details><summary>Rendimenti per anno e condizioni del test</summary><table id="years"></table><p>Le finestre vanno dalla prima apertura del mese a quella del mese successivo. Il 2026 comprende dieci mesi. Il calendario si chiude il 2 novembre 2026.</p><p>Le decisioni si aggiornano mensilmente su eventi già conclusi. La stima viene scelta sulle precedenti previsioni interne. Ogni episodio confronta l’azione immediata e una sola deviazione per dieci sedute. Gli stop restano attivi.</p><p>Con volumi ordinari si usa al massimo il 10% del volume, 15 punti base per lato e 10 aggiuntivi sugli stop. Lo stress porta questi valori a 1%, 30 e 50. Entrambi aggiungono un’unità monetaria per eseguito. Imposte escluse.</p></details></section>
+<footer>Simulazioni su cataloghi storici in verifica. Le stesse date sono già state utilizzate nelle ricerche precedenti. Resta aperto il confronto indipendente su periodi nuovi. Nessun ordine reale. Perseo ETF · 30 dicembre 2026</footer></main>
+<script>
+const [Q,G,M]=__RISULTATI__;
+const el=k=>document.getElementById(k),fmt=(x,n=2)=>x.toLocaleString('it-IT',{minimumFractionDigits:n,maximumFractionDigits:n,useGrouping:'always'}),pct=x=>(x>0?'+':'')+fmt(x)+'%',cost=x=>fmt(x)+'%',num=x=>fmt(x,0);
+let hist,keys,seq,unit;
+function cursor(){
+ let j=+el('dates').value;
+ let d=j?seq[j-1].mese:'Inizio';
+ el('detail').innerHTML='<b>'+d+'</b>'+keys.map((k,i)=>'<span class="'+['z','t','c'][i]+'">'+k+'　'+num(hist[i][j])+unit+'</span>').join('');
+ let l=el('marker');l.setAttribute('x2',+l.dataset.a+j*l.dataset.step);l.setAttribute('x1',l.getAttribute('x2'));
+}
+function draw(){
+ const chart=el('chart'),w=chart.clientWidth,h=w<530?244:300,x=47,y=20,a=w-x-10,b=h-y-34;
+ const lo=Math.log(Math.min(...hist.flat())*.91),hi=Math.log(Math.max(...hist.flat())*1.1),X=j=>x+a*j/82,Y=v=>y+b*(hi-Math.log(v))/(hi-lo);
+ chart.setAttribute('viewBox','0 0 '+w+' '+h);
+ let svg='<rect x="'+X(48)+'" y="'+y+'" width="'+(X(82)-X(48))+'" height="'+b+'" fill="#f2f6f7"/>';
+ const text=(x,y,t,align)=>'<text fill="#526778" x="'+x+'" y="'+y+'" text-anchor="'+align+'" font-size="11">'+t+'</text>';
+ let prev=1e5;
+ for(let v of [2000,3000,4000,5000,6000,8000,10000,12000,15000,20000,25000,30000,40000,50000,60000,80000,100000,125000,150000,200000,300000]){
+  let s=Y(v);if(s<y||s>y+b||prev-s<23)continue;prev=s;
+  svg+='<path stroke="#dce4e9" d="M'+x+' '+s+'h'+a+'"/>'+text(x-5,s+4,v/1000+'mila','end');
+ }
+ for(let j=0;j<=72;j+=w<440?24:12)svg+=text(X(j),h-10,2020+j/12,'middle');
+ hist.forEach((v,i)=>{svg+='<polyline stroke="'+['#122f49','#00776a','#af3747'][i]+'" stroke-width="2.1" '+(i==1?'stroke-dasharray="4 3"':'')+' fill="none" points="'+v.map((q,j)=>X(j)+','+Y(q)).join(' ')+'"/>'});
+ chart.innerHTML=svg+'<line id="marker" stroke="#718493" stroke-dasharray="3 3" data-a="'+x+'" data-step="'+a/82+'" y1="'+y+'" y2="'+(y+b)+'"/>';cursor();
+ chart.onpointerdown=(e)=>{el('dates').value=Math.round((e.clientX-chart.getBoundingClientRect().left-x)*82/a);cursor()};
+}
+function render(){
+ let z=el('market').value,s=el('scenario').value,k=el('rule').value;
+ let match=r=>r.area==z&&r.scenario==s;
+ unit=z=='USA'?' $':' €';keys=['Z','g',k];seq=M.filter(match);
+ let rows=keys.map(key=>Q.find(r=>match(r)&&r.regola==key)),v=rows[2],base=rows[0],n=v.n22;
+ let card=(t,x,d)=>'<div><small>'+t+'</small><div class="kpi c">'+x+'</div><small> Z　'+d+'</small></div>';
+ el('cards').innerHTML=card(n+' mesi ordinari',pct(v.ord22),pct(base.ord22))+card('Crescita annua',pct(v.CAGR),pct(base.CAGR))+card('Mesi forti ≥10%',v.sopra10+' su '+v.n_forti,base.sopra10+' su '+base.n_forti);
+ hist=keys.map(key=>{let a=[10000];for(let r of seq)a.push(a.at(-1)*(1+r[key]/100));return a});
+ el('units').textContent='10.000'+unit+' iniziali · La fascia chiara parte da gennaio 2024.';
+ draw();
+ let head='<tr><th>Misura</th><th>Z</th><th class="t">g</th><th class="c">'+k+'</th></tr>';
+ const tr=(label,list)=>'<tr><td>'+label+'</td>'+list.map(v=>'<td>'+v+'</td>').join('')+'</tr>';
+ let tab=head;
+ for(let [label,f,format] of [['Finale'+unit,'finale',num],[n+' ordinari','ord22'],['23 continui','tutti23'],[v.n44+' ordinari','ord47'],['47 continui','tutti47'],['Fattore rialzi','forti',x=>fmt(1+x/100)+'×'],['CAGR','CAGR'],['CAGR fino al 2025','CAGR_senza2026'],['Calo massimo','MaxDD'],['Giorni di pausa max','pausa_giorni',num],['Sedute in stallo¹','stall_pre',num],['Costi su '+n,'costo22',cost],['Costi su 82','costo82',cost],['Eseguiti','ordini82',num],['Criteri superati²','criteri_Z',num]])tab+=tr(label,rows.map(r=>f=='criteri_Z'&&r==base?'—':(format||pct)(r[f])));
+ el('board').innerHTML=tab+'<caption style="caption-side:bottom;text-align:left" class="sm">¹ Fino a dicembre 2023, almeno 63 sedute senza tornare al massimo.　² Rispetto a Z.</caption>';
+ let pan=G.find(r=>match(r)&&r.base=='Z'&&r.regola==k);
+ el('pan').innerHTML=[['Migliorano gli ordinari recenti','migliori'],['Preservano numero e fattore dei rialzi','salvi'],['Raggiungono entrambi gli obiettivi','obiettivi'],['Riducono entrambi i costi','costi'],['Superano tutti i criteri','tutti']].map(([l,c])=>'<div class="sm"><b class="r">'+pan[c]+'/30</b>'+l+'</div><div class="bar"><div style="width:'+pan[c]/.30+'%"></div></div>').join('');
+ let annual=head.replace('Misura','Anno');
+ for(let i=0;i<82;i+=12)annual+=tr((2020+i/12)+(i==72?' (10 mesi)':''),hist.map(a=>pct((a[Math.min(i+12,82)]/a[i]-1)*100)));
+ el('years').innerHTML=annual;
+}
+for(let s of document.querySelectorAll('select'))s.onchange=render;
+el('dates').oninput=cursor;window.addEventListener('resize',draw);render();
+</script></html>
