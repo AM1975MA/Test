@@ -1,0 +1,12 @@
+{
+  "ok": true,
+  "core": "4b66e8a1809e163165aafee3caeb28480a545a753d91a3f6ee602c70538a835d",
+  "random": "7d1fe0a05f649e86175d94b284d32ffc69567effa8aa293c74708f8d3e5dbd78",
+  "G2": "a737d8253268f74ef1149270848a9ff8030e128f1dd1e63db382e444557177f3",
+  "H1": "15b322f27a043f37eecdfb571c13c67198348dd69a9f300b69cfb95fdfe101b4",
+  "seed": 42,
+  "paths": 100,
+  "tests": 62,
+  "g_checks": 24,
+  "h_checks": 16
+}

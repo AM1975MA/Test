@@ -1,0 +1,11 @@
+{
+  "files": 31,
+  "first": "2019-01-09",
+  "last": "2026-09-23",
+  "series": 5596,
+  "ticker_values": 5636,
+  "tickers_multiple_ids": 181,
+  "series_with_leverage_flag": 350,
+  "reported_terminated": 1021,
+  "reported_terminated_since_2020": 899
+}

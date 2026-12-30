@@ -1,0 +1,50 @@
+{
+  "stage": "ALFY-01I",
+  "diagnostic": "ALFY-02D EXPERIMENTAL",
+  "adv21": 1000000,
+  "controls": {
+    "TR": {
+      "versions": "MISSING",
+      "exits": "MEMBERSHIP_UNVERIFIED",
+      "cash": "GAPS",
+      "splits": "PARTIAL"
+    },
+    "USA": {
+      "versions": "UNVERIFIED_AT_DECISION",
+      "exits": "INCOMPLETE",
+      "cash": "RETROSPECTIVE",
+      "splits": "UNVERIFIED_BASIS"
+    },
+    "EU": {
+      "versions": "MISSING",
+      "exits": "INCOMPLETE",
+      "cash": "GAPS",
+      "splits": "PARTIAL"
+    }
+  },
+  "certified": 0,
+  "required": 12,
+  "allow_02": false,
+  "allow_03": false,
+  "independent": false,
+  "additional_quarantine_USA": [
+    "BTGD",
+    "NTSI",
+    "NTSX",
+    "TSYY",
+    "NVYY",
+    "BTAL",
+    "CSM",
+    "MAXI",
+    "SPBC",
+    "SPD",
+    "SPUC",
+    "SPYC",
+    "ALLW",
+    "RPAR",
+    "FMF",
+    "FFUT",
+    "WTMF"
+  ],
+  "independent_intraday_TR_EU": false
+}
