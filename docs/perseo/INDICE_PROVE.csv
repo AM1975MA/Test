@@ -239,3 +239,25 @@ F22S,F22S · ETF,Segnale incrementale per le rotazioni a dieci aperture su TR US
 ALFY-01L,Alfy 01L,Valore incrementale dei cambi e componente nota dei costi,https://github.com/AM1975MA/Test/blob/76069fbd81ca1bb37118faaab2041d272df38088/research/perseo_20261124/et/alfy/l01/README.md
 ALFY-01M,Alfy 01M,Arresto sul rumore e censimento SEC senza test economici,https://github.com/AM1975MA/Test/blob/4e9a3967952f1794f95e581a3b082a81cfa5fa39/research/perseo_20261124/et/alfy/m01/README.md
 F23,F23 · ETF,Segnale e quantità delle rotazioni con controllo X a posteriori,https://github.com/AM1975MA/Test/blob/e890569816581c9693f5ab1167cfc28dfa6e1900/research/perseo_20261124/et/f23/README.md
+W21,W21 · ETF,"Taratura dei sette livelli",https://github.com/AM1975MA/Test/blob/af773c43db1514b0b795525916499c7c515655dc/research/perseo_20261124/et/w21/README.md
+W21-N,W21-N · ETF,"Date nuove e dipendenza",https://github.com/AM1975MA/Test/blob/c301f0a284654e4409b252ffb8311b71f7b99e33/research/perseo_20261124/et/w21n/README.md
+F01,F01 · ETF,"Selezione e seconda quota",https://github.com/AM1975MA/Test/blob/4fbaba9e24d54121caa672880ee590b24f26017e/research/perseo_20261124/et/f01/README.md
+F02,F02 · ETF,"Ranking e Qlib",https://github.com/AM1975MA/Test/blob/60c14f160e7654d7a368ffb176adb411fc772ff3/research/perseo_20261124/et/f02/README.md
+F03,F03 · ETF,"Riesame della chat «Chiarimento su W21»",https://github.com/AM1975MA/Test/blob/e1935f7f0228bf373513d9e2702c21098f37e8b3/research/perseo_20261124/et/f03/README.md
+F04,F04 · ETF,"Calendari e verifica di H",https://github.com/AM1975MA/Test/blob/d4b959803f23a0782ff043c9c7da72eab299ebe0/research/perseo_20261124/et/f04/README.md
+F05,F05 · ETF,"Rendimenti elevati e vincoli di acquisto",https://github.com/AM1975MA/Test/blob/2ea2f22a3ff902483b13352d2ea78c8d8a553557/research/perseo_20261124/et/f05/README.md
+F06,F06 · ETF,"Rientri, stop e aumenti",https://github.com/AM1975MA/Test/blob/22f7a14da19625db0f5b3b339bec7fe608971ad9/research/perseo_20261124/et/f06/README.md
+F07,F07 · ETF,"Adattare l’esposizione",https://github.com/AM1975MA/Test/blob/ad1d9bf90bc958c2309d6aa5d4e7cbea2a842606/research/perseo_20261124/et/f07/README.md
+F08,F08 · ETF,"Adattare l’apprendimento",https://github.com/AM1975MA/Test/blob/48928ef148dfd044d9ffaf7ad3f850b2c130badd/research/perseo_20261124/et/f08/README.md
+F09,F09 · ETF,"Memoria e stallo relativo",https://github.com/AM1975MA/Test/blob/d036d936fc289d2da7687cd70c89b42395d70e1f/research/perseo_20261124/et/f09/README.md
+F10,F10 · ETF,"Ingresso e rientro settimanale",https://github.com/AM1975MA/Test/blob/a66d1b968a65af96366a4a0233548fcdfc03ab09/research/perseo_20261124/et/f10/README.md
+F11,F11 · ETF,"Nuove variabili e affidabilità",https://github.com/AM1975MA/Test/blob/baea5ba795e44cbda7deac6bf4107b335e41f7cb/research/perseo_20261124/et/f11/README.md
+F12,F12 · ETF,"Estremi e primi due ETF",https://github.com/AM1975MA/Test/blob/c67a5c97b78277032f6dc1e2dfa9817f2b452131/research/perseo_20261124/et/f12/README.md
+F13,F13 · ETF,"Rientro con conferma",https://github.com/AM1975MA/Test/blob/bd3465aa52e67c5c0105291a9a32b63d3038d3df/research/perseo_20261124/et/f13/README.md
+F14,F14 · ETF,"Regimi e lateralità",https://github.com/AM1975MA/Test/blob/61a5262e9ad027adcda09cbe3ac806d05a6403c8/research/perseo_20261124/et/f14/README.md
+F15,F15 · ETF,"Durata, ribassi e rientro",https://github.com/AM1975MA/Test/blob/c0f4d7ff91663237828397103a483e0aa8f6250f/research/perseo_20261124/et/f15/README.md
+F06D,F06D · ETF,"Origini della stagnazione prima del 2024",https://github.com/AM1975MA/Test/blob/ad1d9bf90bc958c2309d6aa5d4e7cbea2a842606/research/perseo_20261124/et/f06d/README.md
+F09B,F09B · ETF,"Estensione esplorativa sullo stallo relativo",https://github.com/AM1975MA/Test/blob/67aa38758069bfb92459a002905a98c94953bc2e/research/perseo_20261124/et/f09/PIANO_B.md
+F10B,F10B · ETF,"Estensione esplorativa sul rientro a 126 sedute",https://github.com/AM1975MA/Test/blob/9fb32911b8f0c1e990b45dec25a11e1ebc0f7dfe/research/perseo_20261124/et/f10/PIANO_B.md
+F23X,F23X · ETF,"Verifica successiva di calma e stallo insieme. Risultati X nella sintesi di F23",https://github.com/AM1975MA/Test/blob/e890569816581c9693f5ab1167cfc28dfa6e1900/research/perseo_20261124/et/f23/README.md
+W21-F23X,Perseo · Sintesi,Linea consolidata della chat su adattamento e stagnazione e costi di rotazione,https://github.com/AM1975MA/Test/blob/0043f4903c1c3f4278060dc1c630fcc4b7524a38/docs/perseo/LINEA_RICERCA.md#da-w21-a-f23x
