@@ -223,3 +223,5 @@ ALFY-02-EXPERIMENTAL,Alfy 02 sperimentale,72 confronti di segnale F2 senza promo
 F19,F19 · ETF,Rinvio dei cambi e 90 panieri con riduzione dei costi senza conferma del vantaggio,https://github.com/AM1975MA/Test/blob/65cf105048e6e7303e79de0fd536e818c269b555/research/perseo_20261124/et/f19/README.md
 ALFY-01G,Alfy 01G,Cinque soglie ADV21 G2. Un milione resta riferimento,https://github.com/AM1975MA/Test/blob/9c5bb2fff19d2c7fc963764118efbe0f075a8c25/research/perseo_20261124/et/alfy/g01/README.md
 ALFY-02B-EXPERIMENTAL,Alfy 02B sperimentale,48 confronti fra soglie senza promozioni,https://github.com/AM1975MA/Test/blob/9c5bb2fff19d2c7fc963764118efbe0f075a8c25/research/perseo_20261124/et/alfy/g01/README.md
+ALFY-01H,Alfy 01H,Importo degli ordini e iXLM su TR ed EU. Soglia invariata,https://github.com/AM1975MA/Test/blob/40d0e5eb03b6c4ae244791d41528819a7981e169/research/perseo_20261124/et/alfy/h01/README.md
+ALFY-02C-EXPERIMENTAL,Alfy 02C sperimentale,Confronti dopo i costi e concentrazione della selezione G2 su TR USA EU,https://github.com/AM1975MA/Test/blob/40d0e5eb03b6c4ae244791d41528819a7981e169/research/perseo_20261124/et/alfy/h01/README.md
