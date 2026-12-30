@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="it"><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alfy 01K · Gruppi e permanenza</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f3ed;color:#142e36;font:16px/1.48 system-ui,sans-serif;font-variant-numeric:tabular-nums}main{max-width:1070px;margin:auto;padding:26px 26px 45px}header{background:#102e36;color:#fff;padding:30px;border-radius:16px}header p{max-width:760px;margin:12px 0 0;color:#daebe4}h1{font-size:clamp(28px,5vw,47px);letter-spacing:-.04em;margin:12px 0 6px;line-height:1.04}small,.small{font-size:13px;color:#49616a}.sup{letter-spacing:.13em;text-transform:uppercase;font-size:12px;font-weight:720;color:#96dfce}b{font-weight:680}nav{display:flex;flex-wrap:wrap;gap:12px;margin:20px auto}label{flex:1;font-size:13px;font-weight:650}select{font:inherit;font-size:15px;display:block;width:100%;margin-top:5px;color:#102e36;border:1px solid #bdcbc6;background:white;padding:11px 6px;border-radius:7px}article{padding:21px 23px;border:1px solid #dfe4de;border-radius:12px;background:white;margin-bottom:14px;min-width:0}h2{font-size:20px;letter-spacing:-.018em;line-height:1.19;margin:0 0 9px}h3{font-size:15px;margin:18px 0 5px}p{margin:8px 0 0}.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.tiles article{padding:15px}.tiles b{font-size:clamp(24px,3vw,34px);display:block;letter-spacing:-.03em}.neg{color:#ad4425}.pos{color:#006958}.cols{display:grid;grid-template-columns:1fr 1fr;gap:14px}table{width:100%;border-collapse:collapse;font-size:14px}td,th{text-align:right;padding:8px 4px;vertical-align:middle;border-bottom:1px solid #e6e9e9}th{font-size:12px;color:#50666b}th:first-child,td:first-child{text-align:left;padding-left:0}tr:last-child td{border-bottom:0}.track{background:#e8efeb;height:10px;border-radius:5px;margin:6px 0 13px}.track div{height:100%;background:#16746a;border-radius:5px}.track.orange div{background:#b55330}.right{float:right}#note{margin:-3px 0 15px}.warn{border-left:4px solid #ca7735;padding:12px 16px;background:#fff2df;font-size:14px;margin:16px 0}.call{font-size:17px;font-weight:640;color:#153b43}a{color:#006958}summary{cursor:pointer}footer{margin-top:14px}section{margin-bottom:13px}.scroll{overflow:auto}#mark{letter-spacing:.02em;color:#ffcc87}
+@media(max-width:720px){main{padding:12px}header{padding:20px}label{flex:1 0 42%}.tiles{grid-template-columns:1fr 1fr}.cols{display:block}article{padding:16px}td,th{font-size:12px;padding:8px 3px}.tiles small{font-size:12px}.tiles article{margin:0;padding:12px}.tiles{margin-bottom:12px}.tiles b{font-size:26px}nav{margin:15px 0}#note{font-size:12px}.sup{font-size:10px}section{font-size:14px}}
+@media print{body{background:white}main{padding:0}article{break-inside:avoid}header{background:white;color:#142e36}header p,#mark,.sup{color:#142e36}select{border:0}}
+</style>
+<style>
+#rotation .track{height:8px}#rotation{font-size:14px}#tiles b{font-size:clamp(22px,3vw,30px)}td,th{font-variant-numeric:tabular-nums}tr.hl{background:#e8f4ee}a{overflow-wrap:anywhere}select{cursor:pointer}header small{color:#ebcfa3}summary{font-weight:640}details{margin-top:12px}#quotes{min-width:310px}#ranking{font-size:14px}#ranking b{font-size:16px}.controls{margin-top:18px}#timing{margin-top:14px}#netcost{padding-left:12px;border-left:3px solid #197a6d}h2 span{color:#007361}#rotation b{font-weight:600}.track div{transition:width .25s ease}#transactions th{white-space:normal}#tiles small{display:block}
+</style>
+<body><main>
+<header><div class="sup">Perseo &nbsp; / &nbsp; Alfy 01K &nbsp; / &nbsp; 30 dicembre 2026</div>
+<h1>Meno cambi, quanto resta?</h1>
+<p>Negli USA a cinque sedute il vantaggio lordo sui gruppi viene assorbito quasi interamente dai costi stimati. Nessuno dei dodici confronti principali supera la verifica statistica.</p>
+<p><small>02F sperimentale &nbsp; · &nbsp; ADV21 ≥ 1 milione &nbsp; · &nbsp; Fasi ufficiali 02 e 03 sospese</small></p></header>
+<nav>
+<label>Universo<select id="market"><option>USA</option><option>TR</option><option>EU</option></select></label>
+<label>Filtro<select id="view"><option>RESEARCH</option><option>STRESS</option></select></label>
+<label>Orizzonte<select id="h"><option value="5">5 sedute</option><option value="21">21 sedute</option></select></label>
+<label>Spread stimato<select id="mult"><option value="0.5">0,5 ×</option><option selected value="1">1 ×</option><option value="2">2 ×</option><option value="3">3 ×</option></select></label>
+</nav>
+<div id="note" class="small"></div>
+<div aria-live="polite">
+<div id="tiles" class="tiles"></div>
+<article><h2>Gruppi e permanenza contro momentum con permanenza</h2><p id="netcost"></p>
+<p class="small">Punti base medi per periodo su date complete per entrambi. Il selettore dello spread modifica solo il riquadro di sensibilità in alto. Gli altri risultati mantengono lo spread base e 1 unità per ordine su 1.000 per posizione.</p></article>
+<div class="cols"><article><h2><span>01</span> · Titoli sostituiti</h2>
+<p class="small">Quota media a ogni rinnovo, escluso il primo ingresso. Un riallineamento può costare anche quando il titolo resta.</p>
+<div id="rotation" class="controls"></div></article>
+<article><h2><span>02</span> · Che cosa cambia il netto</h2>
+<table id="transactions"><thead><tr><th>Confronto</th><th>N</th><th>Lordo</th><th>Δ costi</th><th>Netto</th></tr></thead><tbody id="versus"></tbody></table>
+<p class="small">A = Alfy per singolo ETF. C = priorità ai gruppi. M = momentum a 63 sedute. P = permanenza. Il primo metodo meno il secondo. Costi positivi indicano maggiore spesa.</p></article></div>
+<article><h2><span>03</span> · Dal punteggio ai dieci ETF</h2>
+<div id="ranking"></div><p class="small">Rank IC medio su rendimenti lordi. L’ordine completo premia prima un rappresentante per gruppo. Le ultime due misure correlano l’appartenenza ai dieci titoli con il rango dei rendimenti e hanno molti ex aequo. Le scale sono diverse.</p><p id="where"></p></article>
+<div class="cols"><article><h2><span>04</span> · Stabilità nel tempo</h2>
+<table><thead><tr><th>Periodo</th><th>Date</th><th>CP − MP</th></tr></thead><tbody id="periods"></tbody></table><p id="timing"></p>
+<p class="small">Storico da fine 2020 al 2 novembre 2026. Finestre del 2022–24 e del 2026 già incluse nello storico. L’estensione usa una coorte chiusa e riparte senza posizioni. Le varianti si sovrappongono.</p></article>
+<article><h2><span>05</span> · Spread vicino all’apertura</h2><div class="scroll"><table id="quotes"><thead><tr><th>Sede</th><th>ETF</th><th>AR</th><th>Mediana</th><th>Ridge</th></tr></thead><tbody id="books"></tbody></table></div>
+<p class="small">Errore assoluto medio in pb sulla seconda seduta, più basso è meglio. AR è la stima Abdi–Ranaldo. Mediana e Ridge sono calibrate sulla prima. Il filtro del modello e l’orizzonte non modificano il campione di costo.</p><p id="venue"></p></article></div>
+</div>
+<article><h2>Cosa possiamo concludere</h2><p>Su EU STRESS a 5 sedute la permanenza aggiunge 13,03 pb ad Alfy. È l’unico risultato secondario che supera la correzione sui 108 confronti. Contro il momentum con la stessa regola restano 0,58 pb, statisticamente inconcludenti.</p>
+<div class="warn"><b>Limiti decisivi</b> · Mancano versioni storiche certificate, tracciamento completo delle uscite e riconciliazione di distribuzioni e frazionamenti. Nessuna delle 12 verifiche documentali è chiusa. Nessuna operazione reale. I costi storici sono stime.</div>
+<details><summary>Metodo, controlli e perimetro</summary><p>Prezzi fino alla chiusura del segnale, esecuzione all’apertura successiva e uscita dopo H sedute. ADV21 in EUR per EU e TR, USD per USA. TR ricostruito su Xetra si sovrappone a EU. STRESS restringe l’universo ai controlli più severi del progetto. Ogni data conserva il titolo più liquido tra i cloni. I gruppi usano 63 sedute e soglia 0,80. La permanenza conserva il rango fino a 20, o 30 al primo rinnovo. Uscita immediata se inammissibile.</p>
+<p>Le 12 prove principali storiche usano differenze appaiate, intervallo nominale al 95%, errori Newey–West con tre ritardi e correzione Holm. I risultati ulteriori sono esplorativi. I due allarmi nominali sul rumore non si ripetono su 1.536 simulazioni indipendenti. Il test di conferma sul rumore riguarda la selezione e la permanenza.</p></details>
+<details><summary>Contaminazioni e correzioni</summary><p>Su 487 ETF USA, cinque raccordi sono esclusi. Le 3.856 aperture degli altri 482 sono entro lo 0,5% dalla seconda fonte. Restano 70 discordanze su 589 coppie ETF e data con distribuzione in almeno una fonte, incluse date successive alle uscite. EPI è verificato con WisdomTree. XESC risolve il collegamento al simbolo errato XUKS per LU0380865021. Il 18 dicembre in Europa solo una barra giornaliera era valida su 287. Le 37 ricostruzioni accettate non recuperano l’ultima settimana. Nessuna sostituzione nel test congelato.</p></details>
+</article><footer class="small">Perseo ETF · ALFY-01K e ALFY-02F EXPERIMENTAL · Aperture fino al 29 dicembre 2026, rilevazione europea degli spread fino al 30 dicembre.</footer>
+</main>
+<script>
+const data=@rows@,pairs=@pairs@,attr=@attr@,quotes=@quotes@,fixed=@fixed@;
+const $=id=>document.getElementById(id);
+const fmt=(x,n=2,sign=false)=>x==null?'—':(sign&&x>0?'+':'')+x.toLocaleString('it-IT',{minimumFractionDigits:n,maximumFractionDigits:n}).replace('-','−');
+const pb=x=>fmt(x,2,true),color=x=>x<0?'neg':'pos',tr=(a,k='')=>'<tr class="'+k+'">'+a.map(y=>'<td>'+y+'</td>').join('')+'</tr>';
+function draw(){
+ const m=$('market').value,v=$('view').value,h=+$('h').value,mul=+$('mult').value;
+ const ok=a=>a.market===m&&a.view===v&&a.H===h,r=data.find(ok);
+ const n=mul===1?r.net_CP_MP:r['spread_x'+String(mul).replace('.','_')];
+ $('note').textContent=m+' · '+v+' · '+h+' sedute · '+r.dates_CP_MP+' coppie complete su '+r.scheduled+' · '+(m=='USA'?'USD':'EUR');
+ $('tiles').innerHTML=[['Δ lordo · pb',r.gross_CP_MP],['Δ costi base · pb',r.cost_CP_MP],['Δ netto base · pb',r.net_CP_MP],['Netto a '+fmt(mul,1)+' × · pb',n]].map(([k,x],i)=>'<article><small>'+k+'</small><b class="'+(i==1?'':color(x))+'">'+pb(x)+'</b></article>').join('');
+ $('netcost').innerHTML='Nello storico il divario netto base è <b>'+pb(r.net_CP_MP)+' pb</b> con intervallo al 95% da '+pb(r.lo)+' a '+pb(r.hi)+' pb. La statistica t è '+fmt(r.t)+' e il valore p corretto è '+fmt(r.holm,3)+'. Sulle '+r.same_CP_MP_n+' date complete per tutti e sei i metodi il divario è '+pb(r.same_CP_MP)+' pb.';
+ const defs={A:'Alfy',AP:'Alfy con permanenza',C:'Gruppi',CP:'Gruppi con permanenza',M:'Momentum',MP:'Momentum con permanenza'};
+ $('rotation').innerHTML=Object.entries(defs).map(([k,name])=>'<b>'+name+'</b><span class="right">'+fmt(100*r['changes_'+k],1)+'%</span><div class="track '+(k[0]=='M'?'orange':'')+'"><div style="width:'+100*r['changes_'+k]+'%"></div></div>').join('');
+ $('versus').innerHTML=['A-M','AP-A','C-A','CP-C','MP-M','AP-MP','CP-MP'].map(k=>{const a=pairs.find(x=>ok(x)&&x.pair==k);return tr([k.replace('-',' − '),a.n,pb(a.gross),pb(a.cost),'<b class="'+color(a.mean)+'">'+pb(a.mean)+'</b>'],k=='CP-MP'?'hl':'')}).join('');
+ const a=k=>attr.find(x=>ok(x)&&x.measure==k).mean;
+ $('ranking').innerHTML='Segnale Alfy <b>'+fmt(r.ic_A,4,true)+'</b> &nbsp; · &nbsp; Forza dei gruppi <b>'+fmt(a('score'),4,true)+'</b> &nbsp; · &nbsp; Ordine completo <b>'+fmt(a('order'),4,true)+'</b> &nbsp; · &nbsp; Top 10 <b>'+fmt(a('selected'),4,true)+'</b> &nbsp; · &nbsp; Top 10 con permanenza <b>'+fmt(a('held'),4,true)+'</b>';
+ $('where').textContent='Il rappresentante più liquido di ciascun gruppo si colloca in media a '+pb(a('first_inside'))+' punti percentili dalla media del gruppo. I dieci ETF scelti si collocano a '+pb(a('selected_center'))+' punti dalla media dell’universo e a '+pb(a('held_center'))+' con permanenza. Diagnosi esplorativa.';
+ $('periods').innerHTML=tr(['Storico intero',r.dates_CP_MP,pb(r.net_CP_MP)],'hl')+[['2022–24','y2022_24'],['2026 fino al taglio','y2026'],['Estensione congelata','new'],['Recupero 18 dic.','repaired'],['Correzioni XESC ed EPI','corrected']].map(([key,id])=>tr([key,r[id+'_CP_MP_n'],pb(r[id+'_CP_MP'])])).join('');
+ $('timing').textContent=h==21?'Un solo periodo aggiuntivo. Senza rinnovo non si può misurare la permanenza.':'Solo sei intervalli aggiuntivi confrontabili. Il campione è retrospettivo e troppo corto per una conferma.';
+ const show=q=>tr([q.venue.replace('XETA-','').replace('XGAT-OTHR','Tradegate'),q.test,pb2(q.ar_mae),pb2(q.flat_mae),pb2(q.ridge_mae)]);
+ function pb2(x){return fmt(x,1)}
+ $('books').innerHTML=quotes.filter(q=>q.market==m).map(show).join('');
+ $('venue').textContent=m=='USA'?'Arca e Texas, 1 e 2 luglio. Alle 09:30:00 nessuna coppia ammissibile nella rilevazione. I prezzi successivi non sono eseguiti d’asta.':'Xetra e Tradegate, 29 e 30 dicembre. Campione ridotto dopo il recupero del 18. Con dati fermi al 16 dicembre la verifica sul libro ordinario Xetra copre '+fixed.find(q=>q.market==m&&q.venue=='XETA-CLOB').test+' ETF. Sono quotazioni successive all’asta.';
+}
+document.querySelectorAll('select').forEach(el=>el.onchange=draw);draw();
+</script></body></html>
