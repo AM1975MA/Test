@@ -1,0 +1,7 @@
+# Controllo aggiuntivo della liquidità Xetra
+
+Il 30 dicembre, durante la lettura delle intestazioni e delle prime righe degli 83 registri mensili, è emersa la disponibilità della colonna XLM. Decisione prima delle nuove stime di segnale. Usarla come confronto descrittivo indipendente dalla formula OHLC. Nessuna modifica dell'ammissione o del modello. XLM comprende spread e impatto del mercato per un ordine di andata e ritorno di 100.000 EUR. Le intestazioni e le note dei registri confermano la convenzione, anche nella [sintesi di Deutsche Börse](https://www.cashmarket.deutsche-boerse.com/resource/blob/4932298/70ee82844334678ac28f7e292854e05a/data/ETF-Facts-and-Figures-2025_en.pdf).
+
+Associare alla data di decisione l'ultimo mese con fine mese più 32 giorni di calendario non successiva a t, anzianità massima di 100 giorni, stesso ISIN. Usare EUR se dichiarato e, prima dell'introduzione della colonna, solo ISIN univoci nel registro di Xetra sul pannello in EUR. Escludere duplicati, importi assenti e non positivi. Esporre anche la copertura e una sensibilità alle sole righe in valuta esplicita. Un ritardo convenzionale non certifica l'orario di pubblicazione.
+
+Per il paniere e per i primi dieci del modello di interesse pubblicare costo mediano per lato stimato da OHLC e XLM separato, includendo il confronto fra nuovi ammessi e ETF mantenuti. Non sommare i due costi. Per gli USA la base non contiene un equivalente XLM. Nessun dato sul portafoglio dei sottostanti è desumibile direttamente dall'XLM.
