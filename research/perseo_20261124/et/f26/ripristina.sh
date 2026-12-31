@@ -24,4 +24,6 @@ unzip -qo "$A/Perseo_EQ17_dati.zip" 'conto_TR/assi.npz' 'conto_TR/barre.npz' -d 
 unzip -qo "$A/Perseo_F08.zip" 'f08/mercato.py'
 python3 -B f08/mercato.py tmp8/data orig sim8
 sha256sum --quiet -c f26/ingressi.sha256
+unzip -qo "$A/Perseo_F25.zip" "sim25/TR/stallo.npz"
+echo "dff9f3af2b797df28b42bbdab3ab357b131882f1c761ad9d7dd1ddc8d4b21bcf  sim25/TR/stallo.npz" | sha256sum --quiet -c -
 echo OK
