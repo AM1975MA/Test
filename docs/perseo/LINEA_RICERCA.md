@@ -1,5 +1,9 @@
 # Perseo ETF · Decisioni per componente
 
+**[ETF-RD-02 · Riesame storico di Test](https://github.com/AM1975MA/Test/blob/52ad9d88562ab66a7f9e79ded27e1b8d35b642c9/docs/perseo/riesame_totale/README.md) · 31 dicembre 2026.** Chat ETF «rivalutare tutti gli esperimenti». Estende ETF-RD-01 e conserva ETF-RD-G. [113 valutazioni](https://github.com/AM1975MA/Test/blob/52ad9d88562ab66a7f9e79ded27e1b8d35b642c9/docs/perseo/riesame_totale/Decisioni.md) e [261 ingressi](https://github.com/AM1975MA/Test/blob/52ad9d88562ab66a7f9e79ded27e1b8d35b642c9/docs/perseo/riesame_totale/Variabili.csv) separano selezione, rischio e valore del cambio. Momentum utile nella rosa V2, ampiezza e fasce in ET126. Nessun vantaggio netto autonomo dimostrato. Prima ricostruire F11 T → F12 F → F13 Z su TR. Alfy resta bloccata.
+
+Censimento di 506 rami a 499 revisioni, 2.755 testi indicizzati per contenuto e 1.009 allegati mirati. Le 818 chiavi di consultazione non contano esperimenti indipendenti. ET01–04 senza verbali individuali identificati, ET05–09 parziali. In [ET165](https://github.com/AM1975MA/Test/blob/52ad9d88562ab66a7f9e79ded27e1b8d35b642c9/docs/perseo/riesame_totale/ET165_sensibilita.csv) nessuna delle 27 aggiunte esclude zero nelle bande corrette. In [U92](https://github.com/AM1975MA/Test/blob/52ad9d88562ab66a7f9e79ded27e1b8d35b642c9/docs/perseo/riesame_totale/U92_33.csv) solo efficienza relativa 63 negli USA emerge dopo il controllo Perseo. Nessuna riapertura delle configurazioni chiuse.
+
 [Stato](STATO.md) · [Registro](REGISTRO.md) · [Indice per codice](INDICE_PROVE.csv) · [Versione completa fino a ET190](https://github.com/AM1975MA/Test/blob/a7c6b78a20b98de3e2465d5606d1c4a493b08d99/docs/perseo/LINEA_RICERCA.md)
 
 ## Direzione vigente dopo F26-X e ALFY-01M-R
