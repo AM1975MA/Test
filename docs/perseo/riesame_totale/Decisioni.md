@@ -1,6 +1,6 @@
 # ETF-RD-02 · Valutazioni motivate
 
-111 confronti e decisioni, anche su più esperimenti per voce. I risultati restano associati alle finestre originali. I collegamenti finali di ogni scheda aprono rapporti, codice o dati alla revisione esaminata. Le ipotesi chiuse sono le configurazioni indicate. [Lettura e metodi](README.md) · [Tabella](Valutazioni.csv)
+113 confronti e decisioni, anche su più esperimenti per voce. I risultati restano associati alle finestre originali. I collegamenti finali di ogni scheda aprono rapporti, codice o dati alla revisione esaminata. Le ipotesi chiuse sono le configurazioni indicate. [Lettura e metodi](README.md) · [Tabella](Valutazioni.csv)
 
 ### 01 · Titanium · riferimento
 
@@ -772,7 +772,17 @@ ET67–69 rettificano l’orizzonte del vantaggio e restano fragili. Filtro di d
 
 [Fonte 1](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/et67/README.md) · [Fonte 2](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/et70/README.md) · [Fonte 3](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/et73/README.md)
 
-### 78 · ET80B
+### 78 · ET79 · LASSO
+
+**L’assenza di differenza equivale a una conferma del ranking?**
+
+Tutti i 60 vettori di coefficienti sono nulli. A pari punteggio si eredita ORIG. Correggendo la scala si attivano tre trimestri su venti in EU, errore −0,11% contro zero e coppia −0,29 pp mensili.
+
+**Integrità** · Il rendimento identico è una conseguenza dello spareggio. Non conta come conferma da un secondo modello. Delle 92 inversioni d’ordine di Ridge solo 44 favoriscono il nuovo primo.
+
+[Fonte 1](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/et79/README.md)
+
+### 79 · ET80B
 
 **La Ridge seleziona davvero una nuova coppia?**
 
@@ -782,7 +792,7 @@ Piani completi 166. La coppia integrale coincide sempre con ORIG, pur variando l
 
 [Fonte 1](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/et79/README.md) · [Fonte 2](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/docs/perseo/esperimenti/2026-12-16_ET80B-82B_v1.md) · [Fonte 3](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/et79/out/ablation_summary.csv)
 
-### 79 · ET84–89
+### 80 · ET84–89
 
 **Fondi simili e dimezzamento preventivo**
 
@@ -792,7 +802,7 @@ La variante sui simili non è ammessa. Il filtro dei casi gravi intercetta 7 su 
 
 [Fonte 1](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/et84/README.md) · [Fonte 2](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/et87/README.md)
 
-### 80 · ET90 e 126
+### 81 · ET90 e 126
 
 **Probabilità di estremi e intervalli all’80%**
 
@@ -802,7 +812,7 @@ La variante sui simili non è ammessa. Il filtro dei casi gravi intercetta 7 su 
 
 [Fonte 1](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/et90/README.md) · [Fonte 2](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/et126/README.md)
 
-### 81 · ET93–101
+### 82 · ET93–101
 
 **Concentrare sui vincitori o tenere il titolare?**
 
@@ -812,7 +822,7 @@ Nei 42 piani modificati 14 forti vincitori ricevono più peso, altri 12 meno. ET
 
 [Fonte 1](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/et93/README.md) · [Fonte 2](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/et96/README.md) · [Fonte 3](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/et99/README.md)
 
-### 82 · ET102–104
+### 83 · ET102–104
 
 **Quanto aggiunge il segnale oltre l’azione meccanica?**
 
@@ -822,7 +832,7 @@ USA +4,75 pp di CAGR sul riferimento, ma una regola meccanica ne produce già +3
 
 [Fonte 1](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/et102/README.md)
 
-### 83 · ET105–110
+### 84 · ET105–110
 
 **Filtro prudente o confronto simmetrico dei candidati?**
 
@@ -832,7 +842,7 @@ ET105 esclude 33/34 sfidanti forti e rinuncia a 27 cambi convenienti. La simmetr
 
 [Fonte 1](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/et105/README.md) · [Fonte 2](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/et108/README.md)
 
-### 84 · ET111–117
+### 85 · ET111–117
 
 **È meglio cambiare solo in parte?**
 
@@ -842,7 +852,7 @@ La quota variabile batte il cambio integrale nel conto base su date comuni nelle
 
 [Fonte 1](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/et111/README.md) · [Fonte 2](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/et114/README.md)
 
-### 85 · ET141
+### 86 · ET141
 
 **La distanza di Wasserstein è informazione aggiuntiva?**
 
@@ -852,7 +862,7 @@ Migliora nelle tre aree se manca la velocità. Nessun vantaggio robusto nel mode
 
 [Fonte 1](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/et141/README.md)
 
-### 86 · ET144 e 156
+### 87 · ET144 e 156
 
 **Perché il previsore si indebolisce in testa alla graduatoria?**
 
@@ -862,7 +872,7 @@ La graduatoria R concentra gli estremi. Già nella rosa dei primi 50 il discrimi
 
 [Fonte 1](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/et144/README.md) · [Fonte 2](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/et156/README.md)
 
-### 87 · ET165 · partecipazione
+### 88 · ET165 · partecipazione
 
 **Quante famiglie del gruppo battono il mercato a cinque sedute?**
 
@@ -872,7 +882,7 @@ Ricalcolo da aggregati salvati. AUC tra gruppi EU 0,5011→0,5221, USA 0,4672→
 
 [Fonte 1](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/et165/README.md)
 
-### 88 · ET165 · PCA
+### 89 · ET165 · PCA
 
 **Componenti comuni al livello o in variazione oltre la diffusione?**
 
@@ -882,7 +892,17 @@ Nessun vantaggio robusto nel confronto primario corretto sui sei casi. Il dettag
 
 [Fonte 1](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/et165/README.md)
 
-### 89 · ET184
+### 90 · ET165 · controverifica RD-02
+
+**La partecipazione a cinque sedute dipende da un solo mese o dalla ricerca fra ingressi?**
+
+In EU Δ AUC +0,02105. Omettendo a turno uno dei 34 rinnovi la stima varia da +0,01713 a +0,02592. Intervallo con correzione per 27 confronti e blocchi di tre mesi [−0,00407, +0,04883].
+
+**Limite** · Il punto stimato sopravvive alle singole omissioni, la precisione è insufficiente dopo molteplicità. Sensibilità post hoc su risultati già osservati. Script e tabella ET165_sensibilita in questa cartella.
+
+[Fonte 1](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/et165/README.md) · [Fonte 2](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/et165/ablation_EU.csv)
+
+### 91 · ET184
 
 **Quale modello vince dopo aver confrontato tutti i candidati?**
 
@@ -892,7 +912,7 @@ Nessun vantaggio robusto nel confronto primario corretto sui sei casi. Il dettag
 
 [Fonte 1](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/et184/README.md) · [Fonte 2](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/docs/perseo/DIREZIONE_ETF_20261231.md)
 
-### 90 · ET198–199
+### 92 · ET198–199
 
 **Un veto di liquidità migliora la selezione?**
 
@@ -902,7 +922,7 @@ L resta il confronto di capienza. Sostituzione automatica e veto adattivo non su
 
 [Fonte 1](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/et198/README.md)
 
-### 91 · ET206-R e L
+### 93 · ET206-R e L
 
 **Il conto regge al cambio di simulatore?**
 
@@ -912,7 +932,7 @@ L resta il confronto di capienza. Sostituzione automatica e veto adattivo non su
 
 [Fonte 1](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/et206/README.md) · [Fonte 2](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/et206l/README.md)
 
-### 92 · ET209
+### 94 · ET209
 
 **La decorrelazione merita di cambiare il secondo ETF?**
 
@@ -922,7 +942,7 @@ Su TR a 50/50 e rischio iniziale uguale il nuovo secondo ETF perde in 60 panieri
 
 [Fonte 1](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/et209/README.md)
 
-### 93 · L04P14–15
+### 95 · L04P14–15
 
 **Forza di cluster e segno a due sedute**
 
@@ -932,7 +952,7 @@ Componente distinta di forza relativa peggiora la probabilità del segno a due s
 
 [Fonte 1](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/l04p14/README.md) · [Fonte 2](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/l04p15/README.md)
 
-### 94 · L04P17
+### 96 · L04P17
 
 **Perché il settimanale sembra migliore?**
 
@@ -942,7 +962,7 @@ TR accuratezza bilanciata 47,05→57,66% con chiusure di fine settimana, a penal
 
 [Fonte 1](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/l04p17/README.md)
 
-### 95 · EQ13–18
+### 97 · EQ13–18
 
 **Selezione, gestione o rettifica del dato?**
 
@@ -952,7 +972,7 @@ Il ponte fra X e le coppie U109 riconduce buona parte del vantaggio alla selezio
 
 [Fonte 1](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/equity/eq13/README.md) · [Fonte 2](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/equity/eq16/README.md) · [Fonte 3](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/equity/eq17/README.md) · [Fonte 4](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/equity/eq18/README.md)
 
-### 96 · EQ19
+### 98 · EQ19
 
 **Trasferire il ranking USA su TR?**
 
@@ -962,7 +982,7 @@ Un solo requisito economico su quattro. Con ritardo e costo insieme 45 vittorie 
 
 [Fonte 1](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/equity/eq19/README.md)
 
-### 97 · W01
+### 99 · W01
 
 **Quanto vale il 33% riprodotto?**
 
@@ -972,7 +992,7 @@ U-A replica il 33,00% sui piani storici. Non stabilisce un rendimento minimo tra
 
 [Fonte 1](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/w01/README.md) · [Fonte 2](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/et206l/README.md)
 
-### 98 · W21–22
+### 100 · W21–22
 
 **Quale strato del conto penalizza TR?**
 
@@ -982,7 +1002,7 @@ Su D la taratura di capitale e pesi costa 3,32 pp e quella degli stop 5,12. Insi
 
 [Fonte 1](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/w21/README.md) · [Fonte 2](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/w22/README.md)
 
-### 99 · W36–37
+### 101 · W36–37
 
 **Calibrare il valore di intervento o la dimensione?**
 
@@ -992,7 +1012,7 @@ Nessuna delle 19 nuove regole W36 passa. In W37 togliere il contributo di un int
 
 [Fonte 1](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/w36/README.md) · [Fonte 2](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/w37/README.md)
 
-### 100 · F11–F13 · secondo ciclo
+### 102 · F11–F13 · secondo ciclo
 
 **Che cosa sostiene il riferimento Z?**
 
@@ -1002,7 +1022,7 @@ Riconciliati i conti F11 e le coppie F12. Nella metrica sui 44 mesi ordinari TR 
 
 [Fonte 1](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/f11/README.md) · [Fonte 2](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/f12/README.md) · [Fonte 3](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/f13/README.md)
 
-### 101 · F23 e F24
+### 103 · F23 e F24
 
 **Condizionare allo stallo o scegliere direttamente?**
 
@@ -1012,7 +1032,7 @@ X recupera cinque delle 21 sedute richieste e nasce dopo l’esame di E. F24 ide
 
 [Fonte 1](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/f23/README.md) · [Fonte 2](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/f24/README.md)
 
-### 102 · F25
+### 104 · F25
 
 **Una stima del beneficio netto seleziona cambi utili?**
 
@@ -1022,7 +1042,7 @@ Tutte le 51 alternative valutabili nel caso TR sono negative già prima del marg
 
 [Fonte 1](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/f25/README.md)
 
-### 103 · F26 e F26-X
+### 105 · F26 e F26-X
 
 **Fissare prima la lista cambia l’esito?**
 
@@ -1032,7 +1052,7 @@ TR c1 stallo 2022–24 O 366 sedute e B 279. CAGR 39,10% e 38,92%. In E nei 14 c
 
 [Fonte 1](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/f26/README.md) · [Fonte 2](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/docs/perseo/DIREZIONE_ETF_20261231.md)
 
-### 104 · Alfy 00–01E
+### 106 · Alfy 00–01E
 
 **Storici, anagrafica e soglia di liquidità**
 
@@ -1042,7 +1062,7 @@ TR c1 stallo 2022–24 O 366 sedute e B 279. CAGR 39,10% e 38,92%. In E nei 14 c
 
 [Fonte 1](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/alfy/b01/README.md) · [Fonte 2](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/alfy/c01/README.md) · [Fonte 3](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/alfy/d01/README.md) · [Fonte 4](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/alfy/e01/README.md)
 
-### 105 · Alfy · duplicati
+### 107 · Alfy · duplicati
 
 **Momentum e reversal sono due sorgenti?**
 
@@ -1052,7 +1072,7 @@ Nel codice rev5 equivale al negativo di mom5 prima del rango. Con rango simmetri
 
 [Fonte 1](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/alfy/src/features.py)
 
-### 106 · Alfy 01F–H
+### 108 · Alfy 01F–H
 
 **Allentare ADV21 migliora il segnale?**
 
@@ -1062,7 +1082,7 @@ Le alternative di liquidità non migliorano in modo affidabile il Rank IC del ri
 
 [Fonte 1](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/alfy/f01/README.md) · [Fonte 2](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/alfy/g01/README.md) · [Fonte 3](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/alfy/h01/README.md)
 
-### 107 · Alfy 01I
+### 109 · Alfy 01I
 
 **Perché gli USA settimanali sono instabili?**
 
@@ -1072,7 +1092,7 @@ Nel paniere originario compaiono esposizioni multiple. Le settimane con spread d
 
 [Fonte 1](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/alfy/i01/README.md)
 
-### 108 · Alfy 01J
+### 110 · Alfy 01J
 
 **Dove risiede il segnale USA a cinque sedute?**
 
@@ -1082,7 +1102,7 @@ IC 0,03988 su 290 date, di cui 0,03491 fra gruppi e 0,00497 entro. Differenza p 
 
 [Fonte 1](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/alfy/j01/README.md)
 
-### 109 · Alfy 01K–L
+### 111 · Alfy 01K–L
 
 **La scelta per gruppo paga la sostituzione?**
 
@@ -1092,7 +1112,7 @@ USA 5 sedute K +9,88 pb lordi contro momentum a pari permanenza, −0,42 netti s
 
 [Fonte 1](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/alfy/k01/README.md) · [Fonte 2](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/alfy/l01/README.md)
 
-### 110 · Alfy 01M
+### 112 · Alfy 01M
 
 **Il motore supera il controllo negativo?**
 
@@ -1102,7 +1122,7 @@ IC 5 iniziale p Holm 0,04704, aggregato 1. Sharpe 21 replica p Holm 0,00240 e ag
 
 [Fonte 1](https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/alfy/m01/README.md)
 
-### 111 · ETF-RD-G
+### 113 · ETF-RD-G
 
 **Un cambio di primo equivale a rotazione?**
 
