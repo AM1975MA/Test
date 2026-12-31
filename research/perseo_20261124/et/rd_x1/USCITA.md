@@ -1,0 +1,5 @@
+# X1 · Verifica separata di liquidazione
+
+31 dicembre 2026. Dopo la replica di Z risultano 79 percorsi con richieste di vendita pendenti alla fine sui 372 esaminati. Il conto F13 è valutato all’apertura. Non rappresenta l’incasso di una liquidazione. Aggiunta diagnostica, senza cambiare X, criteri o campione.
+
+Per Z, X, C, I, D e indice ricostruire il portafoglio di vigilia prima delle ultime cinque aperture incluse nel campione. Sospendere la strategia e vendere le quote già in essere in quelle cinque aperture, con commissioni e partecipazione originarie. Alternativa prudente al massimo 1% in tutti gli scenari. Vincolo di volume aggregato per titolo e giorno. Nessun prezzo successivo alla chiusura del campione. Riportare il contante, i diritti a dividendi maturati tenuti separati, il valore residuo a mercato e la percentuale non liquidata. Ripetere a ogni fine ciclo, partendo ogni volta dal conto storico, per non scegliere la data in base all’esito. Contare aperture mancanti e dare separatamente la sensibilità a un prezzo su quotazione temporaneamente assente. I tentativi non sono investimenti indipendenti né un meccanismo per selezionare la variante.
