@@ -1,0 +1,5 @@
+H,incremento,bande_positive,bande,anni_min,fasi_min,supera
+5,anno,3,6,-0.00028895572801,3.0402859804e-05,False
+5,completo,2,6,-2.8386446009e-05,-0.00014555408667,False
+21,anno,4,6,0.00082594445849,0.00012212043656,False
+21,completo,6,6,0.00056143869676,9.679261759e-05,True

@@ -1,0 +1,7 @@
+area,H,periodi,segno,rendimento,eccesso,condizionato,vs_annuo,vs_vol
+TR,5,1,True,False,True,True,False,False
+EU,5,3,False,False,True,True,False,False
+USA,5,3,False,False,True,True,False,False
+TR,21,1,True,False,False,False,False,False
+EU,21,3,False,False,True,True,False,False
+USA,21,3,False,False,True,True,False,False

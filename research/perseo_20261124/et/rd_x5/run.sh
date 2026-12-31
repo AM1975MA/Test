@@ -36,3 +36,6 @@ prob=$!
 python3 x5/residui.py
 wait "$prob"
 python3 x5/attribuzione.py
+python3 x5/ampiezza.py
+python3 x5/verifica.py
+python3 x5/controlli.py
