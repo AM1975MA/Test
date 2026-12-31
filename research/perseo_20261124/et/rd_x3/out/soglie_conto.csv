@@ -1,0 +1,13 @@
+area,scenario,capitale,contro_B,contro_4,dd,senza3
+TR,c1,False,False,True,True,False
+TR,c2,False,False,False,True,False
+TR,s1,False,False,False,True,False
+TR,s2,False,True,False,True,False
+EU,c1,True,True,False,True,False
+EU,c2,False,False,False,True,False
+EU,s1,True,True,False,True,False
+EU,s2,False,True,False,True,False
+USA,c1,False,False,True,True,False
+USA,c2,False,False,True,True,False
+USA,s1,False,False,True,True,False
+USA,s2,False,False,True,True,False

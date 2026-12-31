@@ -1,0 +1,7 @@
+area,insieme,gruppi,livelli,gruppi_positivi,p_sotto_simmetria
+EU,primario,anno,3,3,0.25
+EU,primario,evento,7,4,0.3125
+TR,esclusi_comuni,anno,3,3,0.25
+TR,esclusi_comuni,evento,7,5,0.109375
+TR,primario,anno,3,3,0.25
+TR,primario,evento,7,5,0.125

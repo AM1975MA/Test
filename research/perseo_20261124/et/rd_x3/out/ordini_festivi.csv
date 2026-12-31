@@ -1,0 +1,17 @@
+area,scenario,periodo,ordini,giorni,ridotti_o_assenti
+TR,c1,festivo,35,11,5
+TR,c1,altro,1067,456,173
+TR,c2,festivo,24,7,5
+TR,c2,altro,1050,445,168
+TR,s1,festivo,51,21,18
+TR,s1,altro,2023,924,636
+TR,s2,festivo,39,18,16
+TR,s2,altro,1978,903,614
+EU,c1,festivo,26,11,2
+EU,c1,altro,811,348,96
+EU,c2,festivo,30,11,3
+EU,c2,altro,844,362,101
+EU,s1,festivo,44,21,11
+EU,s1,altro,1444,726,349
+EU,s2,festivo,48,23,11
+EU,s2,altro,1491,756,351
