@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="it"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Perseo · Quanto si può liquidare?</title>
+<style>
+*{box-sizing:border-box} body{margin:0;background:#f4f3ef;color:#172e35;font:16px/1.53 system-ui,sans-serif;font-variant-numeric:tabular-nums} main,header>div{max-width:1120px;padding:24px;margin:auto}header{background:#112e37;color:white}header>div{padding-block:29px}h1{font:500 clamp(31px,5vw,53px)/1.07 Georgia;letter-spacing:-.03em;margin:19px 0 15px}p{margin:10px 0} header p{max-width:780px;color:#dce7e6}.over,small,label{font-size:12px;letter-spacing:.055em;font-weight:650} .over{color:#90e2d5;text-transform:uppercase}.warn{color:#ffd799} .ctl,.cards,.legend{display:flex;flex-wrap:wrap;gap:12px}.ctl label{flex:1;min-width:145px}select,button{border:1px solid #ccd9d7;border-radius:8px;background:#fff;color:#143a41;font:500 15px system-ui;padding:10px 8px;cursor:pointer}select{width:100%;margin-top:5px}button:hover{background:#dff5ee}.cards{margin:20px auto}.cards>div{flex:1;min-width:155px;border-top:3px solid #126c6b;background:white;padding:13px;border-radius:4px 4px 12px 12px}.cards b{display:block;font-size:clamp(20px,3vw,30px);letter-spacing:-.05em}.cards span, .note{font-size:14px;color:#49626b}.box,details{padding:21px 24px;border:1px solid #dfe6e3;background:white;border-radius:15px;margin-top:17px}h2{font-size:22px;letter-spacing:-.025em;margin:0 0 8px}h3{font-size:16px;margin:17px 0 6px}.legend{align-items:center;font-size:14px;justify-content:space-between}.legend strong{color:#097369}.legend b{color:#56637b}svg{display:block;width:100%;overflow:visible;margin:12px 0}input{width:100%;accent-color:#007966}.hint{border-left:4px solid #cc8422;padding:11px 15px;background:#fff7e6;margin:14px 0;font-size:15px}.scroll{overflow:auto}table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:14px}td,th{padding:11px 9px;border-bottom:1px solid #e8efec;text-align:right}th{font-size:12px;color:#46606a} td:first-child, th:first-child{text-align:left}tr.act{background:#e2f5ee}tr.ref{background:#edf1f8}summary{cursor:pointer;font-weight:bold}footer{font-size:13px;padding:20px 0;color:#3b5b67}a{color:#0a6767}#snap{background:#eff7f5;padding:12px;border-radius:8px} .positive{color:#08685a}.negative{color:#a63619}
+@media(max-width:600px){main,header>div{padding:15px}.box,details{padding:14px}.cards,.ctl{gap:7px}.cards>div{min-width:44%;padding:10px}.ctl label{min-width:45%;letter-spacing:0}select{font-size:14px}h2{font-size:19px}body{font-size:15px}td:first-child,th:first-child{position:sticky;left:0;background:#f3f6f5}svg{margin:0}}@media print{details>*{display:block!important}.box,.cards{break-inside:avoid}header{color:#123;background:white}header p,.over,.warn{color:#16454c}button,input{display:none}}
+</style>
+<header><div><div class="over">PERSEO &nbsp; / &nbsp; ETF-RD-X1 · X2 &nbsp; / &nbsp; 31 DIC 2026</div>
+<h1>Quanto si può liquidare?</h1>
+<p>Un limite agli acquisti riduce il capitale bloccato negli ETF difficili da vendere. Su TR migliora il saldo nelle due simulazioni ordinarie, ma perde terreno in entrambe le prove di stress.</p><div class="over warn" style="margin-top:18px">Ricerca storica · Nessuna variante promossa</div></div></header>
+<main>
+<noscript>Attiva JavaScript nel browser per esplorare i conti. Nel file ZIP trovi il rapporto leggibile anche senza JavaScript.</noscript>
+<div class="ctl">
+<label>Mercato<select id="m"><option>TR</option><option>USA</option><option>EU</option></select></label>
+<label>Scenario<select id="s"><option value="c1">c1 · ordinario +1</option><option value="c2">c2 · ordinario +2</option><option value="s1">s1 · stress +1</option><option value="s2">s2 · stress +2</option></select></label>
+<label>Confronto con Z<select id="k"><option value="Y">Y · acquisti limitati</option><option value="X">X · replica liquida</option><option value="C">C · cassa</option><option value="I">I · indice in parte</option><option value="D">D · quattro titoli</option><option value="ETF">ETF · solo indice</option></select></label>
+<label>Volume per liquidare<select id="l"><option value="originale">Come nello scenario</option><option value="1pct">Sempre 1%</option></select></label></div>
+<p class="note" id="cond"></p><div id="cards" class="cards"></div>
+<div class="hint" id="init"></div>
+<section class="box"><div class="legend"><h2 id="plotTitle">I percorsi</h2><select style="width:auto" id="metric"><option value="nav">Patrimonio continuo</option><option value="cassa">Contante dopo 5 sedute</option><option value="residuo_pct">Quota invenduta (%)</option></select></div>
+<div class="legend"><b>▬ Z · riferimento</b><strong id="serie"></strong></div><div id="chart"></div>
+<label for="t">Scegli una fine mese</label><input id="t" type="range" min="0" max="81" value="81"><div id="snap"></div>
+<p class="note">Ogni uscita ipotetica parte dal conto cinque aperture prima della data di valutazione, inclusa l’ultima. Si sospendono gli acquisti. La cassa esclude dividendi maturati e titoli invenduti. I punti di liquidazione sono esperimenti separati.</p></section>
+<section class="box"><h2>Le sette alternative a confronto</h2><div class="scroll" id="cmp"></div><p class="note">Performance prima delle imposte. Volatilità su rendimenti logaritmici, Sharpe su rendimenti semplici con tasso zero, 252 sedute. Il calo massimo è misurato alle aperture. I costi riportati sommano gli oneri espliciti del simulatore, con lo scarto degli stop incluso nei prezzi.</p><button id="dl">Esporta confronto CSV</button></section>
+<section class="box"><h2>Dove si perde capacità</h2><p id="effect"></p><div class="scroll" id="side"></div>
+<p class="note">Quattro conti Z con ritardo, costi e scarto sugli stop identici. Cambia la frazione di volume ammessa per ciascun lato. Gli importi sono saldi finali simulati.</p>
+<h3>Liquidazione entro cinque sedute</h3><div id="liq" class="scroll"></div><p class="note">La capienza giornaliera imposta è un’ipotesi. La quantità effettivamente disponibile sul broker ai prezzi simulati resta da documentare.</p></section>
+<section class="box"><h2>Quanto regge il vantaggio</h2><div id="tests"></div><div class="scroll" id="year"></div><p class="note">Il ciclo di ottobre 2026 termina alla prima apertura di novembre. Il 2026 copre dieci mesi. La banda simultanea al 95% comprende i quattro scenari dello stesso confronto. La dipendenza fra sottoinsiemi esclude un’interpretazione come esperimenti indipendenti.</p></section>
+<section class="box"><h2>La pista da verificare su dati nuovi</h2>
+<p>In G3 la regola W sostituisce tutto il titolo difficile da comprare quando ne trova uno molto simile, con capacità sufficiente. Altrimenti mantiene il titolo originario. X invece ne taglia la quota e può lasciare parte del conto in liquidità.</p>
+<div id="wcomp" class="scroll"></div><p class="note">Risultati di G3 importati dal ramo di ricerca. Le bande riguardano il vantaggio medio mensile rispetto a Z, in punti base, con blocchi di sei mesi e 72 mesi per l’inferenza. I saldi coprono tutti gli 82 mesi. I confronti sono correlati.</p>
+<p>Su TR il vantaggio di W rispetto a Z aumenta di 8,14–10,99 punti logaritmici passando dal 10% all’1% del volume, a parità di altre condizioni. In 12 simulazioni TR su 16 W perde il vantaggio o resta sotto Z dopo aver tolto i tre mesi più favorevoli. In USA ed EU la relazione con il limite di volume cambia segno.</p>
+<p><b>Decisione</b> · Conservare Z come confronto. Registrare W in parallelo su quotazioni nuove, rilevando la quantità realmente eseguibile su ciascun lato. Nessun impiego di capitale sulla base di questi test.</p></section>
+<details open><summary>Come leggere i portafogli</summary>
+<p><b>Z</b> segue le posizioni congelate di F13 e la sua ripartizione tra parte attiva e indice. Le difese e la disponibilità di cassa precedono ogni acquisto.</p>
+<p><b>X</b> fissa all’ingresso la frazione copribile in cinque sedute all’1% del volume mediano. Per l’eccesso cerca un ETF liquido che dimezzi almeno l’errore quadratico rispetto alla cassa nelle 63 sedute anteriori. Se manca, resta in cassa. <b>C</b> lascia sempre l’eccesso in contanti. <b>I</b> lo assegna all’indice.</p>
+<p><b>D</b> distribuisce la parte attiva sui quattro titoli con peso medio maggiore nei 30 sottoinsiemi. <b>ETF</b> compra l’indice con il margine del 5% usato dal motore. <b>Y</b> limita gli acquisti alla capienza osservata nelle ultime cinque sedute concluse, al netto delle quote detenute. Lascia invariate le regole di uscita.</p></details>
+<details><summary>Controlli e vincoli di lettura</summary>
+<p>Su 372 conti Z i saldi e i 414.603 movimenti coincidono con l’archivio. I controlli sintetici hanno superato le soglie prefissate. Nella verifica aggiuntiva su 1.536 cammini a 21 sedute, lo Sharpe lordo vale −0,011 con p pari a 0,561.</p>
+<p>Le serie di TR sono nominali e i dividendi maturati restano separati. USA ed EU usano serie rettificate. Il catalogo retrospettivo non prova la disponibilità storica sul broker. Su EU si osservano aperture mancanti per posizioni detenute. Le analisi dipendono dai piani ereditati. Nessun periodo è indipendente dalla ricerca precedente.</p>
+<p>I 13 mesi forti sono definiti a posteriori dal rendimento di H almeno pari al 10%. Sono solo un controllo. Il limite di un milione di scambi medi in 21 giorni riguarda i sostituti di X. Alfy resta sospesa.</p></details>
+<footer>Perseo · 2 gennaio 2020 – 2 novembre 2026 · Dati incorporati, consultazione locale. <a href="https://github.com/AM1975MA/Test/blob/fd40dc45b53fce18266719a463ef0ef2a378a951/research/perseo_20261124/et/rd_x1/PIANO.md">Protocollo X1</a> · <a href="https://github.com/AM1975MA/Test/blob/317217908d70ebcc4dba87f2c40dab8f8f6911f5/research/perseo_20261124/et/rd_x1/X2.md">Protocollo X2</a></footer>
+</main>
+<script>
+const data=___DATA___;
+const el=id=>document.getElementById(id),nf=(v,n=2)=>Number(v).toLocaleString('it-IT',{minimumFractionDigits:n,maximumFractionDigits:n}),pct=v=>nf(v)+'%',sig=v=>(v>0?'+':'')+pct(v),keys=['Z','Y','X','C','I','D','ETF'],titles={Z:'Riferimento',Y:'Acquisti limitati',X:'Replica liquida',C:'Cassa',I:'Indice in parte',D:'Quattro titoli',ETF:'Solo indice'};
+let file=''
+function table(id,head,rows,k){
+ el(id).innerHTML='<table><thead><tr>'+head.map(s=>'<th>'+s+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr class="'+(r[0]===k?'act':r[0]==='Z'?'ref':'')+'">'+r.map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
+}
+function render(){
+ let [m,s,k,l,t,metric]=['m','s','k','l','t','metric'].map(i=>el(i).value);t=+t;
+ const pick=r=>r.area===m&&r.scenario===s,cmp=data.confronti.filter(pick),get=v=>cmp.find(r=>r.regola===v),liq=v=>data.liquidazione.find(r=>pick(r)&&r.regola===v&&r.limite===l),a=get(k),z=get('Z'),w=data.warm.find(pick),u=m==='USA'?'$':'€',money=n=>nf(n,0)+' '+u;
+ const fmt=v=>'<span class="'+(v>0?'positive':'negative')+'">'+sig(v)+'</span>';
+ el('cond').textContent='10.000 '+u+' iniziali · '+s[1]+' sedut'+(s[1]==1?'a':'e')+' di ritardo · 1 '+u+' per ordine + '+(s[0]==='c'?'15 pb per lato · limite 10% · stop 10 pb':'30 pb per lato · limite 1% · stop 50 pb');
+ el('cards').innerHTML=[['Saldo '+k,money(a.finale),'Z · '+money(z.finale)],['CAGR '+k,pct(a.cagr),'Z · '+pct(z.cagr)],['Calo massimo '+k,pct(a.dd),'Z · '+pct(z.dd)],['Residuo medio '+k,pct(liq(k).residuo_medio_pct),'Z · '+pct(liq('Z').residuo_medio_pct)]].map(r=>'<div><small>'+r[0]+'</small><b>'+r[1]+'</b><span>'+r[2]+'</span></div>').join('');
+ el('init').innerHTML='<b>Controllo dell’avvio di Y · '+m+'</b> &nbsp; Nel test originario Y cambia il saldo rispetto a Z del '+sig(get('Y').relativo)+'. '+(m==='TR'?'Ripetendo Z finché sono disponibili cinque limiti completi':'Con le cinque sedute anteriori al campione')+' la differenza diventa <b>'+sig(w.relativo)+'</b>.'+(w.archivio_identico?' Coincidono anche gli ordini.':'')+' Le curve mostrano la versione originaria.';
+ let cu=v=>data.curve[m+v+s],f=metric==='nav'?'nav':l+metric,vv=[cu('Z')[f],cu(k)[f]],mx=Math.max(...vv.flat(),1)*1.07;
+ el('serie').textContent='▬ '+k+' · '+titles[k];
+ const W=Math.max(305,el('chart').clientWidth),H=235,x=i=>48+i*(W-58)/81,y=v=>H-24-(H-39)*v/mx;
+ let svg='<svg role="img" aria-label="Andamento su 82 cicli" viewBox="0 0 '+W+' '+H+'">';
+ for(let j=0;j<=4;j++){let v=mx*j/4;svg+='<path d="M47 '+y(v)+' H'+(W-7)+'" stroke="#e0e9e9"/><text x="40" y="'+(y(v)+4)+'" text-anchor="end" fill="#627784" font-size="11">'+(metric==='residuo_pct'?nf(v,1)+'%':nf(v/1000,1)+'k')+'</text>'}
+ for(let i=0;i<82;i+=W<490?24:12){svg+='<text x="'+x(i)+'" y="231" fill="#617783" font-size="11" text-anchor="middle">'+(2020+i/12)+'</text>'}
+ svg+='<path d="M'+x(t)+' 9 V211" stroke="#ba8327" stroke-dasharray="4 3"/>';
+ vv.forEach((v,j)=>{let color=['#687896','#008474'][j];svg+='<polyline stroke="'+color+'" stroke-width="2.5" fill="none" points="'+v.map((q,i)=>x(i)+','+y(q)).join(' ')+'"/><circle cx="'+x(t)+'" cy="'+y(v[t])+'" r="4" fill="'+color+'"/>'});
+ el('chart').innerHTML=svg+'</svg>';
+ el('snap').innerHTML='<b>'+cu(k).data[t]+'</b> · Valutazione all’apertura'+['Z',k].map(v=>{let b=cu(v);return '<br><b>'+v+'</b> · patrimonio '+money(b.nav[t])+' · uscita con '+money(b[l+'cassa'][t])+' in cassa, '+money(b[l+'residuo'][t])+' invenduti e '+money(b[l+'diritti'][t])+' maturati'}).join('');
+ let hd=['Regola','Saldo '+u,'CAGR','Calo max','Vol.','Sharpe','Ordini','Oneri '+u,'Stallo¹'],rows=keys.map(v=>{let r=get(v);return [v,money(r.finale),pct(r.cagr),pct(r.dd),pct(r.vol),nf(r.sharpe),r.ordini,money(r.commissioni),r.stallo]});
+ table('cmp',hd,rows,k);el('cmp').innerHTML+='<p class="note">¹ Numero di sedute in cui il conto è sotto il massimo da almeno 63 sedute.</p>';
+ file=[['Area','Scenario',...hd],...rows.map(r=>[m,s,...r])].map(r=>r.join(';')).join('\n');
+ let b=data.lati.find(pick);el('effect').textContent='Riducendo dal 10% all’1% entrambi i limiti di Z, il saldo cambia del '+sig(100*(b.stretto/b.ampio-1))+'.';
+ table('side',['Volume ammesso','Vendite 10%','Vendite 1%'],[['Acquisti 10%',money(b.ampio),money(b.solo_vendite)],['Acquisti 1%',money(b.solo_acquisti),money(b.stretto)]]);
+ table('liq',['Regola','Uscite incomplete','Media invenduta','Massimo invenduto','Cassa finale'],keys.map(v=>{let r=liq(v);return [v,r.incomplete+'/82',pct(r.residuo_medio_pct),pct(r.residuo_massimo_pct),money(r.finale_cassa)]}),k);
+ el('tests').innerHTML='<p>Rispetto a Z, il saldo finale cambia del <b>'+fmt(a.relativo)+'</b>. Escludendo i tre mesi più favorevoli al confronto, cambia del <b>'+fmt(a.senza3)+'</b>.</p><p>Vantaggio logaritmico medio mensile di '+nf(a.media_pb)+' pb, con banda da '+nf(a.basso_pb)+' a '+nf(a.alto_pb)+' pb.'+(a.meta_positive!=null?' Sottoinsiemi favorevoli · '+a.meta_positive+' su 30.':'')+'</p>'+(m==='TR'?'<p>Nei 13 mesi forti, '+sig(a.forti13)+' contro '+sig(z.forti13)+' di Z. Negli altri 69, '+sig(a.altri69)+' contro '+sig(z.altri69)+'.</p>':'');
+ const names={Z:'Z · riferimento',W:'W · sostituzione',P:'P · pausa stimata',Q:'Q · rinvio condizionato',K:'K · rinvio costante',J:'J · rinvio dopo rialzo',C:'C · rettifiche G3'};
+ table('wcomp',['G3 · metodo','Saldo','Rispetto a Z','Calo max','Banda in pb'],data.g3.filter(pick).map(q=>[names[q.metodo],money(q.finale),fmt(q.relativo),pct(q.dd),q.inf==null?'—':nf(q.inf)+' / '+nf(q.sup)]),'W · sostituzione');
+ let years=data.annuali.filter(pick);table('year',['Anno','Z',k,'Relativo'],years.filter(r=>r.regola===k).map(r=>[r.anno,sig(years.find(q=>q.regola==='Z'&&q.anno===r.anno).netto_pct),sig(r.netto_pct),fmt(r.relativo_pct)]));
+}
+for(let id of ['m','s','k','l','t','metric'])el(id).addEventListener('input',render);
+el('dl').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff',file],{type:'text/csv;charset=utf-8'}));a.download='Perseo_'+el('m').value+'_'+el('s').value+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)};
+window.addEventListener('resize',render);render();
+</script></html>
