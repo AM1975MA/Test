@@ -51,7 +51,7 @@ def results(phase,tags):
             for (sc,t,ref),val in zip(mat,np.array(b).T):
                 ci.append(dict(area=m,scenario=sc,regola=t,riferimento=ref,blocco=B,media_pb=val[0],bassa=val[1],alta=val[2],p=val[3]))
         print(phase,m,flush=True)
-    tag='B' if phase=='B' else 'D'
+    tag=phase if phase in ('B','O') else 'D'
     for k,j in zip([ci,years,free,cut,parts],['bande','anni','senza_costi','esclusioni','attribuzione']):put(k,j+tag)
     put(curves,'mensili'+tag,True)
     audit=put(chk,'audit_totale'+tag,True)
