@@ -1,0 +1,751 @@
+﻿formato,file,blob,commit,rami con lo stesso contenuto,linea,tipo indicativo,chiave
+.md,research/perseo_20261124/et/w17/GRUPPI.md,fced7f3ecbc84387fd32ec2549bc7097c80b1b29,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Riscontri nel testo,W17
+.md,research/perseo_20261124/et/w17/PIANO.md,92e0735e77d5f61d0fafd605494caf89982fc86d,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Disegno o protocollo,W17
+.md,research/perseo_20261124/et/w17/README.md,c1ea42b720270e8e8e1a2bfef26462c8fd850027,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Riscontri nel testo,W17
+.md,research/perseo_20261124/et/w18/INTEGRAZIONE.md,b4f670cdfa4a8cce7d323633969ed6d5739de95d,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Altro documento,W18
+.md,research/perseo_20261124/et/w18/PIANO.md,fddb57994716eca8e182ed3185d6f28ce9e32337,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Disegno o protocollo,W18
+.md,research/perseo_20261124/et/w18/README.md,75f66fdfa37ea3d31f0d8c2641111263aed9cfcd,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Riscontri nel testo,W18
+.md,research/perseo_20261124/et/w18/SOLO_NUOVI.md,bd9c2ee648a1d2545522d38fb856f8e498f7c4c5,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Riscontri nel testo,W18
+.md,research/perseo_20261124/et/w19/DIAGNOSI.md,b1c0e54f9fd9970e305b1b4bfaea77bd4b788502,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Diagnosi o controllo,W19
+.md,research/perseo_20261124/et/w19/PIANO.md,7dd63d06c6317755c6118a2b1d0c7a5dd4c0574f,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Disegno o protocollo,W19
+.md,research/perseo_20261124/et/w19/README.md,05bd1fd9aabfa7989725019a78e5677dd9067dd5,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Riscontri nel testo,W19
+.md,research/perseo_20261124/et/w20/PARITA.md,7f5adc0950aded1a4e8d1edac3b12c447480e318,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Diagnosi o controllo,W20
+.md,research/perseo_20261124/et/w20/PIANO.md,66f0616e58c188a07e4fcfb66dce79ae50a8350c,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Disegno o protocollo,W20
+.md,research/perseo_20261124/et/w20/README.md,2a48706901209fc3be8eca5521f6086a865f4222,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Riscontri nel testo,W20
+.md,research/perseo_20261124/et/w20/RETTIFICA.md,4bb90a449f052839010700781d50bf0d2a6e8fe0,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Diagnosi o controllo,W20
+.md,research/perseo_20261124/et/w20/RISCHIO.md,6a243a83811f8d1a3437381faf72e5336247e0a7,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Riscontri nel testo,W20
+.md,research/perseo_20261124/et/w20/ROBUSTEZZA.md,34adf28c8fae1927061dfc4ab51b2fb9934ef1ed,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Riscontri nel testo,W20
+.md,research/perseo_20261124/et/w20/SUPPLEMENTO.md,1f80cb4a48160c0033fef9230dfc3616a2e119fc,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Riscontri nel testo,W20
+.md,research/perseo_20261124/et/w21/PIANO.md,810becf8c4978fce7a5eb44a8e619793f090f7bf,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Disegno o protocollo,W21
+.md,research/perseo_20261124/et/w21/README.md,3c7b56e880f964b905c0d0a3b5fbe54f437336af,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Riscontri nel testo,W21
+.md,research/perseo_20261124/et/w21n/PIANO.md,3bb5ddef519ae3e779361fa3a0f08bd17371993b,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Disegno o protocollo,W21N
+.md,research/perseo_20261124/et/w21n/README.md,4db20bbebb3aba5800e63a36ac2038f2856eb4f9,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Riscontri nel testo,W21N
+.md,research/perseo_20261124/et/w21n/STOP.md,6928321a0b900cf4554ebdc868e508efbd60e589,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Altro documento,W21N
+.md,research/perseo_20261124/et/w22/NOTA.md,58a3c990e7d75389caf92a575b2c616ea1ac17bd,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Diagnosi o controllo,W22
+.md,research/perseo_20261124/et/w22/PIANO.md,c07238afda8ea55b70d4b3c93a66448bd9a6eaa7,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Disegno o protocollo,W22
+.md,research/perseo_20261124/et/w22/README.md,6f10f7d36b65775664e8c0c0b8eb478372f5c808,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Riscontri nel testo,W22
+.md,research/perseo_20261124/et/w23/DIAGNOSI.md,361dfdc805dba4aba239cb80f83f971ab9bcd10f,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Diagnosi o controllo,W23
+.md,research/perseo_20261124/et/w23/PIANO.md,99b38891d421664bf3ef41cf7963cbe6834f4ee1,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Disegno o protocollo,W23
+.md,research/perseo_20261124/et/w23/README.md,01afbe14d5e4704912314215773a8c27b88ad4f7,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Riscontri nel testo,W23
+.md,research/perseo_20261124/et/w24/ESECUZIONE.md,43570918473841504421df6828d80bbbcdc1cd45,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Riscontri nel testo,W24
+.md,research/perseo_20261124/et/w24/ORIGINI.md,1ed3ff8b1ad4aea8620ca6152049584a127186dc,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Riscontri nel testo,W24
+.md,research/perseo_20261124/et/w24/PIANO.md,693604c747fc8500c2e4f062423c72cff1eb8739,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Disegno o protocollo,W24
+.md,research/perseo_20261124/et/w24/README.md,95227bd160961102ed85d20715b803bf43466b94,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Riscontri nel testo,W24
+.md,research/perseo_20261124/et/w24/REVISIONE.md,e9339159e6df69e4d0d1c2ac4d5bdebac8652f0b,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Riscontri nel testo,W24
+.md,research/perseo_20261124/et/w25/PIANO.md,17a4159ade75f546415c3d81ff541140f26756c1,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Disegno o protocollo,W25
+.md,research/perseo_20261124/et/w25/README.md,d6a50821d7b18ce626a25e5b54a5b95f7a409edc,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Riscontri nel testo,W25
+.md,research/perseo_20261124/et/w25/SENSIBILITA.md,c146e1d6e827f4e98e971021df973cbadfbfad4a,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Altro documento,W25
+.md,research/perseo_20261124/et/w26/COMPONENTI.md,fb9c33d7bb868eabdb9e52fa96673f3f9ece02aa,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Riscontri nel testo,W26
+.md,research/perseo_20261124/et/w26/FASI.md,ffae759ac55d0227634ffad379ce442923df70c8,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Riscontri nel testo,W26
+.md,research/perseo_20261124/et/w26/PIANO.md,e70c24e81d9028269293c3a06c863a4d1a5d396e,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Disegno o protocollo,W26
+.md,research/perseo_20261124/et/w26/README.md,9794c32daab3c4100455472cd41028b71c9e5072,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Riscontri nel testo,W26
+.md,research/perseo_20261124/et/w26/origini/ORIGINE.md,3b9fca6a090eb4a14152bc6bad5f0f52b8d8c874,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Diagnosi o controllo,W26
+.md,research/perseo_20261124/et/w26/revisione/REVISIONE.md,70ec104a31699956e782a3b21e77ce436aa9df34,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Riscontri nel testo,W26
+.md,research/perseo_20261124/et/w27/FORZA.md,a896105024621862cdf491aad1c6b111e38f21bb,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Riscontri nel testo,W27
+.md,research/perseo_20261124/et/w27/PIANO.md,53c88737851488e621d11126801fcfac512d073c,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Disegno o protocollo,W27
+.md,research/perseo_20261124/et/w27/README.md,b375de201fd22ab403e524ddf7af62285db17604,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Riscontri nel testo,W27
+.md,research/perseo_20261124/et/w27/revisione/dati.md,add1158eaa4c8530ffb85c96eb8fee050199b003,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Riscontri nel testo,W27
+.md,research/perseo_20261124/et/w27/revisione/forza.md,5ade340c1fef3edc505869facc59ccafc8ea8ef1,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Riscontri nel testo,W27
+.md,research/perseo_20261124/et/w27/revisione/stime.md,c4d1c8a49d496a194b50c398b26b1865afb2206d,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Riscontri nel testo,W27
+.md,research/perseo_20261124/et/w28/APERTURA.md,07d3f662d359bf3f2b336bdd4660c8a88d244a06,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Riscontri nel testo,W28
+.md,research/perseo_20261124/et/w28/CAPIENZA.md,c404a59c6f46f063ba51d99740ff6ad7f072115b,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Riscontri nel testo,W28
+.md,research/perseo_20261124/et/w28/ESECUZIONE.md,24f9d03ae18c22e070f83220a39f087fa48aad91,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Riscontri nel testo,W28
+.md,research/perseo_20261124/et/w28/PIANO.md,e5ca91dff94ec7f3367b9c6b7e984a05127575f0,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Disegno o protocollo,W28
+.md,research/perseo_20261124/et/w28/README.md,a664aadeb993f94833ffcd3b60d8ac21e4a129ea,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Riscontri nel testo,W28
+.md,research/perseo_20261124/et/w29/PIANO.md,053f8041d39c78322fa073586fefae433c834184,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Disegno o protocollo,W29
+.md,research/perseo_20261124/et/w29/PIANO_B.md,77dd524e28e9589e817d46e61cbde07f2822de3c,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Disegno o protocollo,W29
+.md,research/perseo_20261124/et/w29/README.md,aefc932f0093e2d5f52c12ecd1d078a5a76b14a3,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Riscontri nel testo,W29
+.md,research/perseo_20261124/et/w30/PIANO.md,6d0abd9c766c412c51134b506c3803762e2ff45e,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Disegno o protocollo,W30
+.md,research/perseo_20261124/et/w30/PIANO_B.md,f2bea4770cb5fe330a6296deab28ab4deba6079c,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Disegno o protocollo,W30
+.md,research/perseo_20261124/et/w30/README.md,3d590dce1514c0980642f2e085ec3b4db801c9c9,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Riscontri nel testo,W30
+.md,research/perseo_20261124/et/w31/PIANO.md,32a2740b5a84a9c8d2d42f079ef52056dedd7e30,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Disegno o protocollo,W31
+.md,research/perseo_20261124/et/w31/PIANO_B.md,be8205fcc3e911f1814d69269a803c12cd162aee,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Disegno o protocollo,W31
+.md,research/perseo_20261124/et/w31/README.md,7a15a0c9a56989588c08bbcfd5e99ffa804e4b05,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Riscontri nel testo,W31
+.md,research/perseo_20261124/et/w32/PARAMETRI.md,0a726f2ae9ea1d0414e99b14ccf21242335d8422,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Riscontri nel testo,W32
+.md,research/perseo_20261124/et/w32/PIANO.md,5cbe079dc2825b494ca6b32e37f21f2b06c07827,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Disegno o protocollo,W32
+.md,research/perseo_20261124/et/w32/PIANO_B.md,9430436c90bb8d9f7daea76d92ae746db6d3e75a,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Disegno o protocollo,W32
+.md,research/perseo_20261124/et/w32/README.md,1d9a9d2e9b5a6335a24938d1a8868600e0ac9f3b,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Riscontri nel testo,W32
+.md,research/perseo_20261124/et/w33/PIANO.md,ee478aba2b92e4c18cb5bdbd98214eb9bc3e5fd1,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Disegno o protocollo,W33
+.md,research/perseo_20261124/et/w33/PIANO_B.md,7c68e943b16dba57fd8a05d3b155d4292ab3479f,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Disegno o protocollo,W33
+.md,research/perseo_20261124/et/w33/README.md,dcc83b26f29e6f19479ba3c5f9981113e51b4cda,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Riscontri nel testo,W33
+.md,research/perseo_20261124/et/w33/SPECIFICHE.md,9a399986e165c45fdb81dcca3d4af8c1cc78b4c0,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Riscontri nel testo,W33
+.md,research/perseo_20261124/et/w34/ESECUZIONE.md,5df4614ca7310f5b05d89db2e541fa692742150c,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Riscontri nel testo,W34
+.md,research/perseo_20261124/et/w34/PIANO.md,7184a5e64d01b88867e06af1813817a4450ffef6,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Disegno o protocollo,W34
+.md,research/perseo_20261124/et/w34/README.md,584e467c8b819e0ef3bba9d25048a4541e65b2ea,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Riscontri nel testo,W34
+.md,research/perseo_20261124/et/w34/SPECIFICHE.md,1ae15f9ac4baeda75c9e1ead77c88fc7840988e4,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Riscontri nel testo,W34
+.md,research/perseo_20261124/et/w35/PIANO.md,5e0245a9fceb78269cb9bb94991ff9c2524495f7,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Disegno o protocollo,W35
+.md,research/perseo_20261124/et/w35/PIANO_B.md,e7f1ecfe01a86d10b1cbeeb86d79b5e6b90e66b3,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Disegno o protocollo,W35
+.md,research/perseo_20261124/et/w35/README.md,03311a8182453eace4853482d41a0ab329516185,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Riscontri nel testo,W35
+.md,research/perseo_20261124/et/w36/PIANO.md,d459bdc92c7699959f55894d678ee43c169cb09e,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Disegno o protocollo,W36
+.md,research/perseo_20261124/et/w36/PIANO_B.md,25f6dbd6cfdb1ad1e0ae86f81439828041603750,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Disegno o protocollo,W36
+.md,research/perseo_20261124/et/w36/PIANO_C.md,39da590a92845d21c4abbb9059c10b10b2ef2be6,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Disegno o protocollo,W36
+.md,research/perseo_20261124/et/w36/README.md,dbc402fe8718444c4a48753796e957ffe68f92db,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Riscontri nel testo,W36
+.md,research/perseo_20261124/et/w36/REGOLE.md,53ef91339065b1c2bacc570b93a8de9fed98cd13,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Riscontri nel testo,W36
+.md,research/perseo_20261124/et/w37/PIANO.md,f964a201c6f0b77fb4b67e77da8164c9e8ec41da,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Disegno o protocollo,W37
+.md,research/perseo_20261124/et/w37/PIANO_B.md,774087a5eed437465c462812651fb75222b18207,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Disegno o protocollo,W37
+.md,research/perseo_20261124/et/w37/README.md,91d3f041c2af3278e4debefd00ec8bc0943f1f1b,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Riscontri nel testo,W37
+.md,research/perseo_20261124/et/w38/PIANO.md,ee159f27ed4d553f8294426f1311071b09966e09,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Disegno o protocollo,W38
+.md,research/perseo_20261124/et/w38/README.md,e5607542a8450c5bfb63d09816512b39e06b7d80,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Riscontri nel testo,W38
+.md,research/perseo_20261124/et/w39/PIANO.md,6f5764e6ba5349207015345a40000b3f0c58b834,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Disegno o protocollo,W39
+.md,research/perseo_20261124/et/w39/PIANO_B.md,429abf04366f034711b41db126db84ac38227595,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Disegno o protocollo,W39
+.md,research/perseo_20261124/et/w39/README.md,6fb8b09cfbb813c5111774a8e573a4a36b647026,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Riscontri nel testo,W39
+.md,research/perseo_20261124/et/w40/PIANO.md,0770375c876eff04edaf9ec2a460ebc051fa814a,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Disegno o protocollo,W40
+.md,research/perseo_20261124/et/w40/PIANO_B.md,790b28d999f1936516e0d1d784658e8b367e850d,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Disegno o protocollo,W40
+.md,research/perseo_20261124/et/w40/PIANO_C.md,aeb5aabf602d285120dd84913fcbed5e00572f5e,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Disegno o protocollo,W40
+.md,research/perseo_20261124/et/w40/README.md,bf8212d8c09a94fa5d7d822cc76e08eadd0a4187,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,Perseo · W,Riscontri nel testo,W40
+.md,research/perseo_20261124/flussi_h5/CHECKPOINT_COMPLETATO.md,84a4c771c0977713d51237c74e29d47b95fa1e90,ef5098615702f4c3ab40f4e734538457ca9ef79e,1,Perseo · H T M F e precursori,Diagnosi o controllo,H5
+.md,research/perseo_20261124/flussi_h5/CHECKPOINT_COMPLETATO.md,098cbedd25964030319d3e241804f23ccca02a7d,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,24,Perseo · H T M F e precursori,Diagnosi o controllo,H5
+.md,research/perseo_20261124/flussi_h5/PROTOCOLLO.md,fe11171703227fe698dc498f9046265253c06dda,ef5098615702f4c3ab40f4e734538457ca9ef79e,1,Perseo · H T M F e precursori,Disegno o protocollo,H5
+.md,research/perseo_20261124/flussi_h5/PROTOCOLLO_FONTI.md,ab8fd688f7bd3dcad5bea540fe063870892adf61,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,24,Perseo · H T M F e precursori,Disegno o protocollo,H5
+.md,research/perseo_20261124/flussi_h5/PROTOCOLLO_MENSILE.md,61a1dac2597811192ec4fd7db08fe5a86fcedf01,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,24,Perseo · H T M F e precursori,Disegno o protocollo,H5
+.md,research/perseo_20261124/flussi_h5/PROTOCOLLO_TEST.md,ea8241267459244d3ba5cb6fd550f1073e214fcc,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,24,Perseo · H T M F e precursori,Disegno o protocollo,H5
+.md,research/perseo_20261124/flussi_h5/VALIDAZIONE_EVALUATOR.md,0ed6e81908211694fb1c5758796a67dac261db38,ef5098615702f4c3ab40f4e734538457ca9ef79e,1,Perseo · H T M F e precursori,Altro documento,H5
+.md,research/perseo_20261124/flussi_h6/CHECKPOINT_COMPLETATO.md,67f82187429c389077120fd7c5250783258ec24a,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,23,Perseo · H T M F e precursori,Diagnosi o controllo,H6
+.md,research/perseo_20261124/flussi_h6/PROTOCOLLO_DIAGNOSTICA.md,a65977eab8cc4ccc14d2496a7587e51517198157,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,23,Perseo · H T M F e precursori,Disegno o protocollo,H6
+.md,research/perseo_20261124/flussi_h6/PROTOCOLLO_FONTI.md,d035ff7f4fd6a3f7426d87730d0ec9717f79c9ab,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,23,Perseo · H T M F e precursori,Disegno o protocollo,H6
+.md,research/perseo_20261124/fondamentali_h4/CHECKPOINT_COMPLETATO.md,09a8f55b8257b5173c450e2ae5fdeb81d6c2df58,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,26,Perseo · H T M F e precursori,Diagnosi o controllo,H4
+.md,research/perseo_20261124/fondamentali_h4/PROTOCOLLO.md,6f8a255f23daae0691826adff65e95a2cc71688b,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,26,Perseo · H T M F e precursori,Disegno o protocollo,H4
+.md,research/perseo_20261124/fondamentali_h4/PROTOCOLLO_MACRO.md,79b9460ac2279ab711789ac8650203d101d1846b,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,26,Perseo · H T M F e precursori,Disegno o protocollo,H4
+.md,research/perseo_20261124/forecast_quantile/PROTOCOLLO.md,b4636f61b7bed820d27ec0c0fc694e54c64b9db2,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,75,Perseo · H T M F e precursori,Disegno o protocollo,forecast_quantile
+.md,research/perseo_20261124/forensic_sintesi_f7/CHECKPOINT_COMPLETATO.md,74516b485724a40a75ca621480f3125a4e192cb5,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,15,Perseo · H T M F e precursori,Diagnosi o controllo,F7
+.md,research/perseo_20261124/forensic_sintesi_f7/PROTOCOLLO.md,7c1170d54fb3bb8bc4fdaa332563ee6f7cf21b23,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,15,Perseo · H T M F e precursori,Disegno o protocollo,F7
+.md,research/perseo_20261124/forensic_sorgente_f8/CHECKPOINT_COMPLETATO.md,bc3e2049d2073173f37a71e029c9e400d4f97b0e,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,14,Perseo · H T M F e precursori,Diagnosi o controllo,F8
+.md,research/perseo_20261124/forensic_sorgente_f8/PROTOCOLLO.md,725922c036da8aac9b18d7b948a7a871adadaa51,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,14,Perseo · H T M F e precursori,Disegno o protocollo,F8
+.md,research/perseo_20261124/frequenza_m4/CHECKPOINT_COMPLETATO.md,e37d54d03d4e192d93a7a8ef2c577b67884eab4d,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,18,Perseo · H T M F e precursori,Diagnosi o controllo,M4
+.md,research/perseo_20261124/frequenza_m4/PROTOCOLLO.md,1a8158f4da6a53eea04d9b1eb858500f1769b3e6,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,18,Perseo · H T M F e precursori,Disegno o protocollo,M4
+.md,research/perseo_20261124/hf07_unica/README.md,7b18ebeca27170bdbde69fc8e8401bbe0d6dc96a,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,4,Perseo · HF,Riscontri nel testo,HF07
+.md,research/perseo_20261124/hf07_unica/REPLICA.md,df94883f9998f57d6e05fbf07bf326f4b274d985,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,4,Perseo · HF,Materiale tecnico,HF07
+.md,research/perseo_20261124/hf08_ranking/README.md,06110e02f123e1f188ffd3fb35ba93e322abadc5,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,4,Perseo · HF,Riscontri nel testo,HF08
+.md,research/perseo_20261124/hf08_ranking/REPLICA.md,cfecf8916a19bc22b9712738ca0b1c20b539758f,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,4,Perseo · HF,Materiale tecnico,HF08
+.md,research/perseo_20261124/hf09_crescita/README.md,e561e12bc0afb68d059a2c7d8a658a36ac19995b,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,4,Perseo · HF,Riscontri nel testo,HF09
+.md,research/perseo_20261124/hf09_crescita/REPLICA.md,baf1bddd6fe98c02626448a674ed517fa6bcaefb,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,4,Perseo · HF,Materiale tecnico,HF09
+.md,research/perseo_20261124/hf10_dinamica/README.md,7244d0cf514e3c7dfa7696dafbe57895c312f536,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,4,Perseo · HF,Riscontri nel testo,HF10
+.md,research/perseo_20261124/hf10_dinamica/REPLICA.md,c360056e48efb75c0dfc33ccb7b56b473bb33f74,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,4,Perseo · HF,Materiale tecnico,HF10
+.md,research/perseo_20261124/hf_affidabilita/README.md,38dd14d245c002d74603884f3a2e8359394d1ddd,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,4,Perseo · HF,Riscontri nel testo,HF03
+.md,research/perseo_20261124/hf_affidabilita/REPLICA.md,82ef274b098b6d96a0cce36e6dd245a010c7cdb7,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,4,Perseo · HF,Materiale tecnico,HF03
+.md,research/perseo_20261124/hf_incremento/README.md,ea8866efb1555e55964677fe1cd810e88626cb22,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,4,Perseo · HF,Riscontri nel testo,HF02
+.md,research/perseo_20261124/hf_incremento/REPLICA.md,fce1ce1541e6139fdccac203a770b03520d44c69,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,4,Perseo · HF,Materiale tecnico,HF02
+.md,research/perseo_20261124/hf_margine/README.md,6ade9e7efc2108a3fe06881e55ac31b6f3e91b84,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,4,Perseo · HF,Riscontri nel testo,HF04
+.md,research/perseo_20261124/hf_margine/REPLICA.md,4da01dd8233e71dab94e918978b04d7e4af46009,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,4,Perseo · HF,Materiale tecnico,HF04
+.md,research/perseo_20261124/hf_mensile/README.md,84dc5f54eeb7cf3238e6bd8a4dd09ea292a95c9b,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,4,Perseo · HF,Riscontri nel testo,HF01
+.md,research/perseo_20261124/hf_mensile/REPLICA.md,a10bef9cdf90b100b1d93bd3a3b74f917e1412d7,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,4,Perseo · HF,Materiale tecnico,HF01
+.md,research/perseo_20261124/hf_percorso/README.md,e36c1a09a58820a7e92e91bdc9ac983a3b5678b1,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,4,Perseo · HF,Riscontri nel testo,HF06
+.md,research/perseo_20261124/hf_percorso/REPLICA.md,25af27f174528640389cf546e3bbafe94dba806d,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,4,Perseo · HF,Materiale tecnico,HF06
+.md,research/perseo_20261124/hf_valore/README.md,da3263d3f1606d6a13ac2f812e92db4a236fd581,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,4,Perseo · HF,Riscontri nel testo,HF05
+.md,research/perseo_20261124/hf_valore/REPLICA.md,a38170e9e6c5ea18ae06c1f7a54db6cf7f63d283,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,4,Perseo · HF,Materiale tecnico,HF05
+.md,research/perseo_20261124/informazione_barre/PROTOCOLLO.md,bd30f2a4b97bb87c2cc110dd7d068dc7db71b28f,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,36,Perseo · H T M F e precursori,Disegno o protocollo,informazione_barre
+.md,research/perseo_20261124/informazione_barre/PROTOCOLLO_DIREZIONE.md,72dab0c9518deb5e8bba2f0cda6fa83195540e5d,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,36,Perseo · H T M F e precursori,Disegno o protocollo,informazione_barre
+.md,research/perseo_20261124/informazione_barre/README.md,0d3917a03c65f510ed80087aa95b86de5d0da1ae,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,36,Perseo · H T M F e precursori,Riscontri nel testo,informazione_barre
+.md,research/perseo_20261124/leadlag_t4/CHECKPOINT_20261209.md,b012a10be545b2dadd07e21b1014b2ba30bd722d,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,30,Perseo · H T M F e precursori,Diagnosi o controllo,T4
+.md,research/perseo_20261124/leadlag_t4/PROTOCOLLO.md,442801c87b1d9ea87c7339a0ec319631375acc9c,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,30,Perseo · H T M F e precursori,Disegno o protocollo,T4
+.md,research/perseo_20261124/listwise_m5/CHECKPOINT_COMPLETATO.md,ea55b4eb2fde008000d4bf284cb98c58a8914ac4,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,17,Perseo · H T M F e precursori,Diagnosi o controllo,M5
+.md,research/perseo_20261124/listwise_m5/PROTOCOLLO.md,15f1c151f821655375b00f808cabde1ea3908d79,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,17,Perseo · H T M F e precursori,Disegno o protocollo,M5
+.md,research/perseo_20261124/memoria_adattiva/CHECKPOINT_COMPLETATO.md,b5c993e85f0a406512314f72b457974bef59f1dd,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,20,Perseo · H T M F e precursori,Diagnosi o controllo,M2
+.md,research/perseo_20261124/memoria_adattiva/PROTOCOLLO.md,0a0d09c02108671c33845571c6b00088d30299a5,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,20,Perseo · H T M F e precursori,Disegno o protocollo,M2
+.md,research/perseo_20261124/multiscala_t3/CHECKPOINT_20261209.md,150edc7411a9ff9fb2ff8818f848efefdc0283c2,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,31,Perseo · H T M F e precursori,Diagnosi o controllo,T3
+.md,research/perseo_20261124/multiscala_t3/PROTOCOLLO.md,8bf6673c75f5af8e2fd7e1a2860d4baf123c83b7,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,31,Perseo · H T M F e precursori,Disegno o protocollo,T3
+.md,research/perseo_20261124/opzioni_h7/CHECKPOINT_COMPLETATO.md,e4fe72fe3d28bfdfe21802c22c685eee3cf79aa9,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,22,Perseo · H T M F e precursori,Diagnosi o controllo,H7
+.md,research/perseo_20261124/opzioni_h7/PROTOCOLLO.md,73fc6a4be8a21fe78e9d6ad30c4b5799f46f96a6,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,22,Perseo · H T M F e precursori,Disegno o protocollo,H7
+.md,research/perseo_20261124/opzioni_h7/PROTOCOLLO_SETTORI.md,e854325ed82792f98787f195d9e4b2eab61621f0,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,22,Perseo · H T M F e precursori,Disegno o protocollo,H7
+.md,research/perseo_20261124/partecipazione_affini/CHECKPOINT_20261208.md,d66ec01dbc9aee9d5e236b4497e792688084d987,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,34,Perseo · H T M F e precursori,Diagnosi o controllo,partecipazione_affini
+.md,research/perseo_20261124/partecipazione_affini/PROTOCOLLO.md,bb75cb9a0b568882175f776434a4e70438e3e919,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,34,Perseo · H T M F e precursori,Disegno o protocollo,partecipazione_affini
+.py,research/perseo_20261124/partecipazione_affini/features.py,da32ce5c23a2c7237eab47ff0f41a6c8396d2f38,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,34,,,
+.md,research/perseo_20261124/previsione_sfida/PROTOCOLLO.md,31c07fc090949b3104f3dd99865bab5515f0836d,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,40,Perseo · H T M F e precursori,Disegno o protocollo,previsione_sfida
+.md,research/perseo_20261124/previsione_sfida/PROTOCOLLO_CODE.md,b2de2822f65ee813343c46be545e0f25a9a7cc02,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,40,Perseo · H T M F e precursori,Disegno o protocollo,previsione_sfida
+.md,research/perseo_20261124/previsione_sfida/PROTOCOLLO_COMPONENTI.md,dbb9a8277511130795f5f8f6b5dada79875b41db,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,40,Perseo · H T M F e precursori,Disegno o protocollo,previsione_sfida
+.md,research/perseo_20261124/previsione_sfida/PROTOCOLLO_FATTORI.md,923eb40e79a492064363dd52b073f6730f44f3da,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,40,Perseo · H T M F e precursori,Disegno o protocollo,previsione_sfida
+.pdf,research/perseo_20261124/previsione_sfida/Perseo_capacita_predittiva.pdf,bd19899e21262c38a41f748b096042dc834a9de7,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,40,Perseo · H T M F e precursori,Rapporto,previsione_sfida
+.md,research/perseo_20261124/previsione_sfida/README.md,10b4579f06349fe118cb4efaabbbcc33bbbb759f,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,40,Perseo · H T M F e precursori,Riscontri nel testo,previsione_sfida
+.md,research/perseo_20261124/riesame_20261129/MATRICE_VERSIONI.md,c8e8b20662aab726d9f66a57a5af59bcf1721078,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,107,Perseo · H T M F e precursori,Riscontri nel testo,riesame_20261129
+.md,research/perseo_20261124/riesame_20261129/PROPOSTA_U53.md,98f5d5075a4e28933183c63708b4901f425ac7a8,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,107,Perseo · H T M F e precursori,Riscontri nel testo,U53
+.md,research/perseo_20261124/riesame_20261129/RIESAME_PERSEO.md,f1de3aaead6882e794699aa26e0129cfa41a729e,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,107,Perseo · H T M F e precursori,Diagnosi o controllo,riesame_20261129
+.json,research/perseo_20261124/riferimento_ricerca.json,48ae6e7c400c720be4ff85bc6a663747c664256c,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,71,,,
+.md,research/perseo_20261124/rischio_momentum/CHECKPOINT_COMPLETATO.md,e0ae2f4490b547460e578da45b1f1e90ad1181e0,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,21,Perseo · H T M F e precursori,Diagnosi o controllo,H8
+.md,research/perseo_20261124/rischio_momentum/PROTOCOLLO.md,84060c2d04671131c952613c96cfa591fce44528,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,21,Perseo · H T M F e precursori,Disegno o protocollo,H8
+.md,research/perseo_20261124/selezione_perdite/CONTROLLO_FORMAZIONE.md,ed176a8a375e0b38b0a7630a1d31c5eb2a06456e,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,41,Perseo · H T M F e precursori,Altro documento,selezione_perdite
+.md,research/perseo_20261124/selezione_perdite/PROTOCOLLO.md,8eb43e3e43698b1adfedc9dd7ea44720b3ca7efe,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,41,Perseo · H T M F e precursori,Disegno o protocollo,selezione_perdite
+.md,research/perseo_20261124/selezione_perdite/PROTOCOLLO_CONFERMA.md,aeb27919ab88060bea0e9925ade1beba1c188945,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,41,Perseo · H T M F e precursori,Disegno o protocollo,selezione_perdite
+.md,research/perseo_20261124/selezione_perdite/PROTOCOLLO_ORDINE_ROSA.md,ac117b095bffa252e681b79802e4fc66a3302256,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,41,Perseo · H T M F e precursori,Disegno o protocollo,selezione_perdite
+.md,research/perseo_20261124/selezione_perdite/PROTOCOLLO_ROSA.md,3c9072dda2eebda372671adde22321ba9b186452,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,41,Perseo · H T M F e precursori,Disegno o protocollo,selezione_perdite
+.md,research/perseo_20261124/selezione_perdite/PROTOCOLLO_TRASFERIMENTO.md,d0f16ddc0e9d3eaad0443f420b23807ebd675549,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,41,Perseo · H T M F e precursori,Disegno o protocollo,selezione_perdite
+.pdf,research/perseo_20261124/selezione_perdite/Perseo_costo_errori.pdf,674b9677328cfd62e4fdb057a52e9817c4f5dc5c,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,41,Perseo · H T M F e precursori,Rapporto,selezione_perdite
+.md,research/perseo_20261124/selezione_perdite/README.md,250fea80ca17307f4d422ec71f091c81131dcab2,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,41,Perseo · H T M F e precursori,Riscontri nel testo,selezione_perdite
+.md,research/perseo_20261124/semimarkov_t2/CHECKPOINT_20261209.md,4cfda85fae68f2d8341b112bb448828d15e5a13c,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,32,Perseo · H T M F e precursori,Diagnosi o controllo,T2
+.md,research/perseo_20261124/semimarkov_t2/PROTOCOLLO.md,11bce10f7006fbb6e52e571bcbf182eb104a16f8,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,32,Perseo · H T M F e precursori,Disegno o protocollo,T2
+.md,research/perseo_20261124/shrinkage_spread_m3/CHECKPOINT_COMPLETATO.md,fbb316c2da76c4e450ea8726b56dd79ad3e48286,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,19,Perseo · H T M F e precursori,Diagnosi o controllo,M3
+.md,research/perseo_20261124/shrinkage_spread_m3/PROTOCOLLO.md,0973925a241c7972d1a0ccccf4de7e671fb50445,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,19,Perseo · H T M F e precursori,Disegno o protocollo,M3
+.md,research/perseo_20261124/sintesi_opportunita_m6/CHECKPOINT_COMPLETATO.md,574235a3d26965aacc01e6c09872f7e7424735c3,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,16,Perseo · H T M F e precursori,Diagnosi o controllo,M6
+.md,research/perseo_20261124/sintesi_opportunita_m6/PROTOCOLLO.md,9702549b1bb315a4e9cd7400b80e1a2deac24e72,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,16,Perseo · H T M F e precursori,Disegno o protocollo,M6
+.md,research/perseo_20261124/sintesi_opportunita_m6/PROTOCOLLO_M61.md,dcdb912929a10d8559c9918a2c9632f3ffbb10e9,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,16,Perseo · H T M F e precursori,Disegno o protocollo,M6
+.md,research/perseo_20261124/spettro_momenti/PROTOCOLLO.md,401d0eef69868aa4156fbd35b077a379e6834efd,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,39,Perseo · H T M F e precursori,Disegno o protocollo,spettro_momenti
+.md,research/perseo_20261124/switch_economico/PROTOCOLLO.md,a4ad1ddd46f61e076142ed14ac5440121557d94c,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,44,Perseo · H T M F e precursori,Disegno o protocollo,switch_economico
+.md,research/perseo_20261124/switch_economico/README.md,14098d866d4a5bd694dd2549281255fbdf6d7a55,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,44,Perseo · H T M F e precursori,Riscontri nel testo,switch_economico
+.md,research/perseo_20261124/tenuta_posizioni/PROTOCOLLO.md,f28ae20039212c81d6aa204f14e133004be7fa78,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,43,Perseo · H T M F e precursori,Disegno o protocollo,tenuta_posizioni
+.md,research/perseo_20261124/tenuta_posizioni/README.md,044429ed4d507a360f9ee8452a02eca272596acc,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,43,Perseo · H T M F e precursori,Riscontri nel testo,tenuta_posizioni
+.csv,research/perseo_20261124/tenuta_posizioni/confronto.csv,cb3fee133b15d8b4b6c407693d6f6558200ac9f7,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,43,,,
+.md,research/perseo_20261124/u100/PROTOCOLLO.md,045200c16a377f654b9dca9c73c186eb4cdc0ddc,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,60,Perseo · U,Disegno o protocollo,U100
+.md,research/perseo_20261124/u100/README.md,47288008ece295f70dd4bc94864d071cc8af2451,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,60,Perseo · U,Riscontri nel testo,U100
+.md,research/perseo_20261124/u100/STORIA_CLUSTER.md,0c820951021eca44c34d221805cd669a8e4dc1eb,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,60,Perseo · U,Diagnosi o controllo,U100
+.md,research/perseo_20261124/u101/INGRESSO.md,690bfb84506a2d82d772fe651afbc272506fb130,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,59,Perseo · U,Altro documento,U101
+.md,research/perseo_20261124/u101/PROTOCOLLO.md,9a4f24546315cd2771101feb52ae59217ebae887,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,59,Perseo · U,Disegno o protocollo,U101
+.md,research/perseo_20261124/u101/README.md,dfc5cc88bb7d4a9c6be89e0ceec80b81b01db062,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,59,Perseo · U,Riscontri nel testo,U101
+.md,research/perseo_20261124/u101/TICKER_PRIMA.md,b8a076cac80789abb2377ee2fb91188f2fd9acbc,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,59,Perseo · U,Diagnosi o controllo,U101
+.md,research/perseo_20261124/u101/informazione/README.md,f86ccfc50b885983d75a2761f3a86c63cc2683e3,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,58,Perseo · U,Riscontri nel testo,U101
+.md,research/perseo_20261124/u101/informazione/annuale/README.md,db8e6f5899c918aad35b82587f8ac0e9f1419907,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,57,Perseo · U,Riscontri nel testo,U101
+.md,research/perseo_20261124/u102/README.md,4e5ad4e179876b06bd2c2173b21b01e2d176e60b,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,56,Perseo · U,Riscontri nel testo,U102
+.md,research/perseo_20261124/u102/diagnosi_decile/README.md,835ac674056a0602e10c45d88e347a2731951266,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,55,Perseo · U,Riscontri nel testo,U102
+.md,research/perseo_20261124/u103/README.md,b9dd0c04d7ca92db377b74f458072679dcaedc0b,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,54,Perseo · U,Riscontri nel testo,U103
+.md,research/perseo_20261124/u104/README.md,0c29cb068216f57d29bfbbb976e5add7e0a97813,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,53,Perseo · U,Riscontri nel testo,U104
+.md,research/perseo_20261124/u105/README.md,7d487aa7a4d65e71ec45506cc30e268fd4c6daa4,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,52,Perseo · U,Riscontri nel testo,U105
+.md,research/perseo_20261124/u105/protocollo.md,3c8aa158e7ba602e27fce6a46c589840c127cf28,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,52,Perseo · U,Disegno o protocollo,U105
+.md,research/perseo_20261124/u106/README.md,8cf030aea6391177fcf42b7807c5cc4ce9efc65f,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,51,Perseo · U,Riscontri nel testo,U106
+.md,research/perseo_20261124/u106/protocollo.md,55facac7753440e820ad12aa3c428ba155bbf03b,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,51,Perseo · U,Disegno o protocollo,U106
+.md,research/perseo_20261124/u107/README.md,2f967a23e9d0b94ca47d42541c581b96ecd4aeee,348d1d547ef5617b8df15bf1262dc945d34ac157,1,Perseo · U,Riscontri nel testo,U107
+.md,research/perseo_20261124/u107/README.md,84add24a401ad1221fa8d0291e9e8f0a6e42c973,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,49,Perseo · U,Riscontri nel testo,U107
+.md,research/perseo_20261124/u107/protocollo.md,13969a2fda9599718edbd7cc4d817f7b02342987,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,50,Perseo · U,Disegno o protocollo,U107
+.md,research/perseo_20261124/u108/README.md,7526ba50e9fcd6ecc9f04cbc94f9a9c4edb932d9,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,48,Perseo · U,Riscontri nel testo,U108
+.md,research/perseo_20261124/u109/PROTOCOLLO.md,8b1e5289f47f7b58a2fc23812caf08d680df24be,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,47,Perseo · U,Disegno o protocollo,U109
+.md,research/perseo_20261124/u109/README.md,f58b1a1b92962acd786a69c7ffe51a99cad85da7,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,47,Perseo · U,Riscontri nel testo,U109
+.md,research/perseo_20261124/u110/PROTOCOLLO.md,cc1541b9784b8abd2af684eb8f8ee7d79e23792b,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,46,Perseo · U,Disegno o protocollo,U110
+.md,research/perseo_20261124/u110/README.md,0b0f00336d7965f14b438db5e5a67a3f55077860,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,46,Perseo · U,Riscontri nel testo,U110
+.md,research/perseo_20261124/u20/PROTOCOL_U20.md,b657bc3eb37222d80478c178ac3c7b0639b99374,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,120,Perseo · U,Disegno o protocollo,U20
+.md,research/perseo_20261124/u20/PROTOCOL_U20B.md,bdbd3f3645b828d895de3d8cf7309fed5fb36613,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,120,Perseo · U,Disegno o protocollo,U20
+.md,research/perseo_20261124/u20/PROTOCOL_U20C.md,eed2892959260cd6ecef74b56d072aa9c59ea633,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,120,Perseo · U,Disegno o protocollo,U20
+.md,research/perseo_20261124/u20/PROTOCOL_U20D.md,43197b196e525cfaea8ef6b56b15aa84530659b9,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,120,Perseo · U,Disegno o protocollo,U20
+.md,research/perseo_20261124/u20/RAPPORTO_PERSEO_U20.md,b5b7c904c271b302bfd77de30d48cb560644ba45,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,120,Perseo · U,Rapporto,U20
+.md,research/perseo_20261124/u20/README_U20.md,ff2c65ccd1e50df55f3da5f03a0da05cbacbb4fc,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,120,Perseo · U,Materiale tecnico,U20
+.md,research/perseo_20261124/u21/PERSEO_U21_RICERCA_E_BENCHMARK.md,fd2daf97361b9fb73d1c3118c498a4a82df421cf,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,120,Perseo · U,Riscontri nel testo,U21
+.md,research/perseo_20261124/u21/README.md,2fa71ed643782e81dfdcff056ffb01b356eaa8b0,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,120,Perseo · U,Riscontri nel testo,U21
+.md,research/perseo_20261124/u22/PROTOCOL_U22.md,5df86f0129042c9668d20b46e324482a54a982e7,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,120,Perseo · U,Disegno o protocollo,U22
+.md,research/perseo_20261124/u22/RAPPORTO_PERSEO_U22.md,f2a0a3732daf5a4db8a894e107c49a9935c9b5c7,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,120,Perseo · U,Rapporto,U22
+.md,research/perseo_20261124/u22/README.md,bc63aa6c397ff5e926493c27102652cd8095ecd6,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,120,Perseo · U,Riscontri nel testo,U22
+.md,research/perseo_20261124/u23/PROTOCOL_U23.md,3216cf4685ad5a8c929749c8e464f2801eb480c3,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,120,Perseo · U,Disegno o protocollo,U23
+.md,research/perseo_20261124/u23/RAPPORTO_PERSEO_U23.md,7febd3f222f51444600eeed658a66a7389600f9a,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,120,Perseo · U,Rapporto,U23
+.md,research/perseo_20261124/u23/README.md,79305502f7ecf8ca847e5221de14a1f970dc2793,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,120,Perseo · U,Riscontri nel testo,U23
+.md,research/perseo_20261124/u24/PROTOCOL_U24.md,869522454d4f54323138704c83deae404ad7484e,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,120,Perseo · U,Disegno o protocollo,U24
+.md,research/perseo_20261124/u24/RAPPORTO_PERSEO_U24.md,59f0e931aca03188c5983558a70c203b08428bce,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,120,Perseo · U,Rapporto,U24
+.md,research/perseo_20261124/u24/README.md,a0821ad8a134db11aff82e37076936f51b45efcf,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,120,Perseo · U,Riscontri nel testo,U24
+.md,research/perseo_20261124/u25/PROTOCOL_U25.md,11c88682ab72abcbab839c8fa744186d03a7faf9,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,119,Perseo · U,Disegno o protocollo,U25
+.md,research/perseo_20261124/u26/PROTOCOL_U26.md,d2d79f79d1353bfc1dc3f151fe0b9e3a338b269b,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,119,Perseo · U,Disegno o protocollo,U26
+.md,research/perseo_20261124/u27/PROTOCOL_U27.md,703a1b6189439df90a071d46bd104f0e6960299a,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,119,Perseo · U,Disegno o protocollo,U27
+.md,research/perseo_20261124/u27/RAPPORTO_PERSEO_U27.md,b681cd3559fc78efe59ad924c1aca672c2bc301a,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,119,Perseo · U,Rapporto,U27
+.md,research/perseo_20261124/u27/STRESS_PROTOCOL.md,cbdba9b36237172b6b9a03b1bbfa0deb56b399ad,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,119,Perseo · U,Disegno o protocollo,U27
+.md,research/perseo_20261124/u28_timing/PROTOCOL.md,197de42e4582dadb25bc10acaa165bb740b683dd,c2ef237dbbfe51399111bc0e0aa618ff046e864d,1,Perseo · U,Disegno o protocollo,U28_TIMING
+.md,research/perseo_20261124/u28_timing/RAPPORTO_PERSEO_U28_TIMING.md,a0a7a2259ed6242b16ae79902d768ffa5a7f32b4,c2ef237dbbfe51399111bc0e0aa618ff046e864d,1,Perseo · U,Rapporto,U28_TIMING
+.md,research/perseo_20261124/u40/PROTOCOLLO.md,028e6f001dcb8b062e5279089e3e5b4818a04c90,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,115,Perseo · U,Disegno o protocollo,U40
+.md,research/perseo_20261124/u40/RAPPORTO_PERSEO_U40.md,42307e752ff4a4866bcbe54d0236e18cc6615d77,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,115,Perseo · U,Diagnosi o controllo,U40
+.md,research/perseo_20261124/u40/README.md,d40c683a9ce3652174d5954231eb428824ed55b9,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,115,Perseo · U,Altro documento,U40
+.md,research/perseo_20261124/u44/PROTOCOLLO.md,a94c53dfbb50ac7d3c15a0cd8ee5b97e041ef23e,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,114,Perseo · U,Disegno o protocollo,U44
+.md,research/perseo_20261124/u44/RAPPORTO_PERSEO_U44.md,ede195b9d5f3bd3198771d115d58d9391ef796c3,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,114,Perseo · U,Rapporto,U44
+.md,research/perseo_20261124/u45/PROTOCOLLO.md,175bf63570241a6e1a1cd5d8c049ba4f93b4c804,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,114,Perseo · U,Disegno o protocollo,U45
+.md,research/perseo_20261124/u45/RAPPORTO_PERSEO_U45.md,0b34ec9ed8a4f0767218f9ee8ec6244dfa84eba7,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,114,Perseo · U,Rapporto,U45
+.md,research/perseo_20261124/u46/NOTA_CALENDARI.md,fa14bffd8c64926eced5633c0f432274c13a29f1,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,114,Perseo · U,Altro documento,U46
+.md,research/perseo_20261124/u46/PROTOCOLLO.md,eb2c837ad16b9481e3d22af0b2f92ed45ff21325,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,114,Perseo · U,Disegno o protocollo,U46
+.md,research/perseo_20261124/u46/PROTOCOLLO_ALLOCAZIONE.md,7aaa610fe7e32330af29e5cf0098b40acba96a62,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,114,Perseo · U,Disegno o protocollo,U46
+.md,research/perseo_20261124/u46/RAPPORTO_PERSEO_U46.md,1c306cb3476ab1614f0dbef398c9ed1996796307,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,114,Perseo · U,Rapporto,U46
+.md,research/perseo_20261124/u46/README.md,7e11cff44b8646c0a2b91e26c87d01ec0c7bf7e8,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,114,Perseo · U,Materiale tecnico,U46
+.md,research/perseo_20261124/u47/PROTOCOLLO.md,5bb915b05ac3dd11ad05041cecbdfba1056be333,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,113,Perseo · U,Disegno o protocollo,U47
+.md,research/perseo_20261124/u47/RAPPORTO_PERSEO_U47.md,91fb4590dd6c3cdd875cae2bf05b90fd06a30dfa,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,113,Perseo · U,Diagnosi o controllo,U47
+.md,research/perseo_20261124/u47/README.md,bf4f90b6fa8f52595623c672d784dcab3975a320,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,113,Perseo · U,Materiale tecnico,U47
+.md,research/perseo_20261124/u48/PROTOCOLLO.md,16c9bff326f0e3f09f27ca04aa85e09a05ab84d2,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,112,Perseo · U,Disegno o protocollo,U48
+.md,research/perseo_20261124/u48/PROTOCOLLO_TOP10.md,ec3bc854c36cca9ea790d6d25600d5d46797ad0e,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,112,Perseo · U,Disegno o protocollo,U48
+.md,research/perseo_20261124/u48/RAPPORTO_PERSEO_U48.md,24fd3791f752a74f77a94d1a3e7fdab0d9266877,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,112,Perseo · U,Diagnosi o controllo,U48
+.md,research/perseo_20261124/u48/README.md,c9c3f3b68422cb336d7390e1dd8d7c93a95cd162,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,112,Perseo · U,Materiale tecnico,U48
+.md,research/perseo_20261124/u49/DIAGNOSI_ROSA.md,472c41636d2adf9b7773be726bc93948c62654b7,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,111,Perseo · U,Diagnosi o controllo,U49
+.md,research/perseo_20261124/u49/PROTOCOLLO.md,8fb5849239c7a4aea75ba190c78ef52b8f95b3bf,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,111,Perseo · U,Disegno o protocollo,U49
+.md,research/perseo_20261124/u49/RAPPORTO_PERSEO_U49.md,f036cb3b48f8e641b9ec00fe4d9abee5c5b04b6c,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,111,Perseo · U,Rapporto,U49
+.md,research/perseo_20261124/u49/README.md,d301bd2db2d0915d0137eed842c1d951424bf68d,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,111,Perseo · U,Materiale tecnico,U49
+.md,research/perseo_20261124/u50/PROTOCOLLO.md,49b87034c82f22d56093b3e4c61799bc900c2e1f,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,110,Perseo · U,Disegno o protocollo,U50
+.md,research/perseo_20261124/u50/PROTOCOLLO_DUE_STADI.md,48217675cfa81e4974c1a66b859ab1c7e8037f20,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,110,Perseo · U,Disegno o protocollo,U50
+.md,research/perseo_20261124/u50/PROTOCOLLO_STABILITA.md,33e987ac4b342a48af458e3c60e1212d1d9d4ad6,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,110,Perseo · U,Disegno o protocollo,U50
+.md,research/perseo_20261124/u50/RAPPORTO_PERSEO_U50.md,af9d7908ab371fb03bf0e31f3d3fe4391a3e77ee,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,110,Perseo · U,Rapporto,U50
+.md,research/perseo_20261124/u50/README.md,277ed69ef12ca47bcac814924a7dadaf09621363,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,110,Perseo · U,Materiale tecnico,U50
+.md,research/perseo_20261124/u51/PROTOCOLLO.md,45a41890e5ceb37cdb0b43c5244c1c1be9d114b6,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,109,Perseo · U,Disegno o protocollo,U51
+.md,research/perseo_20261124/u51/PROTOCOLLO_POSIZIONI.md,079e92caf537455f188829e4b363fc05bfa91858,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,109,Perseo · U,Disegno o protocollo,U51
+.md,research/perseo_20261124/u51/RAPPORTO_PERSEO_U51.md,40448edd8c8e8742e736e8c96ef65a2e831746e1,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,109,Perseo · U,Rapporto,U51
+.md,research/perseo_20261124/u51/README.md,68292ce32f0594b765e0a660480a9432de015830,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,109,Perseo · U,Materiale tecnico,U51
+.md,research/perseo_20261124/u52/PROTOCOLLO.md,42eb7b6be71c6b38120b618cd445cf11744f50c9,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,108,Perseo · U,Disegno o protocollo,U52
+.md,research/perseo_20261124/u52/RAPPORTO_PERSEO_U52.md,02193b8ff450c6cdc24df66bd7860959f9c3618d,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,108,Perseo · U,Diagnosi o controllo,U52
+.md,research/perseo_20261124/u52/README.md,cfd423a7f0f9b76400998365c576c1d21500ef3b,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,108,Perseo · U,Materiale tecnico,U52
+.md,research/perseo_20261124/u53/PROTOCOLLO.md,895a9c5b196794682692756a1df4eb0248a64f61,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,107,Perseo · U,Disegno o protocollo,U53
+.md,research/perseo_20261124/u53/RAPPORTO_PERSEO_U53.md,b3c35d762d99a9cf0f97e1546951c32036d63a38,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,107,Perseo · U,Rapporto,U53
+.md,research/perseo_20261124/u53/README.md,fdfcc845e48703c7c334d45aff758a001925c5f5,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,107,Perseo · U,Materiale tecnico,U53
+.md,research/perseo_20261124/u54/PROTOCOLLO.md,ea1e639bdea34c03d2e2df1d2f4385c4109477fc,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,106,Perseo · U,Disegno o protocollo,U54
+.md,research/perseo_20261124/u54/RAPPORTO_PERSEO_U54.md,0cc5a6b3cbfa0cd9855a9c058cb85b740a30f5d5,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,106,Perseo · U,Rapporto,U54
+.md,research/perseo_20261124/u54/README.md,bb6f6544a83c796aee1a1f7b236ba759db1530e5,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,106,Perseo · U,Materiale tecnico,U54
+.md,research/perseo_20261124/u55/PROTOCOLLO.md,a657d136957139278c2621d34d5978c9f0b63e54,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,105,Perseo · U,Disegno o protocollo,U55
+.md,research/perseo_20261124/u55/RAPPORTO_PERSEO_U55.md,19e00c88d72a2fa799ec80b6eb21b2ea9cfb63bf,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,105,Perseo · U,Rapporto,U55
+.md,research/perseo_20261124/u55/README.md,9c1e7220f39c4857d18c917e4a8214066972d5c4,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,105,Perseo · U,Materiale tecnico,U55
+.md,research/perseo_20261124/u56/RAPPORTO_PERSEO_U56.md,b60b3c14c8bca2cabcad231b8a7070d736804e6c,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,104,Perseo · U,Rapporto,U56
+.md,research/perseo_20261124/u57/PROTOCOLLO.md,846118be8891ad6091968c4179ab58484b7524bb,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,103,Perseo · U,Disegno o protocollo,U57
+.md,research/perseo_20261124/u57/RAPPORTO_PERSEO_U57.md,5f24282e616710735b445551e8bbd55b6249273f,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,103,Perseo · U,Rapporto,U57
+.md,research/perseo_20261124/u57/README.md,8038fc85e9cb2bf52d06785c98b4d9c254108ca1,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,103,Perseo · U,Materiale tecnico,U57
+.md,research/perseo_20261124/u58/PROTOCOLLO.md,39cea94b2f63f148b677cd1d57e05b92664b9d6e,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,102,Perseo · U,Disegno o protocollo,U58
+.md,research/perseo_20261124/u58/PROTOCOLLO_SETTIMANALE.md,e76eb2d2fb3b8fa099782e27af608787939515d8,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,102,Perseo · U,Disegno o protocollo,U58
+.md,research/perseo_20261124/u58/RAPPORTO_PERSEO_U58.md,2c57efaa12dd86cd256af641f9e2981bbf704024,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,102,Perseo · U,Rapporto,U58
+.md,research/perseo_20261124/u58/README.md,fa625818b417dce97e02ea14013f3eef73c8e267,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,102,Perseo · U,Riscontri nel testo,U58
+.md,research/perseo_20261124/u59/PROTOCOLLO.md,cb004d792f2366d039a1da304d2170237bf03acc,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,101,Perseo · U,Disegno o protocollo,U59
+.md,research/perseo_20261124/u59/RAPPORTO_PERSEO_U59.md,41a3b7095ac9553de3915e5634312b5d6f522661,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,101,Perseo · U,Rapporto,U59
+.md,research/perseo_20261124/u59/README.md,2861b9c5b89a7a7643f3b1081984530a816c52fd,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,101,Perseo · U,Riscontri nel testo,U59
+.md,research/perseo_20261124/u60/NOTA_ATTRIBUZIONE.md,5583e28dfd2e55cbb37ea2e0903ef865464c9cca,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,100,Perseo · U,Diagnosi o controllo,U60
+.md,research/perseo_20261124/u60/PROTOCOLLO.md,b46dc6728325abc8d86aa5605471f3910abe054c,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,100,Perseo · U,Disegno o protocollo,U60
+.md,research/perseo_20261124/u60/RAPPORTO_PERSEO_U60.md,c5c78f60bb869593b346331e54a0de1b935afa06,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,100,Perseo · U,Rapporto,U60
+.md,research/perseo_20261124/u60/README.md,1e9723cf04c8aab446ab06c30f43634fdd6d89a2,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,100,Perseo · U,Materiale tecnico,U60
+.md,research/perseo_20261124/u61/PROTOCOLLO.md,73264758c04a2184e77ab38b9b4657ac7b9b2840,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,99,Perseo · U,Disegno o protocollo,U61
+.md,research/perseo_20261124/u61/PROTOCOLLO_EVENTI.md,ac8cc3f6ba839a8ce9d6a32f9bf62c5bc9fdfae5,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,99,Perseo · U,Disegno o protocollo,U61
+.md,research/perseo_20261124/u61/RAPPORTO_PERSEO_U61.md,a343f604a5496541a5d21f878e97ac594532103b,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,99,Perseo · U,Rapporto,U61
+.md,research/perseo_20261124/u61/README.md,905d66d0c053d0b716e705a62b5ae49b434cc450,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,99,Perseo · U,Materiale tecnico,U61
+.md,research/perseo_20261124/u62/PROTOCOLLO.md,8c4700aaeaf4a657698c822252a4f7847aa121ed,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,98,Perseo · U,Disegno o protocollo,U62
+.md,research/perseo_20261124/u62/PROTOCOLLO_SCELTA_LOCALE.md,b952f395c36072a0e1e9d8b7419f7d746f9f7fd0,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,98,Perseo · U,Disegno o protocollo,U62
+.md,research/perseo_20261124/u62/RAPPORTO_PERSEO_U62.md,339546351b9de07d7cd20f0788ebe55c7526f730,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,98,Perseo · U,Diagnosi o controllo,U62
+.pdf,research/perseo_20261124/u62/RAPPORTO_PERSEO_U62.pdf,8c75802769ab83b398322f67bc2deca39005e259,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,98,Perseo · U,Diagnosi o controllo,U62
+.md,research/perseo_20261124/u62/README.md,c9196d014e3c70970dcadae828ba5bf127c30f4c,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,98,Perseo · U,Riscontri nel testo,U62
+.md,research/perseo_20261124/u63/PROTOCOLLO.md,653d7a08e20e2acab1d3202b714a905c378706ac,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,97,Perseo · U,Disegno o protocollo,U63
+.md,research/perseo_20261124/u63/RAPPORTO_PERSEO_U63.md,25d16989b37cb3efaaa0abbf5be8ae6f21f92331,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,97,Perseo · U,Rapporto,U63
+.md,research/perseo_20261124/u64/PROTOCOLLO.md,83fef3c4be594793fed6de8443aa00955db6e499,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,96,Perseo · U,Disegno o protocollo,U64
+.md,research/perseo_20261124/u64/RAPPORTO_PERSEO_U64.md,7e22a24b8a59ded2ac084f855317da0639d55dfd,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,96,Perseo · U,Rapporto,U64
+.pdf,research/perseo_20261124/u64/RAPPORTO_PERSEO_U64.pdf,819c1787278cf3f3232e9f42966f4b024dd43ed4,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,96,Perseo · U,Diagnosi o controllo,U64
+.md,research/perseo_20261124/u64/README.md,aa5bcd85e33fe92c60ea84b300e3db3102260150,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,96,Perseo · U,Riscontri nel testo,U64
+.md,research/perseo_20261124/u65/PROTOCOLLO.md,3f683cf72f67e74c46781fe9cc2c71f5d0ab8836,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,95,Perseo · U,Disegno o protocollo,U65
+.md,research/perseo_20261124/u65/PROTOCOLLO_VOLATILITA.md,6f8af68bf2c898a4f70b91f2f1dfdb9da1ce68af,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,95,Perseo · U,Disegno o protocollo,U65
+.md,research/perseo_20261124/u65/RAPPORTO_PERSEO_U65.md,b40ec9db194d7202ce9123c06c72a8a45255c826,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,95,Perseo · U,Rapporto,U65
+.pdf,research/perseo_20261124/u65/RAPPORTO_PERSEO_U65.pdf,427191c5fe08b488577ea2f7d5db26d72c0a3d67,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,95,Perseo · U,Diagnosi o controllo,U65
+.md,research/perseo_20261124/u65/README.md,b56b6dc91af10a1534c93647e684c03b2f33f370,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,95,Perseo · U,Altro documento,U65
+.md,research/perseo_20261124/u66/PROTOCOLLO.md,acf0d2eb7dc6c51a1bae174142f1b333355603eb,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,94,Perseo · U,Disegno o protocollo,U66
+.md,research/perseo_20261124/u66/PROTOCOLLO_CURVA.md,caeec8064be2f35052917d64b70e895b7508615d,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,94,Perseo · U,Disegno o protocollo,U66
+.md,research/perseo_20261124/u66/RAPPORTO_PERSEO_U66.md,0dad0bbae187d789c96ea61194480e94a3ac73e6,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,94,Perseo · U,Rapporto,U66
+.pdf,research/perseo_20261124/u66/RAPPORTO_PERSEO_U66.pdf,0a6fa21078c88ad04d25c462c536557f7570926f,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,94,Perseo · U,Diagnosi o controllo,U66
+.md,research/perseo_20261124/u66/README.md,8fab55d466e856b7c247b87dabca14ff003077de,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,93,Perseo · U,Riscontri nel testo,U66
+.md,research/perseo_20261124/u66/README.md,ad479d123059693348bbdd4170f28086f8203e2c,bc070cf9a22f90f6a9d955c152893cd0da9aafbc,1,Perseo · U,Riscontri nel testo,U66
+.md,research/perseo_20261124/u67/PROTOCOLLO.md,02e1350e13303ac2d962dd08b4629b1113963963,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,93,Perseo · U,Disegno o protocollo,U67
+.md,research/perseo_20261124/u67/RAPPORTO_PERSEO_U67.md,97a225f7d72736a30632c3f57d8831e27552c319,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,93,Perseo · U,Rapporto,U67
+.pdf,research/perseo_20261124/u67/RAPPORTO_PERSEO_U67.pdf,f5325d51157c14d057830bd681af86a5788fb1bd,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,93,Perseo · U,Diagnosi o controllo,U67
+.md,research/perseo_20261124/u67/README.md,acb046eb2315c73735781b2e47b4580572ac3cc1,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,93,Perseo · U,Riscontri nel testo,U67
+.md,research/perseo_20261124/u68/PROTOCOLLO.md,f740ac0f14367667aa83c0b52505269f91c4806b,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,92,Perseo · U,Disegno o protocollo,U68
+.md,research/perseo_20261124/u68/PROTOCOLLO_TOP10.md,7fd4ddc48b2864ca216d2adf8fe995af425980b8,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,92,Perseo · U,Disegno o protocollo,U68
+.md,research/perseo_20261124/u68/RAPPORTO_PERSEO_U68.md,4894e379d548e2bdbfe54475578b1d74032fcb77,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,92,Perseo · U,Rapporto,U68
+.pdf,research/perseo_20261124/u68/RAPPORTO_PERSEO_U68.pdf,29d2874e670b616eb87e71403f82c06a635bed4b,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,92,Perseo · U,Diagnosi o controllo,U68
+.md,research/perseo_20261124/u68/README.md,5dd2ae685f2745a2b49526fb453c666b4846616f,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,92,Perseo · U,Riscontri nel testo,U68
+.md,research/perseo_20261124/u69/NOTA_DATI.md,f2a2ae2ce6d199447c66fd4e218dbeb78fbe56fe,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,91,Perseo · U,Altro documento,U69
+.md,research/perseo_20261124/u69/PROTOCOLLO.md,7690fb920f519380dbdacb9218fb82107826cd78,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,91,Perseo · U,Disegno o protocollo,U69
+.md,research/perseo_20261124/u69/PROTOCOLLO_ADATTIVO.md,be899b6bc3ec9b607fc47c9eb232db56c4953d26,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,91,Perseo · U,Disegno o protocollo,U69
+.md,research/perseo_20261124/u69/RAPPORTO_PERSEO_U69.md,3f4f96c6f612e4daa30f1c178fd5e718574787c6,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,91,Perseo · U,Rapporto,U69
+.pdf,research/perseo_20261124/u69/RAPPORTO_PERSEO_U69.pdf,870aeb16d4aae41863726efafe331702c0441360,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,91,Perseo · U,Diagnosi o controllo,U69
+.md,research/perseo_20261124/u69/README.md,e0bf4787650b8c513a44bff8a557ec121fb14eb8,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,91,Perseo · U,Altro documento,U69
+.md,research/perseo_20261124/u70/CONFRONTO_DIRETTO_U44.md,0e13bde5f174278b3be34cf46943ac7d81f04d56,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,90,Perseo · U,Rapporto,U70
+.pdf,research/perseo_20261124/u70/CONFRONTO_DIRETTO_U44.pdf,ce8cd94291aa53db05445cfa9f26a0690aed4838,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,90,Perseo · U,Diagnosi o controllo,U70
+.md,research/perseo_20261124/u70/RAPPORTO_PERSEO_U70.md,08c28a0256696f050ee7a0e32e661c80fbad6309,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,90,Perseo · U,Rapporto,U70
+.pdf,research/perseo_20261124/u70/RAPPORTO_PERSEO_U70.pdf,5a7e509fcaaa5d391129f5a4629b9bf59ade43ed,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,90,Perseo · U,Diagnosi o controllo,U70
+.md,research/perseo_20261124/u70/README.md,fcb2b683b76a29125a3d4defc84c434cae67f2e4,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,90,Perseo · U,Riscontri nel testo,U70
+.md,research/perseo_20261124/u71/PROTOCOLLO.md,d25e903353ea3be6109fdca1807c610d4f2b1a51,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,89,Perseo · U,Disegno o protocollo,U71
+.md,research/perseo_20261124/u71/PROTOCOLLO_TRAIETTORIE.md,d5a89722265713800a38e7abc7709272e0e89e2b,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,89,Perseo · U,Disegno o protocollo,U71
+.md,research/perseo_20261124/u71/RAPPORTO_PERSEO_U71.md,530c9411ce7585e65f7a7ad7c324117903d2978b,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,89,Perseo · U,Rapporto,U71
+.pdf,research/perseo_20261124/u71/RAPPORTO_PERSEO_U71.pdf,326c559b472856610c76e84c735145bf18939cef,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,89,Perseo · U,Diagnosi o controllo,U71
+.md,research/perseo_20261124/u71/README.md,f18bd96a2f6f260a71a34e22e059bcf68928af2a,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,89,Perseo · U,Riscontri nel testo,U71
+.md,research/perseo_20261124/u72/PROTOCOLLO.md,3dba76fcbddd6a78c8640dbfa38d385a9c489b38,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,88,Perseo · U,Disegno o protocollo,U72
+.md,research/perseo_20261124/u72/PROTOCOLLO_FINALE100.md,39d0c0a94c981789d4579806d85da5455007564e,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,88,Perseo · U,Disegno o protocollo,U72
+.md,research/perseo_20261124/u72/PROTOCOLLO_PRIMI_DUE.md,2a32c322891abe597ccd6465ffc596cd33b83667,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,88,Perseo · U,Disegno o protocollo,U72
+.md,research/perseo_20261124/u72/PROTOCOLLO_RICOMBINAZIONE.md,5b8475194f97d1ca5292210de828cd95e62d7b37,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,88,Perseo · U,Disegno o protocollo,U72
+.md,research/perseo_20261124/u72/RAPPORTO_PERSEO_U72.md,36a89b1186d57fd6fe13961c8ecd7a3f381e6158,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,88,Perseo · U,Rapporto,U72
+.pdf,research/perseo_20261124/u72/RAPPORTO_PERSEO_U72.pdf,70fad0378e347e1e410a09426e756d2dfba2309e,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,88,Perseo · U,Diagnosi o controllo,U72
+.md,research/perseo_20261124/u72/README.md,50f28b10502915cbb5f680d542f6ed64d14a9f34,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,88,Perseo · U,Altro documento,U72
+.md,research/perseo_20261124/u72/diagnosi_cluster/README.md,b1cd4f4ded0725f6364f36250c1c3ed6c2a97156,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,88,Perseo · U,Riscontri nel testo,U72
+.md,research/perseo_20261124/u73/PERIODI.md,c52ddea4575d989dbabc273602a997750f0df3e7,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,87,Perseo · U,Altro documento,U73
+.md,research/perseo_20261124/u73/PROTOCOLLO.md,d3820844876f0327f1ba06a86c70b5f1c6fccf33,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,87,Perseo · U,Disegno o protocollo,U73
+.md,research/perseo_20261124/u73/RAPPORTO_PERSEO_U73.md,0fe04c6b3df48db22846fa5168a6750c801f33db,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,87,Perseo · U,Rapporto,U73
+.pdf,research/perseo_20261124/u73/RAPPORTO_PERSEO_U73.pdf,c9cb9dc9bbe9aaa233e800fa6e7c9c17c28fa345,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,87,Perseo · U,Diagnosi o controllo,U73
+.md,research/perseo_20261124/u73/README.md,6330a46d75b3cd97809da608d70ccc14490c040b,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,87,Perseo · U,Altro documento,U73
+.pdf,research/perseo_20261124/u73/confronto_completo/CONFRONTO_COMPLETO_U73_U44.pdf,ee9ac2921319e6b8a21b06154683fd2185c902c8,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,87,Perseo · U,Rapporto,U73
+.md,research/perseo_20261124/u73/confronto_completo/README.md,517514dc88c0ddecc842c0e229fd92f4111d527b,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,87,Perseo · U,Riscontri nel testo,U73
+.md,research/perseo_20261124/u74/PROTOCOLLO.md,ba772e3b31b9a3209e0a8b338820770f17773844,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,86,Perseo · U,Disegno o protocollo,U74
+.md,research/perseo_20261124/u74/PROTOCOLLO_COPPIA.md,74895537e28ac2e627287f47a55a71c1ebd5f96f,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,86,Perseo · U,Disegno o protocollo,U74
+.md,research/perseo_20261124/u74/README.md,9aaed400a644ae2bdfe10d541879358387dbefff,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,86,Perseo · U,Riscontri nel testo,U74
+.pdf,research/perseo_20261124/u74/Rapporto_U44_protezione_TR.pdf,8ed790409f0cd5948ed084ea2ce252632e747975,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,86,Perseo · U,Rapporto,U74
+.md,research/perseo_20261124/u75/PROTOCOLLO.md,46575594b2f64ca3fa5a4ca5b60394c00f0a509b,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,85,Perseo · U,Disegno o protocollo,U75
+.md,research/perseo_20261124/u75/PROTOCOLLO_CONFERMA.md,2c9c85f4428b492fc0bfc6972bb7a6e92d1e50de,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,85,Perseo · U,Disegno o protocollo,U75
+.md,research/perseo_20261124/u75/README.md,dfb831b2c159208dddeae6b45b0cc8e3386514a1,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,85,Perseo · U,Riscontri nel testo,U75
+.pdf,research/perseo_20261124/u75/Rapporto_U75_U44_tre_panieri.pdf,12564e64169c5d767fdd7c987694c21035055222,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,85,Perseo · U,Rapporto,U75
+.md,research/perseo_20261124/u76/PROTOCOLLO.md,d61087cb78e7961a4456fe286b9810f963bcc377,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,84,Perseo · U,Disegno o protocollo,U76
+.md,research/perseo_20261124/u76/README.md,30a45746131ad9bd1d5a0549e82fd7c1fcb2452f,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,84,Perseo · U,Riscontri nel testo,U76
+.pdf,research/perseo_20261124/u76/Rapporto_U76.pdf,ffec1baa530ba5da73519270b26bdcd2d0866d4b,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,84,Perseo · U,Rapporto,U76
+.csv,research/perseo_20261124/u76/results/CONFRONTO.csv,1efacb5420f3a4f9f592da14ca1bb138ac4bab8e,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,84,,,
+.md,research/perseo_20261124/u77/ADDENDUM.md,4105310dc34495780d9794cffa1d85d0ad6b570c,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,83,Perseo · U,Diagnosi o controllo,U77
+.md,research/perseo_20261124/u77/PROTOCOLLO.md,387067e56c6ccb18509b7bbb51a92ad2fea461a7,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,83,Perseo · U,Disegno o protocollo,U77
+.md,research/perseo_20261124/u77/README.md,0f8e08518423a565cf1329fab43b6e316c0c7c27,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,83,Perseo · U,Riscontri nel testo,U77
+.pdf,research/perseo_20261124/u77/Rapporto_U77.pdf,fd60d50d57dba7ad4161551827f409bb6474073d,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,83,Perseo · U,Rapporto,U77
+.md,research/perseo_20261124/u78/NOTA_ATTRIBUZIONE.md,fbae263c2b343b40f34d2d405e077c4932caaaa2,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,82,Perseo · U,Riscontri nel testo,U78
+.md,research/perseo_20261124/u78/PROTOCOLLO.md,9d9659f818a3b71932edf3d4c85ca297f6c4bd1f,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,82,Perseo · U,Disegno o protocollo,U78
+.md,research/perseo_20261124/u78/README.md,fa9b92ea47a1c57e29fc8f2f5b1f8a2771c0d6e9,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,82,Perseo · U,Riscontri nel testo,U78
+.md,research/perseo_20261124/u78/RIPRODUZIONE.md,2901aff619457b36c9f6e8d40076c890be5b09d9,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,82,Perseo · U,Materiale tecnico,U78
+.pdf,research/perseo_20261124/u78/Rapporto_U78.pdf,0a2d412065f0bfe46d6b823a777413e349b56f58,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,82,Perseo · U,Rapporto,U78
+.md,research/perseo_20261124/u79/CRITERI_UNIVERSO_TR.md,832f49eeee64456084a494f276fc592b4f6a9c12,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,81,Perseo · U,Riscontri nel testo,U79
+.md,research/perseo_20261124/u79/PROTOCOLLO.md,4eef676210cd84e9f7635a3e2f07e07d60a32aeb,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,81,Perseo · U,Disegno o protocollo,U79
+.md,research/perseo_20261124/u79/README.md,ce2b55b278faeb414e31bc015d840f15634a12d5,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,81,Perseo · U,Riscontri nel testo,U79
+.pdf,research/perseo_20261124/u79/Rapporto_U79.pdf,81ad5f32e64dde6305e72d08d18c7a1deb37d1be,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,81,Perseo · U,Rapporto,U79
+.md,research/perseo_20261124/u80/ATTRIBUZIONE.md,959e1cbdc9770c40419ddfa0576508ba0d6e3704,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,80,Perseo · U,Altro documento,U80
+.md,research/perseo_20261124/u80/ESTENSIONE.md,bfa27d51750b85953807f893aa545672db7dfd87,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,80,Perseo · U,Riscontri nel testo,U80
+.md,research/perseo_20261124/u80/PROTOCOLLO.md,2eadea88566fea28fe4855cb75c85466edadba2f,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,80,Perseo · U,Disegno o protocollo,U80
+.md,research/perseo_20261124/u80/README.md,84ea0fa9123e1c87ff0312b748f587b2e19c556d,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,80,Perseo · U,Riscontri nel testo,U80
+.pdf,research/perseo_20261124/u80/Rapporto_U80.pdf,fa56221f599816cc934b8d1da657bbdc77229ecc,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,80,Perseo · U,Rapporto,U80
+.md,research/perseo_20261124/u81/NOTA_ATTRIBUZIONE.md,79a7d5dd46ee746cc7478ce27dc714f75cd8eeb7,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,79,Perseo · U,Altro documento,U81
+.md,research/perseo_20261124/u81/NOTA_CONTROLLO_TR.md,39576f4286702e5e7f976d54db651e676edc8b67,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,79,Perseo · U,Altro documento,U81
+.md,research/perseo_20261124/u81/PROTOCOLLO.md,3c402eb420869757c2f6080aac0c193b05fdf2da,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,79,Perseo · U,Disegno o protocollo,U81
+.md,research/perseo_20261124/u81/README.md,0cce4eba5e9990fe085545b0d8206fda3ec80a8e,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,79,Perseo · U,Riscontri nel testo,U81
+.md,research/perseo_20261124/u81/RIPRODUZIONE.md,0a43444de8adc6089c8bf2183be0102f63abc2b2,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,79,Perseo · U,Materiale tecnico,U81
+.pdf,research/perseo_20261124/u81/Rapporto_U81.pdf,319119910e7d1286e65f4b6ffee80a613b63da33,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,79,Perseo · U,Rapporto,U81
+.md,research/perseo_20261124/u81/TARATURA.md,61a6c4ba891a0bbbb06dadd2069adc2ff3064852,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,79,Perseo · U,Riscontri nel testo,U81
+.md,research/perseo_20261124/u83/ATTRIBUZIONE_ORDINI.md,20df71731a9edbbaf777342c332d2802352cdde4,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,78,Perseo · U,Altro documento,U83
+.md,research/perseo_20261124/u83/CONTROLLI_POSIZIONE.md,1d57cd3749408cdc815b5b285da37c2d4bea63e5,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,78,Perseo · U,Altro documento,U83
+.md,research/perseo_20261124/u83/CONTROLLO_TOTALE.md,887e0659a08efc23093ca1d72dfaa2f7ca9aa079,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,78,Perseo · U,Riscontri nel testo,U83
+.md,research/perseo_20261124/u83/ESTENSIONI.md,b2ab3d65b215d0e61284913280f7572663cefd5c,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,78,Perseo · U,Diagnosi o controllo,U83
+.md,research/perseo_20261124/u83/PROTOCOLLO.md,dd561078c24b8da5271eedaef948f055a6a85c7f,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,78,Perseo · U,Disegno o protocollo,U83
+.md,research/perseo_20261124/u83/README.md,fb61366b22b5372ecf59c872f62fb728848bc60c,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,78,Perseo · U,Riscontri nel testo,U83
+.pdf,research/perseo_20261124/u83/Rapporto_Perseo_U83.pdf,bc82602e519eb294fda933cb8f1b6498ff28446d,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,78,Perseo · U,Rapporto,U83
+.md,research/perseo_20261124/u84/COPPIA.md,98ad1024e94368a04afcde11f8eaa27f59b2297f,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,77,Perseo · U,Riscontri nel testo,U84
+.md,research/perseo_20261124/u84/ESTENSIONE.md,7aef7f67aca1176aa8723c34a881e41609add7b4,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,77,Perseo · U,Riscontri nel testo,U84
+.md,research/perseo_20261124/u84/PROTOCOLLO.md,840d863d3b7bbb9dadf7f3b323967f243cd86e05,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,77,Perseo · U,Disegno o protocollo,U84
+.md,research/perseo_20261124/u85/CONFERME.md,fd23220f394d6877953945ffa25c7bb0b888a72d,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,76,Perseo · U,Riscontri nel testo,U85
+.md,research/perseo_20261124/u85/PROTOCOLLO.md,a3eb38d86eb9d102e57a350a0c8e07b22ff5a6bb,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,76,Perseo · U,Disegno o protocollo,U85
+.md,research/perseo_20261124/u85/README.md,6e2d33e0b7e925c94bb4e1838bdfe524fe8166f2,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,76,Perseo · U,Riscontri nel testo,U85
+.md,research/perseo_20261124/u86/PROTOCOLLO.md,0291c35a6bae7819cd9080b2e6f2eb371501f699,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,75,Perseo · U,Disegno o protocollo,U86
+.md,research/perseo_20261124/u86/README.md,29f47f911332b7a14e9ee5beb9232cee0299f649,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,75,Perseo · U,Riscontri nel testo,U86
+.md,research/perseo_20261124/u86/RIENTRO.md,38f14cdab31e45a8ef36c032fba6c3fc1be0b6db,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,75,Perseo · U,Riscontri nel testo,U86
+.md,research/perseo_20261124/u87/PROTOCOLLO.md,8e244730038e2f45f3484d62ef8d4fa3a250c7ac,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,74,Perseo · U,Disegno o protocollo,U87
+.md,research/perseo_20261124/u87/PROTOCOLLO_CONFERMA.md,d894dfa650ed08145fd06e46cdb7de2087a64a13,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,74,Perseo · U,Disegno o protocollo,U87
+.md,research/perseo_20261124/u87/README.md,5c23abfedfbb97d25aa06e77e5d675df047eb948,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,74,Perseo · U,Riscontri nel testo,U87
+.md,research/perseo_20261124/u87_adozione/PROTOCOLLO.md,257f3a045c999be072d3efb6d79fa1ee46f19062,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,74,Perseo · U,Disegno o protocollo,U87_ADOZIONE
+.md,research/perseo_20261124/u87_allerta/PROTOCOLLO.md,e933ca109b39c4996775429b55bc03e7a46f2bfe,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,74,Perseo · U,Disegno o protocollo,U87_ALLERTA
+.md,research/perseo_20261124/u87_allerta/README.md,19358016c29d54bb186f62c2c2c5d127666b8acc,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,74,Perseo · U,Riscontri nel testo,U87_ALLERTA
+.md,research/perseo_20261124/u87_esecuzione/RAPPORTO_STORIA.md,b4de39e5800793657d38952471567457e04baabf,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,74,Perseo · U,Rapporto,U87_ESECUZIONE
+.md,research/perseo_20261124/u87_esecuzione/README.md,119fc65cc44948592c5bd86124a4bc9a9defe0cf,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,74,Perseo · U,Riscontri nel testo,U87_ESECUZIONE
+.md,research/perseo_20261124/u87_rientro/PROTOCOLLO.md,cd6cdedc8268f64fe88c27eb1bbe47f9b81eaf4a,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,74,Perseo · U,Disegno o protocollo,U87_RIENTRO
+.md,research/perseo_20261124/u87_rischio/PROTOCOLLO.md,2ec84376279123726536cfd463d7413c2b5e078d,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,74,Perseo · U,Disegno o protocollo,U87_RISCHIO
+.md,research/perseo_20261124/u87_rischio/README.md,30782b05807d74138aae102185f44aac4784616d,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,74,Perseo · U,Riscontri nel testo,U87_RISCHIO
+.md,research/perseo_20261124/u87_selezione/PROTOCOLLO.md,62ab4f0bfd8588cb1f58e37295454e95524b1419,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,74,Perseo · U,Disegno o protocollo,U87_SELEZIONE
+.md,research/perseo_20261124/u87_selezione/README.md,9a8256c5c209cf2ec794afa2c0c841b76fcb8402,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,74,Perseo · U,Riscontri nel testo,U87_SELEZIONE
+.md,research/perseo_20261124/u87_settimanale_ml/PROTOCOLLO.md,6ed76b53a524b73e5e446c896df1a06855bd60d5,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,74,Perseo · U,Disegno o protocollo,U87_SETTIMANALE_ML
+.md,research/perseo_20261124/u87_settimanale_ml/README.md,ea49af1e460d4f8f8a739bc009422847ea258646,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,74,Perseo · U,Riscontri nel testo,U87_SETTIMANALE_ML
+.md,research/perseo_20261124/u88/FONTI_E_TEST.md,dad36040732522361b6eae8d207a1b3ef8498163,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,73,Perseo · U,Riscontri nel testo,U88
+.md,research/perseo_20261124/u88/accesso/ACCESSO_GRATUITO.md,2ad5bd459fd044b243abfca1fd51b78d9d074fb8,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,73,Perseo · U,Altro documento,U88
+.md,research/perseo_20261124/u88/flussi/PROTOCOLLO.md,64d559873d242e23a49750472199ae38595de978,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,73,Perseo · U,Disegno o protocollo,U88
+.md,research/perseo_20261124/u88/flussi/RAPPORTO.md,4cb07b2bf33b5812e9aeaf99bfc8b22ccb8650de,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,73,Perseo · U,Rapporto,U88
+.md,research/perseo_20261124/u88/flussi/RIPRODUZIONE.md,0ce25108784bdcf46a9c80590ae68088893f4a08,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,73,Perseo · U,Materiale tecnico,U88
+.md,research/perseo_20261124/u89/PROTOCOLLO.md,8b17c40cfd563662d094907878df6f979258eccc,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,72,Perseo · U,Disegno o protocollo,U89
+.md,research/perseo_20261124/u89/PROTOCOLLO_OBIETTIVO.md,6e595a599019951ae27100777d914ea3dff7003b,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,72,Perseo · U,Disegno o protocollo,U89
+.md,research/perseo_20261124/u89/PROTOCOLLO_SCORTE.md,2f6afc2e3a0012f7d12d6f15d0f899e90808c55f,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,72,Perseo · U,Disegno o protocollo,U89
+.md,research/perseo_20261124/u89/RAPPORTO.md,6ab26ff7c7747bfb3b29aea0c0fbce4741f06f86,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,72,Perseo · U,Rapporto,U89
+.md,research/perseo_20261124/u89/RIPRODUZIONE.md,c7181966deafac8471a017b2c1b10ba30ca0a649,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,72,Perseo · U,Materiale tecnico,U89
+.md,research/perseo_20261124/u90/PROSSIMA_PROVA.md,da308c8b6f3a0b86747e8d7db16a62f8fd590767,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,71,Perseo · U,Diagnosi o controllo,U90
+.md,research/perseo_20261124/u90/PROTOCOLLO.md,e2b3329c083f104babebd0a21a97c76f77f407f7,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,71,Perseo · U,Disegno o protocollo,U90
+.md,research/perseo_20261124/u90/RAPPORTO.md,a8a80fbcc2564ae50f2753dccb203ce546e08f99,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,71,Perseo · U,Rapporto,U90
+.md,research/perseo_20261124/u90/europa/RAPPORTO.md,2b52a41f77dd713a7d9e90cb0e4c856cbe9e4e2f,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,71,Perseo · U,Rapporto,U90
+.md,research/perseo_20261124/u91/FONTI.md,12176060a1a39648908f34cbc252819755748f5d,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,71,Perseo · U,Riscontri nel testo,U91
+.md,research/perseo_20261124/u91/README.md,eaead08bd2ddb7201f9a14c91ba8ce1d80122431,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,71,Perseo · U,Riscontri nel testo,U91
+.md,research/perseo_20261124/u92/PROTOCOLLO.md,8c98355ac6e5f2ff5c2e950b2496bef13588c8be,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,69,Perseo · U,Disegno o protocollo,U92
+.md,research/perseo_20261124/u92/README.md,2d0eb4529e90d704973f3f03b6f0558a44c5be24,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,69,Perseo · U,Riscontri nel testo,U92
+.md,research/perseo_20261124/u92/RIDONDANZA.md,05a8031993fa98e8b0e3495b317b86ed2bc2ff57,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,69,Perseo · U,Riscontri nel testo,U92
+.md,research/perseo_20261124/u92/SINGOLE.md,d4814a86aea7787defbc3bdefdcc06c0a50d7058,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,69,Perseo · U,Riscontri nel testo,U92
+.py,research/perseo_20261124/u92/features.py,439c29d6ab602908cfcd380da815f76355dcbf0c,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,69,,,
+.csv,research/perseo_20261124/u92/results/ablazioni.csv,22a0a23ef9ffdc8cb1eaf92e58082442b50c3e5a,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,69,,,
+.md,research/perseo_20261124/u93/BUDGET_RISCHIO.md,e58f56cf297cde1a939eee09fb3380ba24325107,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,68,Perseo · U,Riscontri nel testo,U93
+.md,research/perseo_20261124/u93/PROTOCOLLO.md,4688967abe5457097e5b4809615aa85c144b1cae,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,68,Perseo · U,Disegno o protocollo,U93
+.md,research/perseo_20261124/u93/PROTOCOLLO_STOP.md,bb0eddd2cf2e832b17f9f39ff2c2d0596179fdb2,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,68,Perseo · U,Disegno o protocollo,U93
+.md,research/perseo_20261124/u93/README.md,a925590fc263712bbf0bd2fa82b10e952aa96ee5,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,68,Perseo · U,Riscontri nel testo,U93
+.md,research/perseo_20261124/u94/MEMORIA_ESPERIMENTI.md,bb33dfa4cd89dde44e12faccefd47e34724623ed,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,67,Perseo · U,Riscontri nel testo,U94
+.md,research/perseo_20261124/u94/PROTOCOLLO.md,a0aa6e944c4f887a00f6369106289f8a447862d7,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,67,Perseo · U,Disegno o protocollo,U94
+.md,research/perseo_20261124/u94/README.md,98d1a83f6b26ff9d9bedd18423318a3a15394ae2,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,67,Perseo · U,Riscontri nel testo,U94
+.md,research/perseo_20261124/u94/ROSA.md,024812ec4d4eabc3e1c79045253bbce65385b3dd,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,67,Perseo · U,Riscontri nel testo,U94
+.md,research/perseo_20261124/u94/TRASFERIMENTO.md,1dde839169e6fa9119538b9026eedccc5a613df5,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,67,Perseo · U,Riscontri nel testo,U94
+.md,research/perseo_20261124/u95/ESTENSIONE.md,3610f7004fda5e102d27cd212143748371d17a48,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,65,Perseo · U,Altro documento,U95
+.md,research/perseo_20261124/u95/EVENTI.md,99a6df63c540d6aa1c98844d15e00f6de6dc5eec,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,65,Perseo · U,Riscontri nel testo,U95
+.md,research/perseo_20261124/u95/LAYER.md,3a145e9e4dab2b140c85ce3cc83530088dd940bc,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,65,Perseo · U,Riscontri nel testo,U95
+.md,research/perseo_20261124/u95/PROTOCOLLO.md,c0214d870201dfddff1eebe9bdc5a8838ab04b19,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,65,Perseo · U,Disegno o protocollo,U95
+.md,research/perseo_20261124/u95/README.md,6400ea7b5666ef9d6c9de72bf6e0ac233b605c06,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,65,Perseo · U,Riscontri nel testo,U95
+.md,research/perseo_20261124/u95/REGRESSIONE.md,65ad5c4a327b327f7c05c30121dea2458688944c,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,65,Perseo · U,Diagnosi o controllo,U95
+.md,research/perseo_20261124/u95/VICINO_AL_MASSIMO.md,9bbfa88b7a205812a5642c3dd2005f847293936a,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,65,Perseo · U,Disegno o protocollo,U95
+.md,research/perseo_20261124/u96/ALLOCAZIONE_APPRESA.md,1b08d3cf81f51b96d59c7828637cc30a8d58be43,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,64,Perseo · U,Riscontri nel testo,U96
+.md,research/perseo_20261124/u96/CONSOLIDAMENTO.md,1b79744ba347c740f3c55ace6b01b3af74cc061c,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,64,Perseo · U,Riscontri nel testo,U96
+.md,research/perseo_20261124/u96/CRESCITA.md,b7091c09f10b6fd5740a7dbda4e5700eb108582c,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,64,Perseo · U,Riscontri nel testo,U96
+.md,research/perseo_20261124/u96/PROTOCOLLO.md,e388b00062cf49073f0073b28f93fb2e7674c949,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,64,Perseo · U,Disegno o protocollo,U96
+.md,research/perseo_20261124/u96/prime_prove/README.md,96c2ec8650c49439d0251318d3077e034ae8c390,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,64,Perseo · U,Diagnosi o controllo,U96
+.md,research/perseo_20261124/u97/PROTOCOLLO.md,d694e47ddc2193156dc39b6afcd79f7e3c20d735,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,63,Perseo · U,Disegno o protocollo,U97
+.md,research/perseo_20261124/u97/README.md,ac82841add23272d85fbb7e38e95fa7187cb1a41,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,63,Perseo · U,Riscontri nel testo,U97
+.md,research/perseo_20261124/u98/PROTOCOLLO.md,623a04761d9fa1c2eccf330506f5fde3a0befa47,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,62,Perseo · U,Disegno o protocollo,U98
+.md,research/perseo_20261124/u98/PROTOCOLLO_AMPIEZZA.md,b485f6a77d4e84f8dfd49340c24f50cb36655f8b,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,62,Perseo · U,Disegno o protocollo,U98
+.md,research/perseo_20261124/u98/PROTOCOLLO_ANALOGHI.md,c222da30f62692a2685011aff8991d3030c64000,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,62,Perseo · U,Disegno o protocollo,U98
+.md,research/perseo_20261124/u98/PROTOCOLLO_CURVATURA.md,f1c55c6800fc9dfb31c8c0f6a4a82e2a9f6d3969,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,62,Perseo · U,Disegno o protocollo,U98
+.md,research/perseo_20261124/u98/README.md,47a3b5acccb73ada2c9aaf27ba0f268e92ff99ba,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,62,Perseo · U,Riscontri nel testo,U98
+.md,research/perseo_20261124/u99/CONTROLLI.md,1f9591b66400016ac6d70c3f0c8d00e3c3e90437,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,61,Perseo · U,Riscontri nel testo,U99
+.md,research/perseo_20261124/u99/PROTOCOLLO.md,28fb5571b35a9f35a1b61c1d5c0529279644cc57,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,61,Perseo · U,Disegno o protocollo,U99
+.md,research/perseo_20261124/u99/README.md,4f0ba8022524400e0501249513c08e107d3077ad,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,61,Perseo · U,Riscontri nel testo,U99
+.md,research/perseo_20261124/valore_marginale/CONTROLLO_CALENDARIO.md,aa953cabe239c77245592cb07abc43f860823fd8,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,37,Perseo · H T M F e precursori,Diagnosi o controllo,valore_marginale
+.md,research/perseo_20261124/valore_marginale/PROTOCOLLO.md,0eaf39949bf3ccad3949c809e7c0dc1240fde18d,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,37,Perseo · H T M F e precursori,Disegno o protocollo,U109
+.md,research/perseo_20261124/valore_marginale/README.md,38a405d5516ad9d42566c12ff1d14ebfc76a3106,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,37,Perseo · H T M F e precursori,Riscontri nel testo,valore_marginale
+.csv,research/sector_opportunity_e1_20261103/E2_SCORECARD.csv,1b7223758dfeb9dee3e41882c49c5813f551c29c,1e14a0be016f989311f89241c8aa4820ad9fe8ca,3,,,
+.md,research/sector_opportunity_e1_20261103/README.md,1842b3cd8cfef94ac38a977302c04d7023897807,1e14a0be016f989311f89241c8aa4820ad9fe8ca,3,Europa e strumenti,Riscontri nel testo,E1
+.md,research/sector_opportunity_e1_20261103/RESULTS_E2_CAGR_IT.md,8e1cf6ab95f71a66819849d60afb65ec7cece5fc,1e14a0be016f989311f89241c8aa4820ad9fe8ca,3,Europa e strumenti,Rapporto,OLC43
+.md,research/sector_opportunity_e1_20261103/RESULTS_IT.md,c9950ce6a6f06ab0a8680c635348cc92708352c3,1e14a0be016f989311f89241c8aa4820ad9fe8ca,3,Europa e strumenti,Diagnosi o controllo,E1
+.md,research/tail_event_veto_20261021_CHECKPOINT.md,113ab2d2bda7edc73d1b93f433f165f6b0964193,db1b941869f1cb1cc5fd6ccaa5fbdd2ddceaa6fc,1,Audit e altre ricerche,Diagnosi o controllo,research
+.md,research_bayes_europe/HYPOTHESIS_KALMAN_RISK_OBSERVER.md,5d3007b22b63b9dea032a8f389fa4112261e016d,e4314d51c6ae699d820926ff94483542796aa3d8,61,Europa e strumenti,Riscontri nel testo,H02
+.md,research_bayes_europe/PROTOCOL.md,08a844a95818d78e4bf4bf9c1aa685418fc69a20,e4314d51c6ae699d820926ff94483542796aa3d8,61,Europa e strumenti,Disegno o protocollo,research_bayes_europe
+.md,research_bayes_europe/SCIENTIFIC_THEORY_REVIEW_20261018.md,5bd660ddae3d40e20b9e88617fe6516a8b216c28,e4314d51c6ae699d820926ff94483542796aa3d8,61,Europa e strumenti,Diagnosi o controllo,research_bayes_europe
+.json,research_bayes_europe/results/RESULT.json,daa4ca2c400ca34e3ac46f6bba314f750ed72bae,e4314d51c6ae699d820926ff94483542796aa3d8,61,,,
+.md,research_evidence/ETF_V2_HISTORICAL_MODEL_RESULTS_20261011.md,543a66d8c81008ea4f60c33d83e2dc5501f0a346,9e44c249977caf7fa82e8cfd6c977c76769912a7,1,V2 e Compact,Rapporto,V2
+.md,research_evidence/ETF_V2_RESEARCH_LEDGER_20261011.md,bd8d2eba0c9956750cf719a662811674e8129606,3828535d379ce25fc2eb9302e6a523373d1f0032,97,V2 e Compact,Riscontri nel testo,V2
+.md,research_evidence/V2_FULL_TEMPORAL_CONTRACT_20261011.md,37d1e6199ad49b25402beb96de5cbc07ec7cb970,3a0059eee9ba4434333411a1ea5daff2c4eb56b1,89,V2 e Compact,Altro documento,V2
+.md,research_extensions/oasis_crisis/PROTOCOL.md,147c085c056258337475207c963574c8fdbc3e1b,c132bad57e6c73f1b1928f46c6f8cad418060563,58,149 · metodi e obiettivi,Disegno o protocollo,research_extensions
+.json,research_extensions/oasis_crisis/RESULT.json,08c8af0a81f7a78ad008e6d9ad24ae7a420a647e,c132bad57e6c73f1b1928f46c6f8cad418060563,58,,,
+.md,research_receipts/INDEPENDENT_STOCHASTIC_DECISION_20261018.md,ce44cc20695e60b9c31a3c340aa93d2095f1162f,736a9ae918c302937be114959098c810f7e0904d,59,Audit e altre ricerche,Rapporto,research_receipts
+.md,research_receipts/OASIS_V1_SCIENTIFIC_REPORT_20261018.md,59697708f208dbccc96fb44a70f82cd9a61884aa,c132bad57e6c73f1b1928f46c6f8cad418060563,58,149 · metodi e obiettivi,Rapporto,research_receipts
+.md,research_receipts/SCIENTIFIC_DECISION_20261018.md,cc6c68e7aba3358b0357009b5698c5e5c407802d,99629551cb7c223437f59122bb0e3aa5a61dbe1c,60,Audit e altre ricerche,Rapporto,research_receipts
+.json,research_receipts/frozen_inputs/H7_RESULTS.json,3b623b88483dda787c830ea4c983f22ad91a0b86,99629551cb7c223437f59122bb0e3aa5a61dbe1c,60,,,
+.json,research_receipts/stochastic_archive/HMM_AND_T5_RESULTS.json,7c6db9a9694bac42ceb199923118ff16a94a20d8,736a9ae918c302937be114959098c810f7e0904d,59,,,
+.json,research_receipts/stochastic_archive/INDEPENDENT_PRICE_ONLY_RESULTS.json,b282b1f8127cd06a5dc4c485f5ebef09505ff60f,736a9ae918c302937be114959098c810f7e0904d,59,,,
+.md,research_reset/FOUNDATIONAL_RESET_149_20261018.md,c3e30310ebbd1c9103bb001143ff0acb53ed0b0b,eb026fe0eb8d62af7abcb402f3d113841f0094ca,51,149 · metodi e obiettivi,Riscontri nel testo,V3
+.md,research_reset/SCIENTIFIC_VERDICT_M0_M0B_20261019.md,ab9c87df271670359df146fe09b58d8a3f72d54d,bc6187eb7afc638f90489aea6debcb3f628cc429,50,149 · metodi e obiettivi,Rapporto,M0
+.md,research_reset/free_europe_data_sources/JUSTETF_SCRAPING_CODE_AUDIT_20261019.md,c3ac014335f787fd679e89b75e6b8eb8907b097c,425d530296eb9b8b9c093b2d5e7ebf5c412782dc,29,149 · metodi e obiettivi,Diagnosi o controllo,research_reset
+.md,research_reset/free_europe_data_sources/SOURCE_SURVEY_20261019.md,854a2c567b3b89edb2a796643ba40fb31e9aeb88,a7af7e5c34bad46dec9f710d54ff0ffb3d76ca2d,30,149 · metodi e obiettivi,Diagnosi o controllo,research_reset
+.json,research_reset/free_europe_data_sources/results/RESULT.json,711420850a15bcbc2ab15e90c7df06814f6dd32e,a7af7e5c34bad46dec9f710d54ff0ffb3d76ca2d,30,,,
+.md,research_reset/m0/PREREGISTRATION.md,2826a345e189de77dd514ed13f8bd85d9f8d525d,bc6187eb7afc638f90489aea6debcb3f628cc429,50,149 · metodi e obiettivi,Disegno o protocollo,M0
+.json,research_reset/m0/results/RESULT.json,0afbb06dec0949d2c7f141020edad73c0d6bfd9e,bc6187eb7afc638f90489aea6debcb3f628cc429,50,,,
+.md,research_reset/m0b/PREREGISTRATION_AFTER_M0.md,3243aa7b9337dcfe05bd5ddb51e71891518b36c0,bc6187eb7afc638f90489aea6debcb3f628cc429,50,149 · metodi e obiettivi,Disegno o protocollo,M0B
+.json,research_reset/m0b/results/RESULT.json,b801576b0c72b0b391a95a5922066d6948bff239,bc6187eb7afc638f90489aea6debcb3f628cc429,50,,,
+.md,research_reset/predict149/PREREGISTERED_TOURNAMENT.md,d20f3b7dbe353f52cd683ec1157a281f8b6d4eaf,4ab6226e1cf08d2f45f7b63b672023a13c23a930,48,149 · metodi e obiettivi,Disegno o protocollo,T149
+.md,research_reset/predict149/SCIENTIFIC_DECISION_FEATURE_AND_OHLCV_20261019.md,e4c1c76503e3bb2cac45575b9dff63d3749e8bbe,f1685b5f4fa9df3e5484b92d1256002128197388,46,149 · metodi e obiettivi,Rapporto,research_reset
+.md,research_reset/predict149/SCIENTIFIC_REPORT_20261019.md,e744f39245e3401ef66e87571ec4a4ece7a75afe,4ab6226e1cf08d2f45f7b63b672023a13c23a930,48,149 · metodi e obiettivi,Rapporto,research_reset
+.md,research_reset/predict149/complementarity/PREREGISTERED.md,59892749af0818e37f42774ab1966db5ab810f14,98f16f35f39a80604ada47a46665cd33c1dc2c49,42,149 · metodi e obiettivi,Disegno o protocollo,T149
+.md,research_reset/predict149/complementarity/SCIENTIFIC_VERDICT_20261019.md,5e52cd602d1269740e0ee2a62576dfd5491e6007,98f16f35f39a80604ada47a46665cd33c1dc2c49,42,149 · metodi e obiettivi,Rapporto,F3
+.md,research_reset/predict149/complementarity/mechanisms/PREREGISTERED_AFTER_I.md,a13f3ab6fca1df09d74cfb1bbff111e14e1758ae,98f16f35f39a80604ada47a46665cd33c1dc2c49,42,149 · metodi e obiettivi,Disegno o protocollo,T149
+.json,research_reset/predict149/complementarity/mechanisms/results/RESULT.json,2bdda2d7ed4586d9797c7429a41c40f44d8ffb07,98f16f35f39a80604ada47a46665cd33c1dc2c49,42,,,
+.json,research_reset/predict149/complementarity/results/RESULT.json,a1cb58eafaed3b00bfe056a60ab781f3cc9b5ae2,98f16f35f39a80604ada47a46665cd33c1dc2c49,42,,,
+.md,research_reset/predict149/conditional_validation/PREREGISTERED_AFTER_DISCOVERY.md,3ef10c5ca0722ff21e07ffd5222e94a517b4ceb3,4ab6226e1cf08d2f45f7b63b672023a13c23a930,48,149 · metodi e obiettivi,Disegno o protocollo,P149B
+.json,research_reset/predict149/conditional_validation/results/RESULT.json,84ea1f571b458b34382f8350a48704b1ac161467,4ab6226e1cf08d2f45f7b63b672023a13c23a930,48,,,
+.md,research_reset/predict149/factor_neutral/PROTOCOL_FROZEN.md,e9bb5f6cb0f7f76a41f67d5dde59dff4beb82528,a2d78eada9a0df649efd97b921bdd4cf249f9afa,44,149 · metodi e obiettivi,Disegno o protocollo,G149
+.md,research_reset/predict149/factor_neutral/SCIENTIFIC_VERDICT_AND_NEXT_ARCHITECTURE.md,4d103c22865189ca2f0dae1424069151b2d8082f,a2d78eada9a0df649efd97b921bdd4cf249f9afa,44,149 · metodi e obiettivi,Rapporto,F3
+.json,research_reset/predict149/factor_neutral/results/RESULT.json,a9d64f992867c724f6c84faed988670fa938754e,a2d78eada9a0df649efd97b921bdd4cf249f9afa,44,,,
+.md,research_reset/predict149/factor_residual/PREREGISTERED.md,bbd46f92232ed41348ef75111f04ec700ce33f44,32d60f2ade7280c0898df17873d2129297f715cf,43,149 · metodi e obiettivi,Disegno o protocollo,T149
+.md,research_reset/predict149/factor_residual/SCIENTIFIC_VERDICT_H1_H3_20261019.md,592db6b6009fb96acbec753ad0ce4b414008e2a2,32d60f2ade7280c0898df17873d2129297f715cf,43,149 · metodi e obiettivi,Rapporto,research_reset
+.json,research_reset/predict149/factor_residual/results/RESULT.json,c56ceb4173cb0f76787f3a3ed67da5586452c542,32d60f2ade7280c0898df17873d2129297f715cf,43,,,
+.md,research_reset/predict149/factor_residual/stress/PREREGISTERED_AFTER_H1.md,9709c5ebd92cdbac8871ed42996e692a2cde3f37,32d60f2ade7280c0898df17873d2129297f715cf,43,149 · metodi e obiettivi,Disegno o protocollo,T149
+.json,research_reset/predict149/factor_residual/stress/results/RESULT.json,ba686e3c2a14c156848660c02d9c16e76e81f08e,32d60f2ade7280c0898df17873d2129297f715cf,43,,,
+.md,research_reset/predict149/feature_objective/PREREGISTERED.md,7a4cc482c165cf97ac57414e4c94ed546318b452,08b270b2d519ea4d3caf65014ee7ec0800618101,47,149 · metodi e obiettivi,Disegno o protocollo,T149
+.csv,research_reset/predict149/feature_objective/results/PER_64_ANCHOR_MODEL_RANK_RESULTS.csv,19d6622096939caf8ad169e5b9443c707ca3cb53,08b270b2d519ea4d3caf65014ee7ec0800618101,47,,,
+.json,research_reset/predict149/feature_objective/results/RESULT.json,df5837015b632387c213822292da0089b2f82188,08b270b2d519ea4d3caf65014ee7ec0800618101,47,,,
+.md,research_reset/predict149/k1_overlay/PREREGISTERED.md,17e7e97c4e92596137969ae9091ae984093a79e4,a20c27d6be82aa118c77a732cd81b59cda6d1928,2,149 · metodi e obiettivi,Disegno o protocollo,R149
+.md,research_reset/predict149/k1_overlay/pricing_audit_cache/SCIENTIFIC_INDEPENDENT_REPLAY_20261019.md,5da4de9b499009c1ec5ffb19618b1ff3132b717b,c57c0679b0e4136c003764431e5893c50bcef78b,1,149 · metodi e obiettivi,Diagnosi o controllo,T149
+.md,research_reset/predict149/k1_risk_overlay/PREREGISTERED.md,257a27e887bb4554703553e9a144664f7853aeb4,f72478a7176704b1dc41b54da0f82d71fcacf3ca,37,Protezioni e rotazione,Disegno o protocollo,T149
+.json,research_reset/predict149/k1_risk_overlay/results/RESULT.json,bf02a33c008b16799fb62c7ad11fedb1bd845327,f72478a7176704b1dc41b54da0f82d71fcacf3ca,37,,,
+.md,research_reset/predict149/ohlcv/PREREGISTERED.md,305b040796056a2d3000feeb359d113c9eccb1b6,f1685b5f4fa9df3e5484b92d1256002128197388,46,149 · metodi e obiettivi,Disegno o protocollo,T149
+.json,research_reset/predict149/ohlcv/results/RESULT.json,e90e033395003f3099b32706ae2fc0e8c0649958,f1685b5f4fa9df3e5484b92d1256002128197388,46,,,
+.md,research_reset/predict149/relative_utility/PREREGISTERED.md,faef1465daedb632bd63c22a2eba29512c8b1e19,f259509b91fabc23b2ee4a9e45245fc339d850a7,41,149 · metodi e obiettivi,Disegno o protocollo,T149
+.md,research_reset/predict149/relative_utility/SCIENTIFIC_VERDICT_20261019.md,4a7e3744faaa812b472863d7ada886c5a237f02e,f259509b91fabc23b2ee4a9e45245fc339d850a7,41,149 · metodi e obiettivi,Rapporto,T149
+.json,research_reset/predict149/relative_utility/results/RESULT.json,2d8663a440d0ed05b5bb9c1c3cbd1524a2b48592,f259509b91fabc23b2ee4a9e45245fc339d850a7,41,,,
+.json,research_reset/predict149/results/RESULT.json,df6b1438456759e83175d0c0a1a4b6adfabf052e,4ab6226e1cf08d2f45f7b63b672023a13c23a930,48,,,
+.md,research_reset/predict149/selected_nominal_tail/PREREGISTERED.md,2249790cb5d01c5992f6c2f2729541ce09430e27,e5f1497fae2bae1ded20ac52777f2410430c25bb,36,149 · metodi e obiettivi,Disegno o protocollo,T149
+.md,research_reset/predict149/selected_nominal_tail/SCIENTIFIC_DECISION_20261019.md,c4b61f6fad0737728fe10d19b930391eb328b5e6,e5f1497fae2bae1ded20ac52777f2410430c25bb,36,149 · metodi e obiettivi,Rapporto,T149
+.json,research_reset/predict149/selected_nominal_tail/results/RESULT.json,2675642cd6b547a75a5974ccbbdcbb0c29dea890,e5f1497fae2bae1ded20ac52777f2410430c25bb,36,,,
+.md,research_reset/predict149/signed_value/PREREGISTERED.md,23da758f977993eaeb07d7fa61e7d526f1755ad5,e55f441821071039d2c844615606a591369d01d9,45,149 · metodi e obiettivi,Disegno o protocollo,T149
+.md,research_reset/predict149/signed_value/SCIENTIFIC_DECISION_20261019.md,237946e074ce76d832fa005abbe7a23b345ab972,e55f441821071039d2c844615606a591369d01d9,45,149 · metodi e obiettivi,Rapporto,research_reset
+.json,research_reset/predict149/signed_value/results/RESULT.json,332c818c54bf0142ab8a86358f88c7b3443cfcdc,e55f441821071039d2c844615606a591369d01d9,45,,,
+.md,research_reset/predict149/signed_value/stress/PREREGISTERED_AFTER_F3.md,4c554efb0e869f9c8c5ad513a6dc7f0f5a26ff9a,e55f441821071039d2c844615606a591369d01d9,45,149 · metodi e obiettivi,Disegno o protocollo,T149
+.json,research_reset/predict149/signed_value/stress/results/RESULT.json,6904787b911ebe394e0ae186d9836330b057795d,e55f441821071039d2c844615606a591369d01d9,45,,,
+.md,research_reset/predict149/two_tails/PREREGISTERED_AFTER_N4.md,2511200559623c46de770adec9d494638948a1b7,4ab6226e1cf08d2f45f7b63b672023a13c23a930,48,149 · metodi e obiettivi,Disegno o protocollo,T149
+.json,research_reset/predict149/two_tails/results/RESULT.json,62795ebc74267c4ce0e80cbb523a360b3a5df194,4ab6226e1cf08d2f45f7b63b672023a13c23a930,48,,,
+.md,research_reset/predict149/walkforward_stacking/PREREGISTERED.md,1369c994a66338af062a87dc7f8b883b3e8353b6,f8f14a12c9b2f984def33b96c5c2048052f2137e,40,149 · metodi e obiettivi,Disegno o protocollo,T149
+.md,research_reset/predict149/walkforward_stacking/SCIENTIFIC_DECISION_20261019.md,a32b95a48e04244a1a737302cdf355c17f52d017,f8f14a12c9b2f984def33b96c5c2048052f2137e,40,149 · metodi e obiettivi,Rapporto,F3
+.json,research_reset/predict149/walkforward_stacking/results/RESULT.json,f8e02299d38eacae52a7393873402d304272b6bb,f8f14a12c9b2f984def33b96c5c2048052f2137e,40,,,
+.md,research_reset/risk_four/PREREGISTERED.md,2c35010e1b4757bec5e839613ddf18c286de8f5e,54240b4a05f897adc43e4e105631b5d4c376f481,35,149 · metodi e obiettivi,Disegno o protocollo,R149
+.md,research_reset/risk_four/SCIENTIFIC_DECISION_20261019.md,d093ca311b2bfb61d61c2e39589d7373b442551a,54240b4a05f897adc43e4e105631b5d4c376f481,35,149 · metodi e obiettivi,Rapporto,F3
+.json,research_reset/risk_four/results/RESULT.json,8c1f7d1ea1f4b7428ac581b3261ed1c80fe599fb,54240b4a05f897adc43e4e105631b5d4c376f481,35,,,
+.md,research_reset/us149_adapt4_free/MATCHED_500_VS_149_PREREGISTERED_20261020.md,452fd21685727cddaeb1c2a8b373337ddcd38e49,b739085010a592d0f48e934584fea5bd124bcba0,1,149 · metodi e obiettivi,Disegno o protocollo,V2
+.md,research_reset/us149_adapt4_free/PREREGISTERED_20261020.md,3a27729ec3db2d0cc7c4879b4b124dab41e28400,b739085010a592d0f48e934584fea5bd124bcba0,2,149 · metodi e obiettivi,Disegno o protocollo,research_reset
+.md,research_reset/us149_adapt4_free/SCIENTIFIC_DECISION_20261020.md,d0463eae8a5da303a05477ed9180e15947b7c8de,b739085010a592d0f48e934584fea5bd124bcba0,2,149 · metodi e obiettivi,Rapporto,V2
+.md,research_reset/us149_adapt4_free/SCIENTIFIC_DECISION_FREE_VS_500_20261020.md,f738c8586f929f8757127c4e6bb5e50a6996760e,b739085010a592d0f48e934584fea5bd124bcba0,1,149 · metodi e obiettivi,Diagnosi o controllo,V2
+.md,scientific_lab/AGENTS_AND_PROTOCOL.md,c71ac5473272f88467456fca2c5497266e1c7408,99629551cb7c223437f59122bb0e3aa5a61dbe1c,60,Audit e altre ricerche,Disegno o protocollo,scientific_lab
+.md,signal_lockin_v1/PROTOCOL.md,628ed451a2d27cd7c59ce4c919b2ea6bd6ccc6f8,f3c86036bca4eea3e6b1f26c44a6e4720ab2fb3f,76,Audit e altre ricerche,Disegno o protocollo,signal_lockin_v1
+.md,tail_only_allocation_v1/PROTOCOL.md,9a4cc054a06b7056734aa375d309fe236e535e50,13443836649d0f107d2063eb7acc1039135d6e9b,67,Audit e altre ricerche,Disegno o protocollo,tail_only_allocation_v1
+.md,target_redesign_level2_v1/L2B_RESULTS.md,80f8d8642177c1d37483719244da94519c24923d,139be2fe53dedd57e6457fb2a0a15df0057dbfd3,2,V2 e Compact,Diagnosi o controllo,L2
+.md,target_redesign_level2_v1/L2C_PREREGISTRATION.md,908099b32ca45bb5eadc64ce9dd92cd08145b53a,139be2fe53dedd57e6457fb2a0a15df0057dbfd3,2,V2 e Compact,Disegno o protocollo,L2
+.md,target_redesign_level2_v1/L2C_RESULTS.md,4c2491d370751ed6b3e8d6296ef07be41a85a4cf,139be2fe53dedd57e6457fb2a0a15df0057dbfd3,2,V2 e Compact,Diagnosi o controllo,L2
+.md,target_redesign_level2_v1/L2D_PREREGISTRATION.md,defe5c13d02862d218978ad73271104fd601a42c,139be2fe53dedd57e6457fb2a0a15df0057dbfd3,2,V2 e Compact,Disegno o protocollo,L2
+.md,target_redesign_level2_v1/L2D_RESULTS.md,7698888e74303885f810334966a5cb4194152b10,139be2fe53dedd57e6457fb2a0a15df0057dbfd3,2,V2 e Compact,Rapporto,L2
+.md,target_redesign_level2_v1/L2E_PREREGISTRATION.md,b9a6398131519c6479f6f816a1758bf5aa9efa7c,139be2fe53dedd57e6457fb2a0a15df0057dbfd3,2,V2 e Compact,Disegno o protocollo,L2
+.md,target_redesign_level2_v1/L2E_RESULTS.md,272fb873acdad95cb9e761d1ccc45bea660144e6,139be2fe53dedd57e6457fb2a0a15df0057dbfd3,2,V2 e Compact,Rapporto,L2
+.md,target_redesign_level2_v1/L2F_PREREGISTRATION.md,ff49e811287a7ac9995e93c554950925d9021e50,139be2fe53dedd57e6457fb2a0a15df0057dbfd3,2,V2 e Compact,Disegno o protocollo,L2
+.md,target_redesign_level2_v1/L2F_RESULTS.md,5ed387414827410fcd15ff5d846ac1870fcfa07c,139be2fe53dedd57e6457fb2a0a15df0057dbfd3,2,V2 e Compact,Rapporto,L2
+.md,target_redesign_level2_v1/L2G_PREREGISTRATION.md,c20bf59203804d2f404cdbe105e32772273d3534,139be2fe53dedd57e6457fb2a0a15df0057dbfd3,2,V2 e Compact,Disegno o protocollo,L2
+.md,target_redesign_level2_v1/L2G_RESULTS.md,f1ae8e4efc5360d6abfc08772d538f323e8129c8,139be2fe53dedd57e6457fb2a0a15df0057dbfd3,2,V2 e Compact,Rapporto,L2
+.md,target_redesign_level2_v1/L2H_PREREGISTRATION.md,77690607ada8368f282af1ee19f3812fd2b613ba,139be2fe53dedd57e6457fb2a0a15df0057dbfd3,2,V2 e Compact,Disegno o protocollo,L2
+.md,target_redesign_level2_v1/L2H_RESULTS.md,2386c7d7628f292ea9d7c57e6d7389a953361568,139be2fe53dedd57e6457fb2a0a15df0057dbfd3,2,V2 e Compact,Rapporto,L2
+.md,target_redesign_level2_v1/L2I_PREREGISTRATION.md,fc45721807d51a00f3997b3fa9e0d4d637c89b32,139be2fe53dedd57e6457fb2a0a15df0057dbfd3,2,V2 e Compact,Disegno o protocollo,L2
+.md,target_redesign_level2_v1/L2I_RESULTS.md,9f312461b5d58dfb21b9e04602cac6d887c67f46,139be2fe53dedd57e6457fb2a0a15df0057dbfd3,2,V2 e Compact,Rapporto,L2
+.md,target_redesign_level2_v1/L2J_PREREGISTRATION.md,2ea6134aa4c1abe417f816ce3c2052a8f2fb6dd5,139be2fe53dedd57e6457fb2a0a15df0057dbfd3,2,V2 e Compact,Disegno o protocollo,L2
+.md,target_redesign_level2_v1/L2J_RESULTS.md,679ceb032935c23c55afeb2e93a8c9bfdcb25b7e,139be2fe53dedd57e6457fb2a0a15df0057dbfd3,2,V2 e Compact,Rapporto,L2
+.md,target_redesign_level2_v1/L2K_ATTRIBUTION_PROTOCOL.md,14be9a6bba7951d341abca58a21106cde8695be9,139be2fe53dedd57e6457fb2a0a15df0057dbfd3,2,V2 e Compact,Disegno o protocollo,L2
+.md,target_redesign_level2_v1/L2K_ATTRIBUTION_RESULTS.md,5c1bcb83539d5ca43c41430831d1ddedc75b6011,139be2fe53dedd57e6457fb2a0a15df0057dbfd3,2,V2 e Compact,Diagnosi o controllo,L2
+.md,target_redesign_level2_v1/L2L_MORPHOLOGY_PROTOCOL.md,76247bf69965d74ed969b3d369a28e46d848f154,139be2fe53dedd57e6457fb2a0a15df0057dbfd3,2,V2 e Compact,Disegno o protocollo,L2
+.md,target_redesign_level2_v1/L2L_MORPHOLOGY_RESULTS.md,a6ae0a320c95a595f1e5e07bbd9bc5bffbcb4c25,139be2fe53dedd57e6457fb2a0a15df0057dbfd3,2,V2 e Compact,Diagnosi o controllo,L2
+.md,target_redesign_level2_v1/L2M_NUMERICAL_AMENDMENT.md,cc169b4a69f74c4745417a70beb2ac0df453dc79,139be2fe53dedd57e6457fb2a0a15df0057dbfd3,2,V2 e Compact,Diagnosi o controllo,L2
+.md,target_redesign_level2_v1/L2M_VOL_RESIDUAL_PROTOCOL.md,1502bd309c1906936aa76ba8562cae4b928b6c80,139be2fe53dedd57e6457fb2a0a15df0057dbfd3,2,V2 e Compact,Disegno o protocollo,L2
+.md,target_redesign_level2_v1/L2M_VOL_RESIDUAL_RESULTS.md,213d4d5192c95d3aee8a29f837508aa375295832,139be2fe53dedd57e6457fb2a0a15df0057dbfd3,2,V2 e Compact,Rapporto,L2
+.md,target_redesign_level2_v1/L2N_RISK_OVERLAY_PROTOCOL.md,be7d51518729364a5bb8533c9fda008afe7a1e2c,139be2fe53dedd57e6457fb2a0a15df0057dbfd3,2,Protezioni e rotazione,Disegno o protocollo,L2
+.md,target_redesign_level2_v1/L2N_RISK_OVERLAY_RESULTS.md,eb188980167f8b86813bbc3eb0be78b58b6f8955,139be2fe53dedd57e6457fb2a0a15df0057dbfd3,2,Protezioni e rotazione,Rapporto,L2
+.md,target_redesign_level2_v1/L2O_FORENSIC_PROTOCOL.md,3f7b379127e7f9e77d31744d83ab14dd9bf8a220,139be2fe53dedd57e6457fb2a0a15df0057dbfd3,2,V2 e Compact,Disegno o protocollo,L2
+.md,target_redesign_level2_v1/L2O_FORENSIC_RESULTS.md,058a3b8e20f60974a906ec2e6146eb502897dbc2,139be2fe53dedd57e6457fb2a0a15df0057dbfd3,2,V2 e Compact,Diagnosi o controllo,L2
+.md,target_redesign_level2_v1/L2P_SINGLE_NAME_STOP_PREREGISTRATION.md,46500d61b687574041143a55a66bfa8a84d7e9b6,139be2fe53dedd57e6457fb2a0a15df0057dbfd3,2,V2 e Compact,Disegno o protocollo,L2
+.md,target_redesign_level2_v1/L2P_SINGLE_NAME_STOP_RESULTS.md,5ec6e5c30f80c2c23bf561502a2fb8e145e72d8f,139be2fe53dedd57e6457fb2a0a15df0057dbfd3,2,V2 e Compact,Rapporto,L2
+.md,target_redesign_level2_v1/L2Q_SUPERPOWERS_CHECKPOINT_RESULTS.md,c5f894a074c02d6f1076e13ac96d2f988dfba4f6,139be2fe53dedd57e6457fb2a0a15df0057dbfd3,2,V2 e Compact,Diagnosi o controllo,L2
+.md,target_redesign_level2_v1/PREREGISTRATION.md,cdc575f3c27e3adb1913f55aa996edd36b6307a3,139be2fe53dedd57e6457fb2a0a15df0057dbfd3,2,V2 e Compact,Disegno o protocollo,target_redesign_level2_v1
+.md,target_redesign_level2_v1/ROOT_CAUSE_XGB_HGB_EXPERT_HANDOFF.md,4e95987eea08cf0f46d3174627b19daa104ee2cc,139be2fe53dedd57e6457fb2a0a15df0057dbfd3,2,V2 e Compact,Diagnosi o controllo,V2
+.md,target_redesign_level2_v1/STRATEGIC_RESET_AUDIT.md,1338750a2b223cc46aff8a695f513e2214e27b37,139be2fe53dedd57e6457fb2a0a15df0057dbfd3,2,V2 e Compact,Diagnosi o controllo,L2
+.md,target_redesign_level2_v1/SUPERPOWERS_STRUCTURED_REVIEW.md,97c09684f80b8900b5b9134c7fef1f981842423f,139be2fe53dedd57e6457fb2a0a15df0057dbfd3,2,V2 e Compact,Diagnosi o controllo,V2
+.md,target_redesign_level2_v1/VALIDATION.md,49cd0806625e1ede07461f06d8b2585f76cc3663,139be2fe53dedd57e6457fb2a0a15df0057dbfd3,2,V2 e Compact,Diagnosi o controllo,target_redesign_level2_v1
+.json,target_redesign_level2_v1/checkpoint_contract_v1/PROBE_RESULTS.json,3477adf20cd09b4e1425eb8e185a9b30fd31a2da,139be2fe53dedd57e6457fb2a0a15df0057dbfd3,2,,,
+.md,target_redesign_level2_v1/checkpoint_contract_v1/README.md,8e398953b76d64b2a503cf065ae749e8da423321,139be2fe53dedd57e6457fb2a0a15df0057dbfd3,2,V2 e Compact,Diagnosi o controllo,V1
+.md,target_redesign_level2_v1/stability_program_v2/r0j_r0k_r0l/README.md,b749c152ee750f22c9c27de5628594d3645ac237,7d15946e53e2a74e26439214c9069c4cc42f5edd,1,V2 e Compact,Riscontri nel testo,R0
+.md,tensor149_tcn5d/DAILY_R1R2_FULL_RESULTS_20261020.md,b72747b4e74a594e1abd593b47a6a071e2ae1bbb,9f9d2863afb5caaae99b95f4bc7a693dde8b2a5e,5,149 · metodi e obiettivi,Diagnosi o controllo,R1
+.md,tensor149_tcn5d/DAILY_R1R2_PILOT_RESULTS_20261020.md,658641305b04a52e2025f704aac16d67adb0fb1f,9f9d2863afb5caaae99b95f4bc7a693dde8b2a5e,5,149 · metodi e obiettivi,Rapporto,R1
+.md,tensor149_tcn5d/DAILY_R1R2_PREREGISTRATION.md,e4e34b37cf7f28f9d4d975d1b85c80cc235247fb,9f9d2863afb5caaae99b95f4bc7a693dde8b2a5e,5,149 · metodi e obiettivi,Disegno o protocollo,R1
+.md,tensor149_tcn5d/LISTWISE_PREREGISTRATION.md,bcba97da6ef8b3da014502ebf0f375d6a4e0d443,db45679be01f6faa3356404dc35d9c2b51a9b278,8,149 · metodi e obiettivi,Disegno o protocollo,tensor149_tcn5d
+.md,tensor149_tcn5d/PREREGISTRATION.md,9830e14479f38985f5636346c9708cb0996ac704,63ec31a2fefe76fb63c303316da8bcd7f0620928,9,149 · metodi e obiettivi,Disegno o protocollo,tensor149_tcn5d
+.md,tensor149_tcn5d/REGIME_GATE_FULL_RESULTS_20261020.md,b63f9b0e74721c35c21da185ba638d68d8449a02,7ad64d30e20dfe44e5ba747ef0e51a73a805d4fe,4,149 · metodi e obiettivi,Rapporto,tensor149_tcn5d
+.md,tensor149_tcn5d/REGIME_PREREGISTRATION.md,de9dcb9ba05ada7ad16378530261a3b8f72e7b0a,7ad64d30e20dfe44e5ba747ef0e51a73a805d4fe,4,149 · metodi e obiettivi,Disegno o protocollo,tensor149_tcn5d
+.md,tensor149_tcn5d/RESULTS_FULL_20261020.md,ec7786845c5ebbc672f12080664b2fcd33d01927,db45679be01f6faa3356404dc35d9c2b51a9b278,8,149 · metodi e obiettivi,Rapporto,tensor149_tcn5d
+.md,tensor149_tcn5d/RESULTS_PILOT_20261020.md,1e92296f49aa5c95d462fd4c55145ea8ac66131d,db45679be01f6faa3356404dc35d9c2b51a9b278,8,149 · metodi e obiettivi,Rapporto,tensor149_tcn5d
+.md,tensor149_tcn5d/RISKRELATIVE_FULL_RESULTS_20261020.md,086a06ff59ce52f09b9e97ed1d10767e3578173f,511ba950f1cea39e48e8341d54c44aadd552aac2,1,149 · metodi e obiettivi,Diagnosi o controllo,tensor149_tcn5d
+.md,tensor149_tcn5d/RISKRELATIVE_PILOT_RESULTS.md,84a166962337ce24211a0f63edcab3001877c5ec,511ba950f1cea39e48e8341d54c44aadd552aac2,1,149 · metodi e obiettivi,Rapporto,tensor149_tcn5d
+.md,tensor149_tcn5d/RISKRELATIVE_PREREGISTRATION.md,f20d5ccb3a196ae9fc82d2d84cf02bceb3acca38,511ba950f1cea39e48e8341d54c44aadd552aac2,1,149 · metodi e obiettivi,Disegno o protocollo,tensor149_tcn5d
+.md,tensor149_tcn5d/RMT_DIRECT_FULL_RESULTS_20261020.md,8df3cbe42f64a44b1e5c6922915c4e8d771c67fb,29d2c0728269822d40499bc0fff5a1766249aed3,3,149 · metodi e obiettivi,Rapporto,tensor149_tcn5d
+.md,tensor149_tcn5d/RMT_DIRECT_PREREGISTRATION.md,7982f363130a1afc238e770fafe2f952234c0c78,29d2c0728269822d40499bc0fff5a1766249aed3,3,149 · metodi e obiettivi,Disegno o protocollo,tensor149_tcn5d
+.md,tensor149_tcn5d/SOFTSPEARMAN_FULL_RESULTS_20261020.md,718f893511d22ef568e5af5547fa34f819b111b4,090e5ff8d4b4586616882fd56db818e739a6ce84,6,149 · metodi e obiettivi,Rapporto,tensor149_tcn5d
+.md,tensor149_tcn5d/SOFTSPEARMAN_PILOT_RESULTS.md,9941ae0a98c072d9aaa58582c0807c6e04954b30,090e5ff8d4b4586616882fd56db818e739a6ce84,6,149 · metodi e obiettivi,Rapporto,tensor149_tcn5d
+.md,tensor149_tcn5d/SOFTSPEARMAN_PREREGISTRATION.md,9a4245735c5eee6165d2df340566bddbed049d44,090e5ff8d4b4586616882fd56db818e739a6ce84,6,149 · metodi e obiettivi,Disegno o protocollo,tensor149_tcn5d
+.md,tensor149_tcn5d/TWOSTAGE_FULL_RESULTS_20261020.md,4346ebdaa0899cd5467d51242ede9a3022aaa4a3,1f28f630f0e62e80769166f4f4fdf6ca316924e2,1,149 · metodi e obiettivi,Rapporto,tensor149_tcn5d
+.md,tensor149_tcn5d/TWOSTAGE_PREREGISTRATION.md,0d6c4e051bac5b00c661727db6384cb82c350536,1f28f630f0e62e80769166f4f4fdf6ca316924e2,1,149 · metodi e obiettivi,Disegno o protocollo,tensor149_tcn5d
+.md,tensor149_tcn5d/XGB125_DEPTH_FULL_RESULTS_20261020.md,b3b3b41f0bbac3db2227a1197d9f59841eed5261,2ebc4cea5a8765863e5c86ee6aa28313d6078b96,2,149 · metodi e obiettivi,Rapporto,tensor149_tcn5d
+.md,tensor149_tcn5d/XGB125_DEPTH_PREREGISTRATION.md,045e1fa01ee93342fc9ebcb8dba9e574770b003d,2ebc4cea5a8765863e5c86ee6aa28313d6078b96,2,149 · metodi e obiettivi,Disegno o protocollo,tensor149_tcn5d
+.py,tensor149_tcn5d/features.py,8e60d37037a92f6a1a75a55835cdddce4c682e67,63ec31a2fefe76fb63c303316da8bcd7f0620928,9,,,
+.py,tensor149_tcn5d/regime_features.py,3e3afaddfebd89cf5c06beb6eab00cac6105ca61,7ad64d30e20dfe44e5ba747ef0e51a73a805d4fe,4,,,
+.py,tensor149_tcn5d/relational_features.py,746df214eea15fbff1d55f1c6528c4b4d516f572,9f9d2863afb5caaae99b95f4bc7a693dde8b2a5e,5,,,
+.py,tensor149_tcn5d/rmt_direct_features.py,408331e67ddd851fcc51b8b039e7687811e43ae9,29d2c0728269822d40499bc0fff5a1766249aed3,3,,,
+.md,titanium_training_native/METHOD_CONTRACT.md,828bc28122f58c6e69ed8dc1d3aba5c7c6756406,e2de98c80ae4278b8ee35b2e1c163d00cca1d5a1,18,Titanium et al.,Riscontri nel testo,titanium_training_native
+.py,titanium_training_native/apply_monthly_target_on_platinum_features.py,9221d07c0a871f5076a62f4485b758f21ad35e00,00488aa5a9d034fa9941594c05260b4544051f94,16,,,
+.md,titanium_v2_recovery_20260817/ARTIFACTS.md,b905eaaea33de43ae9608d5f641d41467ceb5cd3,ea7b9de5e8862d7e9dae63bd401c10260e10643b,15,Titanium et al.,Altro documento,titanium_v2_recovery_20260817
+.md,titanium_v2_recovery_20260817/README.md,96c74b04e5ed1617fd7798359e00a995a8ca89dd,ea7b9de5e8862d7e9dae63bd401c10260e10643b,15,Titanium et al.,Riscontri nel testo,V2
+.md,titanium_v2_recovery_20260817/audit/LIVE_DISCREPANCY_AUDIT.md,e73aa4f7582a21be8bad8b8035acb38de960e3ce,ea7b9de5e8862d7e9dae63bd401c10260e10643b,15,Titanium et al.,Diagnosi o controllo,titanium_v2_recovery_20260817
+.md,titanium_v2_recovery_20260817/live_parity_fixed/CLUSTER_AND_BASKET_POLICY.md,7bea43ab6ccc41e8767bb9aec4339e8f75aac4d4,ea7b9de5e8862d7e9dae63bd401c10260e10643b,15,Titanium et al.,Riscontri nel testo,titanium_v2_recovery_20260817
+.md,titanium_v2_recovery_20260817/live_parity_fixed/README.md,ba72c5bec7346e400da30b9261095ad892f8e6d2,ea7b9de5e8862d7e9dae63bd401c10260e10643b,15,Titanium et al.,Diagnosi o controllo,V2
+.csv,titanium_v2_recovery_20260817/live_parity_fixed/outputs/OFFICIAL_FROZEN_SCORECARD.csv,678617e49de2fb5b5bddf5d8cbe30cbeb7a9c4ff,ea7b9de5e8862d7e9dae63bd401c10260e10643b,15,,,
+.md,titanium_v2_recovery_20260817/live_reference/README.md,7007318843b3849f5a7a965baa62e023e011e049,ea7b9de5e8862d7e9dae63bd401c10260e10643b,15,Titanium et al.,Riscontri nel testo,V2
+.csv,titanium_v2_recovery_20260817/live_reference/backtest/GLOBAL_SCORECARD.csv,68c48bf06f828cba9981f0bc738a5a4f37ac8d34,ea7b9de5e8862d7e9dae63bd401c10260e10643b,15,,,
+.json,titanium_v2_recovery_20260817/live_reference/backtest/SCORECARD_SUMMARY.json,4ac8b573d56059190e38f8bdd3466a79bc1c3d4f,ea7b9de5e8862d7e9dae63bd401c10260e10643b,15,,,
+.md,titanium_v2_recovery_20260817/official/README.md,3c1cc9085bb9c6a16758c1e5be8f745db5044551,ea7b9de5e8862d7e9dae63bd401c10260e10643b,15,Titanium et al.,Altro documento,V2
+.md,titanium_v2_recovery_20260817/official/RECOVERY_REPORT.md,38268735449277f64054e97998305602de97d690,ea7b9de5e8862d7e9dae63bd401c10260e10643b,15,Titanium et al.,Rapporto,V2
+.md,titanium_v2_recovery_20260817/official/original_specs/README_FINAL.md,1a174380919f71d0806472338bcad5afe592d2de,ea7b9de5e8862d7e9dae63bd401c10260e10643b,15,Titanium et al.,Materiale tecnico,V2
+.md,titanium_v2_recovery_20260817/official/original_specs/TITANIUM_V1_SPEC.md,4ae1d902d7a8142a654070ebbed91b13934ba397,ea7b9de5e8862d7e9dae63bd401c10260e10643b,15,Titanium et al.,Riscontri nel testo,titanium_v2_recovery_20260817
+.csv,titanium_v2_recovery_20260817/official/results/TITANIUM_UNRESTRICTED_150_SCORECARD.csv,ac3412d14fc3c71337cabd07c91f701e5a6be722,ea7b9de5e8862d7e9dae63bd401c10260e10643b,15,,,
+.md,titanium_v2_recovery_20260817/retrain_only_official_baskets_20260818/RETRAIN_ONLY_RESULT.md,96227cf81612c45e67d3b2943bb3fb0455165852,ea7b9de5e8862d7e9dae63bd401c10260e10643b,15,Titanium et al.,Rapporto,V2
+.json,titanium_v2_recovery_20260817/retrain_only_official_baskets_20260818/outputs/RETRAIN_ONLY_REPORT.json,a9dcb21f294f32b38a6d1671f07ac33356ccd1c4,ea7b9de5e8862d7e9dae63bd401c10260e10643b,15,,,
+.md,titanium_v2_recovery_20260817/target_redesign_20260818/TARGET_REDESIGN_REPORT.md,4eee7a34c404b6c498ddfb3d15871aa518ea65e2,ea7b9de5e8862d7e9dae63bd401c10260e10643b,15,Titanium et al.,Disegno o protocollo,titanium_v2_recovery_20260817
+.csv,titanium_v2_recovery_20260817/target_redesign_20260818/outputs/PAIRED_AUTHENTIC_LABEL_RESULTS.csv,7d1217f8576bb93db3a28c8a022a2c34aa80d4c3,ea7b9de5e8862d7e9dae63bd401c10260e10643b,15,,,
+.csv,titanium_v2_recovery_20260817/target_redesign_20260818/outputs/TARGET_SCORECARD.csv,dc83aa59dc0df81553126a208b58d9a84d403697,ea7b9de5e8862d7e9dae63bd401c10260e10643b,15,,,
+.csv,titanium_v2_recovery_20260817/target_redesign_20260818/outputs/YEARLY_AUTHENTIC_LABEL_RESULTS.csv,23086840735326122b9af3c0225a901dd785f721,ea7b9de5e8862d7e9dae63bd401c10260e10643b,15,,,
+.md,titanium_v2_recovery_20260817/target_robustness_20260818/TARGET_ROBUSTNESS_REPORT.md,e74c2fef790397a80a6a0716942cc31145f9ab42,ea7b9de5e8862d7e9dae63bd401c10260e10643b,15,Titanium et al.,Rapporto,titanium_v2_recovery_20260817
+.csv,titanium_v2_recovery_20260817/target_robustness_20260818/outputs/CONTROL_ANNUAL_EXPANDING/SCENARIO_SUMMARY.csv,09aa03d26758dba6d61ad5a8da5deee573f9d4bf,ea7b9de5e8862d7e9dae63bd401c10260e10643b,15,,,
+.csv,titanium_v2_recovery_20260817/target_robustness_20260818/outputs/CUTOFF_DECEMBER/SCENARIO_SUMMARY.csv,1361d9c5a1f47550bb5d48f5d6721143fe78ae95,ea7b9de5e8862d7e9dae63bd401c10260e10643b,15,,,
+.csv,titanium_v2_recovery_20260817/target_robustness_20260818/outputs/CUTOFF_FEBRUARY/SCENARIO_SUMMARY.csv,ac4343f8dc2b0791dd0b424ffc7170a9b259ced7,ea7b9de5e8862d7e9dae63bd401c10260e10643b,15,,,
+.csv,titanium_v2_recovery_20260817/target_robustness_20260818/outputs/FEATURE_NOISE_0_5PCT/SCENARIO_SUMMARY.csv,36dc66349ee6f043753dbd67c5a4c4349be1dbaa,ea7b9de5e8862d7e9dae63bd401c10260e10643b,15,,,
+.csv,titanium_v2_recovery_20260817/target_robustness_20260818/outputs/FEATURE_NOISE_1PCT/SCENARIO_SUMMARY.csv,16b38f5454db7d2a85c9dda598eed84bbc4b7f60,ea7b9de5e8862d7e9dae63bd401c10260e10643b,15,,,
+.csv,titanium_v2_recovery_20260817/target_robustness_20260818/outputs/FEATURE_NOISE_2PCT/SCENARIO_SUMMARY.csv,b5130368a939d4fcf4d41a6682249bc4d50fc872,ea7b9de5e8862d7e9dae63bd401c10260e10643b,15,,,
+.csv,titanium_v2_recovery_20260817/target_robustness_20260818/outputs/LIVE_MISSING_10PCT_R1/SCENARIO_SUMMARY.csv,296afa55d93eecc06738da087d576e7be2ef2c62,ea7b9de5e8862d7e9dae63bd401c10260e10643b,15,,,
+.csv,titanium_v2_recovery_20260817/target_robustness_20260818/outputs/LIVE_MISSING_10PCT_R2/SCENARIO_SUMMARY.csv,9d5eaf4876be10a7508c8b1f6e00b799eaa4d2c0,ea7b9de5e8862d7e9dae63bd401c10260e10643b,15,,,
+.csv,titanium_v2_recovery_20260817/target_robustness_20260818/outputs/LIVE_MISSING_10PCT_R3/SCENARIO_SUMMARY.csv,43bdfe6bcecca35df83c8f756eea07dac942a3aa,ea7b9de5e8862d7e9dae63bd401c10260e10643b,15,,,
+.csv,titanium_v2_recovery_20260817/target_robustness_20260818/outputs/LIVE_MISSING_5PCT_R1/SCENARIO_SUMMARY.csv,52e2dfbcb195c284bf2cfcce8529f1fee5d1f4f5,ea7b9de5e8862d7e9dae63bd401c10260e10643b,15,,,
+.csv,titanium_v2_recovery_20260817/target_robustness_20260818/outputs/LIVE_MISSING_5PCT_R2/SCENARIO_SUMMARY.csv,e523ebf8e528bad4d12b7a97a64620a07f72d29a,ea7b9de5e8862d7e9dae63bd401c10260e10643b,15,,,
+.csv,titanium_v2_recovery_20260817/target_robustness_20260818/outputs/LIVE_MISSING_5PCT_R3/SCENARIO_SUMMARY.csv,e5d35720da252693509a60ae0ed6f9e089417107,ea7b9de5e8862d7e9dae63bd401c10260e10643b,15,,,
+.csv,titanium_v2_recovery_20260817/target_robustness_20260818/outputs/QUARTERLY_REFIT/SCENARIO_SUMMARY.csv,4d5b1fa3730d7ee6054e5f041dba9c01e848c0a8,ea7b9de5e8862d7e9dae63bd401c10260e10643b,15,,,
+.csv,titanium_v2_recovery_20260817/target_robustness_20260818/outputs/ROBUSTNESS_DECISION_SCORECARD.csv,71322be82b828803c2880422fd4ed623f0553fda,ea7b9de5e8862d7e9dae63bd401c10260e10643b,15,,,
+.csv,titanium_v2_recovery_20260817/target_robustness_20260818/outputs/ROBUSTNESS_FAMILY_SCORECARD.csv,30cc26185b2ea0668e3ce877232e66931b21fb0b,ea7b9de5e8862d7e9dae63bd401c10260e10643b,15,,,
+.csv,titanium_v2_recovery_20260817/target_robustness_20260818/outputs/ROBUSTNESS_SCENARIO_SCORECARD.csv,772fd764ee8eb1211982f9d87d2efe2c02515027,ea7b9de5e8862d7e9dae63bd401c10260e10643b,15,,,
+.csv,titanium_v2_recovery_20260817/target_robustness_20260818/outputs/ROLLING_10Y/SCENARIO_SUMMARY.csv,9e654329cc388126719ecc8d7141d128d319dfab,ea7b9de5e8862d7e9dae63bd401c10260e10643b,15,,,
+.csv,titanium_v2_recovery_20260817/target_robustness_20260818/outputs/ROLLING_5Y/SCENARIO_SUMMARY.csv,26e0f58e2b7a416802ca8b4074206486663dbbd8,ea7b9de5e8862d7e9dae63bd401c10260e10643b,15,,,
+.csv,titanium_v2_recovery_20260817/target_robustness_20260818/outputs/ROLLING_7Y/SCENARIO_SUMMARY.csv,e2a597b55960b6d73d20ba921bb2ecfccb38d802,ea7b9de5e8862d7e9dae63bd401c10260e10643b,15,,,
+.csv,titanium_v2_recovery_20260817/target_robustness_20260818/outputs/TRAIN_TICKER_DROPOUT_10PCT/SCENARIO_SUMMARY.csv,d5b7d7dd15114ab1eabaefe394c91111c7a11f9d,ea7b9de5e8862d7e9dae63bd401c10260e10643b,15,,,
+.csv,titanium_v2_recovery_20260817/target_robustness_20260818/outputs/TRAIN_TICKER_DROPOUT_5PCT/SCENARIO_SUMMARY.csv,0fc111ddb785fe184428529ba8645a3a73f98ef3,ea7b9de5e8862d7e9dae63bd401c10260e10643b,15,,,
+.md,transport/hgb25_full_chain_20260919/RECONSTRUCTED_NOT_ORIGINAL/RECONSTRUCTION_STATUS.md,ea9e3ca9f12f58733f6845bc1d58fd1dbaebfd9b,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,429,Audit e altre ricerche,Riscontri nel testo,transport
+.md,vendor/p45/PROTOCOL.md,16250020658a88d5c4ff2a0d614f53e06d4670c1,e2f6575ef83e3dfd30054f5acc0e0791632ff535,144,Audit e altre ricerche,Disegno o protocollo,P45
+.md,vendor/p45/README.md,e04d786fd371db1231dcc928b10525e8604b707d,e2f6575ef83e3dfd30054f5acc0e0791632ff535,144,Audit e altre ricerche,Riscontri nel testo,V2
+.py,vendor/p45/v2_stage19_kernel.py,364c16f61d1866946827626e0d8f26dab276aca4,e2f6575ef83e3dfd30054f5acc0e0791632ff535,144,,,
+.md,xgb125_factorial_v1/PROTOCOL.md,b0d55b87ebbc79d2f66cac2d8339e46ae1fad180,394b3474fb1e29f60724ab8f92a24ac090659e96,74,Audit e altre ricerche,Disegno o protocollo,xgb125_factorial_v1
+.csv,research/perseo_20261124/u92/results/incertezza_conto.csv,058a7071c407ffd2bc4327cbbf4a2a592e2ccf5f,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,69,,,
+.csv,research/perseo_20261124/et/w14/effetti.csv,0943109d78269a9bd84ca7fed2843e0875b80f0d,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,,,
+.csv,research/perseo_20261124/u92/results/screen_singole.csv,0bd18c13ad5f86c229a69212df78004d29665782,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,69,,,
+.csv,research/perseo_20261124/et/et76/out/contribution.csv,0c0756810db39545ae1ea20b6cd81ae8e1a619bc,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,,,
+.csv,research/perseo_20261124/et/f05/risultati/effetti_USA.csv,0e6c11ee7533672ab1714e4e41227665e4da181b,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,,,
+.csv,research/perseo_20261124/et/et59/out/shapley_proposals.csv,0f7ff5c76ef2e89eb7290793d3c123206c8d5663,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,2,,,
+.csv,research/perseo_20261124/u63/results/USO_FEATURE_TR.csv,11868a174f03ff25470a79b34009266a8afbc4f2,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,97,,,
+.csv,research/perseo_20261124/et/et46/out/contributions.csv,119757ade1bb39cf3b6ffe7c68c871f81aacaa9b,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,3,,,
+.csv,research/perseo_20261124/et/f05/storico/contributi.csv,11f03ea3ee8284aac69dcbdfa123f23567cfe1cd,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,,,
+.csv,research/perseo_20261124/et/f03/ranking/effetti.csv,1297274bf1a8db84d87072a2aa533b081035161d,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,,,
+.csv,research/perseo_20261124/condizioni_combinato/risultati/contributo_azioni_TR.csv,19bd22a0cc3668654efe7228eeb57e08058c0af7,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,38,,,
+.csv,research/perseo_20261124/u90/europa/contributi_annuali.csv,1a1b48aa9cbbd031ae73fb7444ae874a6da01d11,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,71,,,
+.csv,research/perseo_20261124/u92/results/partial_base_perseo.csv,1c2ab07cf10307b768f6a5ff9428e40b6cb1bdf9,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,69,,,
+.csv,research/perseo_20261124/et/et183/out/blocchi.csv,1c2b2c3cfb749183dcaee0799f426e48bba74ed1,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,,,
+.csv,research/perseo_20261124/u92/results/ranking.csv,1d39e67ddefcb14a0f920b8094bb4e7bcfbd3bea,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,69,,,
+.json,research/perseo_20261124/u92/results/freeze.json,221ac1da2c831529cb991e526c59e0f2ebda8756,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,69,,,
+.csv,research/perseo_20261124/equity/eq02a/contributi.csv,237d10d0edaa5988c6db1b0aa4fad26a67e05ed4,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,,,
+.csv,research/perseo_20261124/u92/results/stabilita_singole.csv,284be45fa75a4a36515b5ebc260e1c2c235a8e78,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,69,,,
+.csv,research/perseo_20261124/et/f03/ranking/solo_R_effetti.csv,29ec0ad9681e00c0610e9ca1cf16ad0a25f63239,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,,,
+.csv,research/perseo_20261124/et/et132/c/contributions.csv,2c050419bf9e67003d84682ba9b39ebe32884907,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,,,
+.csv,research/perseo_20261124/et/w12/contributi.csv,2e501bc489705162525d643d7b0eceb81c890559,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,,,
+.csv,research/perseo_20261124/et/et182/out/blocchi_post.csv,2f0f7f4a9e47867e0a572d762ed7b674df8ca0b2,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,,,
+.csv,research/perseo_20261124/u92/results/intervalli_singole_sviluppo.csv,305018b800cb536a29f0708cdad11f1d00200d7d,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,69,,,
+.csv,research/perseo_20261124/et/et67/out/contributions.csv,338dd7d4a5e7d46040eb88b1ed5a72d60d626e03,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,,,
+.csv,research/perseo_20261124/et/et180/contributi.csv,36f8f8746e32bb7ce6b3c890ca010f8ca4f88b30,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,,,
+.csv,research/perseo_20261124/et/et183/out/effetti.csv,3824b42775301e2ccb2d7d89da4703d76edad76b,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,,,
+.csv,research/perseo_20261124/et/et197/out/segnali_blocchi.csv,3905a4f99f208e47f37d97cc7842d6ed89dc350a,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,,,
+.csv,research/perseo_20261124/u28_timing/results/FEATURE_SLICES.csv,3d5029e604fdc551663f5a170e2a9e73b0c4b2a8,c2ef237dbbfe51399111bc0e0aa618ff046e864d,1,,,
+.csv,research/perseo_20261124/u92/results/attribuzione_mensile.csv,3e137103511e7a526bb3c0605ce18c724b801a47,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,69,,,
+.csv,research/perseo_20261124/et/et184/out/previsioni_blocchi.csv,4301ce4660401efb0d6a475cd8ab99fe24b8aa68,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,,,
+.csv,research/perseo_20261124/u93/results/contributo_annuale.csv,4305dac3a3f1fc7d74c018cccccab77aada5c336,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,68,,,
+.csv,research/perseo_20261124/et/f25/risultati/effetti.csv,484028ae86f81475ef56b84486a845ba2e3e97a4,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,,,
+.csv,research/perseo_20261124/hf_affidabilita/results/B_contributi.csv,4b3b97cd7038b39bf1455d2a9191fc93958b6e2e,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,4,,,
+.json,research/perseo_20261124/u92/results/freeze_distinte.json,50b50183afee75c1427c7647bb8c9f4b56168ec3,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,69,,,
+.csv,research/perseo_20261124/u92/results/copertura.csv,51d7c84d302b93e1bc40d2d0c271b443477aaf23,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,69,,,
+.csv,research/perseo_20261124/et/et200/out/segnale_blocchi.csv,553aeaaa794f32b6a110b72eaf9ad4ab270a8292,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,,,
+.csv,research/perseo_20261124/condizioni_combinato/risultati/contributo_azioni_EU.csv,5894be16bcbacb7b884308bedc45ae6e8566bd11,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,38,,,
+.csv,research/perseo_20261124/u92/results/fits_dev.csv,5bb5d2ad886c8f0bc74122f06e6187173304066a,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,69,,,
+.csv,research/perseo_20261124/et/f05/risultati/effetti_TR.csv,5eb29468738319f0a7051abf88695dd2541f443a,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,,,
+.csv,research/perseo_20261124/u92/results/partial_base.csv,5fdbfa381f81caf30f95771d790be8de564267fc,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,69,,,
+.csv,research/perseo_20261124/et/et70/out/contributions.csv,61333379604c68339c4e215a21def406a54bad80,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,,,
+.csv,research/perseo_20261124/et/et198/out/segnale_blocchi.csv,61e97af65dbeabf7f3547d11e22de943940d7fd4,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,,,
+.csv,research/perseo_20261124/u92/results/sensibilita_cluster.csv,6543b124d1913b04398b8d34a4d624e3119e4075,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,69,,,
+.json,research/perseo_20261124/u92/results/freeze_singole.json,69483972ae660d629d0830b514ba37b7d7e6da37,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,69,,,
+.csv,research/perseo_20261124/et/et64/out/contributions.csv,7121edca1e24f6545fbb7c6f2953511b74f3c260,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,,,
+.csv,research/perseo_20261124/u92/results/cambi_singole.csv,773757b4b909c5c5856a11621e077af95b7ed6c0,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,69,,,
+.csv,research/perseo_20261124/hf07_unica/results/B_contributi.csv,7ad9a456efe2e6fc092d3cbfbd01f0851b433aae,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,4,,,
+.csv,research/perseo_20261124/u92/results/code_coppia.csv,7de74fef07d623ff57a8807a6accfc5b88ded3a7,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,69,,,
+.csv,research/perseo_20261124/et/w15/TR_singole.csv,7fa4fde53233a5864e1570cd3df2d95693a7852e,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,,,
+.csv,research/perseo_20261124/u94/results/contributi_u90_eu.csv,81f209cdd043f58f7153e0296bbf91b14cc544e4,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,67,,,
+.csv,research/perseo_20261124/et/f15/sintesi/contributi.csv,820d2548795f6fc3ddbbac0a3a6acf0222ef15b6,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,,,
+.csv,research/perseo_20261124/et/w38/blocchi.csv,86312fb6b04d25f360a6393283f4dfeea110cd4a,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,,,
+.csv,research/perseo_20261124/equity/eq02/out/B/contributi.csv,86d3d8e2c500a5d9a37bc7dcbe216cf7cb40e438,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,,,
+.csv,research/perseo_20261124/et/et201/out/rumore_blocchi.csv,886088059b762bbc30a59aa65296d17b25e05297,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,,,
+.csv,research/perseo_20261124/u92/results/screen.csv,8a51856ef7d7ad76bca4565cc6467e27b8a3f012,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,69,,,
+.csv,research/perseo_20261124/et/w13/supp/effetti.csv,8e4ba718d63d4557c879765f445eeb6f1f0f1c36,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,,,
+.csv,research/perseo_20261124/et/w13/effetti.csv,8e6daacc28957f58dd7c8070e0bba1b95d7b6e97,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,,,
+.csv,research/perseo_20261124/u92/results/conto_efficienza.csv,922c768690caa82264aebf3a344051a135aeef08,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,69,,,
+.csv,research/perseo_20261124/et/f08/risultati/contributi.csv,98898cde05fb34f0c0ec0bfc10476aab157fda82,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,,,
+.csv,research/perseo_20261124/et/w38/verifica_effetti.csv,996ac3c47a044f770b244dfd7eae8cce8f168d85,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,,,
+.csv,research/perseo_20261124/et/f14/sintesi/contributi.csv,9c8805d0ab898733da6d08cb5a2a7d484002348d,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,,,
+.csv,research/perseo_20261124/equity/eq02/out/A/contributi.csv,9d815c84d61bf64a5e10653ea506f488b4f8f5e0,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,,,
+.csv,research/perseo_20261124/u28_timing/results/FEATURE_CAUSALITY.csv,a3efd9dc3ae580690f6c0c7ecb7cd39860cac553,c2ef237dbbfe51399111bc0e0aa618ff046e864d,1,,,
+.csv,research/perseo_20261124/condizioni_combinato/risultati/contributo_azioni_USA.csv,ab3e47d8f5f5a7b139bdbb2dc79f26939f373862,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,38,,,
+.csv,research/perseo_20261124/u90/europa/contributi_etf.csv,abcb4ab2f1597cc6d44dcbb8ebcf9e70fd4ed154,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,71,,,
+.csv,research/perseo_20261124/u92/results/senza_aperture.csv,b10c90e0e044ca90c9fbf0186010285a11cf9df7,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,69,,,
+.csv,research/perseo_20261124/et/alfy/g01/results/features.csv,bbbce35e45a51639c0b2fd0975e4c4a95fdf9549,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,,,
+.csv,research/perseo_20261124/et/et141/features.csv,bd3663a9a2b093adef31bf1c5cbeecc31aa7cb0b,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,,,
+.csv,research/perseo_20261124/et/f05/risultati/effetti_EU.csv,c13440b956ac58675ee4b7b9872b085614c3a1e6,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,,,
+.csv,research/perseo_20261124/et/et59/out/shapley_cagr.csv,c1c37f435aaf0f685cdcd130bf4e27ae60bc8724,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,2,,,
+.csv,research/perseo_20261124/u92/results/conti.csv,c58ed2618e9d5a01ae4761cdb5db83574840b620,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,69,,,
+.csv,research/perseo_20261124/et/w37/verifica_effetti.csv,c7628a4ca4618290d54ea3c1acef6eb206220fa0,d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9,1,,,
