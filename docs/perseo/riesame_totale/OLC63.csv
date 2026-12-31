@@ -1,0 +1,9 @@
+﻿market,componente,nmonths,changed_months,mean21_inclusion_pp,mean42_inclusion_pp,inf95_pp,sup95_pp,fonte
+EU,Return,48,35,0.3890153,-0.031408721,-0.49978148,1.387021,https://github.com/AM1975MA/Test/blob/7560fff4cb9fa436e14f57ea5794b8bbb5e867d6/research/olc63_native_fusion_attribution_20261107/results/OLC63_ABLATION_DECISION_TABLE.csv
+EU,Extra Trees,48,31,1.0159255,1.6485592,0.29532619,1.7187369,https://github.com/AM1975MA/Test/blob/7560fff4cb9fa436e14f57ea5794b8bbb5e867d6/research/olc63_native_fusion_attribution_20261107/results/OLC63_ABLATION_DECISION_TABLE.csv
+EU,XGBoost,48,22,0.016430771,0.14139824,-0.43531016,0.5047278,https://github.com/AM1975MA/Test/blob/7560fff4cb9fa436e14f57ea5794b8bbb5e867d6/research/olc63_native_fusion_attribution_20261107/results/OLC63_ABLATION_DECISION_TABLE.csv
+EU,Memoria,48,37,1.093891,1.7135461,-0.073701301,2.2569804,https://github.com/AM1975MA/Test/blob/7560fff4cb9fa436e14f57ea5794b8bbb5e867d6/research/olc63_native_fusion_attribution_20261107/results/OLC63_ABLATION_DECISION_TABLE.csv
+USA,Return,48,39,1.8676637,2.9420551,0.0018218126,3.7373793,https://github.com/AM1975MA/Test/blob/7560fff4cb9fa436e14f57ea5794b8bbb5e867d6/research/olc63_native_fusion_attribution_20261107/results/OLC63_ABLATION_DECISION_TABLE.csv
+USA,Extra Trees,48,29,0.54257673,0.68989828,-0.84638887,1.9887161,https://github.com/AM1975MA/Test/blob/7560fff4cb9fa436e14f57ea5794b8bbb5e867d6/research/olc63_native_fusion_attribution_20261107/results/OLC63_ABLATION_DECISION_TABLE.csv
+USA,XGBoost,48,25,0.19400686,0.47362603,-1.0326931,1.5551532,https://github.com/AM1975MA/Test/blob/7560fff4cb9fa436e14f57ea5794b8bbb5e867d6/research/olc63_native_fusion_attribution_20261107/results/OLC63_ABLATION_DECISION_TABLE.csv
+USA,Memoria,48,38,0.40356143,-0.27524467,-0.74047246,1.5033139,https://github.com/AM1975MA/Test/blob/7560fff4cb9fa436e14f57ea5794b8bbb5e867d6/research/olc63_native_fusion_attribution_20261107/results/OLC63_ABLATION_DECISION_TABLE.csv

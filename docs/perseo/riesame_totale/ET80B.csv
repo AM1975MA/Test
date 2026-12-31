@@ -1,0 +1,13 @@
+﻿market,model,ic,gain,mse,n,change,flipped,fonte
+EU,fixed,0.02737722,-0.0069325392,0.002236913,58,56,47,https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/et79/out/ablation_summary.csv
+EU,full,0.050992685,0,0.0022206072,58,0,35,https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/et79/out/ablation_summary.csv
+EU,no2,0.017972832,-0.0078135415,0.0022255673,58,55,47,https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/et79/out/ablation_summary.csv
+EU,tech,0.03092999,-0.007011074,0.0022103904,58,54,45,https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/et79/out/ablation_summary.csv
+TR,fixed,0.062863933,-0.0080075528,0.0080630744,51,50,47,https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/et79/out/ablation_summary.csv
+TR,full,0.10493167,0,0.0080029115,51,0,28,https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/et79/out/ablation_summary.csv
+TR,no2,0.068568033,-0.002061833,0.0080111965,51,49,48,https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/et79/out/ablation_summary.csv
+TR,tech,0.048128342,-0.0078742915,0.0079923112,51,48,47,https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/et79/out/ablation_summary.csv
+USA,fixed,-0.063689527,-0.02231795,0.0074645933,57,55,55,https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/et79/out/ablation_summary.csv
+USA,full,-0.0009569378,0,0.0073922835,57,0,29,https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/et79/out/ablation_summary.csv
+USA,no2,-0.067729931,-0.021605982,0.007446807,57,55,55,https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/et79/out/ablation_summary.csv
+USA,tech,-0.042424242,-0.016037679,0.0074247019,57,55,54,https://github.com/AM1975MA/Test/blob/d1fe06c067c8e8dbb8c53f33cb024a30d7b1e1e9/research/perseo_20261124/et/et79/out/ablation_summary.csv

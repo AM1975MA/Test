@@ -1,0 +1,13 @@
+﻿market,family,main_months,two_seeds_per_month,mean_delta_original_minus_matched21_pp,ci95_low,ci95_high,fonte
+EU,acc_mom_21_63,48,True,0.19958099,-0.068537972,0.52449344,https://github.com/AM1975MA/Test/blob/4e0b0a86ffceeb4f020f6e282730cf077f72055f/research/olc72_family_aware_20261108/results/OLC72_CONDITIONAL_PAIRED_CI.csv
+EU,acc_mom_5_21,48,True,-0.073714611,-0.34972265,0.28719582,https://github.com/AM1975MA/Test/blob/4e0b0a86ffceeb4f020f6e282730cf077f72055f/research/olc72_family_aware_20261108/results/OLC72_CONDITIONAL_PAIRED_CI.csv
+EU,beta_mkt126,48,True,-0.0747022,-0.39884894,0.17218738,https://github.com/AM1975MA/Test/blob/4e0b0a86ffceeb4f020f6e282730cf077f72055f/research/olc72_family_aware_20261108/results/OLC72_CONDITIONAL_PAIRED_CI.csv
+EU,mom5,48,True,0.087173641,-0.42064534,0.67712265,https://github.com/AM1975MA/Test/blob/4e0b0a86ffceeb4f020f6e282730cf077f72055f/research/olc72_family_aware_20261108/results/OLC72_CONDITIONAL_PAIRED_CI.csv
+EU,vol21,48,True,0.16231265,-0.11228642,0.56900775,https://github.com/AM1975MA/Test/blob/4e0b0a86ffceeb4f020f6e282730cf077f72055f/research/olc72_family_aware_20261108/results/OLC72_CONDITIONAL_PAIRED_CI.csv
+EU,vol63,48,True,0.064159,-0.21884034,0.32408873,https://github.com/AM1975MA/Test/blob/4e0b0a86ffceeb4f020f6e282730cf077f72055f/research/olc72_family_aware_20261108/results/OLC72_CONDITIONAL_PAIRED_CI.csv
+USA,acc_mom_21_63,48,True,0.13080963,-0.30211666,0.56145883,https://github.com/AM1975MA/Test/blob/4e0b0a86ffceeb4f020f6e282730cf077f72055f/research/olc72_family_aware_20261108/results/OLC72_CONDITIONAL_PAIRED_CI.csv
+USA,acc_mom_5_21,48,True,0.1086116,-0.61770504,1.1005281,https://github.com/AM1975MA/Test/blob/4e0b0a86ffceeb4f020f6e282730cf077f72055f/research/olc72_family_aware_20261108/results/OLC72_CONDITIONAL_PAIRED_CI.csv
+USA,beta_mkt126,48,True,0.24341809,-0.14402035,0.68976547,https://github.com/AM1975MA/Test/blob/4e0b0a86ffceeb4f020f6e282730cf077f72055f/research/olc72_family_aware_20261108/results/OLC72_CONDITIONAL_PAIRED_CI.csv
+USA,mom5,48,True,0.11244911,-0.21905386,0.43356611,https://github.com/AM1975MA/Test/blob/4e0b0a86ffceeb4f020f6e282730cf077f72055f/research/olc72_family_aware_20261108/results/OLC72_CONDITIONAL_PAIRED_CI.csv
+USA,vol21,48,True,0.20927665,-0.18481385,0.70365836,https://github.com/AM1975MA/Test/blob/4e0b0a86ffceeb4f020f6e282730cf077f72055f/research/olc72_family_aware_20261108/results/OLC72_CONDITIONAL_PAIRED_CI.csv
+USA,vol63,48,True,-0.39307384,-1.1761089,0.047807714,https://github.com/AM1975MA/Test/blob/4e0b0a86ffceeb4f020f6e282730cf077f72055f/research/olc72_family_aware_20261108/results/OLC72_CONDITIONAL_PAIRED_CI.csv
