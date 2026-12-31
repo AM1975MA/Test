@@ -1,0 +1,8 @@
+# G1 · Controlli successivi alla prima lettura
+
+31 dicembre 2026. Dopo avere visto che la classifica migliora sul triennio senza vantaggio netto nei cambi, queste verifiche aggiungono spiegazioni. Nessuna nuova selezione o modifica dei criteri della prova principale.
+
+1. Separare il vantaggio del primo gruppo sulla media dei gruppi, quello sul gruppo del titolare, il passaggio ai due strumenti, la quantità e gli impedimenti di esecuzione, le commissioni. Misurare il contributo della parte bassa della classifica e la frazione di date favorevoli. Per il confronto con H dare bande appaiate per origine.
+2. Misurare quanto dura l’effetto di un impulso. Applicare la rete diretta del passato al movimento residuo della vigilia. Misurare il rango degli esiti giornalieri depurati dall’indice con beta storica dall’apertura h−1 fino a h+10, distinguendo gli intervalli precedenti all’entrata, verso inverso e permutazione. Non leggere i primi due intervalli come guadagni realizzabili.
+3. Verificare se le correlazioni siano più informative per il rischio. Stimare sui primi 60 giorni e osservare su 21 sedute da h+1, a composizione fissa, correlazioni grezze e residue fra tutte le coppie. Confrontare con correlazione comune alla data e misurare il segno delle anticorrelazioni persistenti. Per due gruppi al 50% verificare l’ordinamento della varianza futura previsto da sole volatilità, volatilità più correlazione comune, e covarianza propria della coppia. Nessun portafoglio costruito.
+4. Verificare la robustezza a blocchi senza sovrapposizione di 21 sedute, il segno dei singoli blocchi nelle 90 metà e le interazioni nei sottoperiodi. Separare analisi di rischio e rendimento. Il campione è storico e gli esiti sono descrittivi.
