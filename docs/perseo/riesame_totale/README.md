@@ -2,7 +2,7 @@
 
 **31 dicembre 2026 · Direzione integrativa del progetto ETF.** Questo riesame corregge la lettura delle feature di [ETF-RD-01](../DIREZIONE_ETF_20261231.md). Conferma l’ordine delle verifiche. Solo ricerca retrospettiva. Nessun acquisto e nessuna nuova strategia favorita.
 
-[113 valutazioni motivate](Decisioni.md) · [Tabella dei giudizi](Valutazioni.csv) · [261 ingressi dei modelli](Variabili.csv) · [46 famiglie](Famiglie46.csv) · [Registro storico per ID](../INDICE_PROVE.csv) · [Mandato](MANDATO.md)
+[113 valutazioni motivate](Decisioni.md) · [Tabella dei giudizi](Valutazioni.csv) · [261 ingressi dei modelli](Variabili.csv) · [46 famiglie](Famiglie46.csv) · [Registro storico per ID](../INDICE_PROVE.csv) · [Mandato](MANDATO.md) · [Integrazione G1, dieci famiglie e valore netto del cambio](G1_nota.md)
 
 ## Vale la pena proseguire?
 
