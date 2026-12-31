@@ -17,7 +17,7 @@ def index(e,sc):
 def match(e,sc,a):
     ix,o=index(e,sc);n=len(ix);mo=e['mo']
     data={'Indice':(ix,o)}
-    for k in 'ZPRHJ':data[k]=(a[sc+k],a[sc+k+'o'])
+    for k in 'ZPRHJW':data[k]=(a[sc+k],a[sc+k+'o'])
     expo={};vol={}
     for k,(y,o) in data.items():
         _,t,j,l=verifica.intervalli(o['day'].astype(int),o['id'].astype(int),o['qty'],n)
@@ -69,16 +69,16 @@ def run(gs=G):
     for m in ['TR','USA','EU']:
         e=area(m);mo=e['mo'];dates=e['days']
         for g in gs:
-            z,a,b,c=[load(file(e,g,t)) for t in ('state','conto','tassi','exec')]
+            z,a,b,c,dw=[load(file(e,g,t)) for t in ('state','conto','tassi','exec','liq')]
             ll.extend(quality(m,g,z,a,b,mo))
-            for d in (b,c):
+            for d in (b,c,dw):
                 for i,v in d.items():
                     if i.startswith(('check_','gate_','giorni_')) or i[:2] in S:a[i]=v
             full=g=='FULL';paired={}
             for sc in S:
                 ref=z[sc];x=monthly(ref,mo)
                 if full:risks.extend(match(e,sc,a))
-                for k in names+'RIULDHJKQ':
+                for k in names+'RIULDHJKQW':
                     tok=sc+k;y=a[tok];o=a[tok+'o'];v=measures(y,o,mo,ref,dates);r=monthly(y,mo)
                     key=dict(area=m,gruppo=g,scenario=sc,metodo=k)
                     vals=a['check_'+tok]
@@ -87,7 +87,7 @@ def run(gs=G):
                     if k!='Z':paired[tok]=1.e4*(r-x)
                     for i in range(7):
                         yr.append(dict(**key,anno=2020+i,rendimento=perf(r[12*i:12*i+12])))
-                    if k in 'ZPRHUJC':
+                    if k in 'ZPRHUJCW':
                         for j in range(len(r)):curves.append(dict(**key,mese=str(dates[mo[j]])[:7],rendimento=100*np.expm1(r[j]),delta_log_pb=1.e4*(r-x)[j]))
             for tok,cfg in conditions(full).items():
                 lag,volume,bp,slip,fixed=cfg
@@ -95,14 +95,14 @@ def run(gs=G):
                 v=measures(y,o,mo,ref,dates)
                 costs.append(dict(area=m,gruppo=g,caso=tok,lag=lag,volume=volume,pb=bp,stop=slip,fisso=fixed,**v,
                          relativo=100*(y[-1]/ref[-1]-1),delta_ord22=v['ord22']-perf(monthly(ref,mo)[periods()['ord22']])))
-            for branch,d in [('G3',a),('G3T',b),('G3E',c)]:
+            for branch,d in [('G3',a),('G3T',b),('G3E',c),('G3L',dw)]:
                 w=np.array([v for i,v in d.items() if i.startswith('check_') and (branch!='G3' or (i[6:8] in S and i[8:] in names))])
-                assert len(w)=={'G3':36,'G3T':24,'G3E':(36 if full else 16)}[branch]
+                assert len(w)=={'G3':36,'G3T':24,'G3L':4,'G3E':(36 if full else 16)}[branch]
                 audit.append(dict(area=m,gruppo=g,linea=branch,conti=len(w),saldi=w[:,0].sum(),eseguiti=w[:,1].sum(),max_errore=w[:,3].max(),min_cassa=w[:,4].min(),margine=w[:,5].min(),max_linee=w[:,8].max()))
             if full:
                 decomp.extend(shap(m,c,mo))
-                for n in (56,68):
-                    sub={k:v for k,v in paired.items() if n==68 or k[2:] not in 'JKQ'}
+                for n in (56,68,72):
+                    sub={k:v for k,v in paired.items() if k[2:] not in {56:'JKQW',68:'W',72:''}[n]}
                     assert len(sub)==n
                     for B in (3,6,12):
                         res=bands(np.column_stack(list(sub.values())),B)
