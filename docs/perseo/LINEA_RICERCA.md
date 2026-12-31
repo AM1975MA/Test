@@ -2,11 +2,17 @@
 
 [Stato](STATO.md) · [Registro](REGISTRO.md) · [Indice per codice](INDICE_PROVE.csv) · [Versione completa fino a ET190](https://github.com/AM1975MA/Test/blob/a7c6b78a20b98de3e2465d5606d1c4a493b08d99/docs/perseo/LINEA_RICERCA.md)
 
+## Direzione vigente dopo F26-X e ALFY-01M-R
+
+**[ETF-RD-01 · Direzione della ricerca ETF](https://github.com/AM1975MA/Test/blob/8d75b192f3e58870857e906fb8baa32e33deb33c/docs/perseo/DIREZIONE_ETF_20261231.md) · 31 dicembre 2026.** Mandato della chat ETF «Correggi la linea di ricerca e sviluppo di tutto il progetto». Questa decisione sostituisce le precedenti proposte di lavoro e lascia intatte le regole delle repliche e degli impegni già registrati. **1.** Ricostruire prima F11 T → F12 F → F13 Z, disponibilità e quantità su TR, confronto con indice accessibile a costi e rischio confrontabili. Z resta il riferimento esplorativo. In c1 +803,19% nei 13 mesi forti identificati a posteriori e +7,23% negli altri 69 insieme. USA ed EU sono controlli separati. **2.** F26 B è il solo confronto ulteriore da osservare su date nuove, contro O per la sostituzione e Z per il conto. Riduce lo stallo TR c1 di 87 sedute contro O ma chiude sopra entrambi solo in c2. **3.** Chiusi Alfy autonomo prezzo-volume, gara di ranking, filtri di segno e ritarature sulle stesse date. Restano ampiezza, fasce, controlli di identità, costi e replica. Alfy 0/12 in 01L, 01M fermo sul rumore, ADV21 ≥ 1 milione nel suo perimetro. Riconciliati 10.988 saldi F26, disponibilità sul broker ancora da provare. Nessuna promozione, nessuna nuova simulazione o raccolta avviata. V01 ferma. ET73–75B e AD04 invariati.
+
+[Decisioni per ciascuno dei 15 moduli, prove escluse e criteri per fermarsi](DIREZIONE_ETF_20261231.md). I blocchi seguenti ricostruiscono decisioni prese nei rispettivi cicli. La proposta F24 è stata eseguita, poi seguita da F25 e F26. Il riesame non apre F27 o ALFY-01N.
+
 ## Da W21 a F23X
 
 **Ripresa del 31 dicembre 2026.** Chat ETF «Verifica a che punto è il lavoro della chat chiarimento su w21», fino a «salva tutta questa linea di test nella chat in smart wiki». Gli antecedenti portano a F03, punto di partenza del riesame in questa conversazione. Le prove sono quelle già eseguite il 28–30 dicembre. Il presente riepilogo le collega per domanda.
 
-**Decisione vigente.** F13 Z resta il riferimento di ricerca. F17 g serve a confrontare i cambi. F22 T documenta il compromesso tra rendimento e durata dello stallo. F23 E è la prova principale. F23X indica la verifica X successiva. Nessuna delle ultime due soddisfa tutti i criteri. F24 resta una proposta.
+**Decisione all'epoca di F23X.** F13 Z resta il riferimento di ricerca. F17 g serve a confrontare i cambi. F22 T documenta il compromesso tra rendimento e durata dello stallo. F23 E è la prova principale. F23X indica la verifica X successiva. Nessuna delle ultime due soddisfa tutti i criteri. F24 era allora una proposta.
 
 ### Come leggere il confronto
 

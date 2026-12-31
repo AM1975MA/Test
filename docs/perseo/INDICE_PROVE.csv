@@ -269,3 +269,4 @@ F25-S,F25-S · ETF,"Sostituzioni di F23 libera durante lo stallo e scomposizione
 ALFY-01M-R,Bilancio Alfy,Proposta dopo 01M senza nuovi test,https://github.com/AM1975MA/Test/blob/research/perseo-et-20261214/docs/perseo/REGISTRO.md#esiti-e-limiti-per-ciclo
 F26,F26 · ETF,"Lista fissata o aggiornata, stabilità dei ranghi, persistenza e valore netto appreso",https://github.com/AM1975MA/Test/blob/2f24a70c80339ea3c14c10c2d7609919aabdcaf2/research/perseo_20261124/et/f26/README.md
 F26-X,F26-X · ETF,"Conflitti tra obiettivi, accordo dei nomi e segnale di stallo fissato",https://github.com/AM1975MA/Test/blob/2f24a70c80339ea3c14c10c2d7609919aabdcaf2/research/perseo_20261124/et/f26/README.md#f26-x--diagnosi-successiva
+ETF-RD-01,Direzione della ricerca ETF,"Riesame Perseo e Alfy dopo F26-X, 15 moduli, priorità e riconciliazione dei saldi",https://github.com/AM1975MA/Test/blob/8d75b192f3e58870857e906fb8baa32e33deb33c/docs/perseo/DIREZIONE_ETF_20261231.md
