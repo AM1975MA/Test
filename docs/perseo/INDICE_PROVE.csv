@@ -350,3 +350,12 @@ ETF-RD-X8EU,X8EU · EU a un anno,Verifica di copertura separata,https://github.c
 ETF-RD-X8B,X8B · Scelte,Cicli di cinque e ventuno sedute e partenze sfalsate,https://github.com/AM1975MA/Test/blob/db537df0344024fe4c5871b4ba81afe102ba47a4/research/perseo_20261124/et/rd_x8/sim.py
 ETF-RD-X8C,X8C · Valutazione,Confronti appaiati e picchi a date comuni,https://github.com/AM1975MA/Test/blob/db537df0344024fe4c5871b4ba81afe102ba47a4/research/perseo_20261124/et/rd_x8/analysis.py
 ETF-RD-X8D,X8D · Attribuzione,Prova supplementare senza commissioni e slittamento sugli stop,https://github.com/AM1975MA/Test/blob/db537df0344024fe4c5871b4ba81afe102ba47a4/research/perseo_20261124/et/rd_x8/attrib.py
+ETF-TC12,TC12 · Confronto e decisione,Nove incroci e tre previsioni su TR USA EU,https://github.com/AM1975MA/Test/blob/442dff00b1cdd8bd808a3d224ed249cadc083579/research/perseo_20261124/et/tc12/README.md
+ETF-TC12A,TC12A · Durata fissa,Cinque segnali e controlli da 1 a 21,https://github.com/AM1975MA/Test/blob/442dff00b1cdd8bd808a3d224ed249cadc083579/research/perseo_20261124/et/tc12/out/sintesi.csv
+ETF-TC12B,TC12B · Recupero di Z,Continuità positiva a 21 sedute,https://github.com/AM1975MA/Test/blob/442dff00b1cdd8bd808a3d224ed249cadc083579/research/perseo_20261124/et/tc12/out/griglia.csv
+ETF-TC12C,TC12C · Vantaggio relativo,Sorpasso di Z a cinque sedute,https://github.com/AM1975MA/Test/blob/442dff00b1cdd8bd808a3d224ed249cadc083579/research/perseo_20261124/et/tc12/out/robustezza.csv
+ETF-TC12V,TC12V · Valore netto,Penalità sulle perdite nei picchi,https://github.com/AM1975MA/Test/blob/442dff00b1cdd8bd808a3d224ed249cadc083579/research/perseo_20261124/et/tc12/IPOTESI.md
+ETF-TC12D,TC12D · Durata dinamica,Uno o due ETF per 5 10 21 segnali,https://github.com/AM1975MA/Test/blob/442dff00b1cdd8bd808a3d224ed249cadc083579/research/perseo_20261124/et/tc12/out/modelli.csv
+ETF-TC12Z,TC12Z · Rientro previsto,Valore dell’attesa con e senza stato residuo,https://github.com/AM1975MA/Test/blob/442dff00b1cdd8bd808a3d224ed249cadc083579/research/perseo_20261124/et/tc12/out/diagnosi.csv
+ETF-TC12R,TC12R · Rientro F8M,Sensibilità alla prima chiusura di controllo,https://github.com/AM1975MA/Test/blob/442dff00b1cdd8bd808a3d224ed249cadc083579/research/perseo_20261124/et/tc12/out/vicini.csv
+ETF-TC12X,TC12X · Replica,34 tabelle e 6331 array,https://github.com/AM1975MA/Test/blob/442dff00b1cdd8bd808a3d224ed249cadc083579/research/perseo_20261124/et/tc12/replica.txt
