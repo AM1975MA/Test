@@ -1,0 +1,5 @@
+# TC08V · Verifica della replica e della dipendenza
+
+1 gennaio 2027, dopo TC08. Nessuna nuova regola di investimento. Ripetere i calcoli di cassa delle operazioni isolate in forma scalare, verificare gli indici temporali, confrontare con l'archivio privato e ricostruire i saldi dei conti TC06 da singoli eseguiti. Verificare che gli input delle richieste TradingCalc corrispondano alle impronte registrate.
+
+Per interpretare i dati di TC08 controllare quanti dei tre titoli selezionati coincidono fra le graduatorie. Per i primi tre rispetto alla media del gruppo ricalcolare il differenziale omettendo a turno un ETF dall'intero universo prima della selezione, mantenendo almeno tre candidati, e omettendo un trimestre di segnali. Misurare separatamente c1 nelle tre aree, peso delle date senza possibilità di differenziare un terzetto e range. Dichiarare quanto resta della differenza eliminando lo strumento che più la favorisce. I risultati sono controlli a posteriori della stessa storia.
