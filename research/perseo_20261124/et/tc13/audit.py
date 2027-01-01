@@ -24,5 +24,5 @@ def main():
                     if ind.any():np.testing.assert_allclose(100*(np.prod(1+df.r_pct.to_numpy()[ind]/100)-1),r[col],atol=1.e-8)
                 np.testing.assert_allclose(df.saldo.iloc[-1],r.saldo,atol=1.e-7)
             outv.append(dict(area=m,scenario=sc,conti=len(s),estensione_E=len(ex),errore_max=ctr,cassa_min=minc,picchi=z.n,propri=peakset.sum()))
-    save(outv,'controlli')
+    save(pd.DataFrame(outv),'controlli')
 if __name__=='__main__':main()

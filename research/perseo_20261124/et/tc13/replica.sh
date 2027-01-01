@@ -23,5 +23,6 @@ python3 -u ../t13/durata.py
 python3 -u ../t13/esecuzione.py
 cd ..
 python3 t13/verifica.py
+python3 t13/verifica_E.py
 python3 t13/audit.py
 if test -f t13/esiti.sha256; then sha256sum --quiet -c t13/esiti.sha256; fi
