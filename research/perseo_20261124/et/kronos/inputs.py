@@ -17,6 +17,11 @@ def bars(m):
             days,names=a['dates'],a['names']
             o,h,l,c,v=[a[k] for k in ['open','high','low','close','volume']]
             d=np.zeros_like(c)
+    # Mirror the X6 OHLC consistency rules on the labels and on the past.
+    valid=(o>0)&(c>0)&(h>=l)&(l>0)&np.isfinite(o+c+h+l)
+    bad=valid&((o>h*1.00001)|(o<l*.99999)|(c>h*1.00001)|(c<l*.99999))
+    ok=~(bad&(v>0)&np.isfinite(v)) if m=='TR' else valid&~bad
+    o=np.where(ok&(o>0),o,np.nan);c=np.where(ok&(c>0),c,np.nan)
     end=np.searchsorted(days,np.datetime64("2026-11-02"),side='right')
     days=pd.DatetimeIndex(days[:end])
     assert days.is_monotonic_increasing and days.is_unique and days[-1]==pd.Timestamp('2026-11-02')
