@@ -318,3 +318,10 @@ ETF-KR16,Verifica economica,Saldi cali e confronti appaiati,https://github.com/A
 ETF-KR17,Frequenza dopo la prova mensile,Estensione esplorativa,https://github.com/AM1975MA/Test/blob/5e8de60a5317d0f6bfc2fea1a97edc2594ed3046/research/perseo_20261124/et/kr13/frequenza.py
 ETF-KR18,Cinque sedute e 21 sedute,120 percorsi fino a ottobre 2026,https://github.com/AM1975MA/Test/blob/5e8de60a5317d0f6bfc2fea1a97edc2594ed3046/research/perseo_20261124/et/kr13/out/frequenza.csv
 ETF-KR19,Replica e decisione,Conservare Z e I150,https://github.com/AM1975MA/Test/blob/5e8de60a5317d0f6bfc2fea1a97edc2594ed3046/research/perseo_20261124/et/kr13/README.md
+ETF-TC11,TC11 · Due previsioni e conto,372 conti su TR USA EU,https://github.com/AM1975MA/Test/blob/97717f55c1f6735b48608ecc26e6e0b8f6d69756/research/perseo_20261124/et/tc11/README.md
+ETF-TC11P,TC11P · Picchi al +10%,Modello completo contro forza e frequenza,https://github.com/AM1975MA/Test/blob/97717f55c1f6735b48608ecc26e6e0b8f6d69756/research/perseo_20261124/et/tc11/out/diagnosi_P.csv
+ETF-TC11S,TC11S · Vantaggio netto,120 alternative con stato iniziale comune,https://github.com/AM1975MA/Test/blob/97717f55c1f6735b48608ecc26e6e0b8f6d69756/research/perseo_20261124/et/tc11/out/diagnosi_S.csv
+ETF-TC11D,TC11D · Decisioni,Filtro e regole semplici sul conto,https://github.com/AM1975MA/Test/blob/97717f55c1f6735b48608ecc26e6e0b8f6d69756/research/perseo_20261124/et/tc11/out/conti.csv
+ETF-TC11R,TC11R · Stabilità e costi,Età della rosa e quattro scenari,https://github.com/AM1975MA/Test/blob/97717f55c1f6735b48608ecc26e6e0b8f6d69756/research/perseo_20261124/et/tc11/out/tenuta.csv
+ETF-TC11E,TC11E · Durata e omissioni,Scomposizione del vantaggio e limiti,https://github.com/AM1975MA/Test/blob/97717f55c1f6735b48608ecc26e6e0b8f6d69756/research/perseo_20261124/et/tc11/out/omissioni.csv
+ETF-TC11V,TC11V · Rientri e verifica,Valore marginale dei cambi e confronto con la replica,https://github.com/AM1975MA/Test/blob/97717f55c1f6735b48608ecc26e6e0b8f6d69756/research/perseo_20261124/et/tc11/out/effetti.csv
