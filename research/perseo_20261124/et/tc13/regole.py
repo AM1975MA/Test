@@ -15,12 +15,16 @@ lab=refs+a_set+b_set+c_set
 primary=['F8M','Conferma','Voti','Scala8','Progressivo']
 def save(rows,k):
     pd.DataFrame(rows).to_csv(OUT/(k+'.csv'),index=False,float_format='%.13g')
-def engine(m):
+def engine(m,rounding='base'):
     # Allargo solo le colonne della selezione, prima dei limiti e dei controlli di rischio.
     src=inspect.getsource(tc.markets)
     old=Path('x3/motore.py').read_text()
     assert old.count('for i in (0,1):')==1 and old.count('ids.shape==w.shape==(n,2)')==1
     adapted=old.replace('ids.shape==w.shape==(n,2)','ids.shape==w.shape and ids.shape[0]==n and ids.shape[1] in (2,4)').replace('for i in (0,1):','for i in range(ids.shape[1]):')
+    if rounding!='base':
+        mode={'vicino':'lambda x: int(np.floor(x+0.5))','alto':'lambda x: int(np.ceil(x))'}[rounding]
+        assert adapted.count('floor(.95*prev')==2
+        adapted=adapted.replace('floor(.95*prev','('+mode+')(.95*prev')
     src=src.replace("Path('x3/motore.py').read_text()","adapted").replace("start,cap):","start,cap,W=None):").replace("sim(m,ids,w,mode","sim(m,ids,w if W is None else W,mode")
     env=dict(vars(tc),adapted=adapted);exec(src,env)
     return env['markets'](m)[-1]

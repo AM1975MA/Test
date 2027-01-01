@@ -18,3 +18,7 @@ Ad affiancare il conto originale verificare due regole di quantizzazione del num
 ## Controlli
 
 Su ogni combinazione tenere la soglia originaria, il confronto ordinario con F8M, c2 e s2 insieme e i due ritardi separati. Audit per ogni conto. Per F_PC F8M, F_PC Conferma, F_PC Unanime e F_A Progressivo_debole, ricostruire il peso alla vigilia e lo scarto di cassa, composizione e costi nei mesi forti al +10% di almeno uno scenario. Separare i mesi con e senza nuovo intervento. Verificare come cambiano saldi e scarti per picco variando il capitale iniziale del ±10% con medesimo motore e stessa cifra per Z e alternativa. Esaminare l'effetto sul picco perso più grave, senza selezionare il capitale migliore.
+
+## Verifica della base di confronto
+
+Prima dell’estensione, replica completa di TC13A–C e TC13R in cartella separata dai sette archivi, con 12 CSV e 6.129 array identici. Il controllo iniziale di TC13D si è fermato perché confrontava il tratto comune di Z arrotondato all'intero più vicino con Z per difetto. Si rigenera ogni volta Z su due colonne con la stessa quantizzazione e lo stesso capitale e si verifica su quattro colonne prima di confrontare le alternative. Nessuna tabella di quel tentativo utilizzata.
