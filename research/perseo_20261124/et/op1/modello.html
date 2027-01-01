@@ -1,0 +1,100 @@
+<!doctype html><html lang="it"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perseo ETF · Le opportunità del 2022–2024</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#142e36;background:#f2f4ef;font:16px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}main,header>div{max-width:1120px;padding:26px;margin:auto}header{background:#102e36;color:#fff;border-bottom:5px solid #e8ab57}header>div{padding-block:36px 29px}h1,h2,h3,p{margin:0 0 .6em}h1,h2{letter-spacing:-.035em;line-height:1.13}h1{font-size:clamp(32px,5vw,55px);max-width:860px;margin-top:18px}h2{font-size:clamp(23px,3vw,31px);margin-top:.25em}h3{font-size:18px}header p{max-width:820px;color:#dbeae7;font-size:18px}.tag{font-size:12px;letter-spacing:.13em;text-transform:uppercase;font-weight:750;color:#23746b}header .tag{color:#fbca86}nav,.line{display:flex;flex-wrap:wrap;align-items:end;gap:14px}nav{justify-content:space-between;margin-bottom:16px}.line{gap:10px}label,small,.minor{font-size:13px;font-weight:500;color:#49646a}select,button{font:inherit;color:inherit;cursor:pointer}select{background:white;border:1px solid #afbfbb;border-radius:6px;min-height:40px;padding:6px 12px;display:block;font-weight:650;font-size:15px;max-width:100%}section{border:1px solid #d5ded8;border-radius:13px;background:#fff;margin:0 0 20px;padding:24px;min-width:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0}.grid>div{padding:14px;border-left:3px solid #228778;background:#eff6f2}.grid b{display:block;font-size:clamp(22px,3vw,32px);line-height:1.15;letter-spacing:-.04em}.note{background:#fdf4e6;padding:14px 18px;border-left:3px solid #cc7a24;font-size:15px;margin-top:16px}.pos{color:#087262}.neg{color:#a53622}.table{overflow-x:auto;margin:14px -4px 10px}table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:14px}td,th{padding:9px 10px;text-align:right;border-bottom:1px solid #e6ebe7}td:first-child,th:first-child{text-align:left;position:sticky;left:0;background:white}th{font-size:12px;color:#506469}tr.bold td{font-weight:750;background:#e7f2ef}tr.fut td{background:#fff4df}#bars{max-height:465px;overflow:auto;border-bottom:1px solid #dde6df}.barrow{width:100%;display:grid;grid-template-columns:77px 80px 1fr 64px 93px;align-items:center;font-size:14px;min-height:35px;text-align:right;border:none;padding:4px 8px;gap:10px;background:white;border-bottom:1px solid #e5ebe8}.barrow span:first-child{text-align:left}.barrow.sel,.barrow:hover{background:#e2f1e9}.barrow.sel{box-shadow:inset 4px 0 #087262}.heads{font-size:12px;font-weight:700;color:#506469;background:#edf2f0}.track{background:#e6eeed;display:block;height:14px;position:relative;border-radius:2px}.track:after{position:absolute;content:"";height:20px;top:-3px;left:25%;border-right:1px dashed #516465}.track i{display:block;background:#13776e;height:100%;border-radius:2px}.track i.few{background:#d09a49}#info{background:#f3f6f5;padding:17px;margin-top:14px;border-radius:7px;overflow-wrap:anywhere}#info p:last-child{margin:0}details{margin-top:16px}summary{cursor:pointer;font-weight:700}p:last-child{margin-bottom:0}a{color:#0a6b63}footer{font-size:13px;color:#52666b;padding:0 5px 25px}.flex{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}strong{font-weight:730}
+@media(max-width:620px){main,header>div{padding:15px}header>div{padding-block:25px}header p{font-size:16px}section{padding:15px}body{font-size:15px}.grid{gap:5px}.grid>div{padding:10px 6px;border-width:2px}.grid b{font-size:20px}small,.minor{font-size:12px}.barrow{grid-template-columns:54px 58px 1fr 44px 53px;font-size:12px;gap:4px;padding-inline:5px}.heads{font-size:10px}select{font-size:14px}td,th{padding:8px 7px}.table{font-size:13px}#info{padding:12px}.line{gap:6px}label{max-width:100%}}
+</style>
+<header><div><div class="tag">Perseo ETF &nbsp; / &nbsp; OP1 &nbsp; / &nbsp; 1 gennaio 2027</div>
+<h1>Quando c’erano davvero alternative?</h1>
+<p>Nel 2022–2023 sul catalogo TR si trovavano almeno due ETF sopra il +2% in tutti i 22 mesi ordinari. Nei mesi in perdita per Z, però, in media solo un ETF su venti superava la soglia.</p>
+</div></header>
+<main><nav><div class="line"><label>Catalogo<select id="market"><option>TR</option><option>USA</option><option>EU</option></select></label><label>Periodo<select id="period"><option value="2022-23">2022–2023</option><option value="2022-24">2022–2024</option><option>2022</option><option>2023</option><option>2024</option></select></label></div>
+<span class="minor">Valori in euro · Rendimenti composti dopo i costi simulati</span></nav>
+<section><div class="tag">01 &nbsp; / &nbsp; Il risultato di Z</div><h2 id="ttl"></h2>
+<div id="kpi" class="grid"></div><p id="subtitle"></p>
+<p class="minor">Z è il riferimento di ricerca di Perseo. I picchi sono i mesi in cui Z nello scenario base guadagna almeno il 10%. Tutti gli altri mesi sono ordinari. I due gruppi sono identificati dopo la chiusura e i loro fattori di crescita si moltiplicano.</p></section>
+<section><div class="tag">02 &nbsp; / &nbsp; Il mercato mese per mese</div><h2>Quanti ETF hanno superato il +2%?</h2>
+<div class="line"><label>Universo<select id="univ"><option value="gruppi">Esteso · un ETF per gruppo</option><option value="liquidi">Liquido · almeno 1 milione</option></select></label>
+<label>Seleziona i mesi<select id="filter"><option value="ord">Ordinari</option><option value="all">Tutti</option><option value="neg">Negativi per Z</option><option value="high">Picchi di Z</option></select></label></div>
+<div class="grid" id="marketStats"></div>
+<p class="minor">Ogni barra mostra la quota di candidati oltre +2% dopo i costi. La linea tratteggiata indica il 25%. La coppia è quella che ha reso di più a pesi uguali, selezionata a posteriori per un solo mese. Seleziona un mese per vedere i nomi e le alternative.</p>
+<div class="barrow heads"><span>Mese</span><span>Z</span><span>Quota oltre +2%</span><span>%</span><span>Coppia</span></div>
+<div id="bars"></div><div id="info" aria-live="polite"></div>
+<p class="minor" style="margin-top:12px">Ogni prova mensile riparte da due linee di 5.000 €. I mancati acquisti e le uscite non misurabili restano nel denominatore e non contano come successi. Il filtro del milione è in valuta locale. La prima lista è più ampia e usa una stima della quantità acquistabile. Il rendimento di Z include i cambi anche a mese iniziato.</p></section>
+<section><div class="tag">03 &nbsp; / &nbsp; Quanto vale una scelta mantenuta</div><h2>Due ETF tenuti per tutto il periodo</h2>
+<p>Nel catalogo esteso, quali risultati avrebbe dato scegliere una coppia alla prima apertura e tenerla fino alla fine, senza stop o cambi? La coppia migliore è identificata con i dati finali di ciascuna riga.</p>
+<div class="table" id="yearTable"></div><p id="fixed"></p>
+<p class="minor">La colonna «esiti» riporta i singoli ETF acquistati con vendita interamente misurabile sul totale dei candidati. La mediana e il 90° percentile riguardano questi soli esiti. Confronto descrittivo con Z, che segue una gestione diversa. La riga triennale mantiene la stessa coppia e non concatena i vincitori annuali.</p></section>
+<section><div class="tag">04 &nbsp; / &nbsp; Verifica sul conto</div><h2>Quanto si poteva capire alla vigilia?</h2>
+<label>Costi ed esecuzione<select id="sc"><option value="c1">Base · 1 seduta</option><option value="c2">Base · 2 sedute</option><option value="s1">Stress · 1 seduta</option><option value="s2">Stress · 2 sedute</option></select></label>
+<div class="table" id="rules"></div>
+<p class="minor">Le righe in giallo usano i rendimenti futuri per scegliere. Sono esempi irrealizzabili in anticipo. Il calo massimo è misurato sui valori giornalieri alle aperture. I segnali applicati alla vigilia sono simulazioni storiche su dati già studiati.</p>
+<div class="note" id="before"></div>
+<details><summary>Come leggere le regole e i confronti</summary>
+<p>La difesa scatta quando meno del 25% degli ETF con dati nel catalogo esteso è salito di oltre il 2% nelle 21 sedute precedenti in valuta locale. Vale per un mese, con almeno dieci candidati validi. Le prime due difese puntano alla cassa o dimezzano il rischio. La terza rinvia la cassa di un mese. Un ordine può essere eseguito solo parzialmente.</p>
+<p>Le regole mensili sul catalogo liquido ordinano per rendimento tra 252 e 21 sedute prima, frequenza di rendimenti positivi sullo stesso tratto, rendimento a 63 sedute oppure controvalore medio scambiato. «Solo 2°» conserva il primo ETF di Z e usa la prima scelta distinta. Le regole di sostituzione mantengono lo schema di pesi, stop, riserva e indice. Dove mancano i candidati si conserva Z. I150 può incrementare del 50% il peso dell’indice entro l’esposizione totale prevista.</p>
+<p>Le righe retrospettive usano il risultato della prova mensile senza stop per scegliere i nomi, poi ricalcolano il conto con la gestione di Z. Nel catalogo esteso la rosa di dieci deriva dalla forza a 63 sedute, in quello liquido dalla forza a 12 mesi escluso l’ultimo. La scelta segue l’esito di base anche negli scenari di stress. Non costituisce un massimo matematico.</p></details></section>
+<section><div class="tag">05 &nbsp; / &nbsp; Il bivio di giugno 2022</div><h2>Il mese giusto e il rischio di uscire tardi</h2><p>Il caso TR seguente rimane fisso. Ogni riga modifica un solo mese e poi torna a Z. Si ricalcolano le operazioni successive con le nuove disponibilità del conto.</p>
+<div class="table"><table><thead><tr><th>Scelta TR</th><th>22 ordinari</th><th>2 picchi</th><th>2022–23</th><th>2022–24</th></tr></thead><tbody>
+<tr class="bold"><td>Z</td><td>−5,25%</td><td>+61,37%</td><td>+52,90%</td><td>+145,90%</td></tr>
+<tr><td>Cassa a giugno</td><td>+4,78%</td><td>+61,28%</td><td>+68,99%</td><td>+172,66%</td></tr>
+<tr><td>Continuità a giugno</td><td>+5,17%</td><td>+59,84%</td><td>+68,10%</td><td>+171,27%</td></tr>
+<tr><td>Cassa a luglio</td><td>−4,98%</td><td>+44,95%</td><td>+37,73%</td><td>+121,16%</td></tr>
+</tbody></table></div>
+<p class="minor">La cassa è un obiettivo di vendita. Nel mese possono restare spese e posizioni in attesa di esecuzione.</p>
+<p>Alla vigilia di giugno il 13,36% degli ETF estesi aveva guadagnato oltre il 2% nelle 21 sedute precedenti. Prima di luglio la quota era ancora più bassa, al 2,93%. Il segnale sarebbe rimasto difensivo durante il rimbalzo. Le date della tabella sono scelte a posteriori.</p>
+<p>In 6 dei 176 cambi isolati di ETF sui 22 mesi ordinari il composto dei 22 torna positivo. Le prove combinano otto regole con 22 date. Con l’obiettivo di cassa bastano, separatamente, giugno 2022, settembre 2022 o aprile 2023. I benefici non si sommano.</p></section>
+<section><h2>Metodo e limiti</h2>
+<p>Perseo OP1 · F13 Z, motore E/J, W17, F06, F29 corretto, EQ17, X1/X2, TC09 e X8. I conti partono nel 2020 con l’equivalente di 10.000 € e proseguono senza versamenti. Ogni mese va dalla prima apertura alla prima del successivo. USA in dollari con rendicontazione in euro. Dividendi separati TR e serie del progetto per USA ed EU.</p>
+<p>Nel catalogo esteso si richiedono 60 rendimenti su 63, chiusura di vigilia, quotazione ove disponibile e capienza stimata per circa 4.750 € entro il 10% del volume mediano precedente. Si conserva il più liquido per gruppo W17. Nel catalogo liquido si richiedono 252 rendimenti validi e almeno un milione di scambi medi giornalieri a 21 sedute. Si raggruppano anche serie con correlazione oltre 0,98 su 63 sedute. In EU nel 2024 il filtro liquido è spesso ridotto a uno o due titoli. Le 90 metà si sovrappongono e verificano soltanto la diffusione del sottoinsieme liquido.</p>
+<p>Acquisti a quote intere con limite al 102% della chiusura precedente. Ogni eseguito costa un’unità monetaria più 0,15% per lato, con 0,10% in più sugli stop. Nello stress si usano 0,30%, 0,50% e capienza dell’1% anziché 10%. Il confronto a coppie fisse è sempre nello scenario base, senza reinvestire le distribuzioni in contanti. Le aperture possono differire dai prezzi ottenibili su un broker. Sono esclusi imposte, costi di conversione e remunerazione della cassa.</p>
+<p>I cataloghi sono ricostruiti a posteriori e possono escludere fondi cessati. Il <a href="https://assets.ctfassets.net/vkizfq3pbtzc/7bboSAhP0NLnvhZCp0UrMM/96c42ce3b3dcdef643a769704c54fcf4/2021-12-16_Trade_Republic_Press_Release_Trade_Republic_launches_in_Italy.pdf">lancio di Trade Republic in Italia nel 2021</a> non documenta la disponibilità di ogni ISIN a ciascuna data. Questi sono risultati di simulazioni storiche. Nessuna decisione operativa.</p>
+<p class="minor">Confronto con TradingCalc 2.17.0 sui rendimenti giornalieri anonimi di Z. Confermati rendimento annualizzato, volatilità, Sharpe e massimo calo. Il controllo riguarda l’aritmetica. <a href="https://github.com/AM1975MA/Test/blob/6a7c1dd76fa2205e06cf609f4a09530b7ede74d4/research/perseo_20261124/et/op1/PIANO.md">Piano e fonti</a>.</p></section>
+<footer>Perseo ETF · Studio retrospettivo · 1 gennaio 2027 · Contenuto privato</footer></main>
+<script>
+const data=$$DATA$$;
+const el=id=>document.getElementById(id),set=(id,html)=>el(id).innerHTML=html;
+const num=(n,d=2)=>n==null?'—':Number(n).toLocaleString('it-IT',{minimumFractionDigits:d,maximumFractionDigits:d});
+const pct=(n,d=2)=>n==null?'—':(n>0?'+':'')+num(n,d)+'%';
+const amount=n=>n==null?'—':'<span class="'+(n>0?'pos':n<0?'neg':'')+'">'+pct(n)+'</span>';
+const card=(value,caption)=>'<div><b>'+value+'</b><small>'+caption+'</small></div>';
+const table=(cols,rows)=>'<table><thead><tr>'+cols.map(c=>'<th>'+c+'</th>').join('')+'</tr></thead><tbody>'+rows.map(([style,...a])=>'<tr class="'+style+'">'+a.map(c=>'<td>'+c+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
+const names={Z:'Z · riferimento',I150:'I150 · più indice',AC:'Difesa · cassa',AB:'Difesa · metà rischio',AD:'Cassa ritardata di un mese',AT:'Difesa · forza 63 sedute',AT2:'Difesa · forza 63, solo 2°',M:'Forza 12–1',M2:'Forza 12–1 · solo 2°',F:'Continuità',F2:'Continuità · solo 2°',T:'Forza 63 sedute',T2:'Forza 63 · solo 2°',L:'Liquidità degli ETF',L2:'Liquidità · solo 2°',AR2:'Futuro · 2° tra 10 estesi',R2:'Futuro · 2° tra 10 liquidi',O2:'Futuro · 2° fra i liquidi',R:'Futuro · due tra 10 liquidi',O:'Futuro · due fra i liquidi'};
+let chosen='2022-06';
+function draw(){
+ const m=el('market').value,t=el('period').value,f=el('filter').value,u=el('univ').value,sc=el('sc').value;
+ const valid=x=>x.area==m&&x.periodo==t;
+ const r=data.rules.filter(valid),z=r.find(x=>x.sc=='c1'&&x.regola=='Z');
+ const ms=data.months.filter(x=>x.area==m&&x.universo==u&&(t.length==4?x.mese.startsWith(t):x.mese<=(t=='2022-23'?'2023-12':'2024-12')));
+ const n=ms.filter(x=>x.picco).length;
+ set('ttl',m+' · '+el('period').selectedOptions[0].text+' · scenario base');
+ set('kpi',card(amount(z.tot),'Intero periodo')+card(amount(z.ordinari),(ms.length-n)+' ordinari')+card(amount(z.picchi),n+' picchi'));
+ set('subtitle','Su una base di 10.000 € il rendimento del periodo equivale a <strong>'+num(10000+z.tot*100,0)+' €</strong> finali. Il massimo calo da un picco giornaliero è stato del '+num(-z.dd)+'%.');
+ const a=ms.filter(x=>f=='all'||(f=='ord'&&!x.picco)||(f=='high'&&x.picco)||(f=='neg'&&x.Z<0)),b=a.filter(x=>x.n>=2);
+ const frac=g=>b.length?b.filter(g).length+' / '+b.length:'—';
+ set('marketStats',card(frac(x=>x.due>=2),'Mesi con almeno due oltre +2%')+card(frac(x=>x.oltre2_pct>=25),'Mesi con almeno un quarto oltre +2%')+card(!a.length?'—':num(a.reduce((s,x)=>s+x.oltre2_pct,0)/a.length,1)+'%','Quota media oltre +2%'));
+ if(!a.find(x=>x.mese==chosen))chosen=a.length?a[0].mese:'';
+ set('bars',a.map(x=>'<button aria-pressed="'+(x.mese==chosen)+'" class="barrow '+(x.mese==chosen?'sel':'')+'" data-key="'+x.mese+'"><span>'+x.mese+'</span><span>'+amount(x.Z)+'</span><span class="track"><i style="width:'+x.oltre2_pct+'%" class="'+(x.oltre2_pct<25?'few':'')+'"></i></span><span>'+num(x.oltre2_pct,1)+'</span><span>'+amount(x.coppia)+'</span></button>').join(''));
+ let x=a.find(x=>x.mese==chosen);
+ if(!x)set('info','Non ci sono mesi in questa categoria.');
+ else{
+ const s=data.single.find(v=>v.area==m&&v.mese==chosen),cash=data.cash.find(v=>v.mese==chosen);
+ let desc='<h3>'+chosen+' · Z '+amount(x.Z)+'</h3><p><strong>'+x.due+' su '+x.n+'</strong> oltre +2%. Ingressi con uscita misurabile '+x.misurati+', acquisti mancati '+(x.n-x.comprati)+', uscite incomplete '+x.mancanti+'.</p>';
+ if(x.coppia!=null)desc+='<p>Migliore coppia fissa del mese &nbsp; <b>'+pct(x.coppia)+'</b><br>'+[1,2].map(n=>x['nome'+n]+' &nbsp; '+pct(x['r'+n])+(x['tema'+n]?' · '+x['tema'+n]:'')).join('<br>')+'</p>';
+ else desc+='<p>Coppia non valutabile. Il mese è escluso dai primi due conteggi.</p>';
+ desc+='<p>Nel conto di Z il miglior cambio isolato del mese fra le otto regole sul catalogo liquido porta a '+amount(s.nel_mese)+' ('+names[s.regola]+'). '+(m=='TR'?'Con obiettivo di cassa, '+amount(cash.mese_alt)+'. ':'')+'La scelta del mese e della regola migliore richiede il senno di poi.</p>';
+ desc+='<p class="minor">Al '+x.chiusura+' il '+num(x.ampiezza)+'% del catalogo esteso era salito oltre il 2% in 21 sedute. '+(x.difesa?'La regola avrebbe ridotto il rischio.':'La regola avrebbe mantenuto Z.')+'</p>';
+ set('info',desc);
+ }
+ el('bars').querySelectorAll('button').forEach(btn=>btn.onclick=()=>{chosen=btn.dataset.key;draw();el('bars').querySelector('.sel').focus({preventScroll:true})});
+ const years=data.years.filter(x=>x.area==m),p=years.find(valid);
+ set('yearTable',table(['Periodo','Esiti','In utile','Mediana','90° perc.','Due migliori','Z'],['2022','2023','2024','2022-23','2022-24'].map(key=>{
+    let v=years.find(x=>x.periodo==key);return [key==t?'bold':'',key,v.misurati+'/'+v.n,v.positivi,amount(v.mediana),amount(v.q90),amount(v.migliori_due),amount(v.Z)]})));
+ set('fixed','<b>'+t+' · '+p.uno+' e '+p.due+'</b> hanno reso '+pct(p.r1)+' e '+pct(p.r2)+' nelle due prove individuali. '+p.superano_Z+' ETF su '+p.misurati+' con esito misurabile hanno superato Z. Sono esclusi '+(p.n-p.eseguiti)+' acquisti mancati e '+p.mancanti+' uscite incomplete.');
+ const scenario=r.filter(x=>x.sc==sc);
+ set('rules',table(['Metodo','Totale','Ordinari','Picchi','Calo max'],Object.keys(names).map(k=>{const v=scenario.find(x=>x.regola==k);return [k=='Z'?'bold':['O','O2','R','R2','AR2'].includes(k)?'fut':'',names[k],amount(v.tot),amount(v.ordinari),amount(v.picchi),amount(v.dd)]})));
+ const active=ms.filter(x=>x.difesa);
+ set('before','<strong>La difesa sarebbe scattata in '+active.length+' mesi su '+ms.length+'.</strong> Avrebbe incluso '+active.filter(x=>x.Z<0).length+' dei '+ms.filter(x=>x.Z<0).length+' mesi negativi e '+active.filter(x=>x.picco).length+' dei '+n+' picchi di Z nello scenario base. I mesi restano gli stessi nei quattro scenari.');
+}
+document.querySelectorAll('select').forEach(s=>s.onchange=draw);draw();
+</script></html>
