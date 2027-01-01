@@ -390,3 +390,13 @@ ETF-OP2,OP2 · Opportunità prevedibili,Soglie e regimi adattivi su tre catalogh
 ETF-OP3-K,Numero di ETF variabile,Decisione di ricerca per ogni ribilanciamento dopo OP2,https://github.com/AM1975MA/Test/blob/40a3a23e27a24b4ba9b98387ae1c56b4b9e2494f/docs/perseo/decisioni/ETF-OP3-K.md
 ETF-UNI-01,Valutazione di una strategia comune,Parere metodologico richiesto dopo KR40 con rettifica della precedente attribuzione,undefined
 ETF-OP3,Stagnazione e numero di ETF,Conti a K libero e aggiornamenti giornalieri di Z su tre aree e 90 metà,https://github.com/AM1975MA/Test/blob/7dcb5805232de1a381e77e69d9d007577faab093/research/perseo_20261124/et/op3/README.md
+ETF-VA1P,Piano di ricerca,Stima del vantaggio e confronto con la media,https://github.com/AM1975MA/Test/blob/8ab8bfd52a0b78234a2f12d80c7a2be27fe7e825/research/perseo_20261124/et/va1/PIANO.md
+ETF-VA1A,Conti di riferimento,Riconciliazione di ordini saldi ed esiti isolati,https://github.com/AM1975MA/Test/blob/1c91cf4741608cd919df0c5d2f6f15c4eb234b9e/research/perseo_20261124/et/va1/out/base.csv
+ETF-VA1B,Stime alla vigilia,Probabilità e margine rispetto alla media,https://github.com/AM1975MA/Test/blob/7459df570f3c8c205fa7355f0e281a4abd192c8a/research/perseo_20261124/et/va1/out/verifica.csv
+ETF-VA1C,Conti continui,Strategie netti costi e ritardi,https://github.com/AM1975MA/Test/blob/597f51d65e7e76a9c8f9b949739dc4148e9cd9a4/research/perseo_20261124/et/va1/out/saldi.csv
+ETF-VA1D,Controlli di robustezza,Panieri calendari e bande simultanee,https://github.com/AM1975MA/Test/blob/a6e834042e641e853beaba808e7b215617972dc5/research/perseo_20261124/et/va1/out/panieri.csv
+ETF-VA1EP,Piano esplorativo,Intensità sopra e sotto la media,https://github.com/AM1975MA/Test/blob/aed94c57f420f3de6c82437afff3a642a68c7406/research/perseo_20261124/et/va1/ESTENSIONE.md
+ETF-VA1T,Controllo TradingCalc,Nove serie anonime riconciliate,https://github.com/AM1975MA/Test/blob/5b6ac60f299927a5c5a81233bde861f26f10f62a/research/perseo_20261124/et/va1/out/riscontro.csv
+ETF-VA1E,Intensità del segnale,Riduzione graduale della selezione attiva,https://github.com/AM1975MA/Test/blob/75c275fe0527e5103d591701b75018481e47ce12/research/perseo_20261124/et/va1/out/graduale.csv
+ETF-VA1F,Verifica replica,Impronte della seconda esecuzione,https://github.com/AM1975MA/Test/blob/3fd00f86740c887e635e7f1bd6bc2875fc2508d3/research/perseo_20261124/et/va1/risultati.sha256
+ETF-VA1,Vantaggio netto di Perseo,Conclusione su tre aree e 90 metà senza modificare Z,https://github.com/AM1975MA/Test/blob/cc260b521b7401560247fe842665d4186dfb2d7d/research/perseo_20261124/et/va1/README.md
