@@ -1,0 +1,5 @@
+# G9H · Quanto della stagnazione è dovuto ai costi
+
+Controllo contabile aggiuntivo dopo G9G. Per il triennio intero, per i 22 ordinari, i 13 forti e gli 82 mesi calcolare su Z, RQ, G9 e F in tutti gli scenari dei tre cataloghi interi il rendimento mantenendo i pesi e gli eseguiti del conto osservato e restituendo nel rendimento giornaliero il solo costo fisso, poi tutti gli oneri espliciti. Nelle prove TR c1 e c2 includere anche l’intervallo dal massimo del 21 aprile 2022 all’ultima seduta prima del recupero di Z in ciascun caso. Il rimborso vale a partire dal primo giorno della finestra. Ripetere la misura del tempo sotto il massimo per i conti con riaccredito giornaliero dall’inizio della storia.
+
+Mantenere gli stop e le differenze di prezzo. È una scomposizione condizionata alle posizioni effettivamente simulate, non un nuovo conto eseguibile né una nuova regola. Verificare che gli addebiti giornalieri corrispondano agli ordini, che a oneri interi si ritrovino i saldi e che i rendimenti delle finestre coincidano con quelli già pubblicati. Non scegliere commissioni in base al risultato.
