@@ -1,0 +1,70 @@
+<!doctype html><html lang="it"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perseo ETF · Inversione e continuità</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#142e40;background:#eef2f4;font:15px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}main{max-width:1130px;margin:auto;padding:20px}header{background:#102e41;color:white;border-radius:17px;padding:24px 28px}h1{font-size:clamp(23px,3vw,34px);line-height:1.15;letter-spacing:-.7px;margin:9px 0}header p{max-width:800px;color:#dfe9ec;margin:10px 0 0}small,label,.small{font-size:13px;color:#506678}header small{color:#86e1cc;text-transform:uppercase;letter-spacing:1.3px}.panel{padding:18px 22px;background:white;border-radius:15px;border:1px solid #dfe6ea;margin-top:12px}#ctrl{display:grid;grid-template-columns:1fr 1.2fr 1.6fr 2fr;gap:12px}select,button{font:inherit;background:white;color:#142e40;border-radius:8px;border:1px solid #bdcdd5;padding:9px;min-width:0;cursor:pointer}select{font-size:15px;width:100%;margin-top:5px}label{min-width:0;display:block;font-weight:600}button[aria-pressed=true]{background:#153f55;color:white;border-color:#153f55}#desc{margin:12px 0 0}h2{font-size:19px;margin:0 0 7px;line-height:1.3}.row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}#cards{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:14px 0 0}.card{background:white;border:1px solid #dfe6ea;border-radius:14px;padding:14px 18px}.big{font-size:clamp(20px,2.4vw,27px);font-weight:680;letter-spacing:-.7px}.up{color:#006950}.dn{color:#ac4026}.diff{font-weight:650;font-size:14px}.scroll{overflow:auto;max-height:430px}table{border-collapse:separate;border-spacing:0;width:100%;white-space:nowrap}td,th{padding:8px 11px;text-align:right;font-size:14px;border-bottom:1px solid #e6ecef}th{position:sticky;top:0;background:#f0f5f7;color:#496073;font-size:12px;z-index:2}td:first-child,th:first-child{text-align:left;position:sticky;left:0;background:#fff;z-index:1}th:first-child{z-index:3;background:#f0f5f7}tr.sel td{background:#e2f5ee}tr.hot td{background:#fff3dc}tr[data-k]{cursor:pointer}tr:hover td{background:#eaf1f5}#chart{width:100%;height:287px;display:block;cursor:crosshair;margin-top:6px;touch-action:pan-y}#hit{background:#eef4f7;padding:8px 12px;border-radius:8px;font-size:14px}.tag{display:inline-block;font-weight:650;margin-right:15px}.tag:before{content:"";display:inline-block;vertical-align:middle;border-radius:3px;background:currentColor;width:19px;height:4px;margin-right:6px}p{margin:9px 0}.note{font-size:14px;color:#425967}.muted{color:#61798a}footer{margin:18px 5px;color:#466072;font-size:13px}summary{cursor:pointer;font-weight:650}input{accent-color:#066758}#caption{font-size:13px;color:#506678;margin:0 0 4px}@media(max-width:720px){main{padding:9px}header,.panel{padding:15px}#ctrl,#cards{grid-template-columns:repeat(2,1fr);gap:8px}.card{padding:11px 12px}.card small,.small{font-size:12px}.diff{font-size:12px}#chart{height:240px}td,th{padding:8px;font-size:13px}button{padding:7px;font-size:13px}select{font-size:13px;padding:8px 5px}h2{font-size:17px}}
+</style>
+<main><header><small>Perseo ETF · KR31–40 · 01.01.2027</small><h1>Inversione e continuità dei rialzi</h1>
+<p>Il filtro iniziale taglia sei mesi positivi su sette segnali TR nel triennio. In EU riduce lo stallo alla prima apertura, ma perde parte di entrambi i rialzi eccezionali. Il riferimento rimane Z.</p></header>
+<section class="panel"><div id="ctrl">
+<label>Mercato<select id="m"><option>TR</option><option>USA</option><option>EU</option></select></label>
+<label>Paniere<select id="g"></select></label>
+<label>Esecuzione<select id="s"><option value="c1">c1 · prima apertura</option><option value="c2">c2 · seconda apertura</option><option value="v1">v1 · volume 1%</option><option value="v2">v2 · volume 1%</option><option value="s1">s1 · stress</option><option value="s2">s2 · stress</option></select></label>
+<label>Regola a confronto<select id="k"></select></label>
+</div><p id="desc" class="note"></p></section>
+<div id="cards"></div>
+<section class="panel"><div class="row"><h2>Capitale a inizio mese</h2><div><button id="tr" aria-pressed="true">2022–24</button> <button id="all" aria-pressed="false">2020–26</button></div></div>
+<div id="caption">Scala logaritmica · indice 100 alla prima apertura del periodo selezionato</div>
+<span class="tag" style="color:#426894">Z</span><span class="tag" id="legend" style="color:#008269"></span>
+<canvas id="chart" role="img" aria-label="Confronto delle curve mensili in scala logaritmica"></canvas><div id="hit"></div>
+<p class="small">Tocca la curva per leggere i valori. Le fasce color ambra indicano i mesi in cui Z c1 dello stesso paniere ha guadagnato almeno il 10%. Le schede in alto si riferiscono sempre al 2022–24.</p></section>
+<section class="panel"><h2>Quanto si ripete il risultato?</h2><p id="st"></p><p class="note">Le 30 metà per area formano 15 coppie complementari. Si sovrappongono tra divisioni. Il criterio severo richiede ordinari migliori, ogni picco preservato, meno stallo e saldo finale almeno pari. Le metà senza picchi restano fuori dal conteggio dei successi.</p></section>
+<section class="panel"><h2>Confronto tra regole</h2><p class="small">Tocca una riga per cambiare il grafico. Rendimenti composti netti dei costi simulati. Lo stallo è espresso in sedute. Saldo e calo massimo coprono l’intero periodo. Scorri a destra per le altre colonne.</p><div class="scroll"><table id="tbl"></table></div></section>
+<section class="panel"><div class="row"><h2>Verifica mese per mese</h2><label><input id="filter" type="checkbox"> Solo rialzi ≥10%</label></div><div class="scroll"><table id="months"></table></div></section>
+<section class="panel"><details><summary>Metodo, costi e limiti</summary>
+<p>Simulazioni in valuta locale da 10.000 unità il 2 gennaio 2020 alla prima apertura del 2 novembre 2026. Segnali attivi da gennaio 2022. Ogni rendimento va dalla prima apertura del mese a quella successiva. Le quote sono intere. La prima chiusura utile precede l’esecuzione di una o due sedute. Nessun ordine reale.</p>
+<p>Il mercato è la media dei rendimenti composti a 21 sedute dei 10–20 ETF più liquidi ammessi nel paniere. La continuità misura il saldo tra giornate positive e negative sui due ETF del piano, ponderato per i pesi di Z. Il taglio standard porta entrambe le quote al 75% del piano. In assenza di dati si segue Z. Storico esteso dai prezzi osservati, con una decisione EU diversa da KR27 su 66 decisioni recenti. Nessuna previsione storica di Kronos aggiunta.</p>
+<p>c e v applicano 1 unità più 15 punti base per lato, 10 punti base sugli stop. Limite di volume 10% per c e 1% per v. Stress s con 1%, 30 e 50 punti base. 1 indica la prima apertura e 2 la seconda. Fiscalità esclusa. Stallo dal 63º giorno senza recupero del massimo storico, misurato nel triennio. I 22 ordinari e 13 forti della serie H TR sono finestre storiche distinte.</p>
+<p>Il triennio è già stato analizzato. Le ultime tre varianti sono esplorative. Sul catalogo EU mancano segnali da gennaio a marzo 2024. Dati di catalogo e vincoli di negoziazione ricostruiti, senza garanzia di eseguibilità futura. La valutazione termina prima di osservare gli effetti del rientro di novembre 2026.</p></details></section>
+<footer>Perseo ETF · Confronto retrospettivo · Dati privati incorporati · Uso di ricerca</footer></main>
+<script>
+const data=/*DATI*/;
+const $=i=>document.getElementById(i),names=['Z','Inversione + continuità','Solo inversione','Solo continuità debole','Entrambi deboli','Prime 5 sedute','Rientro alla ripresa','Prudente','Riduzione al 90%','Mercato comune','Divergenza','Conferma','Divergenza breve'],
+exp=['','Riduzione al 75% quando il mercato sale e i due ETF di Z hanno continuità non positiva.','Riduzione quando il mercato sale, con qualunque continuità degli ETF.','Riduzione con continuità non positiva e un segnale di mercato valido.','Riduzione quando sia il mercato sia la continuità sono non positivi.','Come il primo filtro, limitato a cinque sedute.','Come il primo filtro, ritorno a Z alla prima chiusura con continuità positiva.','Come il primo filtro, solo se è negativo anche il rendimento ponderato a 21 sedute degli ETF.','Come il primo filtro, mantenendo il 90% delle quote previste.','Primo filtro, con il mercato calcolato sul catalogo intero anche nelle metà.','Esplorativa. Mercato non positivo, ma gli ETF di Z mostrano ancora continuità positiva. Riduzione per il mese.','Esplorativa. In caso di divergenza si aspetta che la continuità diventi non positiva e si torna a Z appena recupera.','Esplorativa. La riduzione per divergenza dura solo cinque sedute.'];
+const fmt=(x,n=2)=>Number(x).toLocaleString('it-IT',{minimumFractionDigits:n,maximumFractionDigits:n}),pct=x=>x==null?'—':fmt(x)+'%',diff=(x,n=2)=>x==null?'—':(x>0?'+':'')+fmt(x,n),cls=x=>x>1e-8?'up':x< -1e-8?'dn':'',month=t=>Math.floor(2020+t/12)+'-'+String(1+t%12).padStart(2,'0');
+$('g').innerHTML=data.grps.map(g=>'<option value="'+g+'">'+(g=='FULL'?'Intero':g)+'</option>').join('');
+$('g').value='FULL';$('k').innerHTML=names.slice(1).map((w,i)=>'<option value="'+(i+1)+'">'+w+'</option>').join('');
+let start=24,end=60,ys,peaks,sel=end;
+function plot(){
+ if(!ys)return;
+ let can=$('chart'),w=can.clientWidth,h=can.clientHeight,dpr=window.devicePixelRatio||1;
+ can.width=w*dpr;can.height=h*dpr;let c=can.getContext('2d');c.scale(dpr,dpr);
+ let logs=ys.flat().map(Math.log),lo=Math.min(...logs)-.02,hi=Math.max(...logs)+.02;
+ let X=i=>46+(i-start)/(end-start)*(w-59),Y=x=>10+(hi-Math.log(x))/(hi-lo)*(h-38);
+ c.fillStyle='#fff3dc';for(let i=start;i<end;i++)if(peaks[i])c.fillRect(X(i),10,X(i+1)-X(i),h-38);
+ c.font='12px system-ui';c.textAlign='right';
+ for(let i=0;i<5;i++){let p=Math.exp(lo+(hi-lo)*i/4);c.strokeStyle='#d5e0e5';c.beginPath();c.moveTo(46,Y(p));c.lineTo(w-13,Y(p));c.stroke();c.fillStyle='#446171';c.fillText(fmt(p,0),41,Y(p)+4)}
+ for(let i=start;i<end;i+=w<490&&start===0?24:12){c.textAlign='left';c.fillText(month(i).slice(0,4),X(i),h-7)}
+ c.strokeStyle='#9daeb5';c.beginPath();c.moveTo(X(sel),8);c.lineTo(X(sel),h-28);c.stroke();
+ ys.forEach((v,j)=>{c.strokeStyle=c.fillStyle=['#426894','#008269'][j];c.lineWidth=2.6;c.setLineDash(j?[]:[5,3]);c.beginPath();v.forEach((p,i)=>c.lineTo(X(i+start),Y(p)));c.stroke();c.setLineDash([]);c.beginPath();c.arc(X(sel),Y(v[sel-start]),4,0,Math.PI*2);c.fill()});
+ $('hit').textContent='Apertura '+month(sel)+'  ·  Z '+fmt(ys[0][sel-start])+'  ·  Variante '+fmt(ys[1][sel-start]);
+}
+function header(labels){return '<thead><tr>'+labels.map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'}
+function render(){
+ let m=$('m').value,g=$('g').value,s=$('s').value,k=+$('k').value,[v,r]=data.val[m+g+s],z=v[0],a=v[k];
+ peaks=data.val[m+g+'c1'][1][0].map(x=>x>=10);$('desc').textContent=exp[k]+' '+(k>=10?'Ipotesi formulata dopo il primo confronto.':'');
+ $('legend').textContent=names[k];$('cards').innerHTML=['Ordinari · '+(36-a[7])+' mesi','Picchi · '+a[7]+' mesi','Sedute di stallo','Intero triennio'].map((l,i)=>{
+ let x=a[i],y=z[i],d=x==null?null:x-y,b=i===2,form=t=>b?t:pct(t);
+ return '<div class="card"><small>'+l+'</small><div class="big">'+form(x)+'</div><div class="diff '+cls(b?-d:d)+'">'+(d==null?'Nessun picco':diff(d,b?0:2)+(b?(Math.abs(d)==1?' seduta':' sedute'):' punti'))+'</div><small>Z '+form(y)+'</small></div>'}).join('');
+ let [ord,n,strict,joint,less,med]=data.summary[m+s+data.rules[k]];
+ $('st').innerHTML='Nelle 30 metà di '+m+' gli ordinari migliorano in <b>'+ord+'/30</b> (differenza mediana '+diff(med)+' punti). Lo stallo si riduce in <b>'+less+'/30</b>. Delle '+n+' metà con picchi, '+joint+' superano la prova cumulata e <b>'+strict+' superano quella severa</b>.';
+ ys=[0,k].map(i=>{let v=[100];for(let j=start;j<end;j++)v.push(v.at(-1)*(1+r[i][j]/100));return v});plot();
+ $('tbl').innerHTML=header(['Regola','Ordinari','Picchi','Picchi inferiori','Stallo','2022–24','Saldo '+(m=='USA'?'$':'€'),'Calo max','22 storici','13 forti','Tre migliori','2025–26','Costi 36 mesi'])+v.map((b,i)=>'<tr data-k="'+i+'" class="'+(k==i?'sel':'')+'"><td>'+names[i]+'</td>'+[pct(b[0]),pct(b[1]),b[7]?b[6]+'/'+b[7]:'—',b[2],pct(b[3]),fmt(b[4],0),pct(b[5]),pct(b[8]),pct(b[9]),pct(b[10]),pct(b[11]),fmt(b[12],0)].map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')+'</tbody>';
+ let rows='';for(let j=start;j<end;j++){if($('filter').checked&&!peaks[j])continue;let x=r[0][j],y=r[k][j];rows+='<tr class="'+(peaks[j]?'hot':'')+'"><td>'+month(j)+'</td><td>'+pct(x)+'</td><td>'+pct(y)+'</td><td class="'+cls(y-x)+'">'+diff(y-x,3)+'</td><td>'+(peaks[j]?'≥10%':'Ordinario')+'</td></tr>'}
+ $('months').innerHTML=header(['Mese','Z','Variante','Δ punti','Gruppo Z c1'])+(rows||'<tr><td colspan="5">Nessun picco in questa finestra</td></tr>')+'</tbody>';
+}
+$('tbl').onclick=e=>{let k=e.target.closest('tr')?.dataset.k;if(+k){$('k').value=k;render()}};
+document.querySelectorAll('select,input').forEach(e=>e.onchange=render);
+for(let id of ['all','tr'])$(id).onclick=()=>{start=id=='tr'?24:0;end=sel=start?60:82;for(let x of ['all','tr'])$(x).setAttribute('aria-pressed',x==id);render()};
+$('chart').onpointerdown=e=>{let b=$('chart').getBoundingClientRect();sel=Math.max(start,Math.min(end,Math.round(start+(end-start)*(e.clientX-b.left-46)/(b.width-59))));plot()};
+window.onresize=plot;render()
+</script></html>
