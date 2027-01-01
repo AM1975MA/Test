@@ -359,3 +359,13 @@ ETF-TC12D,TC12D · Durata dinamica,Uno o due ETF per 5 10 21 segnali,https://git
 ETF-TC12Z,TC12Z · Rientro previsto,Valore dell’attesa con e senza stato residuo,https://github.com/AM1975MA/Test/blob/442dff00b1cdd8bd808a3d224ed249cadc083579/research/perseo_20261124/et/tc12/out/diagnosi.csv
 ETF-TC12R,TC12R · Rientro F8M,Sensibilità alla prima chiusura di controllo,https://github.com/AM1975MA/Test/blob/442dff00b1cdd8bd808a3d224ed249cadc083579/research/perseo_20261124/et/tc12/out/vicini.csv
 ETF-TC12X,TC12X · Replica,34 tabelle e 6331 array,https://github.com/AM1975MA/Test/blob/442dff00b1cdd8bd808a3d224ed249cadc083579/research/perseo_20261124/et/tc12/replica.txt
+ETF-KR31,Inversione e continuità,Piano 2022–24 e picchi,https://github.com/AM1975MA/Test/blob/05962d10bcd179f4737b3d5e480c11fc4e5ee71e/research/perseo_20261124/et/kr31/PIANO.md
+ETF-KR32,Conti Z,558 repliche G9,https://github.com/AM1975MA/Test/blob/05962d10bcd179f4737b3d5e480c11fc4e5ee71e/research/perseo_20261124/et/kr31/out/controlli.csv
+ETF-KR33,Segnali storici,65 decisioni su 66 coincidenti,https://github.com/AM1975MA/Test/blob/05962d10bcd179f4737b3d5e480c11fc4e5ee71e/research/perseo_20261124/et/kr31/out/concordanza.csv
+ETF-KR34,Stallo TR,Primo confronto sul triennio,https://github.com/AM1975MA/Test/blob/05962d10bcd179f4737b3d5e480c11fc4e5ee71e/research/perseo_20261124/et/kr31/TR.md
+ETF-KR35,Conti nelle tre aree,Otto regole più controllo,https://github.com/AM1975MA/Test/blob/05962d10bcd179f4737b3d5e480c11fc4e5ee71e/research/perseo_20261124/et/kr31/out/conti.csv
+ETF-KR36,90 metà,Tenuta delle due esecuzioni,https://github.com/AM1975MA/Test/blob/05962d10bcd179f4737b3d5e480c11fc4e5ee71e/research/perseo_20261124/et/kr31/out/ritardo.csv
+ETF-KR37,Diagnosi temporale,Interventi isolati,https://github.com/AM1975MA/Test/blob/05962d10bcd179f4737b3d5e480c11fc4e5ee71e/research/perseo_20261124/et/kr31/out/isolati.csv
+ETF-KR38,Divergenza,Piano dopo i primi risultati,https://github.com/AM1975MA/Test/blob/05962d10bcd179f4737b3d5e480c11fc4e5ee71e/research/perseo_20261124/et/kr31/DIVERGENZA.md
+ETF-KR39,Conferma e rientro,Tre varianti esplorative,https://github.com/AM1975MA/Test/blob/05962d10bcd179f4737b3d5e480c11fc4e5ee71e/research/perseo_20261124/et/kr31/out/scenariX.csv
+ETF-KR40,Replica e decisione,Conservare Z,https://github.com/AM1975MA/Test/blob/05962d10bcd179f4737b3d5e480c11fc4e5ee71e/research/perseo_20261124/et/kr31/README.md
