@@ -13,10 +13,10 @@ def dyn(g,F,n):
         if a=='Stabile' and i>=k and np.count_nonzero(F[i-k+1:i+1]>0)>k/2:return i
         if a=='Mese' and i>=ceil(n*k/6):return i
     return n-2
-def schedules(t,g):
+def schedules(t,g,age=0):
     dec={}
     for u in range(len(t.names)):
-        a=t.signal('F_PC',0,u)
+        a=t.signal('F_PC',age,u)
         if a is None:continue
         h,p,F=a[:3];n=len(p)
         l=dyn(g,F,n)

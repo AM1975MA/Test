@@ -15,7 +15,7 @@ lab=refs+a_set+b_set+c_set
 primary=['F8M','Conferma','Voti','Scala8','Progressivo']
 def save(rows,k):
     pd.DataFrame(rows).to_csv(OUT/(k+'.csv'),index=False,float_format='%.13g')
-def engine(m,rounding='base'):
+def engine(m,rounding='base',execplan=None):
     # Allargo solo le colonne della selezione, prima dei limiti e dei controlli di rischio.
     src=inspect.getsource(tc.markets)
     old=Path('x3/motore.py').read_text()
@@ -25,8 +25,16 @@ def engine(m,rounding='base'):
         mode={'vicino':'lambda x: int(np.floor(x+0.5))','alto':'lambda x: int(np.ceil(x))'}[rounding]
         assert adapted.count('floor(.95*prev')==2
         adapted=adapted.replace('floor(.95*prev','('+mode+')(.95*prev')
+    if execplan is not None:
+        assert rounding=='base'
+        for part in ('tar.get(j,0.)','tar[j]'):
+            before=f'floor(.95*prev*({part}*f)/pc[k,j])'
+            assert adapted.count(before)==1
+            adjusted=f'EXEC13(h,prev*({part}*f)/pc[k,j])'
+            adapted=adapted.replace(before,f'({adjusted} if ACTIVE13[h] else {before})')
+        src=src.replace("env={'capital':10000.}","env={'capital':10000.,'ACTIVE13':execplan.on,'EXEC13':execplan.size}")
     src=src.replace("Path('x3/motore.py').read_text()","adapted").replace("start,cap):","start,cap,W=None):").replace("sim(m,ids,w,mode","sim(m,ids,w if W is None else W,mode")
-    env=dict(vars(tc),adapted=adapted);exec(src,env)
+    env=dict(vars(tc),adapted=adapted,execplan=execplan);exec(src,env)
     return env['markets'](m)[-1]
 def policy(g,i,F,z,r,fast,relative,prev):
     # i giorni alternativi già disposti. Le sequenze hanno esattamente i+1 elementi.
