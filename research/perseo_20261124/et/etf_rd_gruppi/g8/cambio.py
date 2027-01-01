@@ -54,10 +54,10 @@ def variables(e,plan,mat,t,old,new):
     diff=[];risk=[];liq=[];hist=[]
     def amt(h,i):return 9500*q[h,0]*w[h,j[h]==i][0]
     for f,d in zip(old,new):
-        pair=np.array([f,d]);p=op[t-64:t,pair];u=ok[t-64:t,pair]
-        r=np.log((p[1:]+div[t-63:t,pair])/p[:-1]);valid=(u[1:]&u[:-1]).all(1)&np.isfinite(r).all(1)
+        pair=np.array([f,d]);start=max(0,t-64);p=op[start:t,pair];u=ok[start:t,pair]
+        r=np.log((p[1:]+div[start+1:t,pair])/p[:-1]);valid=(u[1:]&u[:-1]).all(1)&np.isfinite(r).all(1)
         r=np.where(valid[:,None],r,0);gap=r[:,1]-r[:,0]
-        diff.append([gap[-k:].sum() for k in (5,21,63)]+[gap[-21:].std(),valid.mean()])
+        diff.append([gap[-k:].sum() for k in (5,21,63)]+[gap[-21:].std(),valid.sum()/63])
         ov=e['gap'][t-21:t,pair];ov=np.where(np.isfinite(ov),ov,0.)
         corr=np.corrcoef(r.T)[0,1] if r.std(0).min()>1e-8 else 0
         risk.append([gap.std(),corr,(gap>0).mean(),(gap[-21:]>0).mean(),np.diff(ov,axis=1).sum(),np.diff(r.std(axis=0))[0]])
