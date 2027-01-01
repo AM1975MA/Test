@@ -11,7 +11,13 @@ core=['M','D05','F21','REL5']
 rules=core+[f'D{i:02}' for i in range(1,22) if i!=5]+['M2','ABS5','DUE','REL3','CONF','POS','LIM','GRAD']
 def save(v,k):pd.DataFrame(v).to_csv(R/(k+'.csv'),index=False,float_format='%.12g')
 def compound(x):return np.expm1(x.sum())*100 if len(x) else np.nan
+ext='estendi' in sys.argv
+if ext:
+    R=R/'estensione';P=P/'estensione'
+    for b in [R,P]:b.mkdir(exist_ok=True)
+    core=['M','D05','D06','D07','D08','D09','D14','D15','D16','M2','F8','R8','F8M','R8M','F8S','R8S']
 def calc(m):
+    chosen=([focus[m]]+(['SoloP_A'] if m=='TR' else [])) if ext else entry
     e,d,ix,j,w,q,fx,cap,mo,months,base,sim,plan=pack(m)
     act=months>='2025-01';mm=mo[9:];mt=mm-ix;names=months[act];start=mt[0]
     assert len(names)==22 and mt[-1]==len(fx)-1
@@ -59,6 +65,11 @@ def calc(m):
             dates={'M':n,'M2':n-2,'F21':first(freq),'ABS5':first(pos),'DUE':first(freq&pos),
                 'REL5':first(rel),'REL3':first(lead[3]>1.e-12),'POS':first(rel&pos),
                 'CONF':first(rel&np.r_[False,False,rel[1:-1]]),'LIM':min(5,first(rel)),'GRAD':first(rel)}
+            for label,check in [('F8',freq),('R8',rel)]:
+                day=next((i for i in range(8,n) if check[i]),n)
+                dates[label]=min(15,day)
+                dates[label+'M']=min(n-2,day)
+                dates[label+'S']=8 if check[8] else 15
             for g in which:
                 l=dates[g] if g in dates else min(n,int(g[1:]))
                 ids=a[:l].copy()
@@ -127,8 +138,8 @@ def calc(m):
     for sc in S:
         for k in ('Z','I150'):run(k,'-',{},sc,main=True)
     sets={}
-    for k in entry:
-        gs=rules if k=='F_PC' else rules[:-1]
+    for k in chosen:
+        gs=core if ext else (rules if k=='F_PC' else rules[:-1])
         sets[k]=schedules(0,k,gs)
         for g,dec in sets[k].items():
             for sc in S:
@@ -140,7 +151,7 @@ def calc(m):
         for (k,g,sc,b),mu,lo,hi,p,n in zip(diff,*bands(np.column_stack(list(diff.values())),L)):
             rows['bande'].append(dict(area=m,ingresso=k,rientro=g,scenario=sc,rif=b,blocco=L,media_pb=mu,inf=lo,sup=hi,p_max=p,n=n))
     for age in range(1,21):
-        for k in entry:
+        for k in chosen:
             for g,dec in schedules(age,k,core).items():
                 for sc in S:rows['eta_rosa'].append(run(k,g,dec,sc,age))
     print(m,'21 età completate',len(cache),flush=True)
@@ -152,7 +163,7 @@ def calc(m):
         price=np.nan_to_num(e['op'][t])/fx[t-ix]
         dw=price*(holdings(o,t)/v[t-ix]-holdings(oz,t)/z[t-ix])
         return (np.abs(dw).sum()+abs(dw.sum()))*50
-    for k in entry:
+    for k in chosen:
         for g in core:
             dec=sets[k][g]
             for sc in S:
@@ -180,12 +191,48 @@ def calc(m):
                     hits[u]=omit([u],'singola')
                 for num in (1,2,3):
                     if len(hits)>=num:omit(sorted(hits,key=hits.get,reverse=True)[:num],'migliori'+str(num))
+    if ext:
+        # Shift just one decision boundary. All other weights and signals retain their base lag.
+        for k in chosen:
+            for g in ['M','D05','D06','D08','D15','M2']:
+                dec=sets[k][g]
+                for sc in ['c1','s1']:
+                    for late_in,late_out in [(0,0),(1,0),(0,1),(1,1)]:
+                        ids=j.copy()
+                        for u,(h,a,l) in dec.items():
+                            extended=plan(h,h+l+2,0,k.split('_')[-1])
+                            b=h+l+late_out
+                            if u+1 in dec:b=min(b,mm[u+1]-1+late_in)
+                            ids[h+late_in:b]=extended[late_in:b-h]
+                        v,o=simulate(ids,sc)
+                        if not late_in and not late_out:np.testing.assert_array_equal(v,full[k,g,sc])
+                        rows['confini'].append(dict(area=m,ingresso=k,rientro=g,scenario=sc,lag_in=1+late_in,lag_out=1+late_out,**info(v,sc)))
+        if m=='TR':
+            for sc in S:
+                for g in ['M','D05','D06','D08','D15','M2','Z']:
+                    name=sc+('_F_PC_'+g if g!='Z' else '_Z_-')
+                    y=store[name];o=store[name+'_ordini'];book=store[name+'_libro']
+                    z,oz=simulate(j,sc)
+                    for t in range(mm[15],mm[17]):
+                        trades=o[o['day']==t];ix0=t-ix
+                        cash=book[ix0,0]-np.sum(trades['qty']*trades['price']+trades['fee'])
+                        qty=holdings(o,t+1)
+                        value=(qty*np.nan_to_num(c[t])).sum()
+                        deployed=value/(cash+value)
+                        rows['aprile'].append(dict(area=m,scenario=sc,rientro=g,giorno=d[t].date(),investito_chiusura=100*deployed,
+                          investito_apertura=100*book[ix0,2]/(y[ix0]*fx[ix0]),gap_apertura_pp=dist(y,o,z,oz,t),
+                          rendimento_al_giorno_seguente=100*(y[ix0+1]/y[ix0]-1),Z_al_giorno_seguente=100*(z[ix0+1]/z[ix0]-1),
+                          saldo_apertura=y[ix0],operazioni=len(trades),stop=int(trades['stop'].sum())))
     print(m,'isolamenti completati',len(cache),flush=True)
     for k,v in rows.items():pd.DataFrame(v).to_parquet(P/(m+'_'+k+'.parquet'),index=False)
     return list(rows)
 def join(k):return pd.concat([pd.read_parquet(P/(m+'_'+k+'.parquet')) for m in areas],ignore_index=True)
 def collect(keys):
-    for k in keys:save(join(k),k)
+    for k in keys:
+        save(pd.read_parquet(P/'TR_aprile.parquet') if k=='aprile' else join(k),k)
+    if not ext:
+        cols='area ingresso rientro scenario cambi durata saldo vsZ vsI ord_pct forti_pct persi min_pp dd_pct stallo aggregato pieno proprio_n_forti proprio_aggregato cinque_ord_pct cinque_forti_pct cinque_persi cinque_aggregato'.split()
+        pd.read_csv(R/'conti.csv')[cols].to_csv(R/'sintesi.csv',index=False,float_format='%.10g')
     df=join('eta_rosa');a=[]
     for tags,b in df.groupby(['area','ingresso','rientro','scenario']):
         assert len(b)==21 and b.eta.nunique()==21
