@@ -58,7 +58,7 @@ def dati(m):
         for lead in [0,5,10]:
             h=i-1-lead
             tests.append(dict(area=m,mese=str(d[i])[:7],anticipo=lead,giorno=h, data=d[h],
-                avvio=d[i],fine_mese=d[j],esito=(b[j-ix]/b[i-ix]-1 if i>=ix else a[j]/a[i]-1),storico=a[j]/a[i]-1))
+                avvio=d[max(i,ix)] if d[i]>=pd.Timestamp("2024-04-01") else d[i],fine_mese=d[j],esito=(b[j-ix]/b[max(i-ix,0)]-1 if d[i]>=pd.Timestamp("2024-04-01") else a[j]/a[i]-1),storico=a[j]/a[i]-1))
     return x,pd.DataFrame(tests)
 trend='etf5 etf21 etf63 z5 z21 z63 mkt5 mkt21 mkt63 ampiezza accelerazione massimo rialzi'.split()
 risk='vol_etf vol_mkt vol_z vol_rapida dispersione rischio_attivo quota concentrazione'.split()
