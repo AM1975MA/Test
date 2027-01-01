@@ -1,0 +1,17 @@
+H,segnale,IC_t2,soglie_superate,richieste,passa
+5,anno,2,0,24,False
+5,continuita,4,2,24,False
+5,estero,0,0,24,False
+5,mom21,0,0,24,False
+5,saldo,0,0,24,False
+5,triennio,0,0,24,False
+5,verso,0,0,24,False
+5,volume,0,0,24,False
+21,anno,2,0,24,False
+21,continuita,3,2,24,False
+21,estero,0,0,24,False
+21,mom21,0,0,24,False
+21,saldo,0,0,24,False
+21,triennio,0,0,24,False
+21,verso,0,0,24,False
+21,volume,0,0,24,False
