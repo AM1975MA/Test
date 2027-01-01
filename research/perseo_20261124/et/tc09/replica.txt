@@ -1,0 +1,11 @@
+tc09/out/bande.csv: OK
+tc09/out/confronti.csv: OK
+tc09/out/conti.csv: OK
+tc09/out/copertura.csv: OK
+tc09/out/fasi.csv: OK
+tc09/out/fasi_TR_H.csv: OK
+tc09/out/mesi.csv: OK
+tc09/out/repliche.csv: OK
+tc09/out/scomposizione.csv: OK
+tc09/out/spese.csv: OK
+tc09/out/verifica_tc.csv: OK
