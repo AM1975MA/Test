@@ -18,3 +18,10 @@ bash x3/prepara.sh "$A"
 python3 x6/analisi.py
 python3 x6/controlli.py
 sha256sum --quiet -c x6/attesi.sha256
+set -euo pipefail
+mkdir -p esiti6 privati6
+for j in 0 1 2 3; do python3 x6/nullo_b.py $j & p[$j]=$!; done
+for j in 0 1 2 3; do wait "${p[$j]}"; done
+python3 x6/nullo_b.py
+python3 x6/durata.py
+sha256sum --quiet -c x6/attesi_b.sha256
