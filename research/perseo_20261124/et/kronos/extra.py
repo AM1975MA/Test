@@ -17,7 +17,7 @@ def all_checks():
     for area,h in product(areas,hs):
         b=a[(a.area==area)&(a.H==h)].copy()
         if h in [5,21]:
-            old=x6(area,h,['data','j','verso','valido'])
+            old=pd.read_parquet('private/x6_verso.parquet').query('area==@area and H==@h')
             b=b.drop(columns=['valido']).merge(old[['data','j','verso','valido']],how='left',on=['data','j'],validate='one_to_one')
         for period in ['intero','pubblicati']:
             d=b[b.data>='2025-11-14'] if period=='pubblicati' else b

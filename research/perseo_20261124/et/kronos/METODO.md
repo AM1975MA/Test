@@ -1,6 +1,6 @@
 # KR · Integrazione e replica
 
-Al 1° gennaio 2027, modulo di ricerca di Perseo ETF. Non ci sono connessioni a broker, ordini o modifiche a Z e I150. Gli esiti sono previsivi, senza costi, e non rappresentano rendimento netto. Il [piano](PIANO.md) precede il confronto. L’archivio privato mantiene input selezionati, percorsi, rendimenti e punteggi per ogni coppia data–ETF. I soli metodi, le impronte e i riepiloghi aggregati sono in Test.
+Al 1° gennaio 2027, modulo di ricerca di Perseo ETF. Non ci sono connessioni a broker, ordini o modifiche a Z e I150. La prova misura la qualità delle previsioni. Non simula il rendimento netto dei costi. Il [piano](PIANO.md) precede il confronto. L’archivio privato mantiene input selezionati, percorsi, rendimenti e punteggi per ogni coppia data–ETF. I soli metodi, le impronte e i riepiloghi aggregati sono in Test.
 
 ## Replica sui percorsi conservati
 
@@ -47,3 +47,9 @@ La correzione congiunta è per area. Ogni replica ricampiona tutte le righe dell
 ## Ulteriori modelli
 
 [FinCast](https://github.com/vincent05r/FinCast-fts) è un modello finanziario distinto. I [pesi v1](https://huggingface.co/Vincent05R/FinCast/tree/main) occupano 3.966.703.063 byte, oltre lo spazio temporaneo disponibile durante questa esecuzione. Non è stato misurato e non viene classificato. Le altre taglie di Kronos e FinText non sono incluse nel confronto. Per il caso di ripresa cambiano il carico di calcolo e il numero di prove da correggere.
+
+## Diagnosi successive
+
+KR11 e KR12 sono esplorative. Sullo stesso gruppo selezionato, per ogni data si confrontano il segno della media aritmetica delle previsioni con il segno della media dei rendimenti realizzati. Per la direzione relativa si sottrae a ciascun punteggio la propria media di data e a ciascun esito la corrispondente media osservata. Questa seconda trasformazione definisce l’obiettivo da misurare e non interviene nella previsione. I cinque calendari a 21 sedute separano le osservazioni secondo la posizione sulla griglia originaria a cinque sedute modulo cinque. Le date distano almeno 25 sedute nella singola fase. Le cinque fasi si sovrappongono fra loro. Il controllo di inversione usa il segno opposto alla media dei rendimenti composti dei 21 giorni passati nel paniere di oggi. Gli intervalli esplorativi del paniere usano 9.999 ricampionamenti e la correzione Bonferroni sui 18 confronti per ciascuna lunghezza di blocco. Non correggono la scelta a posteriori della domanda.
+
+Nel pacchetto privato la selezione X6 già allineata per la replica è in private/x6_verso.parquet. La riga “valido” applicata nella verifica secondaria appartiene all’orizzonte confrontato. Il comando di replica rigenera anche le tabelle sui calendari e sul paniere. Per confrontare i file risultanti con gli originali usare `sha256sum -c tables.sha256`. I test e il rapporto usano la data italiana del 1° gennaio 2027.

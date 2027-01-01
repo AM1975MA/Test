@@ -20,6 +20,7 @@ PY
     python3 metrics.py null
     python3 inputs.py
     python3 metrics.py target
+    python3 freeze_x6.py
     export MKL_NUM_THREADS=5 OMP_NUM_THREADS=5
     python3 kronos_adapter.py test | tee out/replica.txt
     python3 kronos_adapter.py
@@ -27,3 +28,5 @@ PY
 fi
 python3 evaluate.py
 python3 extra.py
+python3 phases.py
+python3 common.py
