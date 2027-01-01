@@ -1,0 +1,7 @@
+# G9E · Perdere il rialzo o sbagliare la misura del danno
+
+Estensione esplorativa, registrata dopo G9C. Il rinvio più costoso di TR c1 dopo l’avvio, 443,28 pb, cade in un mese forte di H ma Z non supera il +10% in quella precisa finestra di 21 sedute. Separare mese, percorso e danno causato dall’azione. Non rimuovere l’evento né selezionare la regola sui conti.
+
+1. Per ogni scenario già calcolato, aggiungere a E anche il costo di un rinvio che lasci W almeno il 3% sotto Z alla fine della finestra. Questa soglia relativa riprende la scala di rischio del [protocollo G3](../g3/PIANO.md). Togliere quegli importi da O, senza duplicarli. Nessun uso del calendario forte in stima. Confrontare i danni e la copertura dei due criteri con e senza i mesi forti.
+2. **T** riutilizza il modello G9 con questa sola modifica di bersaglio. **V** impone il consenso di G9 e T per attendere. Nessuna scelta di parametri aggiuntiva. Stesse 93 serie di opportunità e stessi sei scenari di esecuzione. Ricalcolo integrale e confronto con G9 e Z, con bande simultanee specifiche per le due nuove regole. Esaminare in particolare i casi in cui la previsione cambia e le metà complementari.
+3. Sul triennio scomporre per anno lo stallo e misurare il più lungo intervallo sotto il massimo. Per TR omettere un rinvio alla volta da G9, F e T, a stime congelate, nei quattro casi a costi normali. Confrontare con Z e RQ. Verificare anche la concentrazione dei risultati nel 2022 e la sensibilità a ritardi e costi. I contributi non sono additivi. Nessun aggiustamento retroattivo.
