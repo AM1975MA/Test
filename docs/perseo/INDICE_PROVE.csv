@@ -377,3 +377,12 @@ ETF-RD-X9B,X9B · Beneficio incrementale,Apprendimento per area e orizzonte,http
 ETF-RD-X9C,X9C · Verifica dei rendimenti,Confronti appaiati per fase e protezione dei picchi,https://github.com/AM1975MA/Test/blob/c0f870de9bc8667764a229ed6ab7555699047afc/research/perseo_20261124/et/rd_x9/analysis.py
 ETF-RD-X9D,X9D · Conferma storica,Proposte precedenti e casi simili,https://github.com/AM1975MA/Test/blob/c0f870de9bc8667764a229ed6ab7555699047afc/research/perseo_20261124/et/rd_x9/CONFERMA.md
 ETF-RD-X9E,X9E · Concentrazione,Esclusione a turno dei mesi e variazione del capitale di partenza,https://github.com/AM1975MA/Test/blob/c0f870de9bc8667764a229ed6ab7555699047afc/research/perseo_20261124/et/rd_x9/europe.py
+ETF-TC13,TC13 · Confronto finale,Decisione e limiti,https://github.com/AM1975MA/Test/blob/5ea14a99f71dd9c6c905350663b6a1d60b3752f7/research/perseo_20261124/et/tc13/README.md
+ETF-TC13P,TC13P · Piano,Criteri sui singoli picchi e sugli ordinari,https://github.com/AM1975MA/Test/blob/5ea14a99f71dd9c6c905350663b6a1d60b3752f7/research/perseo_20261124/et/tc13/PIANO.md
+ETF-TC13A,TC13A · Recupero confermato,Segni e forza relativa,https://github.com/AM1975MA/Test/blob/5ea14a99f71dd9c6c905350663b6a1d60b3752f7/research/perseo_20261124/et/tc13/out/incroci.csv
+ETF-TC13B,TC13B · Rientro progressivo,Esecuzione in tre quote con un solo conto,https://github.com/AM1975MA/Test/blob/5ea14a99f71dd9c6c905350663b6a1d60b3752f7/research/perseo_20261124/et/tc13/out/robustezza.csv
+ETF-TC13C,TC13C · Filtri alla vigilia,Continuità e recupero su cinque sedute,https://github.com/AM1975MA/Test/blob/5ea14a99f71dd9c6c905350663b6a1d60b3752f7/research/perseo_20261124/et/tc13/out/incroci.csv
+ETF-TC13D,TC13D · Durata e conto,Debolezza ed effetto degli arrotondamenti,https://github.com/AM1975MA/Test/blob/5ea14a99f71dd9c6c905350663b6a1d60b3752f7/research/perseo_20261124/et/tc13/ESTENSIONE.md
+ETF-TC13E,TC13E · Riserva dopo il rientro,Stessa esecuzione su Z e sulle alternative,https://github.com/AM1975MA/Test/blob/5ea14a99f71dd9c6c905350663b6a1d60b3752f7/research/perseo_20261124/et/tc13/out/confronto.csv
+ETF-TC13R,TC13R · Verifica dei singoli picchi,Due ritardi per 21 età della rosa,https://github.com/AM1975MA/Test/blob/5ea14a99f71dd9c6c905350663b6a1d60b3752f7/research/perseo_20261124/et/tc13/out/tenuta_sintesi.csv
+ETF-TC13X,TC13X · Replica,26 tabelle e 13173 array,https://github.com/AM1975MA/Test/blob/5ea14a99f71dd9c6c905350663b6a1d60b3752f7/research/perseo_20261124/et/tc13/replica.txt
