@@ -13,7 +13,7 @@ def corr(x,y):
     # No signal for a completely tied ranking.
     return np.divide((a*b).sum(-1),d,where=d>0,out=np.zeros_like(d))
 def core(pred,risk,y,cont,vol):
-    pos=y>0; neg=y<0
+    pos=np.broadcast_to(y>0,pred.shape); neg=np.broadcast_to(y<0,pred.shape)
     hit=(1+np.sign(y)*np.sign(pred))/2
     ic=corr(pred,y)
     delta=corr(rank(pred)+rank(cont),y)-corr(cont,y)
