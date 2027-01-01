@@ -56,7 +56,7 @@ def summary(e,g,model,sc,case,extra=0.):
   for j0,q0 in zip(t[ev],lot[ev]):hold.append(dict(**put,id=j0,q=q0))
   for k0,rv,nv in zip(mo[1:],v,pre):details.append(dict(**put,fine=str(e['days'][k0])[:10],valore_iniziale=nv,residuo=rv))
   if m=='TR':
-   if label in ['QDP','G7'] and sc in ('s1','c1'):
+   if __name__=='__main__' and label in ['QDP','G7'] and sc in ('s1','c1'):
     req=dict(returns=(y[1:]/y[:-1]-1).tolist(),periods_per_year=252,mar=0,benchmark_sharpe=0)
     (P/'tc'/('in'+str(len(tc))+'.json')).write_text(json.dumps(req,separators=(',',':'))+'\n');tc.append(tag)
    traces[tag]=tr;traces[tag+'_eseguiti']=o

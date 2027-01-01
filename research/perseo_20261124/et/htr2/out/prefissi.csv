@@ -1,0 +1,17 @@
+modello,scenario,prova,tagli,intenzioni,differenze
+Z,c1,G7,12,32,0
+Z,c1,QDP,12,35,0
+Z,c2,G7,12,24,0
+Z,c2,QDP,12,23,0
+Z,s1,G7,12,27,0
+Z,s1,QDP,12,27,0
+Z,s2,G7,12,26,0
+Z,s2,QDP,12,27,0
+I150,c1,G7,12,24,0
+I150,c1,QDP,12,23,0
+I150,c2,G7,12,32,0
+I150,c2,QDP,12,22,0
+I150,s1,G7,12,26,0
+I150,s1,QDP,12,26,0
+I150,s2,G7,12,25,0
+I150,s2,QDP,12,26,0
