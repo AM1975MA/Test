@@ -1,0 +1,10 @@
+area,regola,insieme,severo,ord_picchi,g9,semplice
+EU,Breve,0,0,0,0,0
+EU,Conferma,0,0,0,0,0
+EU,Divergenza,0,0,0,0,0
+TR,Breve,1,0,4,0,0
+TR,Conferma,0,0,0,0,0
+TR,Divergenza,1,0,2,0,0
+USA,Breve,0,0,2,0,0
+USA,Conferma,1,0,5,0,1
+USA,Divergenza,0,0,1,0,0

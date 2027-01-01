@@ -1,0 +1,10 @@
+area,regola,ord_ok,forti_ok,stallo_ok,saldo_ok,ord_picchi,insieme,severo,g9
+EU,Breve,1,0,0,1,0,0,0,0
+EU,Conferma,0,6,0,0,0,0,0,0
+EU,Divergenza,3,0,0,0,0,0,0,0
+TR,Breve,1,5,1,1,0,0,0,0
+TR,Conferma,6,0,2,6,0,0,0,0
+TR,Divergenza,6,1,5,6,1,1,0,0
+USA,Breve,6,4,4,6,4,4,2,0
+USA,Conferma,6,4,3,3,4,3,2,0
+USA,Divergenza,3,3,4,0,2,0,0,0

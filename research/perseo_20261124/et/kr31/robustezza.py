@@ -1,8 +1,10 @@
 """Confronti abbinati. Ogni gruppo mantiene il proprio c1 di riferimento per fissare i mesi forti."""
 from conto import *
 RULE=['IF','I','F','Debole','IF5','Rientro','Prudente','Lieve','Comune']
-def agg():
-    t=pd.read_csv(D/'conti.csv');z=t[t.regola=='Z'];ix=['area','gruppo','scenario']
+def agg(extra=False):
+    t=pd.read_csv(D/'conti.csv')
+    if extra:t=pd.concat([t,pd.read_csv(D/'nuovi.csv')],ignore_index=True)
+    z=t[t.regola=='Z'];ix=['area','gruppo','scenario']
     fields='stallo toll ordinari picchi triennio calo finale forti ord22 sopra5 top3 recente spese36 dd36 ordini'.split()
     q=t[t.regola!='Z'].copy().merge(z[ix+fields],on=ix,suffixes=('','_z'),validate='many_to_one')
     for k in fields:q['d_'+k]=q[k]-q[k+'_z']
@@ -35,12 +37,13 @@ def agg():
     save(s[s.gruppo!='FULL'].groupby(['area','regola'],as_index=False)[['insieme','severo','ord_picchi','g9','semplice']].sum(),'ritardo')
     print(a.query("scenario=='c1' and regola in ['IF','Rientro','Prudente','Debole']").round(2).to_string(index=False))
     print('c1 e c2',s[(s.gruppo=='FULL')&s.insieme].to_string(index=False))
-def resample():
+def resample(extra=False):
     keys=[];M=[];det=[];months=[]
     sig=pd.read_csv(D/'azioni.csv').query("gruppo=='FULL'")
     for m in AREAS:
         nav=read(D/f'{m}_FULL_nav.npz');mo=read(D/f'{m}_date.npz')['mo']
-        sg=sig[sig.area==m].set_index('mese')
+        if extra:nav.update(read(D/f'{m}_FULL_aggiunta.npz'))
+        sg=(pd.read_csv(D/f'{m}_extra.csv') if extra else sig[sig.area==m]).set_index('mese')
         origin=monthly(nav['c1_Z'],mo)
         for sc in S:
             z=monthly(nav[sc+'_Z'],mo)
