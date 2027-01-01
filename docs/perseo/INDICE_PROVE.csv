@@ -386,3 +386,4 @@ ETF-TC13D,TC13D · Durata e conto,Debolezza ed effetto degli arrotondamenti,http
 ETF-TC13E,TC13E · Riserva dopo il rientro,Stessa esecuzione su Z e sulle alternative,https://github.com/AM1975MA/Test/blob/5ea14a99f71dd9c6c905350663b6a1d60b3752f7/research/perseo_20261124/et/tc13/out/confronto.csv
 ETF-TC13R,TC13R · Verifica dei singoli picchi,Due ritardi per 21 età della rosa,https://github.com/AM1975MA/Test/blob/5ea14a99f71dd9c6c905350663b6a1d60b3752f7/research/perseo_20261124/et/tc13/out/tenuta_sintesi.csv
 ETF-TC13X,TC13X · Replica,26 tabelle e 13173 array,https://github.com/AM1975MA/Test/blob/5ea14a99f71dd9c6c905350663b6a1d60b3752f7/research/perseo_20261124/et/tc13/replica.txt
+ETF-OP2,OP2 · Opportunità prevedibili,Soglie e regimi adattivi su tre cataloghi e 90 metà nel 2022–24,https://github.com/AM1975MA/Test/blob/0afc3f9d8c4b4074c540925a08b20c0fc5f2a519/research/perseo_20261124/et/op2/README.md
