@@ -66,7 +66,7 @@ def impatto():
                           falsi=(~y&on).sum(),mancati=(y&~on).sum(),auc=val,p_massimo_ciclico=p0,auc_ribassi=safe_auc(tgt<=-.05,s)))
     salva(pd.concat(scores),'calendario');salva(cuts,'attribuzione');salva(checks,'segnali_semplici')
 def verifica(prepara):
-    met=['A','B','C','CF','CA','CB']
+    met=['A','B','C','CF','CA','CB','F','CFB']
     if not prepara:result=json.loads((P/'risposte.json').read_text())
     rows=[]
     for m in areas:

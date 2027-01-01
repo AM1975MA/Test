@@ -1,6 +1,6 @@
 const result={};
 for(const m of ['TR','USA','EU']){
- await Promise.all(['A','B','C','CF','CA','CB'].map(async k=>{
+ await Promise.all(['A','B','C','CF','CA','CB','F','CFB'].map(async k=>{
  let id=m+'_'+k;let f=await tools.exec_command({cmd:'cat p10/'+id+'.json',max_output_tokens:16000});
  let args=JSON.parse(f.output);
  let r=await tools.mcp__codex_apps__tradingcalc_workflow_run_portfolio_tearsheet(args);
