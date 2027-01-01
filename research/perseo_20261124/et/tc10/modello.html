@@ -1,0 +1,72 @@
+<!doctype html><html lang="it"><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perseo ETF · Prima dei rialzi</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#142f3e;background:#f3f5f4;font:15px/1.49 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main,header>div{max-width:1070px;margin:auto;padding:22px 24px}header{background:#102e3a;color:#fff;border-bottom:5px solid #3fb69e}
+header p{max-width:780px;color:#d9ebe9;margin:6px 0 10px}h1{font-size:clamp(28px,5vw,47px);line-height:1.13;letter-spacing:-.035em;margin:10px 0}
+h2{font-size:21px;letter-spacing:-.02em;margin:0 0 9px}h3{margin:0 0 7px;font-size:16px}
+small,.small{font-size:13px;color:#4b6170}header small{color:#86e1c9;font-weight:700;letter-spacing:.13em}
+section{background:white;border:1px solid #dfe6e6;border-radius:12px;padding:20px;margin:16px 0}p{margin:7px 0 12px}
+.filters{display:grid;grid-template-columns:1fr 1.5fr 1.3fr 2.2fr;gap:12px}label{font-weight:600;font-size:13px}select{font:inherit;font-weight:500;display:block;width:100%;margin-top:5px;background:white;color:#193e4a;border:1px solid #aebfc2;padding:10px 6px;border-radius:6px}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:17px 0}.tiles div{padding:10px 13px;background:#eaf5f2;border-radius:8px}.tiles strong{display:block;color:#036756;font-size:clamp(21px,3vw,30px)}
+.scroll{overflow:auto}table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:14px}td,th{text-align:right;padding:8px 10px;border-bottom:1px solid #e6eced}th{font-size:12px;letter-spacing:.01em;color:#476070;background:#f2f6f7}td:first-child,th:first-child{text-align:left;position:sticky;left:0;background:#f5f9fa}tr.act td{background:#dbf4eb;color:#145045;font-weight:650}tr.peak td{background:#e2f5ef}tr.miss td{background:#ffefda}
+.key{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;font-weight:700}.key i{display:inline-block;width:17px;border-top:3px solid;margin-right:5px;vertical-align:middle}svg{display:block;width:100%;min-width:510px}summary{cursor:pointer;font-weight:bold}details{margin-top:16px}a{color:#006655}.note{border-left:3px solid #cf8d33;padding-left:13px}button{font:inherit;border:1px solid #c0cecd;padding:7px 12px;border-radius:6px;color:#184456;background:white;cursor:pointer}
+@media(max-width:700px){main,header>div{padding:15px 12px}.filters,.tiles{grid-template-columns:1fr 1fr;gap:8px}section{padding:13px}td,th{padding:7px 8px}body{font-size:14px}.tiles div{padding:8px}.tiles small{font-size:11px}}
+@media print{body{background:white}section{break-inside:avoid}.scroll{overflow:visible}td,th{font-size:10px;padding:5px}header{color:#112e38;background:white}header p,header small{color:#112e38}button{display:none}}
+</style>
+<header><div><small>PERSEO ETF　/　TC10　/　1 GENNAIO 2027</small><h1>Prima dei rialzi eccezionali</h1><p>Su TR il vantaggio più interessante viene dai mesi in cui la continuità si indebolisce. Il risultato dipende da pochi interventi e si riduce quando gli ordini arrivano più tardi.</p></div></header>
+<main><div class="filters">
+<label>Universo<select id="a"><option>TR</option><option>USA</option><option>EU</option></select></label>
+<label>Conto da 10.000 €<select id="y"><option value="2024">Dal 2 aprile 2024</option><option value="2020">Dal 2 gennaio 2020</option></select></label>
+<label>Esecuzione<select id="s"><option value="c1">c1 · 1 seduta</option><option value="c2">c2 · 2 sedute</option><option value="s1">s1 · 1, stress</option><option value="s2">s2 · 2, stress</option></select></label>
+<label>Regola in evidenza<select id="k"><option value="F">F · Frequenza a 21 sedute</option><option value="A">A · Solo secondo ETF</option><option value="B">B · Permanenza</option><option value="C">C · Previsione completa</option><option value="CF">CF · Solo forza</option><option value="CFB">CFB · Forza e permanenza</option><option value="CA">CA · Previsione e secondo</option><option value="CB">CB · Previsione e rinvio</option><option value="CFA">CFA · Forza e secondo</option><option value="C5">C5 · Cinque sedute prima</option><option value="FA">FA · Frequenza e secondo</option><option value="V">V · Volatilità relativa</option><option value="VA">VA · Volatilità e secondo</option><option value="PC">PC · Due ETF di TC09</option></select></label></div>
+<section><h2 id="title"></h2><p id="descr"></p><div class="tiles" id="tiles"></div>
+<div class="key" id="key"></div><div class="scroll"><svg id="plot" role="img" aria-label="Patrimonio mensile su scala logaritmica" viewBox="0 0 910 300"></svg></div>
+<div class="small" id="period"></div><p class="note" id="comment"></p></section>
+<section><h2>Dove si guadagna e dove si perde</h2><div class="scroll" id="sums"></div>
+<p class="small" id="groups"></p><details><summary>Ordini, costi e calendario storico H</summary><div class="scroll" id="costs"></div><p class="small">H è il calendario dei mesi eccezionali di F13 in valuta originaria. Le date possono differire dai mesi di Z in euro. Le spese sono le commissioni, lo slittamento sugli stop entra nei prezzi.</p></details></section>
+<section><h2>Quali rialzi erano stati segnalati?</h2><p>Aprile 2024 – ottobre 2026, 31 previsioni prima del mese. Questa verifica rimane ancorata a Z in euro nello scenario c1, anche quando si cambia il conto nel grafico.</p>
+<div class="scroll" id="signals"></div><p id="warning" class="note"></p>
+<details open><summary>Calendario mensile del conto selezionato</summary>
+<p class="small">Verde per i mesi forti di Z c1, ambra quando F li manca. «Sì» indica che il segnale suggeriva di lasciare Z. Lo scarto è espresso in punti percentuali.</p><div class="scroll" id="monthly"></div></details></section>
+<section><h2>Prove di tenuta su TR</h2>
+<p>Con F, 21 calendari di selezione per ciascuno dei quattro scenari migliorano il saldo e i mesi ordinari rispetto a Z. La protezione dei mesi forti è meno stabile.</p>
+<div class="scroll"><table><thead><tr><th>Verifica</th><th>Saldo F</th><th>Ordinari</th><th>Forti</th></tr></thead><tbody>
+<tr><td>Z di riferimento</td><td>35.029 €</td><td>−13,96%</td><td>+307,10%</td></tr>
+<tr class="act"><td>F con calendario iniziale</td><td>44.092 €</td><td>−2,52%</td><td>+352,32%</td></tr>
+<tr><td>Segnale 5 sedute prima</td><td>37.970 €</td><td>−6,24%</td><td>+304,99%</td></tr>
+<tr><td>Z ad aprile 2026</td><td>39.955 €</td><td>−2,51%</td><td>+309,85%</td></tr>
+<tr><td>Z nei tre passaggi più utili</td><td>36.346 €</td><td>−11,32%</td><td>+309,87%</td></tr></tbody></table></div>
+<p class="small">c1, avvio 2024. Le tre modifiche riguardano aprile e ottobre 2026 e novembre 2025. Ogni conto è stato ricalcolato per intero. I150 chiude a 36.232 €. I calendari sovrapposti condividono lo stesso storico.</p>
+<p>Il composto dei mesi forti uguaglia o supera Z in 15 calendari su 21 in c1 e 13 su 21 in s1. Nei due scenari con ritardo di due sedute non lo raggiunge mai. Gli intervalli simultanei del vantaggio giornaliero rispetto a Z comprendono lo zero.</p></section>
+<section><h2>Metodo e limiti</h2><p>PC seleziona ogni 21 sedute i due ETF con la maggiore continuità tra quelli nel quinto a più alta probabilità di movimento estremo. Misura la continuità sui 231 rendimenti giornalieri che finiscono 21 sedute prima. La soglia di liquidità è un milione di controvalore medio giornaliero a 21 sedute. In assenza di tre idonei nel quinto, PC segue Z.</p>
+<p>F osserva invece i due ETF di Z alla vigilia del mese e calcola, con i loro pesi, la media dei segni dei rendimenti delle ultime 21 sedute. C utilizza una regressione logistica con dati storici crescenti, separando gli esiti di addestramento dalle date da prevedere. Nei modelli C e CF l’avviso scatta dal 40° percentile storico dei punteggi per area.</p>
+<p>Le simulazioni c1 e c2 applicano 15 punti base per lato più 1 in valuta locale per eseguito, altri 10 punti sugli stop e un limite di volume del 10%. In s1 e s2 si applicano 30 punti per lato, 50 sugli stop, la stessa quota fissa e un limite dell’1%. Quantità intere. USA in euro, senza oneri di cambio. Prima delle imposte e della liquidazione finale.</p>
+<p class="small">I volumi giornalieri non attestano le quantità eseguibili all’apertura. Cataloghi storici ricostruiti, periodo già studiato e più confronti sullo stesso campione. F e V sono esplorative. Nessuna modifica operativa. <a href="https://chatgpt.com/space/page_15bf2392bf7c8191813f92d0c43c376f">Repertorio Smart Wiki ETF</a></p></section>
+</main><script>
+const data=DATI_JSON, el=s=>document.getElementById(s);
+const eu=n=>Math.round(n).toLocaleString('it-IT')+' €',pc=n=>n==null?'—':(n>0?'+':'')+n.toFixed(2).replace('.',',')+'%',yn=t=>t?'Sì':'No';
+const expl={A:'Conserva il primo ETF di Z. Nel secondo posto sceglie il candidato più continuo di TC09 diverso dal primo.',B:'Rinvia fino a cinque sedute il cambio di una posizione detenuta se la continuità è positiva e superiore a quella del sostituto.',C:'Se il modello completo segnala un possibile +10%, mantiene Z. Altrimenti usa PC.',F:'Se sui due ETF di Z prevalgono le sedute positive negli ultimi 21 giorni di borsa, mantiene Z. Altrimenti usa PC. Variante esplorativa.',CF:'Usa il modello di forza dei prezzi per scegliere tra Z e PC.',CFB:'Su avviso di forza resta in Z. Altrimenti permette il rinvio di B.',CA:'Su avviso del modello completo resta in Z. Altrimenti usa A.',CB:'Su avviso del modello completo resta in Z. Altrimenti usa B.',CFA:'Su avviso di forza resta in Z. Altrimenti usa A.',C5:'Applica C anticipando la lettura del segnale di cinque sedute.',FA:'Applica F limitando i cambi al secondo ETF.',V:'Con volatilità a 5 sedute almeno pari a quella a 21 sui due ETF resta in Z. Altrimenti usa PC.',VA:'Applica V limitando i cambi al secondo ETF.',PC:'Sostituisce entrambi gli ETF attivi con la coppia di TC09 mantenendo i pesi di Z.'};
+function table(id,heads,rows){el(id).innerHTML='<table><thead><tr>'+heads.map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+rows.map(([cls,...r])=>'<tr class="'+cls+'">'+r.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table>'}
+function render(){
+let [a,y,s,k]=['a','y','s','k'].map(x=>el(x).value),u=data.s.filter(r=>r.area==a&&r.avvio==y&&r.scenario==s),r=u.find(x=>x.metodo==k),z=u.find(x=>x.metodo=='Z'),m=data.m[a+y+s],sig=data.p.filter(x=>x.area==a),n=m.t.length;
+el('title').textContent=a+' · '+el('k').selectedOptions[0].text; el('descr').textContent=expl[k];
+el('tiles').innerHTML=[['Saldo simulato',eu(r.saldo)],['Scarto da Z',(r.saldo>=z.saldo?'+':'')+eu(r.saldo-z.saldo)],['Calo massimo',pc(r.dd)],['Sotto il massimo',r.stallo+' sedute']].map(([l,t])=>'<div><small>'+l+'</small><strong>'+t+'</strong></div>').join('');
+let series=['Z','I150',k].map((nm,i)=>{let v=[10000];m[nm].forEach(t=>v.push(v.at(-1)*(1+t/100)));return {nm,v,c:['#223d6c','#c07620','#00836d'][i]}});
+let vals=series.flatMap(o=>o.v),lo=Math.log(Math.min(...vals))-.045,hi=Math.log(Math.max(...vals))+.045,x=i=>83+i*789/n,Y=v=>255-227*(Math.log(v)-lo)/(hi-lo),svg='';
+for(let i=0;i<6;i++){let v=Math.exp(lo+(hi-lo)*i/5);svg+='<path stroke="#dbe4e6" d="M83 '+Y(v)+' H872"/><text x="74" y="'+(Y(v)+5)+'" text-anchor="end">'+eu(v)+'</text>'}
+for(let i of [0,...m.t.map((t,i)=>t.endsWith('01')&&i>0?i:0).filter(Boolean),n])svg+='<text x="'+x(i)+'" y="280" text-anchor="middle">'+(m.t[i]||'2026-11')+'</text>';
+series.forEach((o,i)=>svg+='<polyline stroke="'+o.c+'" stroke-width="'+(i==2?3.5:2)+'" stroke-dasharray="'+(i==1?'6 3':'none')+'" fill="none" points="'+o.v.map((v,j)=>x(j)+','+Y(v)).join(' ')+'"/>');
+el('plot').innerHTML='<g fill="#4a6370" font-size="13">'+svg+'</g>';el('key').innerHTML=series.map(o=>'<span style="color:'+o.c+'"><i></i>'+o.nm+'　'+eu(o.v.at(-1))+'</span>').join('');
+el('period').textContent='Patrimonio mensile in scala logaritmica fino al 2 novembre 2026. '+(y=='2020'?'Le varianti seguono Z fino al 2 aprile 2024.':'Primo mese dal 2 aprile 2024.');
+el('comment').textContent=r.n_forti?'Nei '+r.n_forti+' mesi forti di Z c1, '+k+' ha eguagliato o superato Z dello scenario selezionato in '+r.preservati+' mesi.':'Nessun mese di Z c1 al +10%. Per valutare la tenuta osserva i tre migliori mesi e le date di H.';
+let show=[...new Set(['Z','I150',k,'A','B','C','F','CF','CFB','PC'])].map(t=>u.find(o=>o.metodo==t));
+table('sums',['Regola','Saldo','Ordinari','Forti','Tre migliori','Calo max','Stallo¹'],show.map(o=>[o.metodo==k?'act':'',o.metodo,eu(o.saldo),pc(o.ordinari),pc(o.forti),pc(o.top3),pc(o.dd),o.stallo]));
+el('groups').textContent='¹ Sedute consecutive sotto il massimo. Il gruppo forte comprende i '+r.n_forti+' mesi con Z c1 almeno al +10% sui '+n+' disponibili. Anche i tre migliori sono fissati su Z c1. I rendimenti dei gruppi sono composti e le date vengono classificate a posteriori.';
+table('costs',['Regola','Ordini','Spese','CAGR','H ('+r.nH+' mesi)'],show.map(o=>[o.metodo==k?'act':'',o.metodo,o.ordini,eu(o.spese),pc(o.cagr_pct),pc(o.H)]));
+table('signals',['Segnale','Avvisi','Centri','Falsi','Mancati','Precisione'],[['C · Completo',t=>t.insieme],['CF · Forza',t=>t.forza],['F · Frequenza',t=>t.rialzi>0],['V · Volatilità',t=>t.vol_rapida>=1]].map(([l,fn])=>{let b=sig.filter(fn),h=b.filter(t=>t.evento).length;return ['',l,b.length,h,b.length-h,sig.filter(t=>t.evento).length-h,(100*h/b.length).toFixed(1).replace('.',',')+'%']}));
+el('warning').textContent=({TR:'F intercetta 8 picchi su 9. Il picco mancato, aprile 2026, è anche il mese in cui F guadagna più terreno su Z.',USA:'CF segnala 7 picchi su 7 con 13 falsi allarmi. Cambiare gli ETF negli altri mesi penalizza il conto. Anticipando la stima di cinque sedute i centri scendono a 5.',EU:'Senza eventi al +10% la capacità di riconoscerli resta indeterminata. Con un modello dedicato al +5%, i centri sono 2 su 5 e i falsi avvisi 17.'})[a];
+table('monthly',['Mese','Z',k,'Scarto','C','CF','F'],m.t.map((t,i)=>{let v=sig.find(o=>o.mese==t);return [v&&v.evento?(v.rialzi>0?'peak':'miss'):'',t,pc(m.Z[i]),pc(m[k][i]),(m[k][i]-m.Z[i]).toFixed(2).replace('.',','),...(!v?['—','—','—']:[yn(v.insieme),yn(v.forza),yn(v.rialzi>0)])]}));
+}
+document.querySelectorAll('select').forEach(e=>e.onchange=render);render();
+</script></html>
