@@ -331,3 +331,4 @@ ETF-RD-X7D,X7D · Diagnosi del 2026,Calo interno alle condizioni USA settimanali
 ETF-RD-X7P,X7P · Previsioni con e senza continuità,Nessun incremento di modello confermato,https://github.com/AM1975MA/Test/blob/a489739cdfe02c576c1b8e01e31ca053dc83b299/research/perseo_20261124/et/rd_x7/out/bande.csv
 ETF-RD-X7E,X7E · Partecipazione ai rialzi,USA 21 sedute da confrontare con la continuità sempre attiva,https://github.com/AM1975MA/Test/blob/c6f148d92aedef6f4ff7274fc1c952f30392e001/research/perseo_20261124/et/rd_x7/out/scelta.csv
 ETF-RD-X7F,X7F · Registrazione,Sei collaudi storici senza nuove date prospettiche,https://github.com/AM1975MA/Test/blob/d1483babcbcd33354ec1d192a9a22e5a16beea22/research/perseo_20261124/et/rd_x7/out/simulazioni.csv
+ETF-RD-G9,ETF-RD-G9 · ETF,"Costi del cambio, rialzi persi e stagnazione 2022–24 su 93 universi.",https://github.com/AM1975MA/Test/blob/d83ec31249b94210c7a54181fe9ba5f1c5d8f1d9/research/perseo_20261124/et/etf_rd_gruppi/g9/README.md
