@@ -1,0 +1,5 @@
+# ETF-HTR2 · Controllo dell’avvio
+
+TR Z c1 dopo cinque aperture dal saldo finale. Quote residue G7 20.753,20 €, P 2.778,36 €, QDP 6.009,64 €. Dopo nove aperture 9.340,65 €, zero e zero. P riduce il residuo ponderato in 29 metà su 30 e migliora anche il saldo in 17. Escludendo i tre maggiori contributi mensili positivi il margine di P diventa −10,27%. In USA c1 P aggiunge circa 30.208 USD anche con zero uscite incomplete in entrambi i conti. Possibile distorsione da avvio. Supplemento deciso ora, prima di calcolarlo. Ripetere G7 e P con identico avvio, tenendo entrambi fermi per le prime 60 sedute e, separatamente, applicando P solo dalla seduta 61 lasciando invariato il conto precedente. Misurare il vincolo isolato anche su QD e su tutte le metà. Tenere separata questa diagnosi.
+
+Controllo aggiuntivo sulle origini. Alterare le osservazioni del giorno a date campionate e ricostruire i limiti su prefissi in TR. Confrontare le quantità preparate prima dell’apertura. Tenere fissi i segnali d’archivio. Usare il percorso principale di liquidazione G7 per verificare la contabilità sul riferimento.
