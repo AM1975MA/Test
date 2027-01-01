@@ -388,3 +388,4 @@ ETF-TC13R,TC13R · Verifica dei singoli picchi,Due ritardi per 21 età della ros
 ETF-TC13X,TC13X · Replica,26 tabelle e 13173 array,https://github.com/AM1975MA/Test/blob/5ea14a99f71dd9c6c905350663b6a1d60b3752f7/research/perseo_20261124/et/tc13/replica.txt
 ETF-OP2,OP2 · Opportunità prevedibili,Soglie e regimi adattivi su tre cataloghi e 90 metà nel 2022–24,https://github.com/AM1975MA/Test/blob/0afc3f9d8c4b4074c540925a08b20c0fc5f2a519/research/perseo_20261124/et/op2/README.md
 ETF-OP3-K,Numero di ETF variabile,Decisione di ricerca per ogni ribilanciamento dopo OP2,https://github.com/AM1975MA/Test/blob/40a3a23e27a24b4ba9b98387ae1c56b4b9e2494f/docs/perseo/decisioni/ETF-OP3-K.md
+ETF-UNI-01,Strategia unica su TR USA EU,Decisione di ricerca sulla calibrazione temporale e il trasferimento dopo KR40,undefined
