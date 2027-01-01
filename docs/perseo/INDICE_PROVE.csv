@@ -343,3 +343,10 @@ ETF-KR27,Contributo delle componenti,Confronto con inversione,https://github.com
 ETF-KR28,Scenari e intervalli,Risultati di robustezza,https://github.com/AM1975MA/Test/blob/bfacfe252165b030ceb89a37e0e6a620279bd6d4/research/perseo_20261124/et/kr20/out/robustezza.csv
 ETF-KR29,Rientro dopo la riduzione,Aprile osservato e novembre simulato,https://github.com/AM1975MA/Test/blob/bfacfe252165b030ceb89a37e0e6a620279bd6d4/research/perseo_20261124/et/kr20/out/rientro.csv
 ETF-KR30,Replica condizionata,27 tabelle e decisione,https://github.com/AM1975MA/Test/blob/bfacfe252165b030ceb89a37e0e6a620279bd6d4/research/perseo_20261124/et/kr20/README.md
+ETF-RD-X8,X8 · Dal rango al rendimento,Piano e replica della verifica storica,https://github.com/AM1975MA/Test/blob/db537df0344024fe4c5871b4ba81afe102ba47a4/research/perseo_20261124/et/rd_x8/README.md
+ETF-RD-X8A,X8A · Copertura,Controlli sui calendari e sui conti di confronto,https://github.com/AM1975MA/Test/blob/db537df0344024fe4c5871b4ba81afe102ba47a4/research/perseo_20261124/et/rd_x8/core.py
+ETF-RD-X8T,X8T · TR a un anno,Verifica supplementare senza il quinto alto,https://github.com/AM1975MA/Test/blob/db537df0344024fe4c5871b4ba81afe102ba47a4/research/perseo_20261124/et/rd_x8/PIANO.md
+ETF-RD-X8EU,X8EU · EU a un anno,Verifica di copertura separata,https://github.com/AM1975MA/Test/blob/db537df0344024fe4c5871b4ba81afe102ba47a4/research/perseo_20261124/et/rd_x8/EU.md
+ETF-RD-X8B,X8B · Scelte,Cicli di cinque e ventuno sedute e partenze sfalsate,https://github.com/AM1975MA/Test/blob/db537df0344024fe4c5871b4ba81afe102ba47a4/research/perseo_20261124/et/rd_x8/sim.py
+ETF-RD-X8C,X8C · Valutazione,Confronti appaiati e picchi a date comuni,https://github.com/AM1975MA/Test/blob/db537df0344024fe4c5871b4ba81afe102ba47a4/research/perseo_20261124/et/rd_x8/analysis.py
+ETF-RD-X8D,X8D · Attribuzione,Prova supplementare senza commissioni e slittamento sugli stop,https://github.com/AM1975MA/Test/blob/db537df0344024fe4c5871b4ba81afe102ba47a4/research/perseo_20261124/et/rd_x8/attrib.py

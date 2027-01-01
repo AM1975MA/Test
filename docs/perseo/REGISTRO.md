@@ -1,5 +1,14 @@
 # Perseo ETF · Registro delle decisioni
 
+**[ETF-RD-X8 · Dalla previsione al rendimento](https://github.com/AM1975MA/Test/blob/db537df0344024fe4c5871b4ba81afe102ba47a4/research/perseo_20261124/et/rd_x8/README.md) · 1 gennaio 2027.** Ripresa da X7. Confronti storici TR, USA ed EU a 5 e 21 sedute, con riferimento Z e controllo I150. Separare le prove di copertura a un anno dalla selezione principale. Istruzioni di replica e codice di attribuzione disponibili. Nessuna modifica operativa.
+
+- [ETF-RD-X8A · Copertura](https://github.com/AM1975MA/Test/blob/db537df0344024fe4c5871b4ba81afe102ba47a4/research/perseo_20261124/et/rd_x8/core.py). Controlli sui calendari e sui conti di confronto.
+- [ETF-RD-X8T · TR a un anno](https://github.com/AM1975MA/Test/blob/db537df0344024fe4c5871b4ba81afe102ba47a4/research/perseo_20261124/et/rd_x8/PIANO.md). Verifica supplementare senza il quinto alto.
+- [ETF-RD-X8EU · EU a un anno](https://github.com/AM1975MA/Test/blob/db537df0344024fe4c5871b4ba81afe102ba47a4/research/perseo_20261124/et/rd_x8/EU.md). Verifica di copertura separata.
+- [ETF-RD-X8B · Scelte](https://github.com/AM1975MA/Test/blob/db537df0344024fe4c5871b4ba81afe102ba47a4/research/perseo_20261124/et/rd_x8/sim.py). Cicli di cinque e ventuno sedute e partenze sfalsate.
+- [ETF-RD-X8C · Valutazione](https://github.com/AM1975MA/Test/blob/db537df0344024fe4c5871b4ba81afe102ba47a4/research/perseo_20261124/et/rd_x8/analysis.py). Confronti appaiati e picchi a date comuni.
+- [ETF-RD-X8D · Attribuzione](https://github.com/AM1975MA/Test/blob/db537df0344024fe4c5871b4ba81afe102ba47a4/research/perseo_20261124/et/rd_x8/attrib.py). Prova supplementare senza commissioni e slittamento sugli stop.
+
 **[ETF-RD-X7 · Piano sulla continuità](https://github.com/AM1975MA/Test/blob/724326e53a9d0b30256953bc9fe9f409fa9d4f1c/research/perseo_20261124/et/rd_x7/PIANO.md) · 1 gennaio 2027.** Ripresa di «Pipeline quantitativa ETF» da X6B. 1. Spiegare il calo del 2026 con partecipazione ai rialzi, volatilità e persistenza delle graduatorie. 2. Confrontare previsioni con e senza continuità e interazioni, partendo da 128 repliche sintetiche. 3. Preparare la registrazione su date nuove. USA a 5 sedute prioritario, controlli TR ed EU e a 21 sedute. ADV21 ≥ 1 milione. Storico fino al 2 novembre 2026 già letto. Z e I150 invariati.
 
 **X7N · Controllo sintetico del 1 gennaio 2027.** Prima dei dati storici, 128 repliche a 5 e 21 sedute con gruppo fissato e rendimenti indipendenti. Su dieci controlli di IC e differenze fra modelli, minimo p bilaterale 0,0611 e 0,6106 dopo Holm. Verificati 256 tagli cronologici. Nessuna anomalia rilevata nel nuovo calcolo. Procedere alla diagnosi di X6B. [Risultati](https://github.com/AM1975MA/Test/blob/59484a8ce561ef1de723405ab5edd9bcc25759b8/research/perseo_20261124/et/rd_x7/out/nulla.csv).
