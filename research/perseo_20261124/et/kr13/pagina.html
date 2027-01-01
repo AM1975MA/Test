@@ -1,0 +1,67 @@
+<!DOCTYPE html><html lang="it"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perseo ETF · Kronos e l’esposizione</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f4;color:#142e36;font:16px/1.48 system-ui,sans-serif;font-variant-numeric:tabular-nums}main{width:min(1060px,94%);margin:auto}header{background:#102e36;color:white;padding:28px 0 32px}h1{font:500 clamp(31px,5vw,51px)/1.07 Georgia;letter-spacing:-.7px;margin:17px 0}h2{font-size:21px;line-height:1.2;margin:0 0 11px}header p{max-width:780px;color:#d9ebe7;margin:0}.tag{letter-spacing:1.6px;font-size:12px;font-weight:650;color:#9be2cc}section,article,.controls{background:#fff;border:1px solid #d6e1de;border-radius:14px;padding:20px;margin:16px 0}p{margin:10px 0}.controls{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;align-items:end}select{font:inherit;width:100%;padding:10px 5px;background:#f4f8f6;color:#102e36;border:1px solid #9bb9b1;border-radius:8px;display:block;margin-top:4px}label,small,.fine{font-size:13px;color:#425c62}label{min-width:0;font-weight:600}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.cards article{margin:0}b.big{display:block;font-size:clamp(23px,3vw,33px);letter-spacing:-.7px;margin:3px 0}.pos{color:#006d59}.neg{color:#ac4024}.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:13px;margin:10px 0}.legend b{border-left:11px solid #194b77;padding-left:6px}.legend b:nth-child(2){border-color:#008272}.legend b:last-child{border-color:#f5d6be}.tab{overflow:auto}table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:right;white-space:nowrap;padding:9px 10px;border-bottom:1px solid #e4ebe8}th{text-align:right;background:#f2f6f5}td:first-child,th:first-child{text-align:left;position:sticky;left:0;background:#f2f6f5}tr.sel td{background:#daf1e8}canvas{width:100%;display:block;height:275px}summary{cursor:pointer;font-weight:bold}footer{margin:20px 0 50px}a{color:#056556}.cap{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}.cap select{width:auto}.cap h2{margin:0}#leggi{min-height:22px;display:block}#idea{border-left:4px solid #007465;padding-left:13px}
+@media(max-width:680px){section,article,.controls{padding:13px;margin:12px 0}.controls{grid-template-columns:1fr 1fr}.cards{grid-template-columns:1fr 1fr;gap:9px}.cards article:last-child{grid-column:span 2}.legend{gap:7px}th,td{font-size:13px;padding:8px}h2{font-size:19px}canvas{height:238px}header{padding:22px 0}b.big{font-size:23px}.cap{gap:6px}}
+</style>
+<header><main><div class="tag">PERSEO ETF　/　KR13–18　/　01.01.2027</div><h1>Quanto costa ridurre l’esposizione?</h1><p>Quando Kronos prevede un ribasso, portare il piano al 75% riduce il saldo finale in tutti i 24 confronti. In TR e USA attenua il calo massimo. Il prezzo pagato dipende soprattutto dai rialzi persi.</p></main></header>
+<main>
+<div class="controls">
+<label>Universo<select id="m"><option>TR</option><option>USA</option><option>EU</option></select></label>
+<label>Piano originale<select id="b"><option>Z</option><option>I150</option></select></label>
+<label>Esecuzione<select id="s"><option>c1</option><option>c2</option><option>s1</option><option>s2</option></select></label>
+<label>Confronto<select id="k"></select></label></div>
+<p class="fine" id="descr"></p>
+<div class="cards" id="cards"></div>
+<section><div class="cap"><h2 id="title"></h2><select aria-label="Tipo di grafico" id="kind"><option value="nav">Saldo in euro · scala log</option><option value="dd">Calo dal massimo</option></select></div>
+<div class="legend"><b id="orig"></b><b id="new"></b><b>Mesi con segnale Kronos negativo</b></div>
+<canvas id="chart" role="img" aria-label="Confronto dei due percorsi giornalieri"></canvas><small id="leggi">Tocca il grafico per leggere i valori giornalieri.</small>
+<p class="fine">Conto da 10.000 € il 2 aprile 2024. Il grafico e le misure di rendimento e rischio partono il 1° luglio 2024, quando si può applicare il primo segnale mensile. Ultima valorizzazione il 2 novembre 2026.</p></section>
+<section><h2>Rendimento e protezione</h2><div class="tab" id="table"></div><p class="fine">I mesi forti sono quelli in cui Z nello scenario c1 guadagna almeno il 10%. Tutti gli altri sono ordinari. Le percentuali di ciascun gruppo sono composte. I mesi migliori sono i primi tre secondo Z c1. Lo stallo è la durata massima sotto il precedente massimo, in sedute.</p></section>
+<section><h2>Quanto contano i falsi allarmi?</h2><p id="idea"></p><p class="fine">Diagnosi della decisione mensile di Kronos a 21 sedute, sempre sul conto Z c1. La precisione nel prevedere il segno pesa allo stesso modo rialzi e ribassi. Il danno economico dipende anche dalla loro ampiezza.</p></section>
+<section><h2>Cambiando la frequenza</h2><p>Analisi esplorativa su un periodo più breve, dal 1° luglio 2024 al 1° ottobre 2026. Si esclude l’ultimo mese perché il calendario delle ultime quattro previsioni è incompleto.</p><div class="tab" id="freq"></div><p class="fine">La regola breve usa la previsione più recente ogni cinque sedute. La media a 21 usa le decisioni emesse nelle ultime 21 sedute. I saldi di questa tabella precedono quelli del confronto principale.</p></section>
+<section><details><summary>Metodo, costi e limiti</summary>
+<p>KR13 usa la media equiponderata delle previsioni di Kronos-mini sugli ETF liquidi selezionati in KR12. Il segnale deriva da otto percorsi per ETF. Alla fine di ogni mese vale l’ultima previsione entro cinque sedute. Se manca, il piano resta invariato. È successo in EU per gennaio 2025. Il moltiplicatore riduce sia la componente attiva sia la quota indice. I pesi effettivi dipendono da liquidità, stop e quote intere.</p>
+<p>Le cifre sono simulazioni su dati storici già esaminati. I costi per eseguito sono 1 in valuta locale e 15 punti base per lato in c1/c2, 30 in s1/s2. Scostamento sugli stop di 10 o 50 punti base. Capienza simulata del 10% o 1% sul minore tra volume di giornata e mediana passata. Il suffisso 1 o 2 indica le sedute di ritardo. USA convertiti in euro come in TC10. Nessuna imposta, remunerazione della cassa, spesa di cambio o liquidazione finale. I volumi non attestano la capienza in asta.</p>
+<p>Le bande simultanee al 95% confrontano i rendimenti logaritmici mensili della regola al 75% con originale, inversione e moltiplicatore medio. Nessun vantaggio ha un limite inferiore positivo su 18 confronti, con 9.999 ricampionamenti a blocchi di due e quattro mesi. Le varianti non sono prove indipendenti. Il campione non copre il 2022–23.</p></details></section>
+<footer class="fine">Perseo ETF · Ricerca retrospettiva. Z e I150 invariati. <a href="https://github.com/AM1975MA/Test/blob/3b9a8d609a0deadd1041aa9726db049c68c5a03f/research/perseo_20261124/et/kr13/PIANO.md">Protocollo KR13</a></footer>
+</main><script>
+const data=/*JSON*/;
+const $=id=>document.getElementById(id),fmt=(x,n=2)=>Number(x).toLocaleString('it-IT',{minimumFractionDigits:n,maximumFractionDigits:n}),pct=x=>x==null?'—':fmt(x)+'%',eur=x=>fmt(x,0)+' €';
+const names={Base:'Originale',K75:'Kronos 75%',K50:'Kronos 50%',Inv75:'Inversione 75%',Fisso:'Fisso 87,5%',Media:'Media ex post',MetaA:'Primi 4 percorsi',MetaB:'Ultimi 4 percorsi',Ant5:'Anticipo 5',Ant10:'Anticipo 10',Mensile:'Kronos mensile',Breve:'Ogni 5 sedute',Copertura21:'Media a 21',InvBreve:'Inversione breve'};
+const desc={K75:'Se il segnale di fine mese è negativo, il mese successivo si applica il 75% del piano. Altrimenti si conserva il piano intero.',K50:'In caso di segnale negativo viene conservato il 50% del piano.',Inv75:'Si taglia il 25% quando il rendimento medio delle ultime 21 sedute è positivo, ipotizzando un’inversione.',Fisso:'Si conserva l’87,5% del piano ogni giorno, indipendentemente dal segnale.',Media:'Si usa la media dei moltiplicatori di Kronos 75% calcolata a posteriori sulle sedute. È un controllo diagnostico.',MetaA:'Regola del 75% costruita con i primi quattro percorsi simulati.',MetaB:'Regola del 75% costruita con gli ultimi quattro percorsi simulati.',Ant5:'Regola del 75% con il segnale disponibile cinque sedute prima di fine mese.',Ant10:'Regola del 75% con il segnale disponibile dieci sedute prima di fine mese.'};
+for (const k of Object.keys(desc)) $('k').add(new Option(names[k],k));
+function table(rows,k,fr=false){
+const fields=[['saldo_eur','Saldo',eur],['totale_pct','Rend.',pct],['dd_pct','Calo max',pct],['ordinari_pct','Ordinari',pct],['forti_pct','Forti',pct],[fr?'migliori3_pct':'top3_pct','Top 3',pct],...(fr?[]:[['stallo_max','Stallo',String],['sharpe','Sharpe',x=>fmt(x)],['dopo_pct','Da dic. 2025',pct],['investito_pct','Investito',pct]]),['ordini','Eseguiti',String],['costi_eur','Commissioni',eur]];
+return '<table><thead><tr><th>Regola</th>'+fields.map(v=>'<th>'+v[1]+'</th>').join('')+'</tr></thead><tbody>'+rows.map(v=>{const r=v.regola||v.metodo;return '<tr class="'+(r===k?'sel':'')+'"><td>'+names[r]+'</td>'+fields.map(u=>'<td>'+u[2](v[u[0]])+'</td>').join('')+'</tr>'}).join('')+'</tbody></table>'}
+function draw(){
+ const m=$('m').value,b=$('b').value,k=$('k').value,s=$('s').value,dd=$('kind').value==='dd';
+ const cv=$('chart'),ctx=cv.getContext('2d'),d=data.days[m],N=d.length,W=cv.clientWidth,H=cv.clientHeight,L=54,F=W-9,bot=H-24;
+ const ratio=window.devicePixelRatio||1;cv.width=W*ratio;cv.height=H*ratio;ctx.scale(ratio,ratio);
+ const series=['Base',k].map(r=>{let peak=0;return data.line[[m,b,s,r].join('-')].map(v=>{peak=Math.max(v,peak);return dd?100*(v/peak-1):Math.log(v)})});
+ const low=Math.min(...series.flat()),high=Math.max(...series.flat());
+ const xx=i=>L+(F-L)*i/(N-1),yy=y=>bot-6-(y-low)/(high-low)*(bot-22);
+ ctx.fillStyle='#faeadd';
+ let prev=-1;for(let i=0;i<N;i++){const hit=data.alerts[m].includes(d[i].slice(0,7));if(hit&&prev===-1)prev=i;if(!hit&&prev>=0){ctx.fillRect(xx(prev),8,xx(i)-xx(prev),bot-8);prev=-1}}
+ ctx.textAlign='right';ctx.font='11px system-ui';ctx.lineWidth=1;
+ for(let j=0;j<=4;j++){let v=low+(high-low)*j/4,y=yy(v);ctx.fillStyle='#39525a';ctx.fillText(dd?fmt(v,1)+'%':fmt(Math.exp(v),0),L-6,y+4);ctx.strokeStyle='#c9d6d5';ctx.beginPath();ctx.moveTo(L,y);ctx.lineTo(F,y);ctx.stroke()}
+ const intervals=W>620?6:3;
+ for(let j=0;j<=intervals;j++){const i=Math.round(j*(N-1)/intervals);ctx.textAlign=j===0?'left':j===intervals?'right':'center';ctx.fillText(d[i].slice(5,7)+'/'+d[i].slice(2,4),xx(i),H-5)}
+ series.forEach((ys,j)=>{ctx.beginPath();ctx.lineWidth=1.8;ctx.strokeStyle=j?'#008272':'#194b77';ys.forEach((v,i)=>ctx.lineTo(xx(i),yy(v)));ctx.stroke()});
+ function read(e){let i=Math.min(N-1,Math.max(0,Math.round((e.clientX-cv.getBoundingClientRect().left-L)/(F-L)*(N-1))));$('leggi').textContent=d[i].split('-').reverse().join('/')+'　'+[b,names[k]].map((v,j)=>v+' '+(dd?pct(series[j][i]):eur(Math.exp(series[j][i])))).join('  ·  ')}
+ cv.onpointermove=read;cv.onpointerdown=read;
+}
+function render(){
+ const m=$('m').value,b=$('b').value,k=$('k').value,s=$('s').value;
+ const ok=t=>t.area===m&&t.base===b&&t.scenario===s,rows=data.conti.filter(ok);
+ const a=rows.find(t=>t.regola==='Base'),c=rows.find(t=>t.regola===k),delta=c.saldo_eur-a.saldo_eur;
+ $('title').textContent=m+' · '+b+' · '+s;$('orig').textContent=b+' originale';$('new').textContent=names[k];$('descr').textContent=desc[k];
+ $('leggi').textContent='Tocca il grafico per leggere i valori giornalieri.';
+ $('cards').innerHTML=[[b+' originale',eur(a.saldo_eur),'Calo max '+pct(a.dd_pct)],[names[k],eur(c.saldo_eur),'Calo max '+pct(c.dd_pct)],['Differenza finale',(delta>=0?'+':'')+eur(delta),'Saldo relativo '+pct(delta/a.saldo_eur*100)]].map(([l,v,h],i)=>'<article><small>'+l+'</small><b class="big '+(i===2?(delta<0?'neg':'pos'):'')+'">'+v+'</b><small>'+h+'</small></article>').join('');
+ $('table').innerHTML=table([a,c,...rows.filter(t=>t!==a&&t!==c)],k);$('freq').innerHTML=table(data.frequenza.filter(ok),'Mensile',true);
+ const z=data.direzione.find(t=>t.area===m&&t.periodo==='mensile'&&t.segnale==='K'),p=data.stabilita.find(t=>t.area===m&&t.base==='Z');
+ $('idea').textContent=m+' · Su '+z.n+' mesi con segnale, Kronos anticipa '+z.veri_ribassi+' ribassi su '+z.giu+' e segnala '+z.falsi_allarmi+' ribassi in mesi che chiudono in rialzo. Accuratezza bilanciata '+pct(z.BA_pct)+'. '+(p.n_forti?'Riduce il piano in '+p.tagli_forti+' dei '+p.n_forti+' mesi forti.':'Nessun mese supera o raggiunge il 10%. Il segnale porta a ridurre l’esposizione nei tre mesi migliori.');
+ draw()
+}
+document.querySelectorAll('select').forEach(e=>e.onchange=render);window.onresize=draw;render()
+</script></html>
