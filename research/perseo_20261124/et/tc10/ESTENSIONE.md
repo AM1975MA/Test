@@ -1,0 +1,7 @@
+# TC10F · Diagnosi successiva all'analisi dei dati
+
+1 gennaio 2027. Il controllo economico F deriva dalla frequenza dei rialzi su 21 sedute, selezionata dopo lo studio di 21 indicatori. Calcolare la media dei segni dei rendimenti giornalieri dei due ETF previsti da Z con i pesi relativi dei due strumenti alla vigilia del mese. Se positiva conservare Z, altrimenti passare a PC di TC09, senza cambiare i pesi originali. Se uno dei rendimenti aggregati di un ETF manca, il suo contributo è nullo. L'indice e la liquidità non votano. Il test esplorativo di aprile 2026 su TR è particolarmente importante perché il mese forte è sfuggito al segnale e PC ha guadagnato più di Z. TC10F non è una validazione indipendente.
+
+1. Misurare il risultato su 21 fasi, quattro scenari e partenze 2024. Cambiare esclusivamente le date di selezione PC.
+2. Rifare l'intero conto escludendo una singola decisione al mese e poi i due o tre passaggi a PC più utili. I percorsi si influenzano, le differenze non si sommano. Simulare i 30 spostamenti circolari del calendario, come controllo descrittivo.
+3. Separare le otto segnalazioni corrette TR dalla mancata segnalazione e verificare quanto rendono i mesi senza intervento. Anticipare la lettura di una, cinque e dieci sedute. Verificare anche la quota indice I150, le bande simultanee e la versione che usa soltanto il secondo ETF. Nessun aggiornamento di produzione.
