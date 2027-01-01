@@ -43,7 +43,7 @@ const n=x=>x.toLocaleString('it-IT'),f=(x,s=false)=>x==null?'—':(s&&x>0?'+':''
 const tab=(id,head,rows)=>el(id).innerHTML='<table><thead><tr>'+head.map(t=>'<th>'+t+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(t=>'<td>'+t+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
 function render(){
  for(let [k,opts] of [['markets',['USA','TR','EU']],['horizons',[5,21]]]){
- let a=el(k);a.replaceChildren();for(let x of opts){let b=document.createElement('button');b.textContent=x+(k==='markets'?'':' sedute');b.setAttribute('aria-pressed',String(x===area||x===H));b.onclick=()=>{if(k==='markets')area=x;else H=x;render()};a.append(b,document.createTextNode(' '))}}
+ let a=el(k);a.innerHTML='';for(let x of opts){let b=document.createElement('button');b.textContent=x+(k==='markets'?'':' sedute');b.setAttribute('aria-pressed',String(x===area||x===H));b.onclick=()=>{if(k==='markets')area=x;else H=x;render()};a.append(b,document.createTextNode(' '))}}
  const get=k=>data[k].filter(r=>r.area===area&&r.H===H),s=get('scelta'),t=s[0],lev=Number(el('block').value);
  const band=(k,m)=>get(k).find(r=>r.misura===m&&r.blocco===lev);
  el('sample').textContent=area+' · '+H+' sedute · '+n(t.n)+' date · X7E';

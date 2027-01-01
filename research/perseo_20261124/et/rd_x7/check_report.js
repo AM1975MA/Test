@@ -1,6 +1,6 @@
 const fs=require('fs'),vm=require('vm'),assert=require('assert')
 let html=fs.readFileSync(process.argv[2],'utf8'),code=html.split('<script>')[1].split('</script>')[0]
-const els={};class E{constructor(){this.value='126';this.rows=[]}append(b){this.rows.push(b)}replaceChildren(){this.rows=[]}setAttribute(){}}
+const els={};class E{constructor(){this.value='126';this.rows=[]}append(b){this.rows.push(b)}set innerHTML(x){this.html=x;this.rows=[]}get innerHTML(){return this.html}setAttribute(){}}
 const env={document:{createElement:()=>new E(),getElementById:id=>els[id]??(els[id]=new E()),createTextNode:()=>''}}
 vm.runInNewContext(code,env)
 let tests=0
