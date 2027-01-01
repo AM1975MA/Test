@@ -21,6 +21,7 @@ python3 -u ../t13/calcolo.py
 python3 -u ../t13/robustezza.py
 python3 -u ../t13/durata.py
 python3 -u ../t13/esecuzione.py
+python3 -u ../t13/tenuta.py
 cd ..
 python3 t13/verifica.py
 python3 t13/verifica_E.py
