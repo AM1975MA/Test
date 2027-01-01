@@ -1,0 +1,7 @@
+# G9F · Quanto conta il modello rispetto alla data di avvio
+
+Diagnosi dopo i risultati di G9D. A catalogo TR intero F conferma 9 degli 11 rinvii di RQ. Un rinvio è stato escluso per previsioni ancora indisponibili nel 2021 e uno per previsione contraria nel 2023. Tutte le 27 sedute di stallo recuperate rispetto a RQ cadono nel 2024. Prima di attribuirle al modello separare i due effetti.
+
+- Ripetere l’intero conto sui tre mercati e le 90 metà in tutti i sei scenari con RQ, F, controllo AV che introduce solo l’avvio di G9 in RQ e controllo PR che segue sempre RQ finché non è disponibile G9 e poi richiede consenso. Stesse stime, quattro combinazioni della medesima regola. Confrontare F con AV e PR con RQ. Una differenza solo di avvio non è segnale.
+- Sul triennio misurare anche profondità media sotto il massimo a tutte le aperture, calo peggiore e giorni almeno all’1%, al 3% e al 5% sotto il massimo storico. Separare le sedute a distanza di almeno 63 giorni di borsa dal massimo da quelle con perdita effettiva oltre le tre soglie. Misurare se un nuovo massimo appena superato azzera il contatore del tempo senza un recupero sostanziale. Nessuna ottimizzazione su queste soglie.
+- Confrontare G9 con le sole medie P e con la rimozione dello stato di stallo M, e il filtro F con il consenso di RQ e P e con quello di RQ e M. Controllare sul catalogo TR se le scelte differiscono da F. Sono controlli di attribuzione definiti dopo l’ispezione e non nuove regole candidate.
