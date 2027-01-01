@@ -1,0 +1,13 @@
+area,H,regola,richieste,verificate,sopra_zero,passa
+USA,5,L,8,8,1,False
+USA,5,K,10,10,1,False
+USA,21,L,8,8,0,False
+USA,21,K,10,10,4,False
+TR,5,L,8,8,0,False
+TR,5,K,10,10,0,False
+TR,21,L,8,8,0,False
+TR,21,K,10,0,0,False
+EU,5,L,8,8,0,False
+EU,5,K,10,10,0,False
+EU,21,L,8,8,0,False
+EU,21,K,10,8,0,False
