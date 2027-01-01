@@ -1,0 +1,8 @@
+# X9D · Correzione della sovrastima
+
+1 gennaio 2027 · Analisi supplementare definita dopo X9C. I benefici previsti sono sovrastimati. Usare le proposte V già ordinate per beneficio netto stimato, richiedere anche beneficio superiore al danno previsto sui rialzi e una conferma su dati precedenti. Nessuna ulteriore ricerca delle soglie. Stesso conto, stessi periodi, costi, metriche ed esigenza di conservare ogni singolo picco.
+
+- D, validazione diretta. Almeno 21 decisioni V precedenti con esiti noti da almeno la seduta precedente e distribuite su almeno tre mesi nello stesso mercato, orizzonte e regime di costo. Verificare che il beneficio netto medio meno l’ulteriore danno da picchi sia positivo separatamente con entrambi i ritardi. Le serie di decisioni V disponibili partono nel 2022. Prima del requisito si resta in Z.
+- L, validazione dei casi simili. Usare tutte le proposte passate con stessa origine primaria (prima X7, poi forza, poi continuità) e uguale segno del rendimento a 21 sedute del secondo ETF di Z, anche prima del 2022. Stessa esigenza di entrambi i ritardi e almeno 63 date concluse, sparse su almeno sei mesi. Per ciascuna data una sola proposta della medesima origine. Mantenere Z se la proposta V non supera il controllo.
+
+La conferma storica aggiuntiva è un filtro prudenziale, non una garanzia. Queste due prove restano esplorative sul campione già studiato. Per le eventuali fasi di successo, verificare diffusione, ritardo, stress e seguito. Misurare separatamente il vantaggio osservato dei cambi e le parità da inattività.
