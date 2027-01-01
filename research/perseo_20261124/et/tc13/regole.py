@@ -37,7 +37,7 @@ def policy(g,i,F,z,r,fast,relative,prev):
     conf=pos[max(1,i-2):].sum()>=2
     vote=votes[-1]>=2
     if g=='Progressivo':
-        # Frazioni irreversibili. Una conferma, due negli ultimi tre giorni, tre negli ultimi cinque.
+        # Frazioni irreversibili. Numero di conferme nelle ultime cinque, fino a tre.
         return np.minimum(prev,1-min(3,(votes[max(1,i-4):]>=2).sum())/3)
     if g=='Primo':
         if conf:return np.zeros(2)

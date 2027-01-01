@@ -13,7 +13,7 @@ def run(m):
                     np.testing.assert_array_equal(v,t.raw[sc+'_'+k])
                     np.testing.assert_array_equal(o,t.raw[sc+'_'+k+'_ordini'])
                 if g in refs and k==dict(TR='F_PC',USA='SoloP_A',EU='T_A')[m]:
-                    x=t.previous.query('eta==0 and scenario==@sc and prima==@n',local_dict={'n':int(g[1])}).iloc[0]
+                    x=t.previous.query('eta==0 and scenario==@sc and prima==@n',local_dict={'sc':sc,'n':int(g[1])}).iloc[0]
                     np.testing.assert_allclose(v[-1],x.saldo,atol=1.e-6,rtol=0)
                     if g=='F8M':
                         with np.load('../t12/priv/estensione/'+m+'_conti.npz') as prev:
