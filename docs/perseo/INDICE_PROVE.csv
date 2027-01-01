@@ -325,3 +325,9 @@ ETF-TC11D,TC11D · Decisioni,Filtro e regole semplici sul conto,https://github.c
 ETF-TC11R,TC11R · Stabilità e costi,Età della rosa e quattro scenari,https://github.com/AM1975MA/Test/blob/97717f55c1f6735b48608ecc26e6e0b8f6d69756/research/perseo_20261124/et/tc11/out/tenuta.csv
 ETF-TC11E,TC11E · Durata e omissioni,Scomposizione del vantaggio e limiti,https://github.com/AM1975MA/Test/blob/97717f55c1f6735b48608ecc26e6e0b8f6d69756/research/perseo_20261124/et/tc11/out/omissioni.csv
 ETF-TC11V,TC11V · Rientri e verifica,Valore marginale dei cambi e confronto con la replica,https://github.com/AM1975MA/Test/blob/97717f55c1f6735b48608ecc26e6e0b8f6d69756/research/perseo_20261124/et/tc11/out/effetti.csv
+ETF-RD-X7,X7 · Continuità dopo X6B,Protocollo a due orizzonti e tre aree,https://github.com/AM1975MA/Test/blob/724326e53a9d0b30256953bc9fe9f409fa9d4f1c/research/perseo_20261124/et/rd_x7/PIANO.md
+ETF-RD-X7N,X7N · Rumore,128 repliche sintetiche e dieci confronti,https://github.com/AM1975MA/Test/blob/59484a8ce561ef1de723405ab5edd9bcc25759b8/research/perseo_20261124/et/rd_x7/out/nulla.csv
+ETF-RD-X7D,X7D · Diagnosi del 2026,Calo interno alle condizioni USA settimanali,https://github.com/AM1975MA/Test/blob/a489739cdfe02c576c1b8e01e31ca053dc83b299/research/perseo_20261124/et/rd_x7/out/scomposizione.csv
+ETF-RD-X7P,X7P · Previsioni con e senza continuità,Nessun incremento di modello confermato,https://github.com/AM1975MA/Test/blob/a489739cdfe02c576c1b8e01e31ca053dc83b299/research/perseo_20261124/et/rd_x7/out/bande.csv
+ETF-RD-X7E,X7E · Partecipazione ai rialzi,USA 21 sedute da confrontare con la continuità sempre attiva,https://github.com/AM1975MA/Test/blob/c6f148d92aedef6f4ff7274fc1c952f30392e001/research/perseo_20261124/et/rd_x7/out/scelta.csv
+ETF-RD-X7F,X7F · Registrazione,Sei collaudi storici senza nuove date prospettiche,https://github.com/AM1975MA/Test/blob/d1483babcbcd33354ec1d192a9a22e5a16beea22/research/perseo_20261124/et/rd_x7/out/simulazioni.csv
