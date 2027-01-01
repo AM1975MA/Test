@@ -1,0 +1,3 @@
+# G8 · Incidenza delle singole decisioni su TR
+
+Diagnosi successiva all’osservazione delle simulazioni. Non introduce altre regole. Per ogni rinvio indicato da ML, G8, R e U eseguire di nuovo l’intera strategia senza quel solo rinvio. Mantenere immutate le altre previsioni, i prezzi e i costi c1, c2, v1, v2. Confrontare i 22 ordinari, i 13 forti, lo stallo e il capitale anche tra scenari. Misurare se esistono rinvii che, da soli, invertono il giudizio sull’effetto della strategia. Non sommare contributi dipendenti, non eliminare retroattivamente operazioni, non trasformare le date emerse in segnali. Conservare il dettaglio solo nel fascicolo privato.
