@@ -1,0 +1,12 @@
+TC12 · 1 gennaio 2027 · Stesso campione di TC11
+Sette archivi di ingresso verificati con SHA-256 prima della prima esecuzione e della replica.
+Seconda estrazione separata e ricostruzione delle serie e dei conti TC11.
+Nuova esecuzione con gli stessi dati e le risposte TradingCalc archiviate.
+Le verifiche di sensibilità e il secondo controllo TradingCalc sono stati avviati separatamente al termine della replica dei modelli, dopo un avvio prematuro senza file di input. Lo script finale include entrambi in ordine di dipendenza.
+34 tabelle CSV identiche byte per byte, compresa la griglia derivata di 108 righe.
+6.331 array identici nei nove NPZ di conto tra le due esecuzioni.
+1.152 conti meccanici, 280 dell'estensione inclusi i controlli, 180 dei modelli inclusi i riferimenti. Fra i primi due gruppi coincidono 184 righe comuni. I conteggi non sono osservazioni indipendenti.
+72 confronti con TC11 su valori giornalieri e ordini identici. Cassa non negativa e scarto massimo di riconciliazione inferiore a 0,000001 in valuta locale.
+TradingCalc 2.17.0, due gruppi da 68 e 56 richieste su 132 serie contando i duplicati, 528 confronti, scarto massimo 3,11 × 10⁻¹⁵.
+Rapporto locale verificato con Chromium e Playwright. 1.404 combinazioni con 22 mesi e nove celle per griglia, selezione nelle due tabelle e filtri per area.
+La replica è un controllo tecnico, non una conferma su date nuove.
