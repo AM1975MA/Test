@@ -400,3 +400,12 @@ ETF-VA1T,Controllo TradingCalc,Nove serie anonime riconciliate,https://github.co
 ETF-VA1E,Intensità del segnale,Riduzione graduale della selezione attiva,https://github.com/AM1975MA/Test/blob/75c275fe0527e5103d591701b75018481e47ce12/research/perseo_20261124/et/va1/out/graduale.csv
 ETF-VA1F,Verifica replica,Impronte della seconda esecuzione,https://github.com/AM1975MA/Test/blob/3fd00f86740c887e635e7f1bd6bc2875fc2508d3/research/perseo_20261124/et/va1/risultati.sha256
 ETF-VA1,Vantaggio netto di Perseo,Conclusione su tre aree e 90 metà senza modificare Z,https://github.com/AM1975MA/Test/blob/cc260b521b7401560247fe842665d4186dfb2d7d/research/perseo_20261124/et/va1/README.md
+ETF-HTR1P,Piano di verifica,Dati di origine e ricalcolo dei conti TR congelati,https://github.com/AM1975MA/Test/blob/215c869059f5e9d754fbde856c070ce7bc6650a6/research/perseo_20261124/et/htr1/PIANO.md
+ETF-HTR1A,Ranghi e coppie,U76 e U109 su TR con taglio al 14 giugno 2024,https://github.com/AM1975MA/Test/blob/88de2ade46a703bd6a18de4ac7fb5450b6e2c997/research/perseo_20261124/et/htr1/ORIGINE.md
+ETF-HTR1B,Movimenti e date,U90 e W09 fino a F7 ed ET12 con limiti sulle ricevute,https://github.com/AM1975MA/Test/blob/88de2ade46a703bd6a18de4ac7fb5450b6e2c997/research/perseo_20261124/et/htr1/ORIGINE.md
+ETF-HTR1C,Piani di H,F04 e S11 fino a F06 e ingresso di G7 nei 93 universi,https://github.com/AM1975MA/Test/blob/88de2ade46a703bd6a18de4ac7fb5450b6e2c997/research/perseo_20261124/et/htr1/ORIGINE.md
+ETF-HTR1D,Controllo del calendario,Piano aggiuntivo H0 a costi e ritardi invariati,https://github.com/AM1975MA/Test/blob/88de2ade46a703bd6a18de4ac7fb5450b6e2c997/research/perseo_20261124/et/htr1/ORIGINE.md
+ETF-HTR1E,Ordini simulati,Confronto G7 e richieste limitate dal volume finale,https://github.com/AM1975MA/Test/blob/a7c34614a03cbb3e6aa945ca58d447f352822866/research/perseo_20261124/et/htr1/CONTROLLI.md
+ETF-HTR1F,Piano del supplemento,Cinque eseguiti da chiarire e smobilizzo dal saldo terminale,https://github.com/AM1975MA/Test/blob/a7c34614a03cbb3e6aa945ca58d447f352822866/research/perseo_20261124/et/htr1/CONTROLLI.md
+ETF-HTR1G,Origine di H e liquidità TR,Riconciliazione D2 e prove di vendita dal 2 novembre 2026,https://github.com/AM1975MA/Test/blob/7a91a3ba819280bdbb16b4861ddb17107951e0b2/research/perseo_20261124/et/htr1/README.md
+ETF-HTR1R,Replica da ingressi verificati,42 CSV confrontati in una cartella vuota con 31 archivi,https://github.com/AM1975MA/Test/blob/7a91a3ba819280bdbb16b4861ddb17107951e0b2/research/perseo_20261124/et/htr1/README.md#replica-e-riferimenti
