@@ -1,7 +1,7 @@
 """TC11D, R, E. Scelte di chiusura e conti indipendenti. Nessuna etichetta entra nel piano."""
 from motivo import *
 from collections import defaultdict
-main=['D_A','D_PC','D_best']; stress=main+[prefix+'_'+act for prefix in ['T','F','F5','Due','N'] for act in actions]
+main=['D_A','D_PC','D_best']; stress=main+['SoloP_A','DP5_A']+[prefix+'_'+act for prefix in ['T','F','F5','Due','N'] for act in actions]
 def flags(v):
     ok=v.ok.values==1;f=v.F.values<=0;no=v.vetoP.values==0
     p=v.p.values>.5;good=v.valore_pb.values>0

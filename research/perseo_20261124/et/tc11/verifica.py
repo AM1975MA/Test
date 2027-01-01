@@ -24,7 +24,7 @@ def verify():
     a=pd.read_csv(R/'conti.csv');f=pd.read_csv(R/'mesi.csv');p=pd.read_csv(R/'placebo.csv')
     s=pd.read_csv(R/'scelte.csv');g=pd.read_csv(R/'diagnosi_S.csv')
     assert len(s)==132 and g.ammessi.sum()==120 and (s.ultima_fine<s.stima).all() and (s.stima<s.fine).all()
-    assert len(a)==3*4*31 and len(f)==len(a)*31 and len(p)==3*13*22
+    assert len(a)==3*4*31 and len(f)==len(a)*31 and len(p)==3*15*22
     assert (a.errore<1e-6).all() and (a.cassa_min>=-1.e-6).all()
     assert (a.loc[a.metodo.isin(['D_A','D_PC','D_best']),'vsZ']==0).all()
     rows=[]

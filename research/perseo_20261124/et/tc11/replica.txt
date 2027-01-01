@@ -1,0 +1,19 @@
+Identico bande.csv
+Identico coefficienti.csv
+Identico condizioni.csv
+Identico conti.csv
+Identico controlli.csv
+Identico diagnosi_P.csv
+Identico diagnosi_S.csv
+Identico sulle righe del primo calcolo eta_rosa.csv 3276 di 3780
+Identico mesi.csv
+Identico sulle righe del primo calcolo omissioni.csv 331 di 362
+Identico picchi.csv
+Identico sulle righe del primo calcolo placebo.csv 858 di 990
+Identico sulle righe del primo calcolo robustezza.csv 156 di 180
+Identico scelte.csv
+Identico tradingcalc.csv
+Identico sulle righe del primo calcolo traslazioni.csv 39 di 45
+EU_conti.npz 499 array identici inclusi piani, eseguiti e saldi
+TR_conti.npz 499 array identici inclusi piani, eseguiti e saldi
+USA_conti.npz 499 array identici inclusi piani, eseguiti e saldi
