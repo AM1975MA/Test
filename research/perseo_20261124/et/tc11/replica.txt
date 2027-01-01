@@ -17,3 +17,5 @@ Identico sulle righe del primo calcolo traslazioni.csv 39 di 45
 EU_conti.npz 499 array identici inclusi piani, eseguiti e saldi
 TR_conti.npz 499 array identici inclusi piani, eseguiti e saldi
 USA_conti.npz 499 array identici inclusi piani, eseguiti e saldi
+
+Verifica finale dei 21 CSV, incluse le estensioni. Seconda cartella con 21 impronte identiche a esiti.sha256.
