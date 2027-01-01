@@ -1,5 +1,7 @@
 """G8E. Conti completi e controlli appaiati per famiglia."""
-from stima import *
+from cambio import *
+import runpy
+globals().update({k:v for k,v in runpy.run_path("g8/stima.py").items() if not k.startswith("_")})
 SC=['c1','c2','v1','v2','s1','s2']
 def configure():
     S.update(v1=(1,.01,15,10),v2=(2,.01,15,10))
