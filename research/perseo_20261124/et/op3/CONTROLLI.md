@@ -1,0 +1,7 @@
+# OP3 · Diagnosi aggiuntiva dopo OP3D
+
+1 gennaio 2027 · Controlli esplorativi dopo [OP3D](https://github.com/AM1975MA/Test/blob/5dec91ebbf0a692bbf06bbad01890cd5d408366d/research/perseo_20261124/et/op3/out/risultati.csv). Non sostituire AK come misura principale. Nessuna riscelta del numero e nessun impiego di informazioni aggiuntive per prevederlo.
+
+Negli stessi stalli di Z e con gli stessi 93 universi in c1 scomporre il passaggio da Z ad AK. Cambiare in sequenza i pesi di Z in pesi uguali solo tra gli ETF attivi (ZE), bloccare i nomi del primo piano del mese mantenendo il totale attivo giornaliero (ZF, se vuoto seguire ZE), passare alle due linee della graduatoria A (A2), poi al numero variabile (AK). Confrontare i rendimenti composti delle traiettorie sulle stesse date. Differenze additive in punti per questo ordine di sostituzione, interazioni possibili. Nessuna attribuzione causale.
+
+Come controllo mantenere il più possibile il piano di Z e applicare lo stesso K stimato in AK. In ZK se K è uno trasferire il peso attivo al primo, se due lasciare il piano, oltre due preservare la prima quota e suddividere il resto tra il secondo e i successivi candidati della graduatoria, evitando gruppi già presenti. Con una sola quota originaria o quando manca capienza di gruppi, la diversificazione effettiva può essere inferiore. Verificare anche la replica di Z con K bloccato a due. Confronto diagnostico su c1, incertezza della prova principale e risultati del periodo successivo da mantenere visibili.
