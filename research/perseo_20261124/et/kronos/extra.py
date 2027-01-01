@@ -18,7 +18,7 @@ def all_checks():
         b=a[(a.area==area)&(a.H==h)].copy()
         if h in [5,21]:
             old=x6(area,h,['data','j','verso','valido'])
-            b=b.merge(old[['data','j','verso','valido']],how='left',on=['data','j'],validate='one_to_one')
+            b=b.drop(columns=['valido']).merge(old[['data','j','verso','valido']],how='left',on=['data','j'],validate='one_to_one')
         for period in ['intero','pubblicati']:
             d=b[b.data>='2025-11-14'] if period=='pubblicati' else b
             dates=d.data
