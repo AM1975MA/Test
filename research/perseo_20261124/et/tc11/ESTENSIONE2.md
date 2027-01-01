@@ -1,0 +1,3 @@
+# TC11V · Verifiche dopo i conti
+
+Applicare la stessa prova d'età della rosa, rotazioni e omissioni anche alle varianti SoloP_A e DP5_A nei tre mercati. La scelta dei controlli aggiuntivi è motivata dai risultati già letti su USA ed EU. Conservare separatamente il risultato osservato alla prima lettura. Per i casi TR F_PC, USA SoloP_A ed EU T_A distinguere l'effetto sul mese, il residuo in quelli successivi, il costo marginale degli interventi e la dispersione fra scenari. Misurare separatamente quanto spesso ognuno dei 21 calendari supera il composto dei picchi. Scomporre il filtro in condizioni elementari e misurare il cambiamento tra 2025 e 2026. Non ottimizzare nuove soglie.
