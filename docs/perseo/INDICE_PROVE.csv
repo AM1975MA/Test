@@ -311,3 +311,10 @@ ETF-TC10A,TC10A · Secondo ETF,21 calendari per quattro scenari,https://github.c
 ETF-TC10B,TC10B · Permanenza,Rinvio fino a cinque sedute su posizioni effettive,https://github.com/AM1975MA/Test/blob/518db5017d9ea72eea8df7d2e8b83dde80189dad/research/perseo_20261124/et/tc10/out/conti.csv
 ETF-TC10C,TC10C · Anticipo dei picchi,Probabilità su finestre crescenti con anticipo fino a dieci sedute,https://github.com/AM1975MA/Test/blob/518db5017d9ea72eea8df7d2e8b83dde80189dad/research/perseo_20261124/et/tc10/out/diagnosi.csv
 ETF-TC10F,TC10F · Frequenza recente,Ricalcolo delle omissioni e conseguenze del ritardo,https://github.com/AM1975MA/Test/blob/518db5017d9ea72eea8df7d2e8b83dde80189dad/research/perseo_20261124/et/tc10/out/robustezza_F.csv
+ETF-KR13,Protocollo del regime,Piano di esposizione mensile,https://github.com/AM1975MA/Test/blob/5e8de60a5317d0f6bfc2fea1a97edc2594ed3046/research/perseo_20261124/et/kr13/PIANO.md
+ETF-KR14,Replica TC10,24 riferimenti e segnali disponibili,https://github.com/AM1975MA/Test/blob/5e8de60a5317d0f6bfc2fea1a97edc2594ed3046/research/perseo_20261124/et/kr13/out/controlli.csv
+ETF-KR15,Conti di regime,240 simulazioni sui tre universi,https://github.com/AM1975MA/Test/blob/5e8de60a5317d0f6bfc2fea1a97edc2594ed3046/research/perseo_20261124/et/kr13/out/conti.csv
+ETF-KR16,Verifica economica,Saldi cali e confronti appaiati,https://github.com/AM1975MA/Test/blob/5e8de60a5317d0f6bfc2fea1a97edc2594ed3046/research/perseo_20261124/et/kr13/out/criteri.csv
+ETF-KR17,Frequenza dopo la prova mensile,Estensione esplorativa,https://github.com/AM1975MA/Test/blob/5e8de60a5317d0f6bfc2fea1a97edc2594ed3046/research/perseo_20261124/et/kr13/frequenza.py
+ETF-KR18,Cinque sedute e 21 sedute,120 percorsi fino a ottobre 2026,https://github.com/AM1975MA/Test/blob/5e8de60a5317d0f6bfc2fea1a97edc2594ed3046/research/perseo_20261124/et/kr13/out/frequenza.csv
+ETF-KR19,Replica e decisione,Conservare Z e I150,https://github.com/AM1975MA/Test/blob/5e8de60a5317d0f6bfc2fea1a97edc2594ed3046/research/perseo_20261124/et/kr13/README.md
