@@ -29,5 +29,6 @@ wait "$Q"
 python3 -u ../t12/vicini.py
 python3 -u ../t12/tc_extra.py
 cd ..
+python3 t12/griglia.py
 if test -f t12/controlli.py; then python3 t12/controlli.py; fi
 if test -f t12/esiti.sha256; then sha256sum -c t12/esiti.sha256; fi
