@@ -1,0 +1,19 @@
+# Perseo ETF · TC10 · Proteggere i rialzi eccezionali
+
+1 gennaio 2027. Estensione esplorativa della prova TC09, storico osservato. Mandato di verificare le tre ipotesi e in particolare il riconoscimento anticipato dei rialzi su TR, USA ed EU. Regole definite prima del nuovo calcolo, tenendo conto dei risultati TC09 già noti.
+
+## Tre domande
+
+- **A, secondo ETF.** Preservare sempre il primo ETF di Z. Alla stessa cadenza di TC09 prendere il più continuo del quinto ad alta probabilità di movimento estremo, escludendo il primo di Z e con almeno tre candidati nel quinto. In caso di conflitto durante il ciclo usare il candidato successivo. Pesi originali. Se manca il segnale conservare Z.
+- **B, permanenza.** Al cambio di nome proposto da Z, rinviare per al massimo cinque sedute la sostituzione di un ETF effettivamente detenuto, se la sua continuità è positiva e superiore a quella del subentrante. Entrambi devono avere il segnale X6B valido, ADV21 almeno un milione. Interrompere se esce per stop, cambia il destinatario, emerge un conflitto o si azzera il peso. Nessuna proroga automatica. Confrontare anche il semplice rinvio senza selezione fra le stesse opportunità.
+- **C, anticipo.** A fine mese stimare il rischio di un rialzo di almeno il 10% del conto Z c1 in euro nel mese che sta per iniziare. Su allarme lasciare Z intatto, altrimenti usare PC di TC09. Misurare separatamente il filtro con A e B. Varianti di controllo con allarmi più rari o frequenti. Analizzare direzione e intensità del movimento, singoli segnali, anticipo di 5 e 10 sedute, soglia alternativa +5% specialmente in EU. Il punto dirimente è il risultato netto del passaggio fra regole.
+
+## Previsione
+
+Modello logistico regolarizzato con standardizzazione storica. Finestre di 21 sedute, origine ogni 5, solo esiti conclusi da almeno 5 sedute. Addestramento crescente congiunto dal 2020, dati dei tre universi e indicatori di area. Prevedere con lo stato disponibile alla chiusura prima della prima apertura del mese. Usare caratteristiche di Z, dei suoi ETF e del mercato, a 5, 21 e 63 sedute, volatilità, partecipazione, prossimità ai massimi, esposizione. Confrontare la combinazione con la sola forza, il solo rischio e la frequenza storica. Allarme principale sopra il 40° percentile dei punteggi nel campione di addestramento per area, per privilegiare il recupero dei rialzi. Sensibilità al 20° e 60°. Mai fornire al modello le liste dei mesi eccezionali. Verificare anche la direzione opposta e la perdita di precisione sulle nuove date. Contare allarmi, centri, mancate segnalazioni e falsi positivi, AUC, precisione, Brier, effetto economico contro calendari di allarme traslati. Le date sovrapposte non sono osservazioni indipendenti.
+
+## Conti e criteri
+
+Stesso motore, archivi, cambi e vincoli di TC09. Confrontare Z, I150 e PC su conti da 10.000 € dal 2 aprile 2024 al 2 novembre 2026 e dal 2 gennaio 2020 con attivazione ad aprile 2024. Valorizzazione alla prima apertura del mese successivo. Quattro scenari c1, c2, s1, s2 e 21 fasi quando cambia il calendario di selezione. Ordinari e forti definiti rispetto a Z c1 fisso del medesimo avvio. Mostrare anche il calendario H di F13 e i migliori tre mesi di Z. Tenere separati i 22 ordinari recenti TR dai 22 del 2022–23.
+
+Criterio stretto rispetto a Z in ciascuna area. Aumentare il composto degli ordinari e il saldo, preservare il composto eccezionale e ciascun mese forte, verificare anche la tenuta dei migliori tre, del calo massimo e della durata sotto il massimo. Confrontare I150, ritardo, capienza, contributi dominanti, blocchi di 42 e 126 sedute. In assenza di eventi il criterio sui picchi è indeterminato. Nessun aggiornamento operativo senza verifica indipendente. Nessun prezzo, posizione, eseguito o dato proprietario nei materiali pubblici.
