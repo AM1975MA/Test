@@ -332,3 +332,14 @@ ETF-RD-X7P,X7P · Previsioni con e senza continuità,Nessun incremento di modell
 ETF-RD-X7E,X7E · Partecipazione ai rialzi,USA 21 sedute da confrontare con la continuità sempre attiva,https://github.com/AM1975MA/Test/blob/c6f148d92aedef6f4ff7274fc1c952f30392e001/research/perseo_20261124/et/rd_x7/out/scelta.csv
 ETF-RD-X7F,X7F · Registrazione,Sei collaudi storici senza nuove date prospettiche,https://github.com/AM1975MA/Test/blob/d1483babcbcd33354ec1d192a9a22e5a16beea22/research/perseo_20261124/et/rd_x7/out/simulazioni.csv
 ETF-RD-G9,ETF-RD-G9 · ETF,"Costi del cambio, rialzi persi e stagnazione 2022–24 su 93 universi.",https://github.com/AM1975MA/Test/blob/d83ec31249b94210c7a54181fe9ba5f1c5d8f1d9/research/perseo_20261124/et/etf_rd_gruppi/g9/README.md
+ETF-KR20,Protezione condizionata,Protocollo precedente alla simulazione,https://github.com/AM1975MA/Test/blob/bfacfe252165b030ceb89a37e0e6a620279bd6d4/research/perseo_20261124/et/kr20/PIANO.md
+ETF-KR21,Origini del conto,Riconciliazione delle basi,https://github.com/AM1975MA/Test/blob/bfacfe252165b030ceb89a37e0e6a620279bd6d4/research/perseo_20261124/et/kr20/out/controlli.csv
+ETF-KR22,Probabilità e severità,Stime e attivazioni,https://github.com/AM1975MA/Test/blob/bfacfe252165b030ceb89a37e0e6a620279bd6d4/research/perseo_20261124/et/kr20/out/predizione.csv
+ETF-KR23,Rischio diretto e del conto,Prima famiglia,https://github.com/AM1975MA/Test/blob/bfacfe252165b030ceb89a37e0e6a620279bd6d4/research/perseo_20261124/et/kr20/out/conti_Z_c1.csv
+ETF-KR24,Estensione esplorativa,Rischio anomalo e veto,https://github.com/AM1975MA/Test/blob/bfacfe252165b030ceb89a37e0e6a620279bd6d4/research/perseo_20261124/et/kr20/ESTENSIONE.md
+ETF-KR25,Continuità del piano,Due interventi TR,https://github.com/AM1975MA/Test/blob/bfacfe252165b030ceb89a37e0e6a620279bd6d4/research/perseo_20261124/et/kr20/out/estensione_Z_c1.csv
+ETF-KR26,Verifica di attribuzione,Controlli aggiuntivi,https://github.com/AM1975MA/Test/blob/bfacfe252165b030ceb89a37e0e6a620279bd6d4/research/perseo_20261124/et/kr20/ATTRIBUZIONE.md
+ETF-KR27,Contributo delle componenti,Confronto con inversione,https://github.com/AM1975MA/Test/blob/bfacfe252165b030ceb89a37e0e6a620279bd6d4/research/perseo_20261124/et/kr20/out/componenti_Z_c1.csv
+ETF-KR28,Scenari e intervalli,Risultati di robustezza,https://github.com/AM1975MA/Test/blob/bfacfe252165b030ceb89a37e0e6a620279bd6d4/research/perseo_20261124/et/kr20/out/robustezza.csv
+ETF-KR29,Rientro dopo la riduzione,Aprile osservato e novembre simulato,https://github.com/AM1975MA/Test/blob/bfacfe252165b030ceb89a37e0e6a620279bd6d4/research/perseo_20261124/et/kr20/out/rientro.csv
+ETF-KR30,Replica condizionata,27 tabelle e decisione,https://github.com/AM1975MA/Test/blob/bfacfe252165b030ceb89a37e0e6a620279bd6d4/research/perseo_20261124/et/kr20/README.md
