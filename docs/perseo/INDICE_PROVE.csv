@@ -301,3 +301,4 @@ ETF-TC09,TC09 · Conto continuo,Probabilità di movimento estremo e continuità 
 ETF-TC09A,TC09A · Replica,24 controlli in valuta nativa,https://github.com/AM1975MA/Test/blob/f0feec8b1e2b8ddf87de13c9d7e34623a2147b15/research/perseo_20261124/et/tc09/out/repliche.csv
 ETF-TC09B,TC09B · Attribuzione,Mesi e costi sui conti continui con verifica del rischio,https://github.com/AM1975MA/Test/blob/4017688b0c015ed2e70c07f2a419b71a871540c4/research/perseo_20261124/et/tc09/out/scomposizione.csv
 ETF-TC09C,TC09C · Mesi forti,TR calendario storico H su 21 fasi e 4 scenari,https://github.com/AM1975MA/Test/blob/de9a12c1a3711c04096216ca77cf60aa7f1b097a/research/perseo_20261124/et/tc09/out/fasi_TR_H.csv
+ETF-RD-G8,ETF-RD-G8 · ETF,"H e scelta preventiva del cambio su 93 universi, sensibilità al volume e ai costi.",https://github.com/AM1975MA/Test/blob/aba8caae280ce691a47bd7636ae52f61b062350e/research/perseo_20261124/et/etf_rd_gruppi/g8/README.md
