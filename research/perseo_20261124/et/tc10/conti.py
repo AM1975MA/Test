@@ -79,8 +79,14 @@ def calc(m):
     default=alarms()
     ctr={'C':default,'C20':alarms(q='q20'),'C60':alarms(q='q60'),'CF':alarms('forza'),'CR':alarms('rischio'),
            'C5':alarms(lead=5),'C10':alarms(lead=10)}
+    # Supplemento esplicitamente post hoc dopo le diagnosi univariate TC10C.
+    xx=pd.read_parquet(P/'caratteristiche.parquet').query("area==@m").set_index("data")
+    u=estimates.query("modello=='insieme' and anticipo==0").sort_values("mese")
+    xf=xx.loc[pd.to_datetime(u.stima)]
+    vol=(xf.vol_rapida>=1).to_numpy();up=(xf.rialzi>0).to_numpy()
+    ctr.update(V=vol,F=up,VF=(vol|up))
     gates={k:mask(v) for k,v in ctr.items()}
-    zero=np.zeros(len(d),bool);gates.update(CA=gates['C'],CB=gates['C'],CFA=gates['CF'],CFB=gates['CF'])
+    zero=np.zeros(len(d),bool);gates.update(CA=gates['C'],CB=gates['C'],CFA=gates['CF'],CFB=gates['CF'],VA=gates['V'],FA=gates['F'],VFA=gates['VF'])
     a,pc=pairs(0)
     with np.load(f'p09/{m}_piani.npz') as z:np.testing.assert_array_equal(pc,z['PC'])
     rows=[];monthly=[];phases=[];placebo=[];errors=[];risks=[];log=[];store={'date':d.to_numpy(),'names':names,'A':a,'PC':pc,'Z':j,'w':w,**{'gate_'+k:v for k,v in gates.items()}}
@@ -103,7 +109,7 @@ def calc(m):
                     ids=j.copy()
                 elif k in ['Z','I150']:ids=j
                 else:
-                    raw=ap if k in ['A','CA','CFA'] else pp
+                    raw=ap if k in ['A','CA','CFA','VA','FA','VFA'] else pp
                     ids=np.where(gate[:,None],j,raw)
                 env['context']=ctx
                 y,o,logs,c=run(ids,sc,'I150' if k=='I150' else 'Z',start,cap)
@@ -129,7 +135,7 @@ def calc(m):
                     rows.append(dict(**u,**tc.metrics(v,dates),spese=(o['fee']/fx[o['day']-start]).sum(),stop=int(o['stop'].sum()),
                         cassa_min=mc,cambi_potenziali=len(ctx.events) if ctx else None,confrontabili=sum(x[-2] for x in ctx.events) if ctx else None,
                         rinvii=sum(x[-1] for x in ctx.events) if ctx else None,sedute_slot=ctx.days if ctx else None,
-                        giorni_modificati=np.any(ids[start:]!=j[start:],axis=1).sum(),giorni_stop_in_coda=logs[4]))
+                        giorni_modificati=np.any(ids[start:]!=j[start:],axis=1).sum(),giorni_in_coda=logs[4]))
                     for t,z in enumerate(months):
                         monthly.append(dict(**akey,mese=z,Z10=int(strong[t]),H=int(hmask[t]),top3=int(t in best),r_pct=100*np.expm1(rr[t]),
                                         vsZ_pp=100*(np.exp(rr[t])-np.exp(r0[t])),vsI_pp=100*(np.exp(rr[t])-np.exp(r1[t])),nav_eur=v[mo[t+1]]))
