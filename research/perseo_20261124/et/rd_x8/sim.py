@@ -33,18 +33,20 @@ def run_group(task):
     return rows
 if __name__=='__main__':
     tic=time.time()
-    for m in ['USA','TR','EU']:
+    extra=sys.argv[1:]==['EU']
+    for m in (['EU'] if extra else ['USA','TR','EU']):
         out=[]
         e,dt,ix,names,ids,w,q,run=tc.markets(m)
         fx=tc.rates(m,dt);cap=round(10000*fx[0],2)
         signals={('X7',h):pd.read_parquet(P/f'seg_{m}_{h}.parquet') for h in [5,21]}
         if m=='TR':
             for h in [5,21]:signals['X8T',h]=pd.read_parquet(P/'seg_T.parquet')
+        if extra:signals={('X8EU',h):pd.read_parquet(P/'seg_TE.parquet') for h in [5,21]}
         tasks=[(f,h,t,s) for s in tc.S for f,h in signals for t in range(h)]
         with mp.get_context('fork').Pool(int(os.getenv('X8_WORKERS','5'))) as pool:
             for i,rec in enumerate(pool.imap(run_group,tasks)):
                 out+=rec
                 if i%26==25:print(m,i+1,'/',len(tasks),'elapsed',round(time.time()-tic),flush=True)
-        pd.DataFrame(out).to_csv(P/f'ledger_{m}.csv',index=False,float_format='%.14g')
+        pd.DataFrame(out).to_csv(P/('ledger_EU_extra.csv' if extra else f'ledger_{m}.csv'),index=False,float_format='%.14g')
         print(m,len(out),'conti',flush=True)
         del e,run
