@@ -85,7 +85,10 @@ def case(m,full):
                     b=load(file(e,g,'liq'));verify(y,o,b[s+'W'],b[s+'Wo'])
                 x=monthly(y,mo)
                 if k=='G6B':base=y;z=x
-                if k=='RQK':rq=x
+                if k=='RQK':
+                    rq=x
+                    assert rows[-1]['mod']=='G6B'
+                    rows[-1]['d47_rqk']=perf(z[M47])-perf(rq[M47])
                 b=summary(e,s,g,k,y,o,base);tag=g+s+k
                 for field in ('congiunto','strettamente'):b.pop(field)
                 b.update(**score(x,z),**info(e,y,o,stat),errore=err,rinvii=sum(c[u:v,2:].any() for u,v in zip(p['h'],p['end'])))
