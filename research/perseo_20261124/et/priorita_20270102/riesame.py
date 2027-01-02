@@ -140,3 +140,36 @@ eq(z3.totale_pb,10000*z3.costo_totale/z3.base_venduto)
 print('HTR3 extra e senza beneficio maggiore',z3.extra,z3.extra-z3.migliore)
 write('vincoli',rows)
 write('lati',langs)
+
+# C. Confronti rispetto a Z sullo stesso calendario. La F qui è sempre G9-F.
+meta=read('g9m')
+conf=read('g92')
+cases=['c1','c2','v1','v2','s1','s2']
+rows=[]; subrows=[]
+for a in areas:
+    for sc in cases:
+        candidates={m:one(ac,area=a,scenario=sc,modello=m) for m in ['Z','RQ','G9','F']}
+        if sc in scens:
+            candidates.update({m:ctl(a,sc,m) for m in ['I','H','I150','B']})
+        else:
+            for m in ['I','I150','B']:
+                q=one(read('cp'),area=a,modello=m,ritardo=int(sc[1]),tipo='entrambi',limite=1.)
+                q['intero']=q.finale/100-100
+                candidates[m]=q
+        z=candidates['Z']
+        for key,x in candidates.items():
+            n=net(x); diff=n['restanti47']-net(z)['restanti47']
+            tag={'F':'G9-F','B':'G6B','RQ':'G8-RQ'}.get(key,key)
+            rows.append(dict(area=a,sc=sc,mod=tag,saldo=x.finale,delta_saldo_pct=100*(x.finale/z.finale-1),
+                forti=x.forti,ord22=x.ord22,restanti47=ret(n['restanti47']),altri69=x.altri69,delta47_log=diff,
+                delta22_log=n['ord22']-net(z)['ord22'],delta13_log=n['forti']-net(z)['forti'],
+                delta_stallo=x.stallo-z.stallo,calo=x.calo,
+                quattro=int(x.finale>z.finale and x.ord22>z.ord22 and x.forti>=z.forti and x.stallo<z.stallo)))
+            if key in ['F','RQ']:
+                u=one(meta,area=a,scenario=sc,modello=key)
+                assert 0<=u.tutti<=min(u.positivi,u.pos22,u.pos13,u.meno_stallo)<=30
+                subrows.append(dict(area=a,sc=sc,mod=tag,piu_saldo=u.positivi,meglio22=u.pos22,almeno13=u.pos13,
+                    meno_stallo=u.meno_stallo,tutti=u.tutti,coppie=u.coppie))
+        assert not filt(conf,area=a,scenario=sc).empty
+write('confronti',rows)
+write('sottocataloghi',subrows)
