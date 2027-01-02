@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="it"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; form-action 'none'">
+<title>Perseo · Registro TR</title>
+<style>
+*{box-sizing:border-box}body{background:#edf3f5;color:#142f40;font:16px/1.48 system-ui,sans-serif;margin:0 auto;padding:24px 4%;max-width:1120px}article,fieldset{background:white;border:1px solid #d5e0e6;border-radius:12px;padding:18px;margin:18px 0;min-width:0}fieldset{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(204px,100%),1fr));gap:14px}legend,strong{font-weight:710;color:#075e61}legend{border-radius:8px;background:#d9eeea;padding:5px 10px}h1{font-size:clamp(1.7rem,4vw,2.4rem);line-height:1.08;letter-spacing:-.03em}p{max-width:880px}label{font-size:.92em;display:flex;flex-direction:column;justify-content:space-between;gap:6px;min-width:0}input,select,button,.file{font:inherit;border:1px solid #96aeb8;color:inherit;background:white;width:100%;padding:10px;border-radius:6px;min-width:0;max-width:100%}button,.file{cursor:pointer;width:auto;display:inline-block;font-weight:650;margin:4px 2px}.go{background:#075e61;color:white}button:hover,.file:hover{box-shadow:0 0 0 2px #52b1ac}summary{cursor:pointer;color:#115e63;font-weight:bold}#info{min-height:1.5em;color:#8b3619;font-weight:600}.w{overflow:auto}table{width:100%;border-collapse:collapse;font-size:.9em}td,th{padding:9px;border-bottom:1px solid #d2e0e1;text-align:left;white-space:nowrap}small,footer{color:#37566a}h2{font-size:1.22rem}#cnt{float:right}a{color:#016064}
+button:disabled{opacity:.6;cursor:default}#risultati td:nth-child(n+3){text-align:right;font-variant-numeric:tabular-nums}#sintesi{white-space:pre-wrap}details{margin:12px 0}</style>
+<body>
+<strong>PERSEO　/　HTR3E　 ·　 v2</strong>
+<h1>Registro TR e analisi delle vendite</h1>
+<p>Usa un codice per ogni intenzione. Registra prima il piano, poi aggiungi gli aggiornamenti con lo stesso codice e quantità eseguite cumulative. Per misurare il costo indica nel piano anche il prezzo di riferimento. Separa le simulazioni dai dati documentati.</p>
+<article><strong>Solo in questo browser, in memoria</strong><p>Il modulo si apre vuoto e non invia ordini. Esporta il JSON prima di chiudere. Riaprilo per continuare. Lascia vuoti i dati che mancano. Uno zero richiede un riscontro esplicito.</p>
+<button type="button" class="go" id="json">Salva JSON</button>
+<button type="button" id="csv">Esporta CSV</button>
+<label class="file">Apri JSON<input id="file" type="file" accept=".json" hidden></label>
+<details><summary>Come documentare ogni passaggio</summary><p>Indica la versione della regola e il riferimento alla fonte congelata prima della decisione. Conserva separatamente gli originali con data di reperimento. Per ogni nuova apertura registra ora locale e scarto UTC, modalità e sede se note, prezzo denaro per vendere o lettera per comprare e quantità visibile. Segna il livello dello stop e quando è scattato, se disponibile.</p>
+<p>Per un esito documentato usa un codice della contabile privo di dati personali. Indica prezzo medio, costi e quantità cumulativi, anche quando resta una parte da eseguire. Il modulo controlla la coerenza interna. Autenticità e orario dei documenti vanno verificati a parte. Se correggi un piano già registrato usa un nuovo codice e indica il precedente nelle note.</p></details></article>
+<article id="risultati">
+<strong>Per ogni vendita</strong><h2>Ricavi, costo e quantità ancora da vendere</h2>
+<p id="sintesi">Nessun dato. Puoi importare il JSON del registro HTR2 o compilare un piano qui sotto.</p>
+<div class="w"><table><thead><tr><th>Codice</th><th>Evidenza</th><th>Copertura</th><th>Ricavo netto</th><th>Costo sul venduto</th><th>Residuo</th><th>Valore al denaro</th><th>Quantità visibile</th></tr></thead><tbody id="output"></tbody></table></div>
+<details><summary>Come leggere le misure</summary>
+<p>Per ciascun codice si usa l’ultima quantità cumulativa documentata o simulata. Una quotazione non prova uno scambio. Se manca la quantità eseguita, la copertura resta sconosciuta. Il controllo dei documenti originali rimane separato.</p>
+<p>Ricavo netto = quantità venduta × prezzo medio meno costi cumulativi. Costo sul venduto = quantità venduta × prezzo di riferimento del piano meno ricavo netto. Un costo negativo indica un miglioramento. I dividendi e il confronto con un’esecuzione teorica immediata richiedono dati ulteriori.</p>
+<p>Il valore al denaro usa solo la quotazione dell’ultima riga, successiva o contemporanea all’esito disponibile. La profondità visibile può essere inferiore al residuo. Un valore stimato non è denaro incassato. Per dati mancanti compare un trattino. Se i costi sono verificati pari a zero, inserisci 0. Le righe di acquisto compaiono solo nello storico.</p>
+</details><button id="misure" type="button" disabled>Esporta analisi CSV</button></article>
+<form id="f" autocomplete="off">
+<fieldset><legend>1　Piano congelato</legend>
+<label>Codice intenzione *<input name="id" required maxlength="70" placeholder="Es. TR-0001"></label>
+<label>Regola e versione *<input name="regola" required placeholder="Es. F13 Z · G7"></label>
+<label>Strumento *<input name="strumento" required placeholder="ISIN o simbolo"></label>
+<label>Lato *<select name="lato"><option>Vendita</option><option>Acquisto</option></select></label>
+<label>Quantità prevista *<input name="prevista" type="number" step="any" min="0" required></label>
+<label>Ora del piano *<input name="piano" type="datetime-local" step="1" required></label>
+<label>UTC del piano *<select name="offset"><option>+01:00</option><option>+02:00</option><option>+00:00</option></select></label>
+<label>Fonte del piano *<input name="fonte" required placeholder="Versione, file o impronta"></label>
+<label>Riferimento del piano €<input name="riferimento" type="number" step="any" min="0"></label>
+<label>Limite €<input name="limite" type="number" step="any" min="0"></label>
+<label>Livello stop €<input name="stop" type="number" step="any" min="0"></label>
+</fieldset>
+<fieldset><legend>2　Osservazione</legend>
+<label>Ora della rilevazione *<input name="ora" required type="datetime-local" step="1"></label>
+<label>UTC della rilevazione *<select name="fuso"><option>+01:00</option><option>+02:00</option><option>+00:00</option></select></label>
+<label>Modalità TR<select name="modo"><option>Non rilevata</option><option>Best Price</option><option>Direct Price</option><option>Altra</option></select></label>
+<label>Sede osservata<input name="sede" placeholder="Solo se disponibile"></label>
+<label>Denaro €<input type="number" step="any" min="0" name="denaro"></label>
+<label>Quantità denaro<input name="qdenaro" type="number" step="any" min="0"></label>
+<label>Lettera €<input type="number" step="any" min="0" name="lettera"></label>
+<label>Quantità lettera<input name="qlettera" type="number" step="any" min="0"></label>
+<label>Ora stop nello stesso fuso<input type="datetime-local" step="1" name="scatto"></label>
+<label>Fonte della quotazione<input name="quotazione" placeholder="Codice della rilevazione"></label>
+</fieldset>
+<fieldset><legend>3　Esito cumulativo</legend>
+<label>Tipo di evidenza *<select name="stato"><option>Piano</option><option>Dato assente</option><option>Quotazione</option><option>Simulazione</option><option>Documento TR</option></select></label>
+<label>Quantità eseguita<input name="eseguita" type="number" step="any" min="0"></label>
+<label>Prezzo medio €<input name="medio" type="number" step="any" min="0"></label>
+<label>Costi totali €<input name="costi" type="number" step="any" min="0"></label>
+<label>Contabile o simulazione<input name="prova" placeholder="Codice senza dati personali"></label>
+<label>Note<input name="note" placeholder="Sede, idoneità, motivo"></label>
+</fieldset>
+<button class="go">Aggiungi riga</button><button type="reset">Pulisci modulo</button>
+</form>
+<p id="info" role="status"></p>
+<article><strong id="cnt">0 righe</strong><h2>Storico</h2><div class="w"><table><thead><tr><th>Codice</th><th>Rilevazione</th><th>Strumento</th><th>Evidenza</th><th>Prevista</th><th>Eseguita</th><th>Residua</th><th>Piano</th></tr></thead><tbody id="rows"></tbody></table></div><p id="empty">Nessuna osservazione. L’assenza di dati resta distinta da una quantità eseguita pari a zero.</p></article>
+<footer>Perseo ETF　·　Valori in euro　·　Archivio personale senza collegamento al broker</footer>
+<script>
+'use strict';
+const el=id=>document.getElementById(id),f=el('f'),cols=[...new FormData(f).keys()],plan=[...f.querySelectorAll('fieldset:first-child [name]')].map(x=>x.name),ver='HTR2E-1';
+let data=[],dirty=false;
+const msg=s=>el('info').textContent=s;
+const check=(v,t)=>{if(!v)throw Error(t)};
+function add(a,r){
+ let d={};for(const k of cols){
+ const q=f.elements.namedItem(k);check(typeof r[k]==='string','Formato non valido per '+k);const s=d[k]=r[k].trim();
+ check(!q.required||s,'Compila '+k);
+ if(q.tagName==='SELECT')check([...q.options].some(o=>o.value===s),'Scelta non valida');
+ if(s&&q.type==='number')check(Number.isFinite(+s)&&+s>=0&&/^[0-9]+([.][0-9]+)?$/.test(s),'Numero non valido per '+k);
+ if(s&&q.type==='datetime-local'){let u=q.cloneNode();u.value=s;check(u.value,'Data non valida')}
+ }
+ const time=x=>Date.parse(x.ora+x.fuso),start=Date.parse(d.piano+d.offset);
+ check(time(d)>=start,'La rilevazione precede il piano.');
+ if(d.scatto)check(+d.stop>0&&Date.parse(d.scatto+d.fuso)>=start&&Date.parse(d.scatto+d.fuso)<=time(d),'Controlla ora e livello dello stop.');
+ check(+d.prevista>0,'Quantità prevista richiesta.');
+ for(let k of ['riferimento','stop','limite','denaro','lettera','medio'])check(!d[k]||+d[k]>0,'Prezzo non valido per '+k);
+ check(!d.denaro||!d.lettera||+d.denaro<=+d.lettera,'Denaro superiore alla lettera.');
+ check((!d.qdenaro||d.denaro)&&(!d.qlettera||d.lettera),'Indica il prezzo accanto alla quantità visibile.');
+ const price=d.denaro||d.lettera,log=a.filter(x=>x.id===d.id),p=log.at(-1);
+ check(!price||d.quotazione,'Manca la fonte della quotazione.');
+ if(d.stato==='Quotazione')check(price,'Manca il prezzo osservato.');
+ if(['Piano','Dato assente'].includes(d.stato))check(!price,'Usa Quotazione per i prezzi osservati.');
+ if(p){check(plan.every(k=>p[k]===d[k]),'Piano già registrato con valori diversi. Usa Riprendi.');check(time(d)>=time(p),'Rilevazione anteriore alla precedente.');check(d.stato!=='Piano'&&!log.some(x=>x.stato===d.stato&&time(x)===time(d)),'Riga già presente per questo piano.')}
+ const isExec=x=>['Simulazione','Documento TR'].includes(x.stato);
+ if(isExec(d)){
+ check(d.eseguita!==''&&+d.eseguita<=+d.prevista&&d.prova,'Inserisci quantità entro il piano e riferimento della prova.');
+ check(+d.eseguita>0?+d.medio>0:!d.medio,'Indica il prezzo medio solo per quantità eseguite positive.');
+ const u=log.filter(isExec).at(-1);check(!u||u.stato===d.stato,'Separa documenti e simulazioni con due codici.');
+ check(!u||+d.eseguita>=+u.eseguita,'La quantità cumulativa è diminuita.');
+ d.residua=String(+(+d.prevista - +d.eseguita).toFixed(10))
+ }else{check(!d.eseguita&&!d.medio&&!d.costi&&!d.prova,'Lascia vuoti i campi di esecuzione per questo tipo di evidenza.');d.residua=''}
+ a.push(d)
+}
+function misure(){
+ const items=[],logs=new Map()
+ for(const x of data)if(x.lato==='Vendita'){if(!logs.has(x.id))logs.set(x.id,[]);logs.get(x.id).push(x)}
+ for(const [id,log] of logs){
+  const u=log.at(-1),exec=log.filter(x=>['Simulazione','Documento TR'].includes(x.stato)).at(-1)
+  const q=exec?+exec.eseguita:null,rest=exec?+exec.residua:null
+  const net=exec&&exec.costi!==''?q*(+exec.medio)-Number(exec.costi):null
+  const cost=net!==null&&u.riferimento!==''?q*Number(u.riferimento)-net:null
+  const mark=rest===0?0:rest!==null&&u.denaro!==''?rest*Number(u.denaro):null
+  const depth=u.qdenaro!==''?Number(u.qdenaro):null
+  items.push({id,strumento:u.strumento,origine:exec?exec.stato:'Senza esito',fonte:exec?exec.prova:'',ultimo_esito:exec?exec.ora+exec.fuso:'',ultima_riga:u.ora+u.fuso,prevista:+u.prevista,venduta:q,copertura_pct:q===null?null:q*100/Number(u.prevista),ricavo_eur:net,costo_eur:cost,residuo:rest,stima_eur:mark,visibile:depth,denaro:u.denaro||null,fonte_prezzo:u.quotazione||'',modalita:u.modo,sede:u.sede})
+ }
+ return items
+}
+function calcola(){
+ const a=misure();el('output').replaceChildren();el('misure').disabled=!a.length
+ const fmt=(v,s='')=>v===null?'—':v.toLocaleString('it-IT',{maximumFractionDigits:s?2:10,minimumFractionDigits:s?2:0})+s
+ for(const x of a){
+  const tr=el('output').insertRow()
+  for(let val of [x.id,x.origine,fmt(x.copertura_pct,' %'),fmt(x.ricavo_eur,' €'),fmt(x.costo_eur,' €'),fmt(x.residuo),fmt(x.stima_eur,' €'),fmt(x.visibile)])tr.insertCell().textContent=val
+ }
+ if(a.length)el('sintesi').textContent=['Documento TR','Simulazione','Senza esito'].map(s=>s+' · '+a.filter(x=>x.origine===s).length).join('     /     ')
+}
+el('misure').onclick=()=>{
+ const a=misure();if(!a.length)return
+ const cell=x=>x==null?'':typeof x==='number'?String(+x.toFixed(10)).replace('.',','):'"'+(/^[=+@-]/.test(x)?"'":'')+x.replaceAll('"','""')+'"'
+ save('Registro_TR_analisi.csv','\ufeff'+[Object.keys(a[0]).join(';'),...a.map(x=>Object.values(x).map(cell).join(';'))].join('\r\n'),'text/csv;charset=utf-8')
+}
+
+function render(){
+ calcola();
+ el('empty').hidden=!!data.length;el('cnt').textContent=data.length+(data.length===1?' riga':' righe');el('rows').replaceChildren();
+ for(const x of data.slice().reverse()){let tr=el('rows').insertRow();for(let s of [x.id,x.ora.replace('T',' ')+x.fuso,x.strumento,x.stato,x.prevista,x.eseguita,x.residua])tr.insertCell().textContent=s||'—';
+ let b=document.createElement('button');b.textContent='Riprendi';b.onclick=()=>{f.reset();for(const k of plan)f.elements.namedItem(k).value=x[k];f.elements.ora.focus();f.elements.stato.value='Quotazione';msg('Piano ripreso. Completa la nuova osservazione.')};tr.insertCell().append(b)}
+}
+f.onsubmit=e=>{e.preventDefault();try{add(data,Object.fromEntries(new FormData(f)));render();dirty=true;msg('Aggiunta. Salva il JSON per conservare le modifiche.');f.reset()}catch(e){msg(e.message)}};
+function save(name,t,m){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([t],{type:m}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)}
+el('json').onclick=()=>{save('Registro_TR_dati.json',JSON.stringify({versione:ver,righe:data},null,2),'application/json');dirty=false;msg('Controlla il file JSON scaricato prima di chiudere.')};
+el('csv').onclick=()=>{const fields=cols.concat('residua');const cell=s=>'"'+(/^[=+@-]/.test(s)?"'":'')+s.replaceAll('"','""')+'"';save('Registro_TR_dati.csv','\ufeff'+[fields.join(';'),...data.map(x=>fields.map(k=>cell(x[k])).join(';'))].join('\r\n'),'text/csv;charset=utf-8')};
+el('file').onchange=async e=>{try{let file=e.target.files[0];if(!file)return;let v=JSON.parse(await file.text());check(v.versione===ver&&Array.isArray(v.righe),'Formato sconosciuto.');let copy=data.slice();for(const x of v.righe)add(copy,x);data=copy;render();msg('JSON aperto. '+v.righe.length+' righe importate.')}catch(err){msg('Importazione annullata. '+err.message)}finally{e.target.value=''}};
+window.onbeforeunload=e=>{if(dirty){e.preventDefault();e.returnValue=true}}
+</script></body></html>
