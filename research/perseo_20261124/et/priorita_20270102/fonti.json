@@ -1,0 +1,58 @@
+{
+  "co": {
+    "path": "research/perseo_20261124/et/etf_rd_gruppi/g7/conti.csv",
+    "sha256": "d72d738d7b3b5aea451eaba3f925c9bdab465bb666fb62815d336632dd57d310"
+  },
+  "si": {
+    "path": "research/perseo_20261124/et/etf_rd_gruppi/g7/lati.csv",
+    "sha256": "af1520fd88bacebb92c4157fb55a904068877447a2044430a80286d9d665e47f"
+  },
+  "se": {
+    "path": "research/perseo_20261124/et/etf_rd_gruppi/g7/segmenti.csv",
+    "sha256": "cc5d674b8fdcb5f361b27cdb17957be551d9129f9fda08997f8d2fff0fdae86e"
+  },
+  "po": {
+    "path": "research/perseo_20261124/et/etf_rd_gruppi/g7/ponte.csv",
+    "sha256": "5dc2d36001f49e0fef7685a09dd176f4580af4f7a083b972ea2e92065abcbbeb"
+  },
+  "cp": {
+    "path": "research/perseo_20261124/et/etf_rd_gruppi/g7/capienze.csv",
+    "sha256": "5a23bc10d9206f8d3f95c8042e3adcc20fe6c702fa8bcd1f55e2d075b70d56af"
+  },
+  "g9c": {
+    "path": "research/perseo_20261124/et/etf_rd_gruppi/g9/conti.csv",
+    "sha256": "689e6f629f4e0b603176f1215833d190338fb6c67f3a39ef3fa3aa52de7975c3"
+  },
+  "g9m": {
+    "path": "research/perseo_20261124/et/etf_rd_gruppi/g9/meta.csv",
+    "sha256": "7550037e4d78d3e3866284e99713736284b3a5c51bd1fa43afe0b051047f92a3"
+  },
+  "g9f": {
+    "path": "research/perseo_20261124/et/etf_rd_gruppi/g9/frizioni.csv",
+    "sha256": "cec44a209367bab8863d2564d0f9142db559e6b16e4447c9dc604533d6d63618"
+  },
+  "g92": {
+    "path": "research/perseo_20261124/et/etf_rd_gruppi/g9/conferma_meta.csv",
+    "sha256": "59b53c6b60c2656ac1965c5f167eaec4a040f1fd366770f68d9ff7330ddac24c"
+  },
+  "h2p": {
+    "path": "research/perseo_20261124/et/htr2/out/pari.csv",
+    "sha256": "b71b15d16db07dc9f2d08e7724abf6fc9939d291df819b9ba95564a85727871d"
+  },
+  "h2c": {
+    "path": "research/perseo_20261124/et/htr2/out/cataloghi.csv",
+    "sha256": "a67a963f26b13307782c918cc2f773d4ec372630fa947a77073b5eb7e9f84119"
+  },
+  "h3c": {
+    "path": "research/perseo_20261124/et/htr3/out/esiti.csv",
+    "sha256": "4e5ab17d30a54d9bff7a416a34f90ff8e35d8ddc2dcaa9f3e7966a3f2f5814ab"
+  },
+  "mon": {
+    "path": "research/perseo_20261124/et/op1/out/mensili_conti.csv",
+    "sha256": "ef9857edadccf118487f08c0e9eb82de0fbff90b323b73758826ac3ccfb6c37a"
+  },
+  "g9d": {
+    "path": "research/perseo_20261124/et/etf_rd_gruppi/g9/ricalcolo.csv",
+    "sha256": "4068dee1a10f8bdd2e782cea4e2d01df262902f782635be27e31dbd205f35fab"
+  }
+}
