@@ -173,3 +173,22 @@ for a in areas:
         assert not filt(conf,area=a,scenario=sc).empty
 write('confronti',rows)
 write('sottocataloghi',subrows)
+
+# D. Contabilità su percorsi osservati. Le due letture sono alternative.
+rows=[]
+for a in areas:
+    for sc in ['c1','c2']:
+        cols=comp+['attivi','indice','totale']
+        def attribution(m):
+            tab=filt(se,area=a,scenario=sc,modello=m).set_index('periodo')
+            return {k:split(tab[k].to_dict()) for k in cols}
+        ref=attribution('Z')
+        for m in ['I150','B']:
+            dat=attribution(m)
+            for p in dat['totale']:
+                delta={k:dat[k][p]-ref[k][p] for k in cols}
+                eq(delta['totale'],delta['attivi']+delta['indice'])
+                eq(delta['totale'],sum(delta[k] for k in comp))
+                eq(delta['totale'],net(ctl(a,sc,m))[p]-net(ctl(a,sc))[p])
+                rows.append(dict(area=a,sc=sc,mod='G6B' if m=='B' else m,periodo=p,**delta))
+write('attribuzione_log',rows)
