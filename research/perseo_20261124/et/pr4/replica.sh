@@ -19,4 +19,5 @@ python3 pr4/prova4.py PARTI
 python3 pr4/robustezza.py
 python3 pr4/diagnosi.py
 python3 pr4/episodi4.py
+python3 pr4/capienza4.py
 sha256sum --quiet -c pr4/risultati.sha256
