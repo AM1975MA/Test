@@ -1,0 +1,15 @@
+# PR7 · Perché il paniere TR completo distanzia le 30 metà?
+
+2 gennaio 2027. Prosecuzione approvata in chat ETF dopo [PR6](../pr6/README.md), revisione 3302d2eb4d78ae8fcc97c52a41b14090d4ed3e2d. Ricerca retrospettiva. Precedenti W17 per le famiglie separate, PR4–5 sui sostituti e sui costi, PR6 sui tempi e sull’episodio del 4 aprile, TR20 su un sottoinsieme distinto. Qui si misura il divario tra universi a condizioni invariate.
+
+## 1. In quali mesi si apre il divario?
+
+Ripartire da G6B PR5 completo a due sedute. Conservare le 186 serie di PR6, i tre ritardi 2, 1, 0 e i gruppi 22, 47, 13. Stesso calendario dal 2 gennaio 2020 all’apertura del 2 novembre 2026, 10.000 €, costi 1 € e 15 pb per eseguito più 10 pb sulle uscite protette, quote intere senza tetto ai volumi e prima delle imposte. Lo zero rimane condizionato. Media aritmetica dei patrimoni di 30 conti. Separare contributi esatti dei mesi al divario finale con decomposizione simmetrica sui fattori composti. Controllare concentrazione sui tre mesi principali, coppie, estremi e cali. Confrontare RQK e G6B. Le 15 coppie sono dipendenti.
+
+## 2. Quanto dipende dai nomi esclusi e dalle scelte che cambiano?
+
+Ricostruire gli insiemi W17. Controllare le eccezioni al filtro per l’indice comune. Misurare giorni e peso attivo disponibile, mantenuto e sostituito. A parità di budget, controlli e regole del completo G6B, conservare gli ETF ancora presenti, sostituire solo i mancanti con quelli proposti dalla metà in ordine di piano senza doppioni, lasciare in cassa eventuali buchi. Ricalcolare il conto. Verifica di sensibilità con cassa per tutti i posti vacanti o variazione dell’ordine dei sostituti. Confrontare con le coppie e i pesi propri della metà sotto i controlli del completo e con il conto effettivo della metà. Incrociare coppia e controlli dove possibile. Analisi della dipendenza dai singoli ETF e dei costi. Per RQK separare il contributo incrementale rispetto a G6B su entrambi i perimetri. Non attribuire causalità univoca a differenze fra simulazioni che dipendono dall’ordine degli interventi. Le simulazioni che richiedono informazioni sul completo sono diagnostiche.
+
+## 3. Quale controllo può migliorare i mesi ordinari?
+
+Conservare il collegamento al test distinto TR20. Senza riaddestrare, verificare se i nomi del completo hanno conferma nelle metà in cui sono disponibili. Come controllo esplorativo mantenere il piano completo e dimezzare la singola quota attiva se meno della metà dei sottoinsiemi abilitati seleziona il nome. Congelare soglia e riduzione, evitare la selezione del ritardo migliore. Sui 30 usare diagnosi a parte se la conferma richiede le altre metà. Confrontare con riduzione uniforme di pari intensità giornaliera o controllo a quota dimezzata. Riportare esiti anche sfavorevoli su 22, 47, 13, saldo, volatilità e calo, ricampionamento mensile a blocchi di sei e controllo TradingCalc. Nessuna promozione, evidenza indipendente o esecuzione reale. Resta aperto il riscontro orario prospettico.
