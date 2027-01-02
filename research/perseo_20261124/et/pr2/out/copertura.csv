@@ -1,0 +1,17 @@
+area,tipo,stato,numero
+EU,cambio,comune,85
+EU,cambio,non_maturo,1
+EU,quota,comune,15
+EU,riesame,comune,84
+TR,cambio,comune,98
+TR,cambio,non_maturo,1
+TR,cambio,senza_precedente,1
+TR,quota,comune,33
+TR,quota,non_maturo,1
+TR,riesame,comune,91
+TR,riesame,non_maturo,4
+USA,cambio,comune,88
+USA,cambio,non_maturo,1
+USA,cambio,senza_precedente,1
+USA,quota,comune,28
+USA,riesame,comune,53
