@@ -1,0 +1,3 @@
+# PR1 · Controllo integrativo dopo il confronto C
+
+2 gennaio 2027. Su storico già osservato, per evitare di attribuire all’aumento del peso dell’indice l’intero miglioramento dei 47 mesi, scomporre G6B e I150 rispetto a Z nei contributi netti contabili di attivi e indice, con lettura alternativa di oneri e scarti da G7 segmenti. Verificare anche la differenza nei 13 e nei 22 per area e ritardo c1 e c2. Tenere separati i percorsi, senza interpretare i contributi come effetti causali. Verificare i conteggi di PR1C con aritmetica indipendente sui fattori di crescita usando gli stessi aggregati. Nessun nuovo portafoglio o criterio di selezione.
