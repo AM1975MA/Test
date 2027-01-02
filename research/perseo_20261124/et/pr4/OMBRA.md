@@ -1,0 +1,7 @@
+# PR4S · Sensibilità al conto di riferimento di W
+
+Dopo PR4C, 2 gennaio 2027. W stima il fabbisogno all’ingresso con il patrimonio del conto ombra Z c1 alla seduta precedente, oltre ai pesi di Z. Le vendite, gli acquisti e i costi della prova principale WB restano tutti v2. Il riferimento storico c1 è una simulazione calcolabile in parallelo e può determinare quanti sostituti siano proposti.
+
+Isolare tale dipendenza con due diagnostiche aggiuntive, senza sceglierle in sostituzione del risultato principale. Prima rimpiazzare il solo saldo ombra con quello di Z v2. Poi allineare sia saldo sia piano ombra a G6B v2. Per ogni seduta usare solo informazioni già disponibili secondo G3. Tenere le soglie di W, compresa la correlazione minima di 0,90 e la capienza di ingresso all’1%, e lo stesso conto finale v2. Ricalcolare i tre cataloghi interi a due aperture e 1% dei volumi, verificando i piani per prefissi. Mostrare entrambi gli esiti e la banda simultanea di sensibilità allargata a dodici confronti su TR. L’analisi nasce dopo i risultati di WB e serve a verificare se l’ordine di grandezza del vantaggio sopravvive mantenendo v2 anche nel piano ombra. Nessuna ottimizzazione.
+
+Per l’audit sui tempi di vendita distinguere le giornate con richieste inevase dagli episodi per titolo. Contare come durata di un episodio le sedute consecutive con un residuo di vendita ordinaria sullo stesso titolo. Una cessazione può essere dovuta a un cambio di piano, non implica una vendita completa.
