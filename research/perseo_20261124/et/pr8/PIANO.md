@@ -1,6 +1,6 @@
 # PR8 · Quanto del risultato PR7 si conserva se cambia la sorgente del segnale?
 
-2 gennaio 2027 · chat ETF «Questa mi sembra una notizia importantissima! Dai opportuna rilevanza ed enfasi a tale risultato sia in smart wiki che su GitHub. Poi prosegui con i test». [Risultato prioritario](../../../docs/perseo/RISULTATO_PR7.md). Base PR7 58478f71934b6a2edf9a888f66708a9b254d23b4. Prima verifica su TR, senza operatività. Prova retrospettiva. Le famiglie scelte dopo PR7 non sono un campione di validazione.
+2 gennaio 2027 · chat ETF «Questa mi sembra una notizia importantissima! Dai opportuna rilevanza ed enfasi a tale risultato sia in smart wiki che su GitHub. Poi prosegui con i test». [Risultato prioritario](../../../../docs/perseo/RISULTATO_PR7.md). Base PR7 58478f71934b6a2edf9a888f66708a9b254d23b4. Prima verifica su TR, senza operatività. Prova retrospettiva. Le famiglie scelte dopo PR7 non sono un campione di validazione.
 
 ## A · RQK sulla procedura di PR7
 
