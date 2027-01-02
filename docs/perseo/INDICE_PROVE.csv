@@ -511,3 +511,13 @@ ETF-PR8B,"Una presenza mensile può essere troppo precoce",TR · verifica del se
 ETF-PR8C,"Ristima locale senza le tre famiglie",TR · verifica del segnale,https://github.com/AM1975MA/Test/blob/7039b8cdd0eb272a6ec1fb0ef6c87c74978f793b/research/perseo_20261124/et/pr8/out/finestre.csv
 ETF-PR8D,"Conti e replica integrale",TR · verifica del segnale,https://github.com/AM1975MA/Test/blob/895ee39d7fd744098c0fb326766f5f0483e0573b/research/perseo_20261124/et/pr8/replica.sh
 ETF-PR8,"Segnale completo, sostituti e prova di riconoscimento",TR · verifica del segnale,https://github.com/AM1975MA/Test/blob/6384edc5674821230fbfe9f83199b924c18fffa7/research/perseo_20261124/et/pr8/README.md
+ETF-PR9P,"Mandato dopo PR8",TR · origine delle scelte,https://github.com/AM1975MA/Test/blob/e32c9832f0efaf9efe0c8f2bcb5d42a75057e8ec/research/perseo_20261124/et/pr9/PIANO.md
+ETF-PR9A,"La scelta dei semiconduttori arriva dal portafoglio",TR · origine delle scelte,https://github.com/AM1975MA/Test/blob/606bb38c3eb463511ec2a7df4265b12715db4980/research/perseo_20261124/et/pr9/out/episodi.csv
+ETF-PR9B,"G6B replicato sul completo ai tre ritardi",TR · origine delle scelte,https://github.com/AM1975MA/Test/blob/72279cbe4a00bda5f2c3698bc750843411120ce3/research/perseo_20261124/et/pr9/ESCLUSIONI.md
+ETF-PR9C,"Le date dei cambi dipendono dai titoli",TR · origine delle scelte,https://github.com/AM1975MA/Test/blob/54fb19776920bbf004c22369bcab74906cd59503/research/perseo_20261124/et/pr9/out/monte.csv
+ETF-PR9D0,"Prime due verifiche e supplemento sulle date",TR · origine delle scelte,https://github.com/AM1975MA/Test/blob/a7c59b4a27b386d84d7fe0ee241d9694b4c1c545/research/perseo_20261124/et/pr9/DATE.md
+ETF-PR9D,"Quanto pesano le revisioni durante il mese",TR · origine delle scelte,https://github.com/AM1975MA/Test/blob/fe9f49007eae44383b0402f10a543b4dddc7dba5/research/perseo_20261124/et/pr9/inframese.md
+ETF-PR9E,"I tre ETF contano prima degli acquisti",TR · origine delle scelte,https://github.com/AM1975MA/Test/blob/7c4ae4e5a9c59e0e6b8d83c29d5b91d039e18513/research/perseo_20261124/et/pr9/out/confronto.csv
+ETF-PR9F,"Il cambio di ETF e le reazioni successive",TR · origine delle scelte,https://github.com/AM1975MA/Test/blob/1bc26312e96b399f392c56f6e03438e9a5c4b759/research/perseo_20261124/et/pr9/out/brevi.csv
+ETF-PR9G,"La gestione solo mensile perde anche nei blocchi",TR · origine delle scelte,https://github.com/AM1975MA/Test/blob/f91b7d5d8267b3d4ad2defcf9de0c9d7fd1d34f2/research/perseo_20261124/et/pr9/out/blocchi.csv
+ETF-PR9,"G6B dipende dalle scelte durante il mese",TR · origine delle scelte,https://github.com/AM1975MA/Test/blob/2e0eeca6fedc808782e5c937494f78da957ff89b/research/perseo_20261124/et/pr9/README.md
