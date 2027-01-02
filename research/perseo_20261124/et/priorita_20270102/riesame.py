@@ -93,3 +93,50 @@ for sc in scens:
              picchi_pct=compound(v[v.picco].r),negativi_ord=(reg.r<0).sum(),minimo_ord=reg.loc[reg.r.idxmin(),'mese'],
              minimo_pct=reg.r.min(),ord_senza_minimo_pct=compound(reg.drop(reg.r.idxmin()).r)))
 write('anni',rows)
+
+# B. Vincolo di volume separato dagli oneri e dal ritardo.
+cp=filt(read('cp'),modello='Z',tipo='entrambi')
+si=filt(read('si'),modello='Z',gruppo='FULL')
+ac=filt(read('g9c'),gruppo='FULL')
+h2=read('h2p')
+h2c=read('h2c')
+h3=read('h3c')
+rows=[];langs=[]
+for a in areas:
+    for delay in (1,2):
+        sc='c'+str(delay)
+        vol='v'+str(delay)
+        stress='s'+str(delay)
+        r=ctl(a,sc)
+        v=one(cp,area=a,ritardo=delay,limite=1.)
+        st=ctl(a,stress)
+        eq(one(cp,area=a,ritardo=delay,limite=10.).finale,r.finale)
+        for key,x in [(sc,r),(vol,v),(stress,st)]:
+            q=one(ac,area=a,scenario=key,modello='Z')
+            for col in ['finale','forti','altri69','ord22']:eq(q[col],x[col])
+        p=one(h2,area=a,modello='Z',scenario=sc,prova='P',avvio='inizio_libero')
+        eq(p.controllo,r.finale,.001)
+        eq(one(h2c,area=a,modello='Z',scenario=sc,prova='G7').finale,r.finale,.001)
+        rows.append(dict(area=a,ritardo=delay,base=r.finale,cap_1=v.finale,stress=st.finale,
+            delta_cap_pct=100*(v.finale/r.finale-1),delta_costi_su_1_pct=100*(st.finale/v.finale-1),
+            delta_rit_base_pct=100*(r.finale/ctl(a).finale-1),
+            ord22_base=r.ord22,ord22_cap=v.ord22,ord22_stress=st.ord22,
+            saldo_P=p.saldo,delta_P_pct=p.delta_pct,incomplete_base=p.uscite_base,incomplete_P=p.uscite))
+        sub=filt(si,area=a,scenario=sc)
+        decomp=split if a=="TR" else dict
+        sides={k:decomp(sub[sub.lato==k].set_index('periodo').perdita_log.to_dict()) for k in ['acquisto','vendita','totale']}
+        for period,total in sides['totale'].items():
+            buy=sides['acquisto'][period]
+            sell=sides['vendita'][period]
+            eq(total,buy+sell)
+            eq(total,net(r)[period]-net(one(ac,area=a,scenario=vol,modello='Z'))[period])
+            extra={}
+            if period!='restanti47':
+                for side in sides:
+                    extra[side+'_senza3_log']=one(sub,lato=side,periodo=period).senza3
+            langs.append(dict(area=a,sc=sc,periodo=period,acq_log=buy,vend_log=sell,tot_log=total,**extra))
+z3=one(h3,serie='TR_Z_c1_G7')
+eq(z3.totale_pb,10000*z3.costo_totale/z3.base_venduto)
+print('HTR3 extra e senza beneficio maggiore',z3.extra,z3.extra-z3.migliore)
+write('vincoli',rows)
+write('lati',langs)
