@@ -1,0 +1,3 @@
+# PR3D · Attribuzione
+
+2 gennaio 2027, dopo i risultati di PR3B e C. Analisi esplorativa, senza cambiare la regola. Integrare l’esclusione di un singolo segnale RQ e F già prevista con le stesse esclusioni sulle combinazioni con K. Estendere a v1 e v2, per verificare se gli episodi che spiegano il risultato cambiano quando il volume massimo scende dal 10% all’1%. Non scegliere date da eliminare. Ripetere i due placebo anche a K attivo, sempre a una e due aperture in c e v. Calcolare la quota del controvalore c oltre la soglia diagnostica dell’1% per strumento e seduta. Distinguere il confronto tra costi monetari e quello in rapporto al patrimonio. Quantificare quanti sottoinsiemi avessero già i 22 positivi con G6B. 

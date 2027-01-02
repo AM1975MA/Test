@@ -36,6 +36,6 @@ def tc():
             b=json.loads(rep['content'][0]['text'])
             est=dict(n=len(r),annualized_return=(y[-1]/y[0])**(252/len(r))-1,annualized_volatility=np.std(r,ddof=1)*np.sqrt(252),max_drawdown=np.min(y/np.maximum.accumulate(y))-1,sharpe_annualized_naive=r.mean()/r.std(ddof=1)*np.sqrt(252))
             err=max(abs(b[t]-v) for t,v in est.items());assert err<1e-9,(err,b['max_drawdown'])
-            rows.append(dict(sc=sc,mod=k,**est,errore=err,richiesta=hashlib.sha256(p.read_bytes()).hexdigest(),risposta=hashlib.sha256(z.read_bytes()).hexdigest()))
+            rows.append(dict(sc=sc,mod=k,release=b['_method']['release'],**est,errore=err,richiesta=hashlib.sha256(p.read_bytes()).hexdigest(),risposta=hashlib.sha256(z.read_bytes()).hexdigest()))
     csv(rows,'tc')
 if __name__=='__main__':meta();fam();tc()
