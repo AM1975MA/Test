@@ -49,7 +49,7 @@ Con il piano completo e gli acquisti attivi limitati alla metà, si cerca il sos
 | Ritardo | Media G6B autonoma | Ripiego locale | Ripiego in cassa | 22 cassa | 47 cassa | 13 cassa |
 |---|---:|---:|---:|---:|---:|---:|
 | 2 | 36.600 € | 72.636 € | 73.917 € | −4,99% | +30,12% | +497,41% |
-| 1 | 39.459 € | 90.037 € | 93.027 € | −9,01% | +33,66% | +559,70% |
+| 1 | 39.459 € | 90.037 € | 93.027 € | −9,01% | +33,66% | +662,90% |
 | 0 condizionato | 35.104 € | 76.962 € | 91.933 € | −12,15% | +46,02% | +617,12% |
 
 Entrambi i ripieghi battono la metà autonoma in 30 saldi su 30 ai tre ritardi. A due sedute il recupero del divario iniziale è rispettivamente il 70,53% e il 73,04%. Con il secondo ripiego 29 su 30 migliorano i 47. Rispetto alla semplice cassa per ogni nome mancante (34.918 €), i sostituti portano altri 38.999 €. Tutte le metà ricevono informazioni dal completo e condividono la storia. Le bande simultanee sul saldo comprendono zero. Il test mostra trasferibilità a strumenti simili sul campione. Non dimostra che si possa reperire lo stesso segnale su dati nuovi.
