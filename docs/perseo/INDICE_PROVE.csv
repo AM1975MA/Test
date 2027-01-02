@@ -424,3 +424,15 @@ ETF-HTR2TC2,TradingCalc con avvio comune,4 ulteriori chiamate e 16 misure,https:
 ETF-HTR2R1,Diagnosi di riproducibilità,Separate le scritture delle richieste al servizio,https://github.com/AM1975MA/Test/blob/25327574d6be5325fefb74fba9348626061546fe/research/perseo_20261124/et/htr2/prove.py
 ETF-HTR2E,Registro prospettico TR,Modulo vuoto e collaudo con esempi artificiali,https://github.com/AM1975MA/Test/blob/25327574d6be5325fefb74fba9348626061546fe/research/perseo_20261124/et/htr2/Registro_TR_HTR2.html
 ETF-HTR2R,Verifica da archivi privati,14 archivi e 12 risposte per 26 CSV riprodotti,https://github.com/AM1975MA/Test/blob/25327574d6be5325fefb74fba9348626061546fe/research/perseo_20261124/et/htr2/replica.sh
+ETF-HTR3P,Piano di attribuzione,Conti TR di HTR2 e vendite a pari quantità,https://github.com/AM1975MA/Test/blob/3c89d9f4b8e9e755adc57f46197259436fd82244/research/perseo_20261124/et/htr3/PIANO.md
+ETF-HTR3A,Contabili e quotazioni,L’utente conferma che non ha nuovi documenti,https://github.com/AM1975MA/Test/blob/bbb8991b3e88abca357658b8bb73a8e55ee7e78a/research/perseo_20261124/et/htr3/README.md
+ETF-HTR3B,Riconciliazione,Sedici conti TR e 18451 movimenti,https://github.com/AM1975MA/Test/blob/12d97ea2889de42bfc304746b00f95db8dc7e34c/research/perseo_20261124/et/htr3/out/controlli.csv
+ETF-HTR3TC,TradingCalc,Due chiamate e otto misure riconciliate,https://github.com/AM1975MA/Test/blob/12d97ea2889de42bfc304746b00f95db8dc7e34c/research/perseo_20261124/et/htr3/out/rischio.csv
+ETF-HTR3C,Episodi di vendita,Costo sul venduto e ritardo distinti dal residuo,https://github.com/AM1975MA/Test/blob/0e3ae87a6cdfcc0ae7e927757bc6f14e67ed0718/research/perseo_20261124/et/htr3/out/classi.csv
+ETF-HTR3C2,Sensibilità del costo,Il segno dipende da un solo episodio,https://github.com/AM1975MA/Test/blob/0e3ae87a6cdfcc0ae7e927757bc6f14e67ed0718/research/perseo_20261124/et/htr3/out/esiti.csv
+ETF-HTR3D,Stop a termine,Valorizzazione del residuo in nove aperture,https://github.com/AM1975MA/Test/blob/971e2f3682c31f513b676ab868d149100fd5e003/research/perseo_20261124/et/htr3/out/stop_finale.csv
+ETF-HTR3D2P,Piano aggiuntivo,Effetti di mediana e volume sul limite del simulatore,https://github.com/AM1975MA/Test/blob/a36dfa06146221e5c392aa6e131dc7457721a260/research/perseo_20261124/et/htr3/SUPPLEMENTO.md
+ETF-HTR3D2,Capacità disponibile,Soglie teoriche osservate a posteriori,https://github.com/AM1975MA/Test/blob/c6acbfb14bc48f2a052ac4a47290908e886d07f0/research/perseo_20261124/et/htr3/out/capacita.csv
+ETF-HTR3E,Registro compatibile con HTR2,Analisi delle quantità cumulative e dei ricavi netti,https://github.com/AM1975MA/Test/blob/c6acbfb14bc48f2a052ac4a47290908e886d07f0/research/perseo_20261124/et/htr3/Registro_TR_HTR3.html
+ETF-HTR3V,Controllo per episodio,Riconciliati 3850 episodi dai tentativi,https://github.com/AM1975MA/Test/blob/bbb8991b3e88abca357658b8bb73a8e55ee7e78a/research/perseo_20261124/et/htr3/out/riscontro.csv
+ETF-HTR3R,Replica in cartella nuova,Sei archivi e due risposte per sedici conti,https://github.com/AM1975MA/Test/blob/bbb8991b3e88abca357658b8bb73a8e55ee7e78a/research/perseo_20261124/et/htr3/replica.sh
