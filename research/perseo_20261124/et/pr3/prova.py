@@ -34,6 +34,10 @@ def case(m,full):
                 dup.setdefault(hd,k)
                 rows.append(rec)
                 data[g+sc+k]=x
+                if not full:
+                    data[g+sc+k+'y']=y
+                    data[g+sc+k+'o']=o
+                    data[g+sc+k+'i']=ix
                 if full:
                     data[sc+k]=y;data[sc+k+'o']=o;data[sc+k+'i']=ix
                     if m=='TR' and sc.startswith('c') and k in ALL[:7]:
