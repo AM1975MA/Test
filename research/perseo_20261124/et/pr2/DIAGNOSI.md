@@ -1,0 +1,7 @@
+# PR2 · Diagnosi aggiuntiva sullo stato a inizio mese
+
+2 gennaio 2027, dopo le prove A–C. Le regole R e L non preservano tutti i singoli rialzi. Spiegazione da controllare senza cambiare regole o promuovere candidati.
+
+Con Z, I150, G6B, R e L congelate, su ciascuno degli 82 mesi TR, c1 e c2, eseguire il piano alternativo solo per le aperture interne al mese partendo dallo stesso stato di Z. Tutto il passato è quello di Z. Includere il segnale già in attesa destinato alla prima apertura del mese. Verificare che il saldo iniziale coincida. Rilevare condizioni pregresse, numero di sedute con piano diverso e differenziale mensile. Per ogni mese separare il confronto locale fra piani sullo stato Z e il residuo fra questo confronto e il percorso continuo. Il residuo include effetti di capitale, quote intere, ordini pendenti, stop, esposizione iniziale e interazioni. Non identificarlo con un unico effetto. Contare le perdite dei 13 a piano uguale, quelle residue nel confronto appaiato e i segni sui 47. Nessuna concatenazione dei rami e nessun utilizzo del calendario come segnale.
+
+Per le bande previste in PR2 usare il massimo scarto studentizzato in valore assoluto tra medie appaiate dei 47, dei 13 e complessive in TR, USA ed EU ai due ritardi base per R e L. Ricampionare gli 82 mesi interi in blocchi circolari comuni di sei, mantenendo le etichette come descrittori e scartando repliche prive di osservazioni in uno dei due sottoinsiemi. Controllo della sensibilità condizionato allo storico, senza correzione per l’intero programma Perseo.
