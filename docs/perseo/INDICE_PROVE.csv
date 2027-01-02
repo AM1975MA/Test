@@ -505,3 +505,9 @@ ETF-PR7F,"Il segnale completo sopravvive su ETF simili",TR · disponibilità dei
 ETF-PR7G,"Riconciliazione dei conti",TR · disponibilità dei titoli e selezione,https://github.com/AM1975MA/Test/blob/4fa609a05ff5a7417915212478d9d98147f88e27/research/perseo_20261124/et/pr7/out/tc.csv
 ETF-PR7H,"Accesso al movimento con un altro ETF",TR · disponibilità dei titoli e selezione,https://github.com/AM1975MA/Test/blob/c99b921b39d15f5abd00a4f83e021533f82dd3d7/research/perseo_20261124/et/pr7/out/rispetto_autonomi.csv
 ETF-PR7,"G6B, segnale completo e acquisti nelle metà",TR · disponibilità dei titoli e selezione,https://github.com/AM1975MA/Test/blob/fc601dff640c21e52379763d4165fcec895c3815/research/perseo_20261124/et/pr7/README.md
+ETF-PR8P,"Mandato dopo il risultato prioritario PR7",TR · verifica del segnale,https://github.com/AM1975MA/Test/blob/ac180b1069c2bb9be712b5e6f3c042bcd25db93a/research/perseo_20261124/et/pr8/PIANO.md
+ETF-PR8A,"RQK migliora i 30 saldi ma i 22 rimangono negativi",TR · verifica del segnale,https://github.com/AM1975MA/Test/blob/4907821319495bb9e7c11cbbd90cd270e60e26e9/research/perseo_20261124/et/pr8/out/trasferimento.csv
+ETF-PR8B,"Una presenza mensile può essere troppo precoce",TR · verifica del segnale,https://github.com/AM1975MA/Test/blob/054ff0d9b230193aa5f8f9e3b45c56519df5890e/research/perseo_20261124/et/pr8/out/temi.csv
+ETF-PR8C,"Ristima locale senza le tre famiglie",TR · verifica del segnale,https://github.com/AM1975MA/Test/blob/7039b8cdd0eb272a6ec1fb0ef6c87c74978f793b/research/perseo_20261124/et/pr8/out/finestre.csv
+ETF-PR8D,"Conti e replica integrale",TR · verifica del segnale,https://github.com/AM1975MA/Test/blob/895ee39d7fd744098c0fb326766f5f0483e0573b/research/perseo_20261124/et/pr8/replica.sh
+ETF-PR8,"Segnale completo, sostituti e prova di riconoscimento",TR · verifica del segnale,https://github.com/AM1975MA/Test/blob/6384edc5674821230fbfe9f83199b924c18fffa7/research/perseo_20261124/et/pr8/README.md
